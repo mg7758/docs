@@ -69,7 +69,7 @@
 
     sput-boolean v0, Lfloatapp/floatset/LightMirror;->sBusy:Z
 
-    if-gtz p3, :useUdp
+    if-lez p3, :useUdp
 
     move v0, p3
 
@@ -119,7 +119,7 @@
 
     sput-boolean v0, Lfloatapp/floatset/LightMirror;->sBusy:Z
 
-    if-gtz p3, :useUdp
+    if-lez p3, :useUdp
 
     move v0, p3
 
