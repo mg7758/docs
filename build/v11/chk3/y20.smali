@@ -1,0 +1,134 @@
+.class public Ly20;
+.super Lcv;
+.source "SetPhotoResultAction.java"
+
+
+# instance fields
+.field public k:Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;
+
+.field public l:Ljava/lang/String;
+
+.field public m:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    .line 1
+    invoke-direct {p0}, Lcv;-><init>()V
+
+    .line 2
+    new-instance v0, Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;
+
+    invoke-direct {v0}, Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;-><init>()V
+
+    iput-object v0, p0, Ly20;->k:Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Intent;)V
+    .registers 4
+
+    .line 3
+    invoke-direct {p0}, Lcv;-><init>()V
+
+    .line 4
+    new-instance v0, Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;
+
+    invoke-direct {v0}, Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;-><init>()V
+
+    iput-object v0, p0, Ly20;->k:Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;
+
+    const-string v0, "KEY_PICTURE_PATH"
+
+    .line 5
+    invoke-virtual {p1, v0}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Ly20;->l:Ljava/lang/String;
+
+    const-string v0, "KEY_CODE"
+
+    const/4 v1, -0x1
+
+    .line 6
+    invoke-virtual {p1, v0, v1}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+
+    move-result p1
+
+    iput p1, p0, Ly20;->m:I
+
+    .line 7
+    iget-object p1, p0, Ly20;->k:Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;
+
+    iget-object v0, p0, Ly20;->l:Ljava/lang/String;
+
+    invoke-virtual {p1, v0}, Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;->setKeyPicturePath(Ljava/lang/String;)V
+
+    .line 8
+    iget-object p1, p0, Ly20;->k:Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;
+
+    iget v0, p0, Ly20;->m:I
+
+    invoke-virtual {p1, v0}, Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;->setKeyCode(I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;)V
+    .registers 3
+
+    .line 9
+    invoke-direct {p0}, Lcv;-><init>()V
+
+    .line 10
+    new-instance v0, Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;
+
+    invoke-direct {v0}, Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;-><init>()V
+
+    iput-object v0, p0, Ly20;->k:Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;
+
+    const/4 v0, 0x0
+
+    .line 11
+    invoke-virtual {p0, v0}, Lcv;->b(Z)V
+
+    .line 12
+    iput-object p1, p0, Ly20;->k:Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public c()V
+    .registers 3
+
+    .line 1
+    invoke-static {}, Lvd;->k()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_c
+
+    .line 2
+    iget-object v0, p0, Ly20;->k:Lcom/autonavi/amapauto/protocol/model/client/RspPhotoModel;
+
+    invoke-virtual {p0, v0}, Lcv;->a(Lcom/autonavi/amapauto/protocol/model/base/ProtocolBaseModel;)V
+
+    goto :goto_13
+
+    .line 3
+    :cond_c
+    iget v0, p0, Ly20;->m:I
+
+    iget-object v1, p0, Ly20;->l:Ljava/lang/String;
+
+    invoke-static {v0, v1}, Lcom/autonavi/amapauto/jni/protocol/AndroidProtocolExe;->nativeSetPhotoResult(ILjava/lang/String;)V
+
+    :goto_13
+    return-void
+.end method
