@@ -1,0 +1,991 @@
+12-14 14:10:19 D/hougeSettings: 85
+12-14 14:10:19 D/hougeSettings: 初始化高德红绿灯距离模块(HougeLightDistance)
+12-14 14:10:19 D/HougeCarLocation: 高德广播接收器已注册
+12-14 14:10:19 D/HougeLightDistance: === 初始化成功, 定时器已启动(500ms) ===
+12-14 14:10:19 D/AppInit: DPI配置值: 
+12-14 14:10:19 D/AppInit: 自动3D配置值: 1
+12-14 14:10:19 D/AppInit: 初始化Auto3D模块
+12-14 14:10:19 D/AppInit: 跳过自动黑白模式初始化
+12-14 14:10:19 D/AppInit: 红绿灯播报配置值: 1
+12-14 14:10:19 D/AppInit: 初始化导航红绿灯播报模块
+12-14 14:10:19 D/AppInit: 道路播报配置值: 0
+12-14 14:10:19 D/AppInit: 天气播报配置值: 1
+12-14 14:10:19 D/AppInit: 跳过hougeDL道路播报初始化
+12-14 14:10:19 D/AppInit: 巡航红绿灯播报配置值: 1
+12-14 14:10:19 D/AppInit: 巡航速度限制配置值: 40
+12-14 14:10:19 D/AppInit: 导航速度限制配置值: 40
+12-14 14:10:19 D/AppInit: 导航倒计时播报配置值: 7
+12-14 14:10:19 D/AppInit: 巡航倒计时播报配置值: 7
+12-14 14:10:19 D/AppInit: 巡航倒计时组合播报配置值: 8
+12-14 14:10:19 D/AppInit: 初始化巡航红绿灯灯倒计时服务
+12-14 14:10:19 D/hougeXH: 【模拟开始】数据丢失，开始模拟倒计时
+12-14 14:10:19 D/hougeTQ$1: init方法开始执行
+12-14 14:10:19 D/hougeTQ$1: 预初始化TTS语音服务...
+12-14 14:10:19 D/hougeTQ$1: init方法执行完成
+12-14 14:10:19 D/hougeXH: 【模拟初始状态】 []
+12-14 14:10:19 D/hougeXH: 【模拟倒计时】 []
+12-14 14:10:19 D/HougeHookInit: === 初始化方法被调用 ===
+12-14 14:10:19 D/hougeXH: 【模拟模式】方向数量=0
+12-14 14:10:19 D/HougeHookInit: === Hook线程已启动(5秒后加载SO) ===
+12-14 14:10:19 D/HougeHookInit: === Hook初始化线程运行中 ===
+12-14 14:10:19 D/HougeCarLocation: 高德广播接收器已注册
+12-14 14:10:19 D/HougeLightDistance: === 初始化成功, 定时器已启动(500ms) ===
+12-14 14:10:19 D/HougeHookInit: === 红绿灯距离模块初始化成功 ===
+12-14 14:10:19 D/hougeSettings: 
+12-14 14:10:19 D/hougeSettings: 更新按钮图标: 设置默认houge.png
+12-14 14:10:19 D/houge: 恢复位置()被调用
+12-14 14:10:19 D/houge: 悬浮按钮助手初始化完成, 屏幕检查已启动
+12-14 14:10:19 D/hougeSettings: 
+12-14 14:10:19 D/hougeSettings: 更新按钮图标: 设置默认houge.png
+12-14 14:10:19 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 14:10:19 D/hougeCS$1: 启动后台线程获取位置
+12-14 14:10:19 D/hougeCS$1: 尝试直接获取位置信息
+[1797228619672] LUDP E 9/0
+[1797228619672] LUDP T 2/1
+[1797228619675] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:19 D/HougeLightDistance: P code=9 sec=0 navi=false pm=0 st1=-1 cd1=0 st2=9 cd2=0
+12-14 14:10:19 D/houge: LC: sw=1080 sh=2321
+12-14 14:10:19 D/houge: 恢复位置()被调用
+12-14 14:10:19 D/AndroidPlatform: 配置的DPI值: , 实际使用的DPI值: 440
+12-14 14:10:19 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 14:10:19 D/houge: PosRun: cx=0 cy=400 mX=960 mY=2201
+[1797228619869] LUDP E 9/0
+[1797228619869] LUDP T 2/1
+[1797228619870] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228619876] LUDP T 2/1
+[1797228619877] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228620077] LUDP T 2/1
+[1797228620078] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:20 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228620112] LUDP E 9/0
+[1797228620112] LUDP T 2/1
+[1797228620113] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228620279] LUDP T 2/1
+[1797228620280] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:20 D/hougeXH: 【模拟倒计时】 []
+12-14 14:10:20 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228620346] LUDP E 9/0
+[1797228620346] LUDP T 2/1
+[1797228620347] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228620481] LUDP T 2/1
+[1797228620482] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:20 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228620620] LUDP E 9/0
+[1797228620620] LUDP T 2/1
+[1797228620621] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228620683] LUDP T 2/1
+[1797228620686] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:20 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228620849] LUDP E 9/0
+[1797228620850] LUDP T 2/1
+[1797228620850] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228620887] LUDP T 2/1
+[1797228620887] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228621088] LUDP T 2/1
+[1797228621089] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:21 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228621127] LUDP E 9/0
+[1797228621129] LUDP T 2/1
+[1797228621130] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228621290] LUDP T 2/1
+[1797228621291] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:21 D/hougeAmapCityReceiver: 开始保存位置信息（保存到第三行）
+12-14 14:10:21 D/hougeAmapCityReceiver: location不为空，开始保存
+12-14 14:10:21 D/hougeAmapCityReceiver: 位置信息（第三行）保存成功
+12-14 14:10:21 D/hougeXH: 【模拟倒计时】 []
+12-14 14:10:21 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228621419] LUDP E 9/0
+[1797228621421] LUDP T 2/1
+[1797228621422] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228621522] LUDP T 2/1
+[1797228621524] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:21 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228621646] LUDP E 9/0
+[1797228621647] LUDP T 2/1
+[1797228621647] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228621726] LUDP T 2/1
+[1797228621728] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:21 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228621891] LUDP E 9/0
+[1797228621891] LUDP T 2/1
+[1797228621893] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228621929] LUDP T 2/1
+[1797228621929] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228622130] LUDP T 2/1
+[1797228622131] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:22 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228622153] LUDP E 9/0
+[1797228622154] LUDP T 2/1
+[1797228622154] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:22 D/hougeXH: 【模拟倒计时】 []
+[1797228622331] LUDP T 2/1
+[1797228622331] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:22 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228622394] LUDP E 9/0
+[1797228622394] LUDP T 2/1
+[1797228622394] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228622532] LUDP T 2/1
+[1797228622533] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:22 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228622656] LUDP E 9/0
+[1797228622656] LUDP T 2/1
+[1797228622657] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228622736] LUDP T 2/1
+[1797228622736] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:22 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228622897] LUDP E 9/0
+[1797228622897] LUDP T 2/1
+[1797228622898] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228622937] LUDP T 2/1
+[1797228622937] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228623138] LUDP T 2/1
+[1797228623139] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:23 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228623161] LUDP E 9/0
+[1797228623161] LUDP T 2/1
+[1797228623161] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:23 D/hougeXH: 【模拟倒计时】 []
+[1797228623345] LUDP T 2/1
+[1797228623349] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:23 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228623400] LUDP E 9/0
+[1797228623401] LUDP T 2/1
+[1797228623401] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228623549] LUDP T 2/1
+[1797228623550] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:23 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228623683] LUDP E 9/0
+[1797228623685] LUDP T 2/1
+[1797228623688] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228623752] LUDP T 2/1
+[1797228623754] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:23 D/HougeLightDistance: 距离前方红绿灯 156 米(#0)，剩余 1 个/共 1 个 (min=156m, 灯0(lon=114.266487, lat=22.982366)
+[1797228623921] LUDP E 9/0
+[1797228623923] LUDP T 2/1
+[1797228623925] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228623956] LUDP T 2/1
+[1797228623959] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228624161] LUDP T 2/1
+[1797228624164] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228624190] LUDP E 9/0
+[1797228624190] LUDP T 2/1
+[1797228624192] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:24 D/hougeTQ$2: run方法开始执行，创建后台线程进行60秒天气检查
+12-14 14:10:24 D/hougeTQ$2$1: 后台线程开始执行60秒天气检查
+12-14 14:10:24 D/hougeTQ$2: 后台线程已启动
+12-14 14:10:24 D/hougeTQ$2$1: 计算的时间差（分钟）: 0, 时间戳: 2026-12-14 14:10:22
+12-14 14:10:24 D/HougeHookInit: === SO库加载成功 ===
+12-14 14:10:24 D/hougeTQ$2$1: 收集到有效天气数据[1]: 晴, 18, 时间戳: 2026-12-14 14:10:22, 时间差: 0分钟
+12-14 14:10:24 D/hougeXH: 【模拟倒计时】 []
+12-14 14:10:24 D/hougeXH: 【模拟模式】方向数量=0
+[1797228624365] LUDP T 2/1
+[1797228624372] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:24 D/hougeCS$1: 使用BigDataCloud逆地理编码
+12-14 14:10:24 D/hougeCS$1: 请求URL: http://api.bigdatacloud.net/data/reverse-geocode-client?latitude=22.98518618&longitude=114.26011854&localityLanguage=zh-Hans&extensions=base
+[1797228624423] LUDP E 9/0
+[1797228624424] LUDP T 2/1
+[1797228624426] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:24 D/HougeHookInit: === 原生初始化已调用, Hook已安装 ===
+[1797228624572] LUDP T 2/1
+[1797228624573] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228624693] LUDP E 9/0
+[1797228624695] LUDP T 2/1
+[1797228624696] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228624773] LUDP T 2/1
+[1797228624777] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:24 D/hougeCS$1: HTTP响应码: 200
+12-14 14:10:24 D/hougeCS$1: API响应: {  "latitude": 22.98518618,  "lookupSource": "coordinates",  "longitude": 114.26011854,  "localityLanguageRequested": "zh-hans",  "continent": "亚洲",  "continentCode": "AS",  "countryName": "中华人民共和国",  "countryCode": "CN",  "principalSubdivision": "广东省",  "principalSubdivisionCode": "CN-GD",  "city": "惠州市",  "locality": "惠城区",  "postcode": "",  "plusCode": "7PJPX7P6+32",  "localityInfo": {    "administrative": [      {        "name": "中华人民共和国",        "description": "东亚国家",        "isoName": "China",        "order": 3,        "adminLevel": 2,        "isoCode": "CN",        "wikidataId": "Q148",        "geonameId": 1814991      },      {        "name": "广东省",        "description": "中国南部的省份",        "isoName": "Guangdong Sheng",        "order": 4,        "adminLevel": 4,        "isoCode": "CN-GD",        "wikidataId": "Q15175",        "geonameId": 1809935,        "chinaAdminCode": "44"      },      {        "name": "惠州市",        "description": "中国广东省的地级市",        "order": 6,        "adminLevel": 5,        "wikidataId": "Q59173",        "geonameId": 1806776,        "chinaAdminCode": "44 13"      },      {        "name": "惠城区",        "description": "惠州市的一个市辖区",        "order": 7,        "adminLevel": 6,        "wikidataId": "Q1199390",        "geonameId": 6571331,        "chinaAdminCode": "44 13 02"      },      {        "name": "陈江街道",        "description": "惠州市的一个街道",        "order": 8,        "adminLevel": 8,        "wikidataId": "Q14391139",        "geonameId": 1815131,        "chinaAdminCode": "44 13 02 008"      }    ],    "informative": [      {        "name": "亚洲",        "description": "七大洲之一",        "isoName": "Asia",        "order": 1,        "isoCode": "AS",        "wikidataId": "Q48",        "geonameId": 6255147      },      {        "name": "Asia/Shanghai",        "description": "时区",        "order": 2      },      {        "name": "粵港澳大灣區",        "description": "中國廣東省珠江三角洲伶仃洋沿岸的九座城市與香港、澳門特別行政區組成的城市群",        "order": 5,        "wikidataId": "Q29583237"      }    ]  }}
+12-14 14:10:24 D/hougeCS$1: JSON解析开始
+12-14 14:10:24 D/hougeCS$1: 城市信息: 广东省-惠州市-惠城区
+12-14 14:10:24 D/hougeCS$1: 逆地理编码成功
+12-14 14:10:24 D/hougeCS$1: 开始保存位置信息（保存到第一行）
+12-14 14:10:24 D/hougeCS$1: location不为空，开始保存
+12-14 14:10:24 D/hougeCS$1: 位置信息（第一行）保存成功
+12-14 14:10:24 D/hougeCS$1: 【城市对比】第一行完整城市=广东省-惠州市-惠城区, 第三行完整城市=广东省-惠州市
+12-14 14:10:24 D/hougeCS$1: 【城市对比】当前城市=广东省-惠州市-惠城区, 上次城市=广东省-惠州市-惠城区
+12-14 14:10:24 D/hougeCS$1: 城市未变化，跳过广播
+12-14 14:10:24 D/HougeLightDistance: 距离前方红绿灯 156 米(#0)，剩余 1 个/共 1 个 (min=156m, 灯0(lon=114.266487, lat=22.982366)
+[1797228624933] LUDP E 9/0
+[1797228624934] LUDP T 2/1
+[1797228624937] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228624980] LUDP T 2/1
+[1797228624981] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228625183] LUDP T 2/1
+[1797228625186] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228625199] LUDP E 9/0
+[1797228625201] LUDP T 2/1
+[1797228625203] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:25 D/hougeTQ$2$1: 计算的时间差（分钟）: 0, 时间戳: 2026-12-14 14:10:22
+12-14 14:10:25 D/hougeXH: 【模拟倒计时】 []
+12-14 14:10:25 D/hougeTQ$2$1: 收集到有效天气数据[2]: 晴, 18, 时间戳: 2026-12-14 14:10:22, 时间差: 0分钟
+[1797228625389] LUDP T 2/1
+[1797228625392] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228625442] LUDP E 9/0
+[1797228625443] LUDP T 2/1
+[1797228625446] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:25 D/hougeCS$1: 跳过逆地理编码，防抖机制（30秒间隔）
+[1797228625597] LUDP T 2/1
+[1797228625599] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228625708] LUDP E 9/0
+[1797228625709] LUDP T 2/1
+[1797228625711] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228625801] LUDP T 2/1
+[1797228625806] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:25 D/HougeLightDistance: 距离前方红绿灯 156 米(#0)，剩余 1 个/共 1 个 (min=156m, 灯0(lon=114.266487, lat=22.982366)
+[1797228625947] LUDP E 9/0
+[1797228625949] LUDP T 2/1
+[1797228625951] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228626008] LUDP T 2/1
+[1797228626011] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228626213] LUDP T 2/1
+[1797228626216] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228626217] LUDP E 9/0
+[1797228626218] LUDP T 2/1
+[1797228626219] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:26 D/hougeXH: 【模拟倒计时】 []
+12-14 14:10:26 D/hougeTQ$2$1: 计算的时间差（分钟）: 0, 时间戳: 2026-12-14 14:10:22
+12-14 14:10:26 D/hougeTQ$2$1: 收集到有效天气数据[3]: 晴, 18, 时间戳: 2026-12-14 14:10:22, 时间差: 0分钟
+[1797228626418] LUDP T 2/1
+[1797228626420] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228626452] LUDP E 9/0
+[1797228626453] LUDP T 2/1
+[1797228626457] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228626621] LUDP T 2/1
+[1797228626623] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228626717] LUDP E 9/0
+[1797228626719] LUDP T 2/1
+[1797228626722] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228626825] LUDP T 2/1
+[1797228626827] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:26 D/HougeLightDistance: 距离前方红绿灯 156 米(#0)，剩余 1 个/共 1 个 (min=156m, 灯0(lon=114.266487, lat=22.982366)
+[1797228626957] LUDP E 9/0
+[1797228626959] LUDP T 2/1
+[1797228626960] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228627029] LUDP T 2/1
+[1797228627030] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228627218] LUDP E 9/0
+[1797228627221] LUDP T 2/1
+[1797228627223] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228627231] LUDP T 2/1
+[1797228627232] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:27 D/hougeXH: 【模拟倒计时】 []
+12-14 14:10:27 D/hougeTQ$2$1: 计算的时间差（分钟）: 0, 时间戳: 2026-12-14 14:10:22
+12-14 14:10:27 D/hougeTQ$2$1: 收集到有效天气数据[4]: 晴, 18, 时间戳: 2026-12-14 14:10:22, 时间差: 0分钟
+[1797228627433] LUDP T 2/1
+[1797228627435] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228627469] LUDP E 9/0
+[1797228627470] LUDP T 2/1
+[1797228627472] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228627638] LUDP T 2/1
+[1797228627639] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228627722] LUDP E 9/0
+[1797228627723] LUDP T 2/1
+[1797228627724] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228627840] LUDP T 2/1
+[1797228627844] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:27 D/HougeLightDistance: 距离前方红绿灯 160 米(#0)，剩余 1 个/共 1 个 (min=156m, 灯0(lon=114.266487, lat=22.982366)
+[1797228627973] LUDP E 9/0
+[1797228627974] LUDP T 2/1
+[1797228627975] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228628048] LUDP T 2/1
+[1797228628049] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228628224] LUDP E 9/0
+[1797228628224] LUDP T 2/1
+[1797228628225] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228628250] LUDP T 2/1
+[1797228628250] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:28 D/hougeXH: 【模拟倒计时】 []
+12-14 14:10:28 D/hougeTQ$2$1: 计算的时间差（分钟）: 0, 时间戳: 2026-12-14 14:10:22
+12-14 14:10:28 D/hougeTQ$2$1: 收集到有效天气数据[5]: 晴, 18, 时间戳: 2026-12-14 14:10:22, 时间差: 0分钟
+12-14 14:10:28 D/hougeTQ$2$1: 已连续收集5次有效数据，进行播报
+12-14 14:10:28 D/hougeTQ$1: playWeatherAnnouncement方法开始执行
+12-14 14:10:28 D/hougeTQ$1: 当前时间戳: 1797228628367
+12-14 14:10:28 D/hougeTQ$1: 开始播放天气播报
+12-14 14:10:28 D/hougeTQ$1: 跳过延迟，直接进行天气播报
+12-14 14:10:28 D/hougeTQ$1: 延迟完成，开始加载天气信息
+12-14 14:10:28 D/hougeTQ$1: 延迟后时间戳: 1797228628370
+12-14 14:10:28 D/hougeTQ$1: 原始第一行城市字符串: 广东省-惠州市-惠城区|2026-12-14 14:10:24
+12-14 14:10:28 D/hougeTQ$1: 原始第三行城市字符串: 广东省-惠州市|2026-12-14 14:10:21
+12-14 14:10:28 D/hougeTQ$1: 处理后天气字符串: 晴，18
+12-14 14:10:28 D/hougeTQ$1: [DEBUG]当前小时: 14
+12-14 14:10:28 D/hougeTQ$1: 播报内容：惠州市-惠城区，当前天气晴，温度18度
+12-14 14:10:28 D/hougeTQ$1: 执行语音播报
+12-14 14:10:28 D/hougeTQ$1: 播报命令已发送
+12-14 14:10:28 D/hougeTQ$1: 播报完成前时间戳: 1797228628391
+12-14 14:10:28 D/hougeTQ$1: 天气播报完成
+12-14 14:10:28 D/hougeTQ$2$1: 60秒天气检查完成
+[1797228628454] LUDP T 2/1
+[1797228628454] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228628476] LUDP E 9/0
+[1797228628477] LUDP T 2/1
+[1797228628480] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228628655] LUDP T 2/1
+[1797228628656] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228628725] LUDP E 9/0
+[1797228628726] LUDP T 2/1
+[1797228628726] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228628857] LUDP T 2/1
+[1797228628858] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:28 D/HougeLightDistance: 距离前方红绿灯 161 米(#0)，剩余 1 个/共 1 个 (min=156m, 灯0(lon=114.266487, lat=22.982366)
+[1797228628977] LUDP E 9/0
+[1797228628978] LUDP T 2/1
+[1797228628978] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228629059] LUDP T 2/1
+[1797228629059] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228629227] LUDP E 9/0
+[1797228629227] LUDP T 2/1
+[1797228629228] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228629260] LUDP T 2/1
+[1797228629260] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:29 D/hougeXH: 【模拟倒计时】 []
+12-14 14:10:29 D/hougeXH: 【模拟模式】方向数量=0
+[1797228629461] LUDP T 2/1
+[1797228629461] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228629479] LUDP E 9/0
+[1797228629479] LUDP T 2/1
+[1797228629480] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228629661] LUDP T 2/1
+[1797228629661] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228629728] LUDP E 9/0
+[1797228629729] LUDP T 2/1
+[1797228629729] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228629865] LUDP T 2/1
+[1797228629866] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:29 D/HougeLightDistance: 距离前方红绿灯 164 米(#0)，剩余 1 个/共 1 个 (min=156m, 灯0(lon=114.266487, lat=22.982366)
+[1797228629986] LUDP E 9/0
+[1797228629986] LUDP T 2/1
+[1797228629987] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228630067] LUDP T 2/1
+[1797228630068] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228630233] LUDP E 9/0
+[1797228630234] LUDP T 2/1
+[1797228630235] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228630271] LUDP T 2/1
+[1797228630272] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:30 D/hougeXH: 【模拟倒计时】 []
+[1797228630473] LUDP T 2/1
+[1797228630475] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228630493] LUDP E 9/0
+[1797228630494] LUDP T 2/1
+[1797228630495] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228630679] LUDP T 2/1
+[1797228630680] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228630739] LUDP E 9/0
+[1797228630743] LUDP T 2/1
+[1797228630745] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228630882] LUDP T 2/1
+[1797228630883] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:30 D/HougeLightDistance: 距离前方红绿灯 164 米(#0)，剩余 1 个/共 1 个 (min=156m, 灯0(lon=114.266487, lat=22.982366)
+[1797228630999] LUDP E 9/0
+[1797228631000] LUDP T 2/1
+[1797228631001] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228631085] LUDP T 2/1
+[1797228631088] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228631241] LUDP E 9/0
+[1797228631242] LUDP T 2/1
+[1797228631243] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228631290] LUDP T 2/1
+[1797228631291] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:31 D/hougeXH: 【模拟倒计时】 []
+[1797228631492] LUDP T 2/1
+[1797228631493] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228631504] LUDP E 9/0
+[1797228631504] LUDP T 2/1
+[1797228631506] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228631695] LUDP T 2/1
+[1797228631698] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228631743] LUDP E 9/0
+[1797228631743] LUDP T 2/1
+[1797228631743] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228631899] LUDP T 2/1
+[1797228631900] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:32 D/HougeLightDistance: 距离前方红绿灯 163 米(#0)，剩余 1 个/共 1 个 (min=156m, 灯0(lon=114.266487, lat=22.982366)
+[1797228632008] LUDP E 9/0
+[1797228632008] LUDP T 2/1
+[1797228632009] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228632102] LUDP T 2/1
+[1797228632104] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228632251] LUDP E 9/0
+[1797228632253] LUDP T 2/1
+[1797228632254] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228632305] LUDP T 2/1
+[1797228632307] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:32 D/hougeXH: 【模拟倒计时】 []
+[1797228632509] LUDP T 2/1
+[1797228632510] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228632512] LUDP E 9/0
+[1797228632513] LUDP T 2/1
+[1797228632514] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228632712] LUDP T 2/1
+[1797228632714] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228632760] LUDP E 9/0
+[1797228632761] LUDP T 2/1
+[1797228632763] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228632916] LUDP T 2/1
+[1797228632917] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:33 D/HougeLightDistance: 距离前方红绿灯 164 米(#0)，剩余 1 个/共 1 个 (min=156m, 灯0(lon=114.266487, lat=22.982366)
+[1797228633016] LUDP E 9/0
+[1797228633017] LUDP T 2/1
+[1797228633019] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228633124] LUDP T 2/1
+[1797228633127] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228633266] LUDP E 9/0
+[1797228633267] LUDP T 2/1
+[1797228633268] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228633329] LUDP T 2/1
+[1797228633330] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:33 D/hougeXH: 【模拟倒计时】 []
+[1797228633525] LUDP E 9/0
+[1797228633527] LUDP T 2/1
+[1797228633531] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228633532] LUDP T 2/1
+[1797228633533] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228633736] LUDP T 2/1
+[1797228633740] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228633775] LUDP E 9/0
+[1797228633778] LUDP T 2/1
+[1797228633781] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228633941] LUDP T 2/1
+[1797228633943] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:34 D/HougeLightDistance: 距离前方红绿灯 165 米(#0)，剩余 1 个/共 1 个 (min=156m, 灯0(lon=114.266487, lat=22.982366)
+[1797228634041] LUDP E 9/0
+[1797228634042] LUDP T 2/1
+[1797228634043] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228634146] LUDP T 2/1
+[1797228634147] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228634285] LUDP E 9/0
+[1797228634287] LUDP T 2/1
+[1797228634290] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228634355] LUDP T 2/1
+[1797228634357] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:34 D/hougeXH: 【模拟倒计时】 []
+12-14 14:10:34 D/hougeXH: 【模拟模式】方向数量=0
+[1797228634551] LUDP E 9/0
+[1797228634553] LUDP T 2/1
+[1797228634555] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228634561] LUDP T 2/1
+[1797228634563] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228634765] LUDP T 2/1
+[1797228634767] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228634795] LUDP E 9/0
+[1797228634799] LUDP T 2/1
+[1797228634803] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228634970] LUDP T 2/1
+[1797228634974] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:35 D/HougeLightDistance: 距离前方红绿灯 166 米(#0)，剩余 1 个/共 1 个 (min=156m, 灯0(lon=114.266487, lat=22.982366)
+[1797228635062] LUDP E 9/0
+[1797228635063] LUDP T 2/1
+[1797228635065] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228635175] LUDP T 2/1
+[1797228635177] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228635299] LUDP E 9/0
+[1797228635300] LUDP T 2/1
+[1797228635302] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228635378] LUDP T 2/1
+[1797228635379] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:35 D/hougeXH: 【模拟倒计时】 []
+[1797228635568] LUDP E 9/0
+[1797228635570] LUDP T 2/1
+[1797228635571] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228635580] LUDP T 2/1
+[1797228635582] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228635784] LUDP T 2/1
+[1797228635786] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228635804] LUDP E 9/0
+[1797228635805] LUDP T 2/1
+[1797228635806] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228635989] LUDP T 2/1
+[1797228635991] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:36 D/HougeLightDistance: 距离前方红绿灯 168 米(#0)，剩余 1 个/共 1 个 (min=156m, 灯0(lon=114.266487, lat=22.982366)
+[1797228636083] LUDP E 9/0
+[1797228636084] LUDP T 2/1
+[1797228636085] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228636193] LUDP T 2/1
+[1797228636194] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228636310] LUDP E 9/0
+[1797228636311] LUDP T 2/1
+[1797228636312] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228636396] LUDP T 2/1
+[1797228636400] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:36 D/hougeXH: 【模拟倒计时】 []
+[1797228636584] LUDP E 9/0
+[1797228636585] LUDP T 2/1
+[1797228636585] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228636602] LUDP T 2/1
+[1797228636602] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228636807] LUDP T 2/1
+[1797228636807] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228636810] LUDP E 9/0
+[1797228636811] LUDP T 2/1
+[1797228636811] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228637008] LUDP T 2/1
+[1797228637009] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:37 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228637108] LUDP E 9/0
+[1797228637109] LUDP T 2/1
+[1797228637110] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228637210] LUDP T 2/1
+[1797228637211] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:37 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228637317] LUDP E 9/0
+[1797228637318] LUDP T 2/1
+[1797228637321] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228637415] LUDP T 2/1
+[1797228637417] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:37 D/hougeXH: 【模拟倒计时】 []
+12-14 14:10:37 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228637602] LUDP E 9/0
+[1797228637603] LUDP T 2/1
+[1797228637603] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228637619] LUDP T 2/1
+[1797228637622] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:37 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228637818] LUDP E 9/0
+[1797228637818] LUDP T 2/1
+[1797228637819] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228637822] LUDP T 2/1
+[1797228637822] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228638023] LUDP T 2/1
+[1797228638024] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:38 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228638115] LUDP E 9/0
+[1797228638116] LUDP T 2/1
+[1797228638118] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228638228] LUDP T 2/1
+[1797228638231] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:38 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228638330] LUDP E 9/0
+[1797228638331] LUDP T 2/1
+[1797228638332] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:38 D/hougeXH: 【模拟倒计时】 []
+[1797228638433] LUDP T 2/1
+[1797228638435] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:38 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228638629] LUDP E 9/0
+[1797228638630] LUDP T 2/1
+[1797228638632] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228638636] LUDP T 2/1
+[1797228638638] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228638841] LUDP T 2/1
+12-14 14:10:38 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228638844] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228638846] LUDP E 9/0
+[1797228638847] LUDP T 2/1
+[1797228638848] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228639046] LUDP T 2/1
+[1797228639049] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:39 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228639146] LUDP E 9/0
+[1797228639147] LUDP T 2/1
+[1797228639149] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228639254] LUDP T 2/1
+[1797228639258] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:39 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228639355] LUDP E 9/0
+[1797228639356] LUDP T 2/1
+[1797228639357] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:39 D/hougeXH: 【模拟倒计时】 []
+12-14 14:10:39 D/hougeXH: 【模拟模式】方向数量=0
+[1797228639463] LUDP T 2/1
+[1797228639465] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:39 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228639657] LUDP E 9/0
+[1797228639659] LUDP T 2/1
+[1797228639662] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228639667] LUDP T 2/1
+[1797228639668] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:39 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228639869] LUDP T 2/1
+[1797228639870] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228639871] LUDP E 9/0
+[1797228639872] LUDP T 2/1
+[1797228639873] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228640073] LUDP T 2/1
+[1797228640075] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:40 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228640170] LUDP E 9/0
+[1797228640171] LUDP T 2/1
+[1797228640173] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228640276] LUDP T 2/1
+[1797228640278] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:40 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228640382] LUDP E 9/0
+[1797228640383] LUDP T 2/1
+[1797228640385] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:40 D/hougeXH: 【模拟倒计时】 []
+[1797228640480] LUDP T 2/1
+[1797228640482] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228640685] LUDP T 2/1
+12-14 14:10:40 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228640687] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228640688] LUDP E 9/0
+[1797228640688] LUDP T 2/1
+[1797228640690] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228640891] LUDP T 2/1
+12-14 14:10:40 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228640894] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228640895] LUDP E 9/0
+[1797228640899] LUDP T 2/1
+[1797228640905] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228641095] LUDP T 2/1
+[1797228641096] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:41 D/HougeLightDistance: 获取位置: 无可用位置源
+[1797228641251] LUDP E 9/0
+[1797228641252] LUDP T 2/1
+[1797228641257] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228641344] LUDP T 2/1
+[1797228641349] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:41 D/HougeLightDistance: 距离前方红绿灯 153 米(#0)，剩余 1 个/共 1 个 (min=153m, 灯0(lon=114.266487, lat=22.982366)
+[1797228641398] LUDP E 9/0
+[1797228641399] LUDP T 2/1
+[1797228641401] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:41 D/hougeXH: 【模拟倒计时】 []
+[1797228641554] LUDP T 2/1
+[1797228641557] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228641714] LUDP E 9/0
+[1797228641715] LUDP T 2/1
+[1797228641716] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228641758] LUDP T 2/1
+[1797228641759] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228641899] LUDP E 9/0
+[1797228641899] LUDP T 2/1
+[1797228641900] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228641960] LUDP T 2/1
+[1797228641961] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228642162] LUDP T 2/1
+[1797228642164] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228642215] LUDP E 9/0
+[1797228642216] LUDP T 2/1
+[1797228642217] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228642366] LUDP T 2/1
+[1797228642367] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:42 D/HougeLightDistance: 距离前方红绿灯 152 米(#0)，剩余 1 个/共 1 个 (min=152m, 灯0(lon=114.266487, lat=22.982366)
+[1797228642408] LUDP E 9/0
+[1797228642410] LUDP T 2/1
+[1797228642411] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:42 D/hougeXH: 【模拟倒计时】 []
+[1797228642570] LUDP T 2/1
+[1797228642576] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228642719] LUDP E 9/0
+[1797228642721] LUDP T 2/1
+[1797228642722] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228642778] LUDP T 2/1
+[1797228642780] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228642910] LUDP E 9/0
+[1797228642911] LUDP T 2/1
+[1797228642913] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228642982] LUDP T 2/1
+[1797228642984] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228643202] LUDP T 2/1
+[1797228643207] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228643223] LUDP E 9/0
+[1797228643224] LUDP T 2/1
+[1797228643235] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228643408] LUDP T 2/1
+[1797228643410] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:43 D/HougeLightDistance: 距离前方红绿灯 151 米(#0)，剩余 1 个/共 1 个 (min=151m, 灯0(lon=114.266487, lat=22.982366)
+[1797228643416] LUDP E 9/0
+[1797228643417] LUDP T 2/1
+[1797228643417] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:43 D/hougeXH: 【模拟倒计时】 []
+[1797228643613] LUDP T 2/1
+[1797228643615] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228643725] LUDP E 9/0
+[1797228643726] LUDP T 2/1
+[1797228643730] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228643816] LUDP T 2/1
+[1797228643817] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228643919] LUDP E 9/0
+[1797228643919] LUDP T 2/1
+[1797228643920] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228644018] LUDP T 2/1
+[1797228644019] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228644220] LUDP T 2/1
+[1797228644221] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228644227] LUDP E 9/0
+[1797228644228] LUDP T 2/1
+[1797228644229] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228644422] LUDP T 2/1
+[1797228644423] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:44 D/HougeLightDistance: 距离前方红绿灯 151 米(#0)，剩余 1 个/共 1 个 (min=151m, 灯0(lon=114.266487, lat=22.982366)
+[1797228644425] LUDP E 9/0
+[1797228644426] LUDP T 2/1
+[1797228644426] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:44 D/hougeXH: 【模拟倒计时】 []
+12-14 14:10:44 D/hougeXH: 【模拟模式】方向数量=0
+[1797228644624] LUDP T 2/1
+[1797228644625] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228644730] LUDP E -1/0
+[1797228644731] LUDP T 2/1
+[1797228644732] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228644825] LUDP T 2/1
+[1797228644827] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228644930] LUDP E -1/0
+[1797228644931] LUDP T 2/1
+[1797228644932] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228645027] LUDP T 2/1
+[1797228645029] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228645230] LUDP T 2/1
+[1797228645232] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228645233] LUDP E -1/0
+[1797228645234] LUDP T 2/1
+[1797228645235] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:45 D/hougeTTS: [车道广播13012] 收到广播
+12-14 14:10:45 D/HougeCarLocation: 车载位置: 航向角=168.0度
+12-14 14:10:45 D/HougeCarLocation: 车载位置: 航向角=168.0度
+12-14 14:10:45 D/HougeLightDistance: 距离前方红绿灯 162 米(#0)，剩余 1 个/共 1 个 (min=151m, 灯0(lon=114.266487, lat=22.982366)
+[1797228645436] LUDP T 2/1
+[1797228645437] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228645437] LUDP E -1/0
+[1797228645438] LUDP T 2/1
+[1797228645438] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:45 D/hougeXH: 【模拟倒计时】 []
+[1797228645638] LUDP T 2/1
+[1797228645640] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228645735] LUDP E -1/0
+[1797228645736] LUDP T 2/1
+[1797228645737] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228645842] LUDP T 2/1
+[1797228645844] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228645944] LUDP E -1/0
+[1797228645946] LUDP T 2/1
+[1797228645947] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228646045] LUDP T 2/1
+[1797228646046] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228646239] LUDP E -1/0
+[1797228646239] LUDP T 2/1
+[1797228646240] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228646255] LUDP T 2/1
+[1797228646256] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:46 D/hougeTTS: [车道广播13012] 收到广播
+12-14 14:10:46 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:46 D/HougeCarLocation: 车载位置: 航向角=249.0度
+[1797228646456] LUDP T 2/1
+[1797228646457] LUDP FAIL android.os.NetworkOnMainThreadException
+[1797228646458] LUDP E 9/0
+[1797228646458] LUDP T 2/1
+[1797228646459] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:46 D/hougeXH: 【模拟结束】数据恢复，停止模拟
+12-14 14:10:46 D/hougeXH: 【正常模式】方向数量=2, 左转:55秒红灯, 直行:54秒红灯
+[1797228646658] LUDP T 2/1
+[1797228646660] LUDP FAIL android.os.NetworkOnMainThreadException
+12-14 14:10:46 D/HougeLightDistance: 距离前方红绿灯 132 米(#0)，剩余 1 个/共 1 个 (min=132m, 灯0(lon=114.263686, lat=22.981405)
+[1797228646752] LUDP E 40/54
+12-14 14:10:46 D/HougeLightDistance: P code=40 sec=54 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=54
+[1797228646961] LUDP E 40/54
+[1797228647256] LUDP E 40/54
+12-14 14:10:47 D/hougeTTS: [车道广播13012] 收到广播
+12-14 14:10:47 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:47 D/HougeCarLocation: 车载位置: 航向角=249.0度
+[1797228647465] LUDP E 40/54
+12-14 14:10:47 D/hougeXH: 【模拟开始】数据丢失，开始模拟倒计时
+12-14 14:10:47 D/hougeXH: 【模拟初始状态】 [左转:55秒红灯, 直行:54秒红灯]
+12-14 14:10:47 D/hougeXH: 【模拟倒计时】 [左转:54秒红灯, 直行:53秒红灯]
+12-14 14:10:47 D/hougeXH: 【模拟模式】方向数量=2, 左转:54秒红灯, 直行:53秒红灯
+12-14 14:10:47 D/HougeLightDistance: 距离前方红绿灯 121 米(#0)，剩余 1 个/共 1 个 (min=121m, 灯0(lon=114.263686, lat=22.981405)
+[1797228647782] LUDP E 40/53
+12-14 14:10:47 D/HougeLightDistance: P code=40 sec=53 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=53
+[1797228647975] LUDP E 40/53
+[1797228648280] LUDP E 40/53
+12-14 14:10:48 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:48 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:48 D/hougeTTS: [车道广播13012] 收到广播
+[1797228648482] LUDP E 40/53
+12-14 14:10:48 D/hougeXH: 【模拟结束】数据恢复，停止模拟
+12-14 14:10:48 D/hougeXH: 【正常模式】方向数量=2, 左转:53秒红灯, 直行:52秒红灯
+12-14 14:10:48 D/HougeLightDistance: 距离前方红绿灯 110 米(#0)，剩余 1 个/共 1 个 (min=110m, 灯0(lon=114.263686, lat=22.981405)
+[1797228648811] LUDP E 40/52
+12-14 14:10:48 D/HougeLightDistance: P code=40 sec=52 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=52
+[1797228649007] LUDP E 40/52
+[1797228649303] LUDP E 40/52
+12-14 14:10:49 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:49 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:49 D/hougeXH: 【正常模式】方向数量=2, 左转:52秒红灯, 直行:51秒红灯
+[1797228649498] LUDP E 40/51
+12-14 14:10:49 D/HougeLightDistance: P code=40 sec=51 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=51
+12-14 14:10:49 D/HougeLightDistance: 距离前方红绿灯 99 米(#0)，剩余 1 个/共 1 个 (min=99m, 灯0(lon=114.263686, lat=22.981405)
+[1797228649834] LUDP E 40/51
+[1797228650005] LUDP E 40/51
+[1797228650321] LUDP E 40/51
+12-14 14:10:50 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:50 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:50 D/hougeXH: 【正常模式】方向数量=2, 左转:51秒红灯, 直行:50秒红灯
+[1797228650508] LUDP E 40/50
+12-14 14:10:50 D/HougeLightDistance: P code=40 sec=50 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=50
+12-14 14:10:50 D/HougeLightDistance: 距离前方红绿灯 88 米(#0)，剩余 1 个/共 1 个 (min=88m, 灯0(lon=114.263686, lat=22.981405)
+[1797228650834] LUDP E 40/50
+[1797228651020] LUDP E 40/50
+[1797228651338] LUDP E 40/50
+12-14 14:10:51 D/hougeTTS: [车道广播13012] 收到广播
+12-14 14:10:51 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:51 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:51 D/hougeXH: 【正常模式】方向数量=2, 左转:50秒红灯, 直行:49秒红灯
+[1797228651545] LUDP E 40/49
+12-14 14:10:51 D/HougeLightDistance: P code=40 sec=49 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=49
+12-14 14:10:51 D/HougeLightDistance: 距离前方红绿灯 88 米(#0)，剩余 1 个/共 1 个 (min=88m, 灯0(lon=114.263686, lat=22.981405)
+[1797228651847] LUDP E 40/49
+[1797228652044] LUDP E 40/49
+[1797228652376] LUDP E 40/49
+12-14 14:10:52 D/hougeXH: 【正常模式】方向数量=2, 左转:49秒红灯, 直行:48秒红灯
+[1797228652569] LUDP E 40/48
+12-14 14:10:52 D/HougeLightDistance: P code=40 sec=48 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=48
+12-14 14:10:52 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:52 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:52 D/HougeLightDistance: 距离前方红绿灯 77 米(#0)，剩余 1 个/共 1 个 (min=77m, 灯0(lon=114.263686, lat=22.981405)
+[1797228652867] LUDP E 40/48
+[1797228653067] LUDP E 40/48
+[1797228653374] LUDP E 40/48
+12-14 14:10:53 D/hougeXH: 【正常模式】方向数量=2, 左转:48秒红灯, 直行:47秒红灯
+[1797228653567] LUDP E 40/47
+12-14 14:10:53 D/HougeLightDistance: P code=40 sec=47 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=47
+12-14 14:10:53 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:53 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:53 D/HougeLightDistance: 距离前方红绿灯 66 米(#0)，剩余 1 个/共 1 个 (min=66m, 灯0(lon=114.263686, lat=22.981405)
+[1797228653900] LUDP E 40/47
+[1797228654075] LUDP E 40/47
+[1797228654409] LUDP E 40/47
+12-14 14:10:54 D/hougeXH: 【正常模式】方向数量=2, 左转:47秒红灯, 直行:46秒红灯
+[1797228654584] LUDP E 40/46
+12-14 14:10:54 D/HougeLightDistance: P code=40 sec=46 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=46
+12-14 14:10:54 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:54 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:54 D/HougeLightDistance: 距离前方红绿灯 55 米(#0)，剩余 1 个/共 1 个 (min=55m, 灯0(lon=114.263686, lat=22.981405)
+[1797228654907] LUDP E 40/46
+[1797228655091] LUDP E 40/46
+[1797228655416] LUDP E 40/46
+12-14 14:10:55 D/hougeXH: 【正常模式】方向数量=2, 左转:46秒红灯, 直行:45秒红灯
+[1797228655616] LUDP E 40/45
+12-14 14:10:55 D/HougeLightDistance: P code=40 sec=45 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=45
+12-14 14:10:55 D/hougeCS$1: 使用BigDataCloud逆地理编码
+12-14 14:10:55 D/hougeCS$1: 请求URL: http://api.bigdatacloud.net/data/reverse-geocode-client?latitude=22.984336231440405&longitude=114.25921220377771&localityLanguage=zh-Hans&extensions=base
+12-14 14:10:55 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:55 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:55 D/hougeCS$1: HTTP响应码: 200
+12-14 14:10:55 D/hougeCS$1: API响应: {  "latitude": 22.984336231440405,  "lookupSource": "coordinates",  "longitude": 114.25921220377771,  "localityLanguageRequested": "zh-hans",  "continent": "亚洲",  "continentCode": "AS",  "countryName": "中华人民共和国",  "countryCode": "CN",  "principalSubdivision": "广东省",  "principalSubdivisionCode": "CN-GD",  "city": "惠州市",  "locality": "惠城区",  "postcode": "",  "plusCode": "7PJPX7M5+PM",  "localityInfo": {    "administrative": [      {        "name": "中华人民共和国",        "description": "东亚国家",        "isoName": "China",        "order": 3,        "adminLevel": 2,        "isoCode": "CN",        "wikidataId": "Q148",        "geonameId": 1814991      },      {        "name": "广东省",        "description": "中国南部的省份",        "isoName": "Guangdong Sheng",        "order": 4,        "adminLevel": 4,        "isoCode": "CN-GD",        "wikidataId": "Q15175",        "geonameId": 1809935,        "chinaAdminCode": "44"      },      {        "name": "惠州市",        "description": "中国广东省的地级市",        "order": 6,        "adminLevel": 5,        "wikidataId": "Q59173",        "geonameId": 1806776,        "chinaAdminCode": "44 13"      },      {        "name": "惠城区",        "description": "惠州市的一个市辖区",        "order": 7,        "adminLevel": 6,        "wikidataId": "Q1199390",        "geonameId": 6571331,        "chinaAdminCode": "44 13 02"      },      {        "name": "陈江街道",        "description": "惠州市的一个街道",        "order": 8,        "adminLevel": 8,        "wikidataId": "Q14391139",        "geonameId": 1815131,        "chinaAdminCode": "44 13 02 008"      }    ],    "informative": [      {        "name": "亚洲",        "description": "七大洲之一",        "isoName": "Asia",        "order": 1,        "isoCode": "AS",        "wikidataId": "Q48",        "geonameId": 6255147      },      {        "name": "Asia/Shanghai",        "description": "时区",        "order": 2      },      {        "name": "粵港澳大灣區",        "description": "中國廣東省珠江三角洲伶仃洋沿岸的九座城市與香港、澳門特別行政區組成的城市群",        "order": 5,        "wikidataId": "Q29583237"      }    ]  }}
+12-14 14:10:55 D/hougeCS$1: JSON解析开始
+12-14 14:10:55 D/hougeCS$1: 城市信息: 广东省-惠州市-惠城区
+12-14 14:10:55 D/hougeCS$1: 逆地理编码成功
+12-14 14:10:55 D/hougeCS$1: 开始保存位置信息（保存到第一行）
+12-14 14:10:55 D/hougeCS$1: location不为空，开始保存
+12-14 14:10:55 D/hougeCS$1: 位置信息（第一行）保存成功
+12-14 14:10:55 D/hougeCS$1: 【城市对比】第一行完整城市=广东省-惠州市-惠城区, 第三行完整城市=广东省-惠州市
+12-14 14:10:55 D/hougeCS$1: 【城市对比】当前城市=广东省-惠州市-惠城区, 上次城市=广东省-惠州市-惠城区
+12-14 14:10:55 D/hougeCS$1: 城市未变化，跳过广播
+12-14 14:10:55 D/HougeLightDistance: 距离前方红绿灯 44 米(#0)，剩余 1 个/共 1 个 (min=44m, 灯0(lon=114.263686, lat=22.981405)
+[1797228655922] LUDP E 40/45
+[1797228656105] LUDP E 40/45
+[1797228656435] LUDP E 40/45
+12-14 14:10:56 D/hougeXH: 【正常模式】方向数量=2, 左转:45秒红灯, 直行:44秒红灯
+[1797228656612] LUDP E 40/44
+12-14 14:10:56 D/HougeLightDistance: P code=40 sec=44 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=44
+12-14 14:10:56 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:56 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:56 D/HougeLightDistance: 距离前方红绿灯 33 米(#0)，剩余 1 个/共 1 个 (min=33m, 灯0(lon=114.263686, lat=22.981405)
+[1797228656938] LUDP E 40/44
+[1797228657117] LUDP E 40/44
+[1797228657442] LUDP E 40/44
+12-14 14:10:57 D/hougeXH: 【正常模式】方向数量=2, 左转:44秒红灯, 直行:43秒红灯
+[1797228657645] LUDP E 40/43
+12-14 14:10:57 D/HougeLightDistance: P code=40 sec=43 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=43
+12-14 14:10:57 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:57 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:57 D/HougeLightDistance: 距离前方红绿灯 22 米(#0)，剩余 1 个/共 1 个 (min=22m, 灯0(lon=114.263686, lat=22.981405)
+[1797228657976] LUDP E 40/43
+[1797228658142] LUDP E 40/43
+[1797228658473] LUDP E 40/43
+12-14 14:10:58 D/hougeXH: 【正常模式】方向数量=2, 左转:43秒红灯, 直行:42秒红灯
+[1797228658636] LUDP E 40/42
+12-14 14:10:58 D/HougeLightDistance: P code=40 sec=42 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=42
+12-14 14:10:58 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:58 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:58 D/HougeLightDistance: 距离前方红绿灯 12 米(#0)，剩余 1 个/共 1 个 (min=12m, 灯0(lon=114.263686, lat=22.981405)
+[1797228659001] LUDP E 40/42
+[1797228659149] LUDP E 40/42
+[1797228659485] LUDP E 40/42
+12-14 14:10:59 D/hougeXH: 【正常模式】方向数量=2, 左转:42秒红灯, 直行:41秒红灯
+[1797228659649] LUDP E 40/41
+12-14 14:10:59 D/HougeLightDistance: P code=40 sec=41 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=41
+12-14 14:10:59 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:59 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:10:59 D/HougeLightDistance: 距离前方红绿灯 7 米(#0)，剩余 1 个/共 1 个 (min=7m, 灯0(lon=114.263686, lat=22.981405)
+[1797228660008] LUDP E 40/41
+[1797228660172] LUDP E 40/41
+[1797228660504] LUDP E 40/41
+12-14 14:11:00 D/hougeXH: 【正常模式】方向数量=2, 左转:41秒红灯, 直行:40秒红灯
+[1797228660667] LUDP E 40/40
+12-14 14:11:00 D/HougeLightDistance: P code=40 sec=40 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=40
+12-14 14:11:00 D/hougeTTS: [车道广播13012] 收到广播
+12-14 14:11:00 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:11:00 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 14:11:01 D/HougeLightDistance: 距离前方红绿灯 627 米(#0)，剩余 1 个/共 1 个 (min=627m, 灯0(lon=114.257931, lat=22.979461)
+[1797228661033] LUDP E 40/40
+[1797228661197] LUDP E 40/40
+[1797228661521] LUDP E 40/40
+12-14 14:11:01 D/hougeXH: 【模拟开始】数据丢失，开始模拟倒计时
+12-14 14:11:01 D/hougeXH: 【模拟初始状态】 [左转:41秒红灯, 直行:40秒红灯]
+12-14 14:11:01 D/hougeXH: 【模拟倒计时】 [左转:40秒红灯, 直行:39秒红灯]
+12-14 14:11:01 D/hougeXH: 【模拟模式】方向数量=2, 左转:40秒红灯, 直行:39秒红灯
+[1797228661687] LUDP E 40/39
+12-14 14:11:01 D/HougeLightDistance: P code=40 sec=39 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=39
+12-14 14:11:01 D/hougeTTS: [车道广播13012] 收到广播
+12-14 14:11:01 D/HougeCarLocation: 车载位置: 航向角=246.0度
+12-14 14:11:01 D/HougeCarLocation: 车载位置: 航向角=246.0度
+12-14 14:11:02 D/HougeLightDistance: 距离前方红绿灯 627 米(#0)，剩余 1 个/共 1 个 (min=627m, 灯0(lon=114.257931, lat=22.979461)
+[1797228662032] LUDP E 40/39
+[1797228662196] LUDP E 40/39
+[1797228662544] LUDP E 40/39
+12-14 14:11:02 D/hougeXH: 【模拟倒计时】 [左转:39秒红灯, 直行:38秒红灯]
+12-14 14:11:02 D/hougeXH: 【模拟模式】方向数量=2, 左转:39秒红灯, 直行:38秒红灯
+[1797228662707] LUDP E 40/38
+12-14 14:11:02 D/HougeLightDistance: P code=40 sec=38 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=38
+12-14 14:11:02 D/hougeTTS: [车道广播13012] 收到广播
+12-14 14:11:02 D/HougeCarLocation: 车载位置: 航向角=151.0度
+12-14 14:11:02 D/HougeCarLocation: 车载位置: 航向角=151.0度
+12-14 14:11:03 D/HougeLightDistance: 距离前方红绿灯 638 米(#0)，剩余 1 个/共 1 个 (min=627m, 灯0(lon=114.257931, lat=22.979461)
+[1797228663060] LUDP E 40/38
+[1797228663223] LUDP E 40/38
+[1797228663581] LUDP E 40/38
+12-14 14:11:03 D/hougeXH: 【模拟倒计时】 [左转:38秒红灯, 直行:37秒红灯]
+12-14 14:11:03 D/hougeXH: 【模拟模式】方向数量=2, 左转:38秒红灯, 直行:37秒红灯
+[1797228663744] LUDP E 40/37
+12-14 14:11:03 D/HougeLightDistance: P code=40 sec=37 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=37
+12-14 14:11:03 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 14:11:03 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 14:11:03 D/hougeTTS: [车道广播13012] 收到广播
+12-14 14:11:04 D/HougeLightDistance: 距离前方红绿灯 284 米(#0)，剩余 1 个/共 1 个 (min=284m, 灯0(lon=114.266487, lat=22.982366)
+[1797228664079] LUDP E 40/37
+[1797228664240] LUDP E 40/37
+[1797228664601] LUDP E 40/37
+12-14 14:11:04 D/hougeXH: 【模拟结束】数据恢复，停止模拟
+12-14 14:11:04 D/hougeXH: 【正常模式】方向数量=2, 左转:51秒红灯, 直行:6秒红灯
+[1797228664751] LUDP E 40/6
+12-14 14:11:04 D/HougeLightDistance: P code=40 sec=6 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=6
+12-14 14:11:04 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 14:11:04 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 14:11:05 D/HougeLightDistance: 距离前方红绿灯 273 米(#0)，剩余 1 个/共 1 个 (min=273m, 灯0(lon=114.266487, lat=22.982366)
+[1797228665098] LUDP E 40/6
+[1797228665263] LUDP E 40/6
+[1797228665605] LUDP E 40/6
+12-14 14:11:05 D/hougeXH: 【正常模式】方向数量=2, 左转:50秒红灯, 直行:5秒红灯
+[1797228665757] LUDP E 40/5
+12-14 14:11:05 D/HougeLightDistance: P code=40 sec=5 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=5
+12-14 14:11:05 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 14:11:05 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 14:11:06 D/HougeLightDistance: 距离前方红绿灯 262 米(#0)，剩余 1 个/共 1 个 (min=262m, 灯0(lon=114.266487, lat=22.982366)
+[1797228666122] LUDP E 40/5
+[1797228666267] LUDP E 40/5
+12-14 14:11:06 D/hougeXH: 【正常模式】方向数量=2, 左转:49秒红灯, 直行:4秒红灯
+[1797228666620] LUDP E 40/4
+12-14 14:11:06 D/HougeLightDistance: P code=40 sec=4 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=4
+[1797228666782] LUDP E 40/4
+12-14 14:11:06 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 14:11:06 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 14:11:07 D/HougeLightDistance: 距离前方红绿灯 251 米(#0)，剩余 1 个/共 1 个 (min=251m, 灯0(lon=114.266487, lat=22.982366)
+[1797228667131] LUDP E 40/4
+[1797228667302] LUDP E 40/4
+12-14 14:11:07 D/hougeXH: 【正常模式】方向数量=2, 左转:48秒红灯, 直行:3秒红灯
+[1797228667636] LUDP E 40/3
+12-14 14:11:07 D/HougeLightDistance: P code=40 sec=3 navi=false pm=0 st1=-1 cd1=0 st2=40 cd2=3
+[1797228667847] LUDP E 40/3
+12-14 14:11:07 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 14:11:07 D/HougeCarLocation: 车载位置: 航向角=69.0度
