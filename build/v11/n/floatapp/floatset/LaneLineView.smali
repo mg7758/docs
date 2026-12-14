@@ -5044,6 +5044,8 @@
 
     iput p3, p0, Lfloatapp/floatset/LaneLineView;->lightCountdown2:I
 
+    invoke-static {p0, p1, p2, p3}, Lfloatapp/floatset/LightMirror;->sync2(Lfloatapp/floatset/LaneLineView;III)V
+
     invoke-virtual {p0}, Lfloatapp/floatset/LaneLineView;->invalidate()V
 
     return-void
