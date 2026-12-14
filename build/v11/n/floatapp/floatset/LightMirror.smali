@@ -97,29 +97,20 @@
     :cdok
     const/16 v9, 0x28
 
-    if-nez v7, :st1
+    if-nez v7, :app
 
-    goto :app
-
-    :st1
     const/16 v9, 0x29
 
     const/4 v10, 0x1
 
-    if-ne v7, v10, :st2
+    if-ne v7, v10, :app
 
-    goto :app
-
-    :st2
     const/16 v9, 0x2a
 
     const/4 v10, 0x2
 
-    if-ne v7, v10, :st3
+    if-ne v7, v10, :app
 
-    goto :app
-
-    :st3
     goto :next
 
     :app
