@@ -1,0 +1,14 @@
+.class public synthetic Lqs0$a;
+.super Ljava/lang/Object;
+.source "SoundMan.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lqs0;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1009
+    name = null
+.end annotation

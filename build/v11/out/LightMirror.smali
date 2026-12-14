@@ -214,18 +214,17 @@
 
     sput-boolean v0, Lfloatapp/floatset/LightMirror;->sBusy:Z
 
-    if-lez p3, :useUdp
+    sget v0, Lfloatapp/floatset/LightMirror;->sCd2:I
+
+    sget v5, Lfloatapp/floatset/LightMirror;->sSt2:I
+
+    if-nez v5, :go
 
     move v0, p3
 
     move v5, p1
 
     goto :go
-
-    :useUdp
-    sget v0, Lfloatapp/floatset/LightMirror;->sCd2:I
-
-    sget v5, Lfloatapp/floatset/LightMirror;->sSt2:I
 
     :go
     invoke-virtual {p0, v5, p2, v0}, Lfloatapp/floatset/LaneLineView;->setTrafficLight(III)V
@@ -268,18 +267,17 @@
 
     sput-boolean v0, Lfloatapp/floatset/LightMirror;->sBusy:Z
 
-    if-lez p3, :useUdp
+    sget v0, Lfloatapp/floatset/LightMirror;->sCd:I
+
+    sget v5, Lfloatapp/floatset/LightMirror;->sSt:I
+
+    if-nez v5, :go
 
     move v0, p3
 
     move v5, p1
 
     goto :go
-
-    :useUdp
-    sget v0, Lfloatapp/floatset/LightMirror;->sCd:I
-
-    sget v5, Lfloatapp/floatset/LightMirror;->sSt:I
 
     :go
     invoke-virtual {p0, v5, p2, v0}, Lfloatapp/floatset/LaneLineView;->setTrafficLight2(III)V
