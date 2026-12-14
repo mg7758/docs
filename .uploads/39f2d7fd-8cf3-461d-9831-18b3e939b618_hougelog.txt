@@ -1,0 +1,671 @@
+12-14 10:40:07 D/hougeSettings: 85
+12-14 10:40:07 D/hougeSettings: 初始化高德红绿灯距离模块(HougeLightDistance)
+12-14 10:40:07 D/HougeCarLocation: 高德广播接收器已注册
+12-14 10:40:07 D/HougeLightDistance: === 初始化成功, 定时器已启动(500ms) ===
+12-14 10:40:07 D/AppInit: DPI配置值: 
+12-14 10:40:07 D/AppInit: 自动3D配置值: 1
+12-14 10:40:07 D/AppInit: 初始化Auto3D模块
+12-14 10:40:07 D/AppInit: 跳过自动黑白模式初始化
+12-14 10:40:07 D/AppInit: 红绿灯播报配置值: 1
+12-14 10:40:07 D/AppInit: 初始化导航红绿灯播报模块
+12-14 10:40:07 D/AppInit: 道路播报配置值: 0
+12-14 10:40:07 D/AppInit: 天气播报配置值: 1
+12-14 10:40:07 D/AppInit: 跳过hougeDL道路播报初始化
+12-14 10:40:07 D/AppInit: 巡航红绿灯播报配置值: 1
+12-14 10:40:07 D/AppInit: 巡航速度限制配置值: 40
+12-14 10:40:07 D/AppInit: 导航速度限制配置值: 40
+12-14 10:40:07 D/AppInit: 导航倒计时播报配置值: 7
+12-14 10:40:07 D/AppInit: 巡航倒计时播报配置值: 7
+12-14 10:40:07 D/AppInit: 巡航倒计时组合播报配置值: 8
+12-14 10:40:07 D/AppInit: 初始化巡航红绿灯灯倒计时服务
+12-14 10:40:07 D/hougeXH: 【模拟开始】数据丢失，开始模拟倒计时
+12-14 10:40:07 D/hougeTQ$1: init方法开始执行
+12-14 10:40:07 D/hougeTQ$1: 预初始化TTS语音服务...
+12-14 10:40:07 D/hougeTQ$1: init方法执行完成
+12-14 10:40:07 D/hougeXH: 【模拟初始状态】 []
+12-14 10:40:07 D/HougeHookInit: === 初始化方法被调用 ===
+12-14 10:40:07 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:07 D/HougeHookInit: === Hook线程已启动(5秒后加载SO) ===
+12-14 10:40:07 D/HougeCarLocation: 高德广播接收器已注册
+12-14 10:40:07 D/hougeXH: 【模拟模式】方向数量=0
+12-14 10:40:07 D/HougeHookInit: === Hook初始化线程运行中 ===
+12-14 10:40:07 D/HougeLightDistance: === 初始化成功, 定时器已启动(500ms) ===
+12-14 10:40:07 D/HougeHookInit: === 红绿灯距离模块初始化成功 ===
+12-14 10:40:07 D/hougeSettings: 
+12-14 10:40:07 D/hougeSettings: 更新按钮图标: 设置默认houge.png
+12-14 10:40:07 D/houge: 恢复位置()被调用
+12-14 10:40:07 D/houge: 悬浮按钮助手初始化完成, 屏幕检查已启动
+12-14 10:40:07 D/hougeSettings: 
+12-14 10:40:07 D/hougeSettings: 更新按钮图标: 设置默认houge.png
+12-14 10:40:07 D/hougeCS$1: 启动后台线程获取位置
+12-14 10:40:07 D/hougeCS$1: 尝试直接获取位置信息
+12-14 10:40:07 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:07 D/houge: LC: sw=1080 sh=2321
+12-14 10:40:07 D/houge: 恢复位置()被调用
+12-14 10:40:07 D/AndroidPlatform: 配置的DPI值: , 实际使用的DPI值: 440
+12-14 10:40:07 D/houge: PosRun: cx=0 cy=400 mX=960 mY=2201
+12-14 10:40:07 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:08 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:08 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:08 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:08 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:08 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:09 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:09 D/hougeAmapCityReceiver: 开始保存位置信息（保存到第三行）
+12-14 10:40:09 D/hougeAmapCityReceiver: location不为空，开始保存
+12-14 10:40:09 D/hougeAmapCityReceiver: 位置信息（第三行）保存成功
+12-14 10:40:09 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:09 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:09 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:09 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:10 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:10 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:10 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:10 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:10 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:11 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:11 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:11 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:11 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:11 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:12 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:12 D/hougeTQ$2: run方法开始执行，创建后台线程进行60秒天气检查
+12-14 10:40:12 D/hougeTQ$2$1: 后台线程开始执行60秒天气检查
+12-14 10:40:12 D/HougeHookInit: === SO库加载成功 ===
+12-14 10:40:12 D/hougeTQ$2$1: 计算的时间差（分钟）: 0, 时间戳: 2026-12-14 10:40:10
+12-14 10:40:12 D/hougeTQ$2: 后台线程已启动
+12-14 10:40:12 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:12 D/hougeTQ$2$1: 收集到有效天气数据[1]: 晴, 18, 时间戳: 2026-12-14 10:40:10, 时间差: 0分钟
+12-14 10:40:12 D/hougeXH: 【模拟模式】方向数量=0
+12-14 10:40:12 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:12 D/HougeHookInit: === 原生初始化已调用, Hook已安装 ===
+12-14 10:40:12 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:12 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:13 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:13 D/hougeTQ$2$1: 计算的时间差（分钟）: 0, 时间戳: 2026-12-14 10:40:10
+12-14 10:40:13 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:13 D/hougeTQ$2$1: 收集到有效天气数据[2]: 晴, 18, 时间戳: 2026-12-14 10:40:10, 时间差: 0分钟
+12-14 10:40:13 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:13 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:13 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:14 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:14 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:14 D/hougeTQ$2$1: 计算的时间差（分钟）: 0, 时间戳: 2026-12-14 10:40:10
+12-14 10:40:14 D/hougeTQ$2$1: 收集到有效天气数据[3]: 晴, 18, 时间戳: 2026-12-14 10:40:10, 时间差: 0分钟
+12-14 10:40:14 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:14 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:14 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:15 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:15 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:15 D/hougeTQ$2$1: 计算的时间差（分钟）: 0, 时间戳: 2026-12-14 10:40:10
+12-14 10:40:15 D/hougeTQ$2$1: 收集到有效天气数据[4]: 晴, 18, 时间戳: 2026-12-14 10:40:10, 时间差: 0分钟
+12-14 10:40:15 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:15 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:15 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:16 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:16 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:16 D/hougeTQ$2$1: 计算的时间差（分钟）: 0, 时间戳: 2026-12-14 10:40:10
+12-14 10:40:16 D/hougeTQ$2$1: 收集到有效天气数据[5]: 晴, 18, 时间戳: 2026-12-14 10:40:10, 时间差: 0分钟
+12-14 10:40:16 D/hougeTQ$2$1: 已连续收集5次有效数据，进行播报
+12-14 10:40:16 D/hougeTQ$1: playWeatherAnnouncement方法开始执行
+12-14 10:40:16 D/hougeTQ$1: 当前时间戳: 1797216016333
+12-14 10:40:16 D/hougeTQ$1: 开始播放天气播报
+12-14 10:40:16 D/hougeTQ$1: 跳过延迟，直接进行天气播报
+12-14 10:40:16 D/hougeTQ$1: 延迟完成，开始加载天气信息
+12-14 10:40:16 D/hougeTQ$1: 延迟后时间戳: 1797216016338
+12-14 10:40:16 D/hougeTQ$1: 原始第一行城市字符串: 广东省-惠州市-惠城区|2026-12-14 10:30:22
+12-14 10:40:16 D/hougeTQ$1: 原始第三行城市字符串: 广东省-惠州市|2026-12-14 10:40:09
+12-14 10:40:16 D/hougeTQ$1: 处理后天气字符串: 晴，18
+12-14 10:40:16 D/hougeTQ$1: [DEBUG]当前小时: 10
+12-14 10:40:16 D/hougeTQ$1: 播报内容：惠州市-惠城区，当前天气晴，温度18度
+12-14 10:40:16 D/hougeTQ$1: 执行语音播报
+12-14 10:40:16 D/hougeTQ$1: 播报命令已发送
+12-14 10:40:16 D/hougeTQ$1: 播报完成前时间戳: 1797216016364
+12-14 10:40:16 D/hougeTQ$1: 天气播报完成
+12-14 10:40:16 D/hougeTQ$2$1: 60秒天气检查完成
+12-14 10:40:16 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:16 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:16 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:17 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:17 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:17 D/hougeXH: 【模拟模式】方向数量=0
+12-14 10:40:17 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:17 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:17 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:18 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:18 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:18 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:18 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:18 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:19 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:19 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:19 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:19 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:20 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:20 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:20 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:20 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:20 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:21 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:21 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:21 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:21 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:21 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:22 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:22 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:22 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:22 D/hougeXH: 【模拟模式】方向数量=0
+12-14 10:40:22 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:22 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:23 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:23 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:23 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:23 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:23 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:24 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:24 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:24 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:24 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:24 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:25 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:25 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:25 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:25 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:25 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:26 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:26 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:26 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:26 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:26 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:27 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:27 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:27 D/hougeXH: 【模拟模式】方向数量=0
+12-14 10:40:27 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:27 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:27 D/HougeLightDistance: 获取位置: 无可用位置源
+12-14 10:40:28 D/HougeLightDistance: 距离前方红绿灯 162 米(#0)，剩余 1 个/共 1 个 (min=162m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:28 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:29 D/HougeLightDistance: 距离前方红绿灯 161 米(#0)，剩余 1 个/共 1 个 (min=161m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:29 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:29 D/hougeCS$1: 使用BigDataCloud逆地理编码
+12-14 10:40:29 D/hougeCS$1: 请求URL: http://api.bigdatacloud.net/data/reverse-geocode-client?latitude=22.98494785093103&longitude=114.26015181157038&localityLanguage=zh-Hans&extensions=base
+12-14 10:40:29 D/hougeCS$1: HTTP响应码: 200
+12-14 10:40:29 D/hougeCS$1: API响应: {  "latitude": 22.98494785093103,  "lookupSource": "coordinates",  "longitude": 114.26015181157038,  "localityLanguageRequested": "zh-hans",  "continent": "亚洲",  "continentCode": "AS",  "countryName": "中华人民共和国",  "countryCode": "CN",  "principalSubdivision": "广东省",  "principalSubdivisionCode": "CN-GD",  "city": "惠州市",  "locality": "惠城区",  "postcode": "",  "plusCode": "7PJPX7M6+X3",  "localityInfo": {    "administrative": [      {        "name": "中华人民共和国",        "description": "东亚国家",        "isoName": "China",        "order": 3,        "adminLevel": 2,        "isoCode": "CN",        "wikidataId": "Q148",        "geonameId": 1814991      },      {        "name": "广东省",        "description": "中国南部的省份",        "isoName": "Guangdong Sheng",        "order": 4,        "adminLevel": 4,        "isoCode": "CN-GD",        "wikidataId": "Q15175",        "geonameId": 1809935,        "chinaAdminCode": "44"      },      {        "name": "惠州市",        "description": "中国广东省的地级市",        "order": 6,        "adminLevel": 5,        "wikidataId": "Q59173",        "geonameId": 1806776,        "chinaAdminCode": "44 13"      },      {        "name": "惠城区",        "description": "惠州市的一个市辖区",        "order": 7,        "adminLevel": 6,        "wikidataId": "Q1199390",        "geonameId": 6571331,        "chinaAdminCode": "44 13 02"      },      {        "name": "陈江街道",        "description": "惠州市的一个街道",        "order": 8,        "adminLevel": 8,        "wikidataId": "Q14391139",        "geonameId": 1815131,        "chinaAdminCode": "44 13 02 008"      }    ],    "informative": [      {        "name": "亚洲",        "description": "七大洲之一",        "isoName": "Asia",        "order": 1,        "isoCode": "AS",        "wikidataId": "Q48",        "geonameId": 6255147      },      {        "name": "Asia/Shanghai",        "description": "时区",        "order": 2      },      {        "name": "粵港澳大灣區",        "description": "中國廣東省珠江三角洲伶仃洋沿岸的九座城市與香港、澳門特別行政區組成的城市群",        "order": 5,        "wikidataId": "Q29583237"      }    ]  }}
+12-14 10:40:29 D/hougeCS$1: JSON解析开始
+12-14 10:40:29 D/hougeCS$1: 城市信息: 广东省-惠州市-惠城区
+12-14 10:40:29 D/hougeCS$1: 逆地理编码成功
+12-14 10:40:29 D/hougeCS$1: 开始保存位置信息（保存到第一行）
+12-14 10:40:29 D/hougeCS$1: location不为空，开始保存
+12-14 10:40:29 D/hougeCS$1: 位置信息（第一行）保存成功
+12-14 10:40:29 D/hougeCS$1: 【城市对比】第一行完整城市=广东省-惠州市-惠城区, 第三行完整城市=广东省-惠州市
+12-14 10:40:29 D/hougeCS$1: 【城市对比】当前城市=广东省-惠州市-惠城区, 上次城市=广东省-惠州市-惠城区
+12-14 10:40:29 D/hougeCS$1: 城市未变化，跳过广播
+12-14 10:40:30 D/HougeLightDistance: 距离前方红绿灯 160 米(#0)，剩余 1 个/共 1 个 (min=160m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:30 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:30 D/hougeCS$1: 跳过逆地理编码，防抖机制（30秒间隔）
+12-14 10:40:31 D/HougeLightDistance: 距离前方红绿灯 160 米(#0)，剩余 1 个/共 1 个 (min=160m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:31 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:31 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:31 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:31 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:31 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:32 D/HougeLightDistance: 距离前方红绿灯 159 米(#0)，剩余 1 个/共 1 个 (min=159m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:32 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:32 D/hougeXH: 【模拟模式】方向数量=0
+12-14 10:40:32 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:32 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:32 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:32 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:32 D/hougeTTS: [车道广播13012] 收到广播
+12-14 10:40:33 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:33 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:33 D/HougeLightDistance: 距离前方红绿灯 158 米(#0)，剩余 1 个/共 1 个 (min=158m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:33 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:34 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:34 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:34 D/HougeLightDistance: 距离前方红绿灯 157 米(#0)，剩余 1 个/共 1 个 (min=157m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:34 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:35 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:35 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:35 D/HougeLightDistance: 距离前方红绿灯 157 米(#0)，剩余 1 个/共 1 个 (min=157m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:35 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:36 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:36 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:36 D/HougeLightDistance: 距离前方红绿灯 156 米(#0)，剩余 1 个/共 1 个 (min=156m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:36 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:37 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:37 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:37 D/HougeLightDistance: 距离前方红绿灯 156 米(#0)，剩余 1 个/共 1 个 (min=156m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:37 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:37 D/hougeXH: 【模拟模式】方向数量=0
+12-14 10:40:38 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:38 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:38 D/HougeLightDistance: 距离前方红绿灯 155 米(#0)，剩余 1 个/共 1 个 (min=155m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:38 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:39 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:39 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:39 D/HougeLightDistance: 距离前方红绿灯 155 米(#0)，剩余 1 个/共 1 个 (min=155m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:39 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:40 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:40 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:40 D/HougeLightDistance: 距离前方红绿灯 154 米(#0)，剩余 1 个/共 1 个 (min=154m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:40 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:41 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:41 D/HougeCarLocation: 车载位置: 航向角=164.0度
+12-14 10:40:41 D/HougeLightDistance: 距离前方红绿灯 152 米(#0)，剩余 1 个/共 1 个 (min=152m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:41 D/hougeXH: 【模拟倒计时】 []
+12-14 10:40:42 D/hougeTTS: [车道广播13012] 收到广播
+12-14 10:40:42 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:42 D/HougeCarLocation: 车载位置: 航向角=249.0度
+[1797216042262] MLUDP fields ok v18 com.autonavi.amapauto.CameraLightInfo.CameraLightInfo
+[1797216042279] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":2,"countdown":59,"dir":4}]}
+12-14 10:40:42 D/HougeLightDistance: 距离前方红绿灯 149 米(#0)，剩余 1 个/共 1 个 (min=149m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:42 D/hougeXH: 【模拟结束】数据恢复，停止模拟
+12-14 10:40:42 D/hougeXH: 【正常模式】方向数量=2, 左转:60秒红灯, 直行:59秒红灯
+12-14 10:40:43 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:43 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:43 D/HougeLightDistance: 距离前方红绿灯 146 米(#0)，剩余 1 个/共 1 个 (min=146m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:43 D/hougeXH: 【正常模式】方向数量=2, 左转:59秒红灯, 直行:58秒红灯
+12-14 10:40:44 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:44 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:44 D/HougeLightDistance: 距离前方红绿灯 143 米(#0)，剩余 1 个/共 1 个 (min=143m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:44 D/hougeXH: 【正常模式】方向数量=2, 左转:58秒红灯, 直行:57秒红灯
+12-14 10:40:45 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:45 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:45 D/HougeLightDistance: 距离前方红绿灯 140 米(#0)，剩余 1 个/共 1 个 (min=140m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:45 D/hougeXH: 【正常模式】方向数量=2, 左转:57秒红灯, 直行:56秒红灯
+12-14 10:40:46 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:46 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:46 D/HougeLightDistance: 距离前方红绿灯 138 米(#0)，剩余 1 个/共 1 个 (min=138m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:46 D/hougeXH: 【正常模式】方向数量=2, 左转:56秒红灯, 直行:55秒红灯
+12-14 10:40:47 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:47 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:47 D/HougeLightDistance: 距离前方红绿灯 135 米(#0)，剩余 1 个/共 1 个 (min=135m, 灯0(lon=114.263686, lat=22.981405)
+[1797216047536] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":2,"countdown":54,"dir":4}]}
+12-14 10:40:47 D/hougeXH: 【正常模式】方向数量=2, 左转:55秒红灯, 直行:54秒红灯
+12-14 10:40:48 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:48 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:48 D/HougeLightDistance: 距离前方红绿灯 132 米(#0)，剩余 1 个/共 1 个 (min=132m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:48 D/hougeXH: 【正常模式】方向数量=2, 左转:54秒红灯, 直行:53秒红灯
+12-14 10:40:49 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:49 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:49 D/HougeLightDistance: 距离前方红绿灯 129 米(#0)，剩余 1 个/共 1 个 (min=129m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:49 D/hougeXH: 【正常模式】方向数量=2, 左转:53秒红灯, 直行:52秒红灯
+12-14 10:40:50 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:50 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:50 D/HougeLightDistance: 距离前方红绿灯 127 米(#0)，剩余 1 个/共 1 个 (min=127m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:50 D/hougeXH: 【正常模式】方向数量=2, 左转:52秒红灯, 直行:51秒红灯
+12-14 10:40:51 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:51 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:51 D/HougeLightDistance: 距离前方红绿灯 124 米(#0)，剩余 1 个/共 1 个 (min=124m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:51 D/hougeXH: 【正常模式】方向数量=2, 左转:51秒红灯, 直行:50秒红灯
+12-14 10:40:52 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:52 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:52 D/hougeXH: 【正常模式】方向数量=2, 左转:50秒红灯, 直行:49秒红灯
+12-14 10:40:52 D/HougeLightDistance: 距离前方红绿灯 121 米(#0)，剩余 1 个/共 1 个 (min=121m, 灯0(lon=114.263686, lat=22.981405)
+[1797216053143] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":2,"countdown":49,"dir":4}]}
+12-14 10:40:53 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:53 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:53 D/hougeXH: 【正常模式】方向数量=2, 左转:49秒红灯, 直行:48秒红灯
+12-14 10:40:53 D/HougeLightDistance: 距离前方红绿灯 118 米(#0)，剩余 1 个/共 1 个 (min=118m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:54 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:54 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:54 D/hougeXH: 【正常模式】方向数量=2, 左转:48秒红灯, 直行:47秒红灯
+12-14 10:40:54 D/HougeLightDistance: 距离前方红绿灯 116 米(#0)，剩余 1 个/共 1 个 (min=116m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:55 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:55 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:55 D/hougeXH: 【正常模式】方向数量=2, 左转:47秒红灯, 直行:46秒红灯
+12-14 10:40:55 D/HougeLightDistance: 距离前方红绿灯 113 米(#0)，剩余 1 个/共 1 个 (min=113m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:56 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:56 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:56 D/hougeXH: 【正常模式】方向数量=2, 左转:46秒红灯, 直行:45秒红灯
+12-14 10:40:56 D/HougeLightDistance: 距离前方红绿灯 110 米(#0)，剩余 1 个/共 1 个 (min=110m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:57 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:57 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:57 D/hougeXH: 【正常模式】方向数量=2, 左转:45秒红灯, 直行:44秒红灯
+12-14 10:40:57 D/HougeLightDistance: 距离前方红绿灯 107 米(#0)，剩余 1 个/共 1 个 (min=107m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:58 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:58 D/HougeCarLocation: 车载位置: 航向角=249.0度
+[1797216058270] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":2,"countdown":43,"dir":4}]}
+12-14 10:40:58 D/hougeXH: 【正常模式】方向数量=2, 左转:44秒红灯, 直行:43秒红灯
+12-14 10:40:58 D/HougeLightDistance: 距离前方红绿灯 104 米(#0)，剩余 1 个/共 1 个 (min=104m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:40:59 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:59 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:40:59 D/hougeXH: 【正常模式】方向数量=2, 左转:43秒红灯, 直行:42秒红灯
+12-14 10:40:59 D/HougeLightDistance: 距离前方红绿灯 102 米(#0)，剩余 1 个/共 1 个 (min=102m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:41:00 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:00 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:00 D/hougeCS$1: 使用BigDataCloud逆地理编码
+12-14 10:41:00 D/hougeCS$1: 请求URL: http://api.bigdatacloud.net/data/reverse-geocode-client?latitude=22.984521323836056&longitude=114.25974594719167&localityLanguage=zh-Hans&extensions=base
+12-14 10:41:00 D/hougeCS$1: HTTP响应码: 200
+12-14 10:41:00 D/hougeCS$1: API响应: {  "latitude": 22.984521323836056,  "lookupSource": "coordinates",  "longitude": 114.25974594719167,  "localityLanguageRequested": "zh-hans",  "continent": "亚洲",  "continentCode": "AS",  "countryName": "中华人民共和国",  "countryCode": "CN",  "principalSubdivision": "广东省",  "principalSubdivisionCode": "CN-GD",  "city": "惠州市",  "locality": "惠城区",  "postcode": "",  "plusCode": "7PJPX7M5+RV",  "localityInfo": {    "administrative": [      {        "name": "中华人民共和国",        "description": "东亚国家",        "isoName": "China",        "order": 3,        "adminLevel": 2,        "isoCode": "CN",        "wikidataId": "Q148",        "geonameId": 1814991      },      {        "name": "广东省",        "description": "中国南部的省份",        "isoName": "Guangdong Sheng",        "order": 4,        "adminLevel": 4,        "isoCode": "CN-GD",        "wikidataId": "Q15175",        "geonameId": 1809935,        "chinaAdminCode": "44"      },      {        "name": "惠州市",        "description": "中国广东省的地级市",        "order": 6,        "adminLevel": 5,        "wikidataId": "Q59173",        "geonameId": 1806776,        "chinaAdminCode": "44 13"      },      {        "name": "惠城区",        "description": "惠州市的一个市辖区",        "order": 7,        "adminLevel": 6,        "wikidataId": "Q1199390",        "geonameId": 6571331,        "chinaAdminCode": "44 13 02"      },      {        "name": "陈江街道",        "description": "惠州市的一个街道",        "order": 8,        "adminLevel": 8,        "wikidataId": "Q14391139",        "geonameId": 1815131,        "chinaAdminCode": "44 13 02 008"      }    ],    "informative": [      {        "name": "亚洲",        "description": "七大洲之一",        "isoName": "Asia",        "order": 1,        "isoCode": "AS",        "wikidataId": "Q48",        "geonameId": 6255147      },      {        "name": "Asia/Shanghai",        "description": "时区",        "order": 2      },      {        "name": "粵港澳大灣區",        "description": "中國廣東省珠江三角洲伶仃洋沿岸的九座城市與香港、澳門特別行政區組成的城市群",        "order": 5,        "wikidataId": "Q29583237"      }    ]  }}
+12-14 10:41:00 D/hougeCS$1: JSON解析开始
+12-14 10:41:00 D/hougeCS$1: 城市信息: 广东省-惠州市-惠城区
+12-14 10:41:00 D/hougeCS$1: 逆地理编码成功
+12-14 10:41:00 D/hougeCS$1: 开始保存位置信息（保存到第一行）
+12-14 10:41:00 D/hougeCS$1: location不为空，开始保存
+12-14 10:41:00 D/hougeCS$1: 位置信息（第一行）保存成功
+12-14 10:41:00 D/hougeCS$1: 【城市对比】第一行完整城市=广东省-惠州市-惠城区, 第三行完整城市=广东省-惠州市
+12-14 10:41:00 D/hougeCS$1: 【城市对比】当前城市=广东省-惠州市-惠城区, 上次城市=广东省-惠州市-惠城区
+12-14 10:41:00 D/hougeCS$1: 城市未变化，跳过广播
+12-14 10:41:00 D/hougeXH: 【正常模式】方向数量=2, 左转:42秒红灯, 直行:41秒红灯
+12-14 10:41:00 D/HougeLightDistance: 距离前方红绿灯 99 米(#0)，剩余 1 个/共 1 个 (min=99m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:41:01 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:01 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:01 D/hougeXH: 【正常模式】方向数量=2, 左转:41秒红灯, 直行:40秒红灯
+12-14 10:41:01 D/HougeLightDistance: 距离前方红绿灯 96 米(#0)，剩余 1 个/共 1 个 (min=96m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:41:02 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:02 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:02 D/hougeXH: 【正常模式】方向数量=2, 左转:40秒红灯, 直行:39秒红灯
+12-14 10:41:02 D/HougeLightDistance: 距离前方红绿灯 93 米(#0)，剩余 1 个/共 1 个 (min=93m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:41:03 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:03 D/HougeCarLocation: 车载位置: 航向角=249.0度
+[1797216063560] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":2,"countdown":38,"dir":4}]}
+12-14 10:41:03 D/hougeXH: 【正常模式】方向数量=2, 左转:39秒红灯, 直行:38秒红灯
+12-14 10:41:03 D/HougeLightDistance: 距离前方红绿灯 91 米(#0)，剩余 1 个/共 1 个 (min=91m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:41:04 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:04 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:04 D/hougeXH: 【正常模式】方向数量=2, 左转:38秒红灯, 直行:37秒红灯
+12-14 10:41:04 D/HougeLightDistance: 距离前方红绿灯 88 米(#0)，剩余 1 个/共 1 个 (min=88m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:41:05 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:05 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:05 D/hougeXH: 【正常模式】方向数量=2, 左转:37秒红灯, 直行:36秒红灯
+12-14 10:41:05 D/HougeLightDistance: 距离前方红绿灯 88 米(#0)，剩余 1 个/共 1 个 (min=88m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:41:06 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:06 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:06 D/hougeTTS: [车道广播13012] 收到广播
+12-14 10:41:06 D/hougeXH: 【正常模式】方向数量=2, 左转:36秒红灯, 直行:35秒红灯
+12-14 10:41:06 D/HougeLightDistance: 距离前方红绿灯 85 米(#0)，剩余 1 个/共 1 个 (min=85m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:41:07 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:07 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:07 D/hougeXH: 【正常模式】方向数量=2, 左转:35秒红灯, 直行:34秒红灯
+12-14 10:41:07 D/HougeLightDistance: 距离前方红绿灯 82 米(#0)，剩余 1 个/共 1 个 (min=82m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:41:08 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:08 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:08 D/hougeXH: 【正常模式】方向数量=2, 左转:34秒红灯, 直行:33秒红灯
+12-14 10:41:08 D/HougeLightDistance: 距离前方红绿灯 71 米(#0)，剩余 1 个/共 1 个 (min=71m, 灯0(lon=114.263686, lat=22.981405)
+[1797216069167] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":2,"countdown":33,"dir":4}]}
+12-14 10:41:09 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:09 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:09 D/hougeXH: 【正常模式】方向数量=2, 左转:33秒红灯, 直行:32秒红灯
+12-14 10:41:09 D/HougeLightDistance: 距离前方红绿灯 60 米(#0)，剩余 1 个/共 1 个 (min=60m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:41:10 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:10 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:10 D/hougeXH: 【正常模式】方向数量=2, 左转:32秒红灯, 直行:31秒红灯
+12-14 10:41:10 D/HougeLightDistance: 距离前方红绿灯 49 米(#0)，剩余 1 个/共 1 个 (min=49m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:41:11 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:11 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:11 D/hougeXH: 【正常模式】方向数量=2, 左转:31秒红灯, 直行:30秒红灯
+12-14 10:41:11 D/HougeLightDistance: 距离前方红绿灯 38 米(#0)，剩余 1 个/共 1 个 (min=38m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:41:12 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:12 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:12 D/hougeXH: 【正常模式】方向数量=2, 左转:30秒红灯, 直行:29秒红灯
+12-14 10:41:13 D/HougeLightDistance: 距离前方红绿灯 27 米(#0)，剩余 1 个/共 1 个 (min=27m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:41:13 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:13 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:13 D/hougeTTS: [车道广播13012] 收到广播
+12-14 10:41:13 D/hougeXH: 【正常模式】方向数量=2, 左转:29秒红灯, 直行:28秒红灯
+12-14 10:41:14 D/HougeLightDistance: 距离前方红绿灯 17 米(#0)，剩余 1 个/共 1 个 (min=17m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:41:14 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:14 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:14 D/hougeXH: 【正常模式】方向数量=2, 左转:28秒红灯, 直行:26秒红灯
+[1797216074733] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":2,"countdown":25,"dir":4}]}
+12-14 10:41:15 D/HougeLightDistance: 距离前方红绿灯 8 米(#0)，剩余 1 个/共 1 个 (min=8m, 灯0(lon=114.263686, lat=22.981405)
+12-14 10:41:15 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:15 D/HougeCarLocation: 车载位置: 航向角=249.0度
+12-14 10:41:15 D/hougeTTS: [车道广播13012] 收到广播
+12-14 10:41:15 D/hougeXH: 【正常模式】方向数量=2, 左转:27秒红灯, 直行:25秒红灯
+12-14 10:41:16 D/HougeLightDistance: 距离前方红绿灯 628 米(#0)，剩余 1 个/共 1 个 (min=628m, 灯0(lon=114.257931, lat=22.979461)
+12-14 10:41:16 D/hougeTTS: [车道广播13012] 收到广播
+12-14 10:41:16 D/HougeCarLocation: 车载位置: 航向角=250.0度
+12-14 10:41:16 D/HougeCarLocation: 车载位置: 航向角=250.0度
+12-14 10:41:16 D/hougeXH: 【正常模式】方向数量=1, 直行:-1秒红灯
+12-14 10:41:17 D/HougeLightDistance: 距离前方红绿灯 627 米(#0)，剩余 1 个/共 1 个 (min=627m, 灯0(lon=114.257931, lat=22.979461)
+12-14 10:41:17 D/hougeTTS: [车道广播13012] 收到广播
+12-14 10:41:17 D/HougeCarLocation: 车载位置: 航向角=250.0度
+12-14 10:41:17 D/HougeCarLocation: 车载位置: 航向角=250.0度
+12-14 10:41:18 D/HougeLightDistance: 距离前方红绿灯 627 米(#0)，剩余 1 个/共 1 个 (min=627m, 灯0(lon=114.257931, lat=22.979461)
+12-14 10:41:18 D/hougeXH: 【模拟开始】数据丢失，开始模拟倒计时
+12-14 10:41:18 D/hougeXH: 【模拟初始状态】 [直行:-1秒红灯]
+12-14 10:41:18 D/hougeXH: 【模拟倒计时】 [直行:-1秒红灯]
+12-14 10:41:18 D/hougeXH: 【模拟模式】方向数量=1, 直行:-1秒红灯
+12-14 10:41:18 D/hougeTTS: [车道广播13012] 收到广播
+12-14 10:41:18 D/HougeCarLocation: 车载位置: 航向角=150.0度
+12-14 10:41:18 D/HougeCarLocation: 车载位置: 航向角=150.0度
+12-14 10:41:19 D/HougeLightDistance: 距离前方红绿灯 638 米(#0)，剩余 1 个/共 1 个 (min=627m, 灯0(lon=114.257931, lat=22.979461)
+12-14 10:41:19 D/hougeXH: 【模拟倒计时】 [直行:-1秒红灯]
+12-14 10:41:19 D/hougeTTS: [车道广播13012] 收到广播
+12-14 10:41:19 D/HougeCarLocation: 车载位置: 航向角=75.0度
+12-14 10:41:19 D/HougeCarLocation: 车载位置: 航向角=75.0度
+[1797216079836] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":3,"countdown":39,"dir":4}]}
+12-14 10:41:20 D/HougeLightDistance: 距离前方红绿灯 284 米(#0)，剩余 1 个/共 1 个 (min=284m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:20 D/hougeXH: 【模拟结束】数据恢复，停止模拟
+12-14 10:41:20 D/hougeXH: 【正常模式】方向数量=2, 左转:26秒红灯, 直行:39秒绿灯
+12-14 10:41:20 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:20 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:21 D/HougeLightDistance: 距离前方红绿灯 273 米(#0)，剩余 1 个/共 1 个 (min=273m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:21 D/hougeXH: 【正常模式】方向数量=2, 左转:25秒红灯, 直行:38秒绿灯
+12-14 10:41:21 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:21 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:22 D/HougeLightDistance: 距离前方红绿灯 262 米(#0)，剩余 1 个/共 1 个 (min=262m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:22 D/hougeXH: 【正常模式】方向数量=2, 左转:24秒红灯, 直行:37秒绿灯
+12-14 10:41:22 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:22 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:23 D/HougeLightDistance: 距离前方红绿灯 251 米(#0)，剩余 1 个/共 1 个 (min=251m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:23 D/hougeXH: 【正常模式】方向数量=2, 左转:23秒红灯, 直行:36秒绿灯
+12-14 10:41:23 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:23 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:24 D/HougeLightDistance: 距离前方红绿灯 248 米(#0)，剩余 1 个/共 1 个 (min=248m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:24 D/hougeXH: 【正常模式】方向数量=2, 左转:22秒红灯, 直行:35秒绿灯
+[1797216085195] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":3,"countdown":34,"dir":4}]}
+12-14 10:41:25 D/HougeLightDistance: 距离前方红绿灯 245 米(#0)，剩余 1 个/共 1 个 (min=245m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:25 D/hougeXH: 【正常模式】方向数量=2, 左转:21秒红灯, 直行:34秒绿灯
+12-14 10:41:26 D/HougeLightDistance: 距离前方红绿灯 242 米(#0)，剩余 1 个/共 1 个 (min=242m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:26 D/hougeXH: 【正常模式】方向数量=2, 左转:20秒红灯, 直行:33秒绿灯
+12-14 10:41:27 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:27 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:27 D/HougeLightDistance: 距离前方红绿灯 240 米(#0)，剩余 1 个/共 1 个 (min=240m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:27 D/hougeXH: 【正常模式】方向数量=2, 左转:19秒红灯, 直行:32秒绿灯
+12-14 10:41:28 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:28 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:28 D/HougeLightDistance: 距离前方红绿灯 237 米(#0)，剩余 1 个/共 1 个 (min=237m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:28 D/hougeXH: 【正常模式】方向数量=2, 左转:18秒红灯, 直行:31秒绿灯
+12-14 10:41:29 D/hougeTTS: [车道广播13012] 收到广播
+12-14 10:41:29 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:29 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:29 D/HougeLightDistance: 距离前方红绿灯 235 米(#0)，剩余 1 个/共 1 个 (min=235m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:29 D/hougeXH: 【正常模式】方向数量=2, 左转:17秒红灯, 直行:30秒绿灯
+12-14 10:41:30 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:30 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:30 D/hougeTTS: [车道广播13012] 收到广播
+12-14 10:41:30 D/HougeLightDistance: 距离前方红绿灯 232 米(#0)，剩余 1 个/共 1 个 (min=232m, 灯0(lon=114.266487, lat=22.982366)
+[1797216090411] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":3,"countdown":29,"dir":4}]}
+12-14 10:41:30 D/hougeXH: 【正常模式】方向数量=2, 左转:16秒红灯, 直行:29秒绿灯
+12-14 10:41:30 D/hougeCS$1: 使用BigDataCloud逆地理编码
+12-14 10:41:30 D/hougeCS$1: 请求URL: http://api.bigdatacloud.net/data/reverse-geocode-client?latitude=22.984317898638746&longitude=114.25956061717928&localityLanguage=zh-Hans&extensions=base
+12-14 10:41:31 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:31 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:31 D/hougeCS$1: HTTP响应码: 200
+12-14 10:41:31 D/hougeCS$1: API响应: {  "latitude": 22.984317898638746,  "lookupSource": "coordinates",  "longitude": 114.25956061717928,  "localityLanguageRequested": "zh-hans",  "continent": "亚洲",  "continentCode": "AS",  "countryName": "中华人民共和国",  "countryCode": "CN",  "principalSubdivision": "广东省",  "principalSubdivisionCode": "CN-GD",  "city": "惠州市",  "locality": "惠城区",  "postcode": "",  "plusCode": "7PJPX7M5+PR",  "localityInfo": {    "administrative": [      {        "name": "中华人民共和国",        "description": "东亚国家",        "isoName": "China",        "order": 3,        "adminLevel": 2,        "isoCode": "CN",        "wikidataId": "Q148",        "geonameId": 1814991      },      {        "name": "广东省",        "description": "中国南部的省份",        "isoName": "Guangdong Sheng",        "order": 4,        "adminLevel": 4,        "isoCode": "CN-GD",        "wikidataId": "Q15175",        "geonameId": 1809935,        "chinaAdminCode": "44"      },      {        "name": "惠州市",        "description": "中国广东省的地级市",        "order": 6,        "adminLevel": 5,        "wikidataId": "Q59173",        "geonameId": 1806776,        "chinaAdminCode": "44 13"      },      {        "name": "惠城区",        "description": "惠州市的一个市辖区",        "order": 7,        "adminLevel": 6,        "wikidataId": "Q1199390",        "geonameId": 6571331,        "chinaAdminCode": "44 13 02"      },      {        "name": "陈江街道",        "description": "惠州市的一个街道",        "order": 8,        "adminLevel": 8,        "wikidataId": "Q14391139",        "geonameId": 1815131,        "chinaAdminCode": "44 13 02 008"      }    ],    "informative": [      {        "name": "亚洲",        "description": "七大洲之一",        "isoName": "Asia",        "order": 1,        "isoCode": "AS",        "wikidataId": "Q48",        "geonameId": 6255147      },      {        "name": "Asia/Shanghai",        "description": "时区",        "order": 2      },      {        "name": "粵港澳大灣區",        "description": "中國廣東省珠江三角洲伶仃洋沿岸的九座城市與香港、澳門特別行政區組成的城市群",        "order": 5,        "wikidataId": "Q29583237"      }    ]  }}
+12-14 10:41:31 D/hougeCS$1: JSON解析开始
+12-14 10:41:31 D/hougeCS$1: 城市信息: 广东省-惠州市-惠城区
+12-14 10:41:31 D/hougeCS$1: 逆地理编码成功
+12-14 10:41:31 D/hougeCS$1: 开始保存位置信息（保存到第一行）
+12-14 10:41:31 D/hougeCS$1: location不为空，开始保存
+12-14 10:41:31 D/hougeCS$1: 位置信息（第一行）保存成功
+12-14 10:41:31 D/hougeCS$1: 【城市对比】第一行完整城市=广东省-惠州市-惠城区, 第三行完整城市=广东省-惠州市
+12-14 10:41:31 D/hougeCS$1: 【城市对比】当前城市=广东省-惠州市-惠城区, 上次城市=广东省-惠州市-惠城区
+12-14 10:41:31 D/hougeCS$1: 城市未变化，跳过广播
+12-14 10:41:31 D/HougeLightDistance: 距离前方红绿灯 230 米(#0)，剩余 1 个/共 1 个 (min=230m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:31 D/hougeXH: 【正常模式】方向数量=2, 左转:15秒红灯, 直行:28秒绿灯
+12-14 10:41:32 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:32 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:32 D/HougeLightDistance: 距离前方红绿灯 227 米(#0)，剩余 1 个/共 1 个 (min=227m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:32 D/hougeXH: 【正常模式】方向数量=2, 左转:14秒红灯, 直行:27秒绿灯
+12-14 10:41:33 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:33 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:33 D/HougeLightDistance: 距离前方红绿灯 224 米(#0)，剩余 1 个/共 1 个 (min=224m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:33 D/HougeLightDistance: 距离前方红绿灯 224 米(#0)，剩余 1 个/共 1 个 (min=224m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:33 D/hougeXH: 【正常模式】方向数量=2, 左转:13秒红灯, 直行:26秒绿灯
+12-14 10:41:34 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:34 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:34 D/HougeLightDistance: 距离前方红绿灯 221 米(#0)，剩余 1 个/共 1 个 (min=221m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:34 D/hougeXH: 【正常模式】方向数量=2, 左转:12秒红灯, 直行:25秒绿灯
+12-14 10:41:35 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:35 D/HougeCarLocation: 车载位置: 航向角=69.0度
+[1797216095423] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":3,"countdown":24,"dir":4}]}
+12-14 10:41:35 D/HougeLightDistance: 距离前方红绿灯 218 米(#0)，剩余 1 个/共 1 个 (min=218m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:35 D/hougeXH: 【正常模式】方向数量=2, 左转:11秒红灯, 直行:24秒绿灯
+12-14 10:41:36 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:36 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:36 D/HougeLightDistance: 距离前方红绿灯 216 米(#0)，剩余 1 个/共 1 个 (min=216m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:36 D/hougeXH: 【正常模式】方向数量=2, 左转:10秒红灯, 直行:23秒绿灯
+12-14 10:41:37 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:37 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:37 D/HougeLightDistance: 距离前方红绿灯 213 米(#0)，剩余 1 个/共 1 个 (min=213m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:37 D/HougeLightDistance: 距离前方红绿灯 213 米(#0)，剩余 1 个/共 1 个 (min=213m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:37 D/hougeXH: 【正常模式】方向数量=2, 左转:9秒红灯, 直行:22秒绿灯
+12-14 10:41:38 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:38 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:38 D/HougeLightDistance: 距离前方红绿灯 210 米(#0)，剩余 1 个/共 1 个 (min=210m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:38 D/hougeXH: 【正常模式】方向数量=2, 左转:8秒红灯, 直行:21秒绿灯
+12-14 10:41:39 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:39 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:39 D/HougeLightDistance: 距离前方红绿灯 207 米(#0)，剩余 1 个/共 1 个 (min=207m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:39 D/hougeXH: 【正常模式】方向数量=2, 左转:7秒红灯, 直行:20秒绿灯
+12-14 10:41:40 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:40 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:40 D/HougeLightDistance: 距离前方红绿灯 205 米(#0)，剩余 1 个/共 1 个 (min=205m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:40 D/hougeXH: 【正常模式】方向数量=2, 左转:6秒红灯, 直行:19秒绿灯
+[1797216101040] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":3,"countdown":19,"dir":4}]}
+12-14 10:41:41 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:41 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:41 D/HougeLightDistance: 距离前方红绿灯 202 米(#0)，剩余 1 个/共 1 个 (min=202m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:41 D/hougeXH: 【正常模式】方向数量=2, 左转:5秒红灯, 直行:18秒绿灯
+12-14 10:41:42 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:42 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:42 D/HougeLightDistance: 距离前方红绿灯 199 米(#0)，剩余 1 个/共 1 个 (min=199m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:42 D/hougeXH: 【正常模式】方向数量=2, 左转:4秒红灯, 直行:17秒绿灯
+12-14 10:41:43 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:43 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:43 D/HougeLightDistance: 距离前方红绿灯 196 米(#0)，剩余 1 个/共 1 个 (min=196m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:43 D/hougeXH: 【正常模式】方向数量=2, 左转:3秒红灯, 直行:16秒绿灯
+12-14 10:41:44 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:44 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:44 D/HougeLightDistance: 距离前方红绿灯 193 米(#0)，剩余 1 个/共 1 个 (min=193m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:44 D/hougeXH: 【正常模式】方向数量=2, 左转:2秒红灯, 直行:15秒绿灯
+12-14 10:41:45 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:45 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:45 D/HougeLightDistance: 距离前方红绿灯 191 米(#0)，剩余 1 个/共 1 个 (min=191m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:46 D/hougeXH: 【正常模式】方向数量=2, 左转:1秒红灯, 直行:14秒绿灯
+12-14 10:41:46 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:46 D/HougeCarLocation: 车载位置: 航向角=69.0度
+[1797216106454] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":3,"countdown":13,"dir":4}]}
+12-14 10:41:46 D/HougeLightDistance: 距离前方红绿灯 188 米(#0)，剩余 1 个/共 1 个 (min=188m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:47 D/hougeXH: 【正常模式】方向数量=2, 左转:27秒绿灯, 直行:13秒绿灯
+12-14 10:41:47 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:47 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:47 D/HougeLightDistance: 距离前方红绿灯 185 米(#0)，剩余 1 个/共 1 个 (min=185m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:48 D/hougeXH: 【正常模式】方向数量=2, 左转:26秒绿灯, 直行:12秒绿灯
+12-14 10:41:48 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:48 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:48 D/HougeLightDistance: 距离前方红绿灯 182 米(#0)，剩余 1 个/共 1 个 (min=182m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:49 D/hougeXH: 【正常模式】方向数量=2, 左转:25秒绿灯, 直行:11秒绿灯
+12-14 10:41:49 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:49 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:49 D/HougeLightDistance: 距离前方红绿灯 180 米(#0)，剩余 1 个/共 1 个 (min=180m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:50 D/hougeXH: 【正常模式】方向数量=2, 左转:24秒绿灯, 直行:10秒绿灯
+12-14 10:41:50 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:50 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:50 D/HougeLightDistance: 距离前方红绿灯 177 米(#0)，剩余 1 个/共 1 个 (min=177m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:51 D/hougeXH: 【正常模式】方向数量=2, 左转:23秒绿灯, 直行:9秒绿灯
+12-14 10:41:51 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:51 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:51 D/HougeLightDistance: 距离前方红绿灯 177 米(#0)，剩余 1 个/共 1 个 (min=177m, 灯0(lon=114.266487, lat=22.982366)
+[1797216112047] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":3,"countdown":8,"dir":4}]}
+12-14 10:41:52 D/hougeXH: 【正常模式】方向数量=2, 左转:22秒绿灯, 直行:8秒绿灯
+12-14 10:41:52 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:52 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:52 D/HougeLightDistance: 距离前方红绿灯 174 米(#0)，剩余 1 个/共 1 个 (min=174m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:53 D/hougeXH: 【正常模式】方向数量=2, 左转:21秒绿灯, 直行:7秒绿灯
+12-14 10:41:53 D/hougeXH: [普通巡航播报] 触发阈值=7 播报内容=[直行即将红灯]
+12-14 10:41:53 D/hougeXH: 已播报方向(5秒后可再次播报): 直行
+12-14 10:41:53 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:53 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:53 D/HougeLightDistance: 距离前方红绿灯 171 米(#0)，剩余 1 个/共 1 个 (min=171m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:54 D/hougeXH: 【正常模式】方向数量=2, 左转:20秒绿灯, 直行:6秒绿灯
+12-14 10:41:54 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:54 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:54 D/HougeLightDistance: 距离前方红绿灯 168 米(#0)，剩余 1 个/共 1 个 (min=168m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:55 D/hougeXH: 【正常模式】方向数量=2, 左转:19秒绿灯, 直行:5秒绿灯
+12-14 10:41:55 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:55 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:56 D/HougeLightDistance: 距离前方红绿灯 165 米(#0)，剩余 1 个/共 1 个 (min=165m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:56 D/hougeXH: 【正常模式】方向数量=2, 左转:17秒绿灯, 直行:0秒绿灯
+12-14 10:41:56 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:56 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:57 D/HougeLightDistance: 距离前方红绿灯 163 米(#0)，剩余 1 个/共 1 个 (min=163m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:57 D/hougeXH: 【正常模式】方向数量=2, 左转:16秒绿灯, 直行:0秒绿灯
+[1797216117275] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":3,"countdown":1,"dir":4}]}
+12-14 10:41:57 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:57 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:58 D/HougeLightDistance: 距离前方红绿灯 160 米(#0)，剩余 1 个/共 1 个 (min=160m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:58 D/hougeXH: 5秒时间到，重置方向: 直行，该方向现在可以再次播报
+12-14 10:41:58 D/hougeXH: 【正常模式】方向数量=2, 左转:15秒绿灯, 直行:0秒绿灯
+12-14 10:41:58 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:58 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:59 D/HougeLightDistance: 距离前方红绿灯 157 米(#0)，剩余 1 个/共 1 个 (min=157m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:41:59 D/hougeXH: 【正常模式】方向数量=1, 左转:14秒绿灯
+12-14 10:41:59 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:41:59 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:00 D/HougeLightDistance: 距离前方红绿灯 154 米(#0)，剩余 1 个/共 1 个 (min=154m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:42:00 D/hougeXH: 【正常模式】方向数量=1, 左转:13秒绿灯
+12-14 10:42:00 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:00 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:01 D/hougeXH: 【正常模式】方向数量=1, 左转:12秒绿灯
+12-14 10:42:01 D/HougeLightDistance: 距离前方红绿灯 152 米(#0)，剩余 1 个/共 1 个 (min=152m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:42:01 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:01 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:01 D/hougeCS$1: 使用BigDataCloud逆地理编码
+12-14 10:42:01 D/hougeCS$1: 请求URL: http://api.bigdatacloud.net/data/reverse-geocode-client?latitude=22.984560440176764&longitude=114.2602753875401&localityLanguage=zh-Hans&extensions=base
+12-14 10:42:01 D/hougeCS$1: HTTP响应码: 200
+12-14 10:42:01 D/hougeCS$1: API响应: {  "latitude": 22.984560440176764,  "lookupSource": "coordinates",  "longitude": 114.2602753875401,  "localityLanguageRequested": "zh-hans",  "continent": "亚洲",  "continentCode": "AS",  "countryName": "中华人民共和国",  "countryCode": "CN",  "principalSubdivision": "广东省",  "principalSubdivisionCode": "CN-GD",  "city": "惠州市",  "locality": "惠城区",  "postcode": "",  "plusCode": "7PJPX7M6+R4",  "localityInfo": {    "administrative": [      {        "name": "中华人民共和国",        "description": "东亚国家",        "isoName": "China",        "order": 3,        "adminLevel": 2,        "isoCode": "CN",        "wikidataId": "Q148",        "geonameId": 1814991      },      {        "name": "广东省",        "description": "中国南部的省份",        "isoName": "Guangdong Sheng",        "order": 4,        "adminLevel": 4,        "isoCode": "CN-GD",        "wikidataId": "Q15175",        "geonameId": 1809935,        "chinaAdminCode": "44"      },      {        "name": "惠州市",        "description": "中国广东省的地级市",        "order": 6,        "adminLevel": 5,        "wikidataId": "Q59173",        "geonameId": 1806776,        "chinaAdminCode": "44 13"      },      {        "name": "惠城区",        "description": "惠州市的一个市辖区",        "order": 7,        "adminLevel": 6,        "wikidataId": "Q1199390",        "geonameId": 6571331,        "chinaAdminCode": "44 13 02"      },      {        "name": "陈江街道",        "description": "惠州市的一个街道",        "order": 8,        "adminLevel": 8,        "wikidataId": "Q14391139",        "geonameId": 1815131,        "chinaAdminCode": "44 13 02 008"      }    ],    "informative": [      {        "name": "亚洲",        "description": "七大洲之一",        "isoName": "Asia",        "order": 1,        "isoCode": "AS",        "wikidataId": "Q48",        "geonameId": 6255147      },      {        "name": "Asia/Shanghai",        "description": "时区",        "order": 2      },      {        "name": "粵港澳大灣區",        "description": "中國廣東省珠江三角洲伶仃洋沿岸的九座城市與香港、澳門特別行政區組成的城市群",        "order": 5,        "wikidataId": "Q29583237"      }    ]  }}
+12-14 10:42:01 D/hougeCS$1: JSON解析开始
+12-14 10:42:01 D/hougeCS$1: 城市信息: 广东省-惠州市-惠城区
+12-14 10:42:01 D/hougeCS$1: 逆地理编码成功
+12-14 10:42:01 D/hougeCS$1: 开始保存位置信息（保存到第一行）
+12-14 10:42:01 D/hougeCS$1: location不为空，开始保存
+12-14 10:42:01 D/hougeCS$1: 位置信息（第一行）保存成功
+12-14 10:42:01 D/hougeCS$1: 【城市对比】第一行完整城市=广东省-惠州市-惠城区, 第三行完整城市=广东省-惠州市
+12-14 10:42:01 D/hougeCS$1: 【城市对比】当前城市=广东省-惠州市-惠城区, 上次城市=广东省-惠州市-惠城区
+12-14 10:42:01 D/hougeCS$1: 城市未变化，跳过广播
+12-14 10:42:02 D/hougeXH: 【正常模式】方向数量=2, 左转:11秒绿灯, 直行:79秒红灯
+12-14 10:42:02 D/HougeLightDistance: 距离前方红绿灯 149 米(#0)，剩余 1 个/共 1 个 (min=149m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:42:02 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:02 D/HougeCarLocation: 车载位置: 航向角=69.0度
+[1797216122484] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":2,"countdown":79,"dir":4}]}
+12-14 10:42:03 D/hougeXH: 【正常模式】方向数量=2, 左转:10秒绿灯, 直行:78秒红灯
+12-14 10:42:03 D/HougeLightDistance: 距离前方红绿灯 146 米(#0)，剩余 1 个/共 1 个 (min=146m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:42:03 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:03 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:04 D/hougeXH: 【正常模式】方向数量=2, 左转:9秒绿灯, 直行:77秒红灯
+12-14 10:42:04 D/HougeLightDistance: 距离前方红绿灯 143 米(#0)，剩余 1 个/共 1 个 (min=143m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:42:04 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:04 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:05 D/hougeXH: 【正常模式】方向数量=2, 左转:8秒绿灯, 直行:76秒红灯
+12-14 10:42:05 D/HougeLightDistance: 距离前方红绿灯 140 米(#0)，剩余 1 个/共 1 个 (min=140m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:42:05 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:05 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:06 D/hougeXH: 【正常模式】方向数量=2, 左转:7秒绿灯, 直行:75秒红灯
+12-14 10:42:06 D/hougeXH: [普通巡航播报] 触发阈值=7 播报内容=[左转即将红灯]
+12-14 10:42:06 D/hougeXH: 已播报方向(5秒后可再次播报): 左转
+12-14 10:42:06 D/HougeLightDistance: 距离前方红绿灯 138 米(#0)，剩余 1 个/共 1 个 (min=138m, 灯0(lon=114.266487, lat=22.982366)
+12-14 10:42:06 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:06 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:07 D/hougeXH: 【正常模式】方向数量=2, 左转:6秒绿灯, 直行:74秒红灯
+12-14 10:42:07 D/HougeLightDistance: 距离前方红绿灯 135 米(#0)，剩余 1 个/共 1 个 (min=135m, 灯0(lon=114.266487, lat=22.982366)
+[1797216127891] MLUDP tx {"KEY_TYPE":60073,"src":"amap","fmt":"houge","main":1,"lights":[{"status":2,"countdown":74,"dir":4}]}
+12-14 10:42:07 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:07 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:07 D/HougeCarLocation: 车载位置: 航向角=69.0度
+12-14 10:42:07 D/HougeCarLocation: 车载位置: 航向角=69.0度
