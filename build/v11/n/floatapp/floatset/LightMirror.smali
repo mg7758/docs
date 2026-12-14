@@ -8,15 +8,9 @@
 
 .field private static sCd:I = 0x0
 
-.field private static sCd2:I = 0x0
-
 .field private static sMs:J = 0x0L
 
-.field private static sMs2:J = 0x0L
-
 .field private static sSt:I = 0x0
-
-.field private static sSt2:I = 0x0
 
 
 # direct methods
@@ -29,131 +23,8 @@
 .end method
 
 .method public static feed(Ljava/util/List;)V
-    .registers 12
+    .registers 1
 
-    if-eqz p0, :go
-
-    return-void
-
-    :go
-    :try_start_0
-    invoke-interface {p0}, Ljava/util/List;->size()I
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    move-result-wide v2
-
-    :loop
-    if-ge v1, v0, :end
-
-    invoke-interface {p0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v4
-
-    if-nez v4, :next
-
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object v5
-
-    const-string v6, "d"
-
-    invoke-virtual {v5, v6}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    move-result-object v6
-
-    invoke-virtual {v6, v4}, Ljava/lang/reflect/Field;->getInt(Ljava/lang/Object;)I
-
-    move-result v7
-
-    const-string v6, "e"
-
-    invoke-virtual {v5, v6}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    move-result-object v6
-
-    invoke-virtual {v6, v4}, Ljava/lang/reflect/Field;->getInt(Ljava/lang/Object;)I
-
-    move-result v8
-
-    if-gez v8, :cdok
-
-    const/4 v8, 0x0
-
-    :cdok
-    const/16 v9, 0x28
-
-    if-nez v7, :app
-
-    const/16 v9, 0x29
-
-    const/4 v10, 0x1
-
-    if-ne v7, v10, :app
-
-    const/16 v9, 0x2a
-
-    const/4 v10, 0x2
-
-    if-ne v7, v10, :app
-
-    const/16 v10, 0x28
-
-    if-lt v7, v10, :chk42
-
-    goto :next
-
-    :chk42
-    const/16 v10, 0x2a
-
-    if-le v7, v10, :next
-
-    move v9, v7
-
-    :app
-    if-nez v1, :idx0
-
-    const/4 v10, 0x1
-
-    if-ne v1, v10, :idx1
-
-    goto :next
-
-    :idx0
-    sput v9, Lfloatapp/floatset/LightMirror;->sSt2:I
-
-    sput v8, Lfloatapp/floatset/LightMirror;->sCd2:I
-
-    sput-wide v2, Lfloatapp/floatset/LightMirror;->sMs2:J
-
-    goto :next
-
-    :idx1
-    sput v9, Lfloatapp/floatset/LightMirror;->sSt:I
-
-    sput v8, Lfloatapp/floatset/LightMirror;->sCd:I
-
-    sput-wide v2, Lfloatapp/floatset/LightMirror;->sMs:J
-
-    :next
-    add-int/lit8 v1, v1, 0x1
-
-    goto :loop
-
-    :end
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    goto :ret
-
-    :catchall_0
-    move-exception v0
-
-    :ret
     return-void
 .end method
 
@@ -187,7 +58,7 @@
 
     move-result-wide v0
 
-    sget-wide v2, Lfloatapp/floatset/LightMirror;->sMs2:J
+    sget-wide v2, Lfloatapp/floatset/LightMirror;->sMs:J
 
     sub-long v0, v0, v2
 
@@ -204,30 +75,43 @@
 
     sput-boolean v0, Lfloatapp/floatset/LightMirror;->sBusy:Z
 
-    sget v0, Lfloatapp/floatset/LightMirror;->sCd2:I
-
-    sget v5, Lfloatapp/floatset/LightMirror;->sSt2:I
-
-    if-nez v5, :go
-
-    move v0, p3
-
-    move v5, p1
-
-    :go
-    invoke-virtual {p0, v5, p2, v0}, Lfloatapp/floatset/LaneLineView;->setTrafficLight(III)V
-
     sget v5, Lfloatapp/floatset/LightMirror;->sSt:I
 
-    sget v0, Lfloatapp/floatset/LightMirror;->sCd:I
+    const/4 v0, 0x2
 
-    if-nez v5, :no2
+    if-ne v5, v0, :red
+
+    const/4 v0, 0x3
+
+    if-ne v5, v0, :green
+
+    const/4 v0, 0x4
+
+    if-ne v5, v0, :yellow
+
+    goto :clear
+
+    :red
+    const/16 v1, 0x28
+
+    goto :apply
+
+    :green
+    const/16 v1, 0x29
+
+    goto :apply
+
+    :yellow
+    const/16 v1, 0x2a
+
+    :apply
+    sget v2, Lfloatapp/floatset/LightMirror;->sCd:I
 
     iget v3, p0, Lfloatapp/floatset/LaneLineView;->lightDir2:I
 
-    invoke-virtual {p0, v5, v3, v0}, Lfloatapp/floatset/LaneLineView;->setTrafficLight2(III)V
+    invoke-virtual {p0, v1, v3, v2}, Lfloatapp/floatset/LaneLineView;->setTrafficLight2(III)V
 
-    :no2
+    :clear
     const/4 v0, 0x0
 
     sput-boolean v0, Lfloatapp/floatset/LightMirror;->sBusy:Z
@@ -266,30 +150,41 @@
 
     sput-boolean v0, Lfloatapp/floatset/LightMirror;->sBusy:Z
 
-    sget v0, Lfloatapp/floatset/LightMirror;->sCd:I
-
     sget v5, Lfloatapp/floatset/LightMirror;->sSt:I
 
-    if-nez v5, :go
+    const/4 v0, 0x2
 
-    move v0, p3
+    if-ne v5, v0, :red
 
-    move v5, p1
+    const/4 v0, 0x3
 
-    :go
-    invoke-virtual {p0, v5, p2, v0}, Lfloatapp/floatset/LaneLineView;->setTrafficLight2(III)V
+    if-ne v5, v0, :green
 
-    sget v5, Lfloatapp/floatset/LightMirror;->sSt2:I
+    const/4 v0, 0x4
 
-    sget v0, Lfloatapp/floatset/LightMirror;->sCd2:I
+    if-ne v5, v0, :yellow
 
-    if-nez v5, :no1
+    goto :clear
 
-    iget v3, p0, Lfloatapp/floatset/LaneLineView;->lightDir:I
+    :red
+    const/16 v1, 0x28
 
-    invoke-virtual {p0, v5, v3, v0}, Lfloatapp/floatset/LaneLineView;->setTrafficLight(III)V
+    goto :apply
 
-    :no1
+    :green
+    const/16 v1, 0x29
+
+    goto :apply
+
+    :yellow
+    const/16 v1, 0x2a
+
+    :apply
+    sget v2, Lfloatapp/floatset/LightMirror;->sCd:I
+
+    invoke-virtual {p0, v1, p2, v2}, Lfloatapp/floatset/LaneLineView;->setTrafficLight2(III)V
+
+    :clear
     const/4 v0, 0x0
 
     sput-boolean v0, Lfloatapp/floatset/LightMirror;->sBusy:Z
