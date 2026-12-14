@@ -60,7 +60,7 @@
 
     move-result-object v5
 
-    const-string v6, "c"
+    const-string v6, "d"
 
     invoke-virtual {v5, v6}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
 
@@ -68,25 +68,15 @@
 
     invoke-virtual {v6, v4}, Ljava/lang/reflect/Field;->getInt(Ljava/lang/Object;)I
 
-    move-result v6
-
-    const-string v7, "d"
-
-    invoke-virtual {v5, v7}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    move-result-object v7
-
-    invoke-virtual {v7, v4}, Ljava/lang/reflect/Field;->getInt(Ljava/lang/Object;)I
-
     move-result v7
 
-    const-string v8, "e"
+    const-string v6, "e"
 
-    invoke-virtual {v5, v8}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+    invoke-virtual {v5, v6}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
 
-    move-result-object v8
+    move-result-object v6
 
-    invoke-virtual {v8, v4}, Ljava/lang/reflect/Field;->getInt(Ljava/lang/Object;)I
+    invoke-virtual {v6, v4}, Ljava/lang/reflect/Field;->getInt(Ljava/lang/Object;)I
 
     move-result v8
 
@@ -111,34 +101,43 @@
 
     if-ne v7, v10, :app
 
+    const/16 v10, 0x28
+
+    if-lt v7, v10, :chk42
+
     goto :next
 
-    :app
-    const/4 v10, 0x3
+    :chk42
+    const/16 v10, 0x2a
 
-    if-ne v6, v10, :dir3
+    if-le v7, v10, :next
+
+    move v9, v7
+
+    :app
+    if-nez v1, :idx0
 
     const/4 v10, 0x1
 
-    if-ne v6, v10, :dir1
+    if-ne v1, v10, :idx1
 
     goto :next
 
-    :dir3
-    sput v9, Lfloatapp/floatset/LightMirror;->sSt:I
-
-    sput v8, Lfloatapp/floatset/LightMirror;->sCd:I
-
-    sput-wide v2, Lfloatapp/floatset/LightMirror;->sMs:J
-
-    goto :next
-
-    :dir1
+    :idx0
     sput v9, Lfloatapp/floatset/LightMirror;->sSt2:I
 
     sput v8, Lfloatapp/floatset/LightMirror;->sCd2:I
 
     sput-wide v2, Lfloatapp/floatset/LightMirror;->sMs2:J
+
+    goto :next
+
+    :idx1
+    sput v9, Lfloatapp/floatset/LightMirror;->sSt:I
+
+    sput v8, Lfloatapp/floatset/LightMirror;->sCd:I
+
+    sput-wide v2, Lfloatapp/floatset/LightMirror;->sMs:J
 
     :next
     add-int/lit8 v1, v1, 0x1
@@ -215,8 +214,6 @@
 
     move v5, p1
 
-    goto :go
-
     :go
     invoke-virtual {p0, v5, p2, v0}, Lfloatapp/floatset/LaneLineView;->setTrafficLight(III)V
 
@@ -267,8 +264,6 @@
     move v0, p3
 
     move v5, p1
-
-    goto :go
 
     :go
     invoke-virtual {p0, v5, p2, v0}, Lfloatapp/floatset/LaneLineView;->setTrafficLight2(III)V

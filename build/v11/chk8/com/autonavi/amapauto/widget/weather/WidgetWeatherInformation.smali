@@ -1,0 +1,99 @@
+.class public Lcom/autonavi/amapauto/widget/weather/WidgetWeatherInformation;
+.super Ljava/lang/Object;
+.source "WidgetWeatherInformation.java"
+
+# interfaces
+.implements Landroid/os/Parcelable;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lcom/autonavi/amapauto/widget/weather/WidgetWeatherInformation;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public a:Ljava/lang/String;
+
+.field public c:I
+
+.field public d:Ljava/lang/String;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    .line 1
+    new-instance v0, Lcom/autonavi/amapauto/widget/weather/WidgetWeatherInformation$a;
+
+    invoke-direct {v0}, Lcom/autonavi/amapauto/widget/weather/WidgetWeatherInformation$a;-><init>()V
+
+    sput-object v0, Lcom/autonavi/amapauto/widget/weather/WidgetWeatherInformation;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;ILjava/lang/String;)V
+    .registers 4
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 3
+    iput-object p1, p0, Lcom/autonavi/amapauto/widget/weather/WidgetWeatherInformation;->a:Ljava/lang/String;
+
+    .line 4
+    iput p2, p0, Lcom/autonavi/amapauto/widget/weather/WidgetWeatherInformation;->c:I
+
+    .line 5
+    iput-object p3, p0, Lcom/autonavi/amapauto/widget/weather/WidgetWeatherInformation;->d:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public describeContents()I
+    .registers 2
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public writeToParcel(Landroid/os/Parcel;I)V
+    .registers 3
+
+    .line 1
+    iget-object p2, p0, Lcom/autonavi/amapauto/widget/weather/WidgetWeatherInformation;->a:Ljava/lang/String;
+
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 2
+    iget p2, p0, Lcom/autonavi/amapauto/widget/weather/WidgetWeatherInformation;->c:I
+
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 3
+    iget-object p2, p0, Lcom/autonavi/amapauto/widget/weather/WidgetWeatherInformation;->d:Ljava/lang/String;
+
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    return-void
+.end method

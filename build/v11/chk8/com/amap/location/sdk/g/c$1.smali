@@ -1,0 +1,44 @@
+.class public Lcom/amap/location/sdk/g/c$1;
+.super Landroid/location/GnssMeasurementsEvent$Callback;
+.source "GnssLossDetector.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/amap/location/sdk/g/c;-><init>(Landroid/content/Context;Landroid/os/Looper;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/amap/location/sdk/g/c;
+
+
+# direct methods
+.method public constructor <init>(Lcom/amap/location/sdk/g/c;)V
+    .registers 2
+
+    .line 1
+    iput-object p1, p0, Lcom/amap/location/sdk/g/c$1;->a:Lcom/amap/location/sdk/g/c;
+
+    invoke-direct {p0}, Landroid/location/GnssMeasurementsEvent$Callback;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onGnssMeasurementsReceived(Landroid/location/GnssMeasurementsEvent;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/amap/location/sdk/g/c$1;->a:Lcom/amap/location/sdk/g/c;
+
+    invoke-static {v0, p1}, Lcom/amap/location/sdk/g/c;->a(Lcom/amap/location/sdk/g/c;Landroid/location/GnssMeasurementsEvent;)V
+
+    return-void
+.end method
