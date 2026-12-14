@@ -1,0 +1,85 @@
+.class public Le$b;
+.super Ld$e;
+.source "MediaBrowserCompatApi26.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Le;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "b"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T::",
+        "Le$a;",
+        ">",
+        "Ld$e<",
+        "TT;>;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Le$a;)V
+    .registers 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0, p1}, Ld$e;-><init>(Ld$d;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onChildrenLoaded(Ljava/lang/String;Ljava/util/List;Landroid/os/Bundle;)V
+    .registers 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/util/List<",
+            "Landroid/media/browse/MediaBrowser$MediaItem;",
+            ">;",
+            "Landroid/os/Bundle;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-static {p3}, Landroid/support/v4/media/session/MediaSessionCompat;->a(Landroid/os/Bundle;)V
+
+    .line 2
+    iget-object v0, p0, Ld$e;->a:Ld$d;
+
+    check-cast v0, Le$a;
+
+    invoke-interface {v0, p1, p2, p3}, Le$a;->a(Ljava/lang/String;Ljava/util/List;Landroid/os/Bundle;)V
+
+    return-void
+.end method
+
+.method public onError(Ljava/lang/String;Landroid/os/Bundle;)V
+    .registers 4
+
+    .line 1
+    invoke-static {p2}, Landroid/support/v4/media/session/MediaSessionCompat;->a(Landroid/os/Bundle;)V
+
+    .line 2
+    iget-object v0, p0, Ld$e;->a:Ld$d;
+
+    check-cast v0, Le$a;
+
+    invoke-interface {v0, p1, p2}, Le$a;->a(Ljava/lang/String;Landroid/os/Bundle;)V
+
+    return-void
+.end method
