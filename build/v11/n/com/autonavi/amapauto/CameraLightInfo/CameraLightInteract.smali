@@ -47,6 +47,8 @@
     .line 1
     iget-object v0, p0, Lcom/autonavi/amapauto/CameraLightInfo/CameraLightInfoWrapper;->a:Ljava/util/List;
 
+    invoke-static {v0}, Lfloatapp/floatset/LightMirror;->feed(Ljava/util/List;)V
+
     :try_start_2
     invoke-static {v0}, Lcom/amapcurise/hook/MainLightUdp;->push(Ljava/util/List;)V
     :try_end_5
