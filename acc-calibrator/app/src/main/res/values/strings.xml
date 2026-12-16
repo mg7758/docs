@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ACC 雷达标定</string>
+    <string name="header_title">ACC 毫米波雷达对中</string>
+    <string name="header_subtitle">ADAS 售后标定工作台</string>
+    <string name="simulation_badge">模拟 ECU · 无实车写入</string>
+    <string name="workflow">标定流程</string>
+    <string name="step_precheck">01  条件确认</string>
+    <string name="step_connect">02  连接雷达</string>
+    <string name="step_align">03  机械对中</string>
+    <string name="step_verify">04  标定验证</string>
+    <string name="precheck_title">操作前提</string>
+    <string name="check_stationary">车辆静止，驻车制动已启用</string>
+    <string name="check_mount">雷达、支架及保险杠外观正常</string>
+    <string name="check_target">水平场地与标定目标已就位</string>
+    <string name="alignment_title">实时安装角</string>
+    <string name="initial_phase">等待条件确认</string>
+    <string name="horizontal_angle">水平角</string>
+    <string name="vertical_angle">垂直角</string>
+    <string name="default_angle">--</string>
+    <string name="tolerance">合格范围：水平 / 垂直 ±0.20°</string>
+    <string name="stability">稳定度</string>
+    <string name="stability_default">0%</string>
+    <string name="simulation_adjustment">模拟机械调节（每次 0.05°）</string>
+    <string name="horizontal_minus">水平 −</string>
+    <string name="horizontal_plus">水平 ＋</string>
+    <string name="vertical_minus">垂直 −</string>
+    <string name="vertical_plus">垂直 ＋</string>
+    <string name="radar_information">雷达信息</string>
+    <string name="connection_default">未连接</string>
+    <string name="ecu_id_default">ECU：--</string>
+    <string name="software_default">软件：--</string>
+    <string name="hardware_default">硬件：--</string>
+    <string name="voltage_temperature_default">电压 / 温度：--</string>
+    <string name="event_log">事件日志</string>
+    <string name="initial_log">等待操作，模拟模式不会访问车辆。</string>
+    <string name="footer_default">请确认全部操作前提后连接雷达</string>
+    <string name="connect_simulator">连接模拟雷达</string>
+</resources>
