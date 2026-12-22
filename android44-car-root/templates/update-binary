@@ -1,0 +1,393 @@
+#!/sbin/sh
+# carroot 卡刷安装器（Android 4.4 车机）
+#
+# recovery 调用方式：update-binary 3 <pipe_fd> /path/to/update.zip
+# 也可在已 root 的机器/测试环境手动执行：
+#   CARROOT_SYSROOT=/tmp/sysroot sh update-binary 3 /dev/null /path/to/update.zip
+#
+# 安装流程：
+#   1. 解包 META-INF/root、payload、tools、images/manifest.tsv
+#   2. 按配置先备份 boot/recovery 分区到 /sdcard/carroot_backup（或外置存储）
+#   3. 若包含 images/，用流式 dd 将镜像写入对应分区
+#   4. 挂载 /system 可写，按 payload/manifest.tsv 写入 root 组件、权限、上下文、符号链接
+#   5. 卸载 /system 并返回 0
+#
+# 依赖 recovery 中的 busybox（unzip/dd/mount/cp/chmod/chown）或独立 unzip。
+# 原厂 recovery 若强制签名校验，请改用 --edify-binary 模式并签名后再刷。
+
+set -u
+
+ZIPFILE="${3:-${ZIPFILE:-}}"
+SYSROOT="${CARROOT_SYSROOT:-}"
+WORK="${CARROOT_TMP:-/tmp}/carroot_$$"
+BB=""
+UNZIP_CMD=""
+SYSTEM_MOUNTED=0
+
+say() {
+    printf 'carroot: %s\n' "$*"
+    if [ -n "${RECOVERY_LOG:-/tmp/recovery.log}" ]; then
+        printf 'carroot: %s\n' "$*" >> "${RECOVERY_LOG:-/tmp/recovery.log}" 2>/dev/null || true
+    fi
+    return 0
+}
+
+t_mkdir() { if [ -n "$BB" ]; then "$BB" mkdir -p "$@"; else mkdir -p "$@"; fi; }
+t_cp() { if [ -n "$BB" ]; then "$BB" cp "$@"; else cp "$@"; fi; }
+t_rm() { if [ -n "$BB" ]; then "$BB" rm -f "$@"; else rm -f "$@"; fi; }
+t_chmod() { if [ -n "$BB" ]; then "$BB" chmod "$@"; else chmod "$@"; fi; }
+t_chown() { if [ -n "$BB" ]; then "$BB" chown "$@"; else chown "$@"; fi; }
+t_ln() { if [ -n "$BB" ]; then "$BB" ln -s "$@"; else ln -s "$@"; fi; }
+t_dd() { if [ -n "$BB" ]; then "$BB" dd "$@"; else dd "$@"; fi; }
+t_mount() { if [ -n "$BB" ]; then "$BB" mount "$@"; else mount "$@"; fi; }
+t_umount() { if [ -n "$BB" ]; then "$BB" umount "$@"; else umount "$@"; fi; }
+t_md5_stream() { if [ -n "$BB" ]; then "$BB" md5sum; else md5sum; fi; }
+t_md5_file() {
+    if [ -n "$BB" ]; then "$BB" md5sum "$1" 2>/dev/null; else md5sum "$1" 2>/dev/null; fi
+}
+t_size() {
+    sz=""
+    if [ -n "$BB" ]; then sz=$("$BB" wc -c < "$1" 2>/dev/null); else sz=$(wc -c < "$1" 2>/dev/null); fi
+    set -- $sz
+    echo "${1:-0}"
+}
+t_readlink_f() {
+    if [ -n "$BB" ]; then "$BB" readlink -f "$1" 2>/dev/null || echo "$1"; else readlink -f "$1" 2>/dev/null || echo "$1"; fi
+}
+
+unmount_system() {
+    [ "$SYSTEM_MOUNTED" = "1" ] || return 0
+    if [ -z "$SYSROOT" ]; then
+        t_umount /system 2>/dev/null || true
+    fi
+    SYSTEM_MOUNTED=0
+}
+
+cleanup() {
+    unmount_system
+    [ -n "${WORK:-}" ] && t_rm "$WORK" 2>/dev/null || true
+    if [ -n "${WORK:-}" ] && [ -d "$WORK" ]; then
+        if [ -n "$BB" ]; then "$BB" rm -rf "$WORK" 2>/dev/null || true; else rm -rf "$WORK" 2>/dev/null || true; fi
+    fi
+    return 0
+}
+
+fatalf() {
+    say "ERROR: $*"
+    cleanup
+    exit 1
+}
+
+# ---------- 1. 定位卡刷包 ----------
+if [ -z "$ZIPFILE" ] || [ ! -f "$ZIPFILE" ]; then
+    for z in /tmp/update.zip /sdcard/update.zip /mnt/extsd/update.zip /storage/sdcard1/update.zip /external_sd/update.zip; do
+        if [ -f "$z" ]; then ZIPFILE="$z"; break; fi
+    done
+fi
+if [ -z "$ZIPFILE" ] || [ ! -f "$ZIPFILE" ]; then
+    say "ERROR: 找不到卡刷包（请在 recovery 中刷入，或传入 zip 路径）"
+    exit 1
+fi
+say "卡刷包: $ZIPFILE"
+
+t_mkdir "$WORK" || { say "ERROR: 无法创建临时目录 $WORK"; exit 1; }
+
+# ---------- 2. 寻找 busybox / unzip ----------
+PATH_BB=$(command -v busybox 2>/dev/null || true)
+PATH_UNZIP=$(command -v unzip 2>/dev/null || true)
+for b in /sbin/busybox /tmp/busybox /system/xbin/busybox /system/bin/busybox /data/local/tmp/busybox "$PATH_BB"; do
+    [ -n "$b" ] || continue
+    if [ -x "$b" ]; then
+        if "$b" unzip -l "$ZIPFILE" >/dev/null 2>&1; then
+            BB="$b"
+            UNZIP_CMD="$b unzip"
+            break
+        fi
+    fi
+done
+if [ -z "$UNZIP_CMD" ]; then
+    for u in /sbin/unzip /system/bin/unzip /system/xbin/unzip /tmp/unzip "$PATH_UNZIP"; do
+        [ -n "$u" ] || continue
+        if [ -x "$u" ] && "$u" -l "$ZIPFILE" >/dev/null 2>&1; then
+            UNZIP_CMD="$u"
+            break
+        fi
+    done
+fi
+[ -n "$UNZIP_CMD" ] || fatalf "recovery 中没有可用的 busybox/unzip，无法解包"
+say "解包工具: $UNZIP_CMD"
+
+# ---------- 3. 解包元数据与载荷 ----------
+$UNZIP_CMD -o "$ZIPFILE" "META-INF/root/*" -d "$WORK" >/dev/null 2>&1 || true
+$UNZIP_CMD -o "$ZIPFILE" "payload/*" -d "$WORK" >/dev/null 2>&1 || true
+$UNZIP_CMD -o "$ZIPFILE" "tools/*" -d "$WORK" >/dev/null 2>&1 || true
+$UNZIP_CMD -o "$ZIPFILE" "images/manifest.tsv" -d "$WORK" >/dev/null 2>&1 || true
+
+# 若 recovery 原本没有 busybox，但包内带了，后续工具改用包内 busybox
+if [ -z "$BB" ] && [ -x "$WORK/tools/busybox" ]; then
+    if "$WORK/tools/busybox" echo ok >/dev/null 2>&1; then
+        BB="$WORK/tools/busybox"
+        say "使用包内 busybox: $WORK/tools/busybox"
+    fi
+fi
+
+CONFIG="$WORK/META-INF/root/config.conf"
+[ -f "$CONFIG" ] || fatalf "卡刷包缺少 META-INF/root/config.conf"
+
+# ---------- 4. 读取配置 ----------
+PACKAGE_NAME=""
+MODEL=""
+FLASH_MODE=""
+BACKUP_BOOT="0"
+BACKUP_RECOVERY="0"
+BACKUP_DIR=""
+SYSTEM_DEV=""
+BOOT_DEV=""
+RECOVERY_DEV=""
+SYSTEM_FS="ext4"
+while IFS='=' read -r k v; do
+    case "$k" in
+        PACKAGE_NAME) PACKAGE_NAME="$v" ;;
+        MODEL) MODEL="$v" ;;
+        FLASH_MODE) FLASH_MODE="$v" ;;
+        BACKUP_BOOT) BACKUP_BOOT="$v" ;;
+        BACKUP_RECOVERY) BACKUP_RECOVERY="$v" ;;
+        BACKUP_DIR) BACKUP_DIR="$v" ;;
+        SYSTEM_DEV) SYSTEM_DEV="$v" ;;
+        BOOT_DEV) BOOT_DEV="$v" ;;
+        RECOVERY_DEV) RECOVERY_DEV="$v" ;;
+        SYSTEM_FS) SYSTEM_FS="$v" ;;
+    esac
+done < "$CONFIG"
+[ -n "$SYSTEM_FS" ] || SYSTEM_FS="ext4"
+say "安装包: ${PACKAGE_NAME:-unknown} 机型: ${MODEL:-unknown} 模式: ${FLASH_MODE:-root}"
+
+# ---------- 5. 刷前备份 boot/recovery ----------
+pick_backup_dir() {
+    for d in "$BACKUP_DIR" /sdcard/carroot_backup /mnt/extsd/carroot_backup /storage/sdcard1/carroot_backup /cache/carroot_backup; do
+        [ -n "$d" ] || continue
+        if t_mkdir "$d" 2>/dev/null; then
+            if ( : > "$d/.carroot_wtest" ) 2>/dev/null; then
+                t_rm "$d/.carroot_wtest" 2>/dev/null
+                echo "$d"
+                return 0
+            fi
+        fi
+    done
+    return 1
+}
+
+backup_part() {
+    bname="$1"
+    bdev="$2"
+    if [ -z "$bdev" ]; then
+        say "跳过 $bname 备份：包内未记录设备路径"
+        return 0
+    fi
+    if [ ! -e "$bdev" ]; then
+        say "跳过 $bname 备份：设备不存在 $bdev"
+        return 0
+    fi
+    bdir=$(pick_backup_dir) || { say "警告: 找不到可写备份目录，跳过 $bname 备份"; return 0; }
+    bts=$(date +%Y%m%d-%H%M%S 2>/dev/null || echo flash)
+    bout="$bdir/${bname}-${bts}.img"
+    say "备份 $bname: $bdev -> $bout"
+    if t_dd if="$bdev" of="$bout" bs=1048576 2>/dev/null; then
+        bsum=$(t_md5_file "$bout")
+        bsum=${bsum%% *}
+        bsize=$(t_size "$bout")
+        echo "$bsum  ${bout##*/}" >> "$bdir/checksums.md5" 2>/dev/null
+        say "备份完成 $bname: ${bsize} 字节 md5=${bsum:-?}"
+    else
+        say "警告: $bname 备份失败，继续安装"
+        t_rm "$bout" 2>/dev/null
+    fi
+}
+
+if [ "$BACKUP_BOOT" = "1" ]; then backup_part boot "$BOOT_DEV"; fi
+if [ "$BACKUP_RECOVERY" = "1" ]; then backup_part recovery "$RECOVERY_DEV"; fi
+
+# ---------- 6. 刷入镜像（若包内 images/ 存在） ----------
+flash_images() {
+    IMAN="$WORK/images/manifest.tsv"
+    [ -f "$IMAN" ] || return 0
+    TAB=$(printf '\t')
+    ires=0
+    while IFS="$TAB" read -r iname ifile idev imd5 isize; do
+        [ -n "$iname" ] || continue
+        say "准备写入镜像 $iname: $ifile -> ${idev:-未记录}"
+        if [ -z "$idev" ] || [ ! -e "$idev" ]; then
+            say "ERROR: 分区 $iname 设备不存在: ${idev:-未记录}"
+            ires=1
+            continue
+        fi
+        # 第一遍：解压流做 md5 校验
+        igot=$($UNZIP_CMD -p "$ZIPFILE" "images/$ifile" 2>/dev/null | t_md5_stream)
+        igot=${igot%% *}
+        if [ -z "$igot" ]; then
+            say "ERROR: 无法读取镜像 $ifile，md5 计算失败"
+            ires=1
+            continue
+        fi
+        if [ -n "$imd5" ] && [ "$igot" != "$imd5" ]; then
+            say "ERROR: $ifile md5 校验失败（期望 $imd5 实际 $igot）"
+            ires=1
+            continue
+        fi
+        # 分区容量检查
+        if [ -n "$isize" ] && [ "$isize" -gt 0 ] 2>/dev/null; then
+            node=$(t_readlink_f "$idev")
+            psz=""
+            if [ -r "/sys/class/block/${node##*/}/size" ]; then
+                psz=$(( $(cat "/sys/class/block/${node##*/}/size") * 512 ))
+            fi
+            if [ -n "$psz" ] && [ "$isize" -gt "$psz" ]; then
+                say "ERROR: $ifile ($isize 字节) 大于分区 $iname ($psz 字节)，拒绝写入"
+                ires=1
+                continue
+            fi
+        fi
+        # 第二遍：流式 dd 到分区，同时记录解压退出码
+        irc="$WORK/pipe_rc"
+        t_rm "$irc" 2>/dev/null
+        { $UNZIP_CMD -p "$ZIPFILE" "images/$ifile" 2>/dev/null; echo "$?" > "$irc"; } | t_dd of="$idev" bs=1048576 2>/dev/null
+        drc=$?
+        urc=$(cat "$irc" 2>/dev/null || echo 1)
+        if [ "$drc" != "0" ] || [ "$urc" != "0" ]; then
+            say "ERROR: 写入分区 $iname 失败 (dd=$drc unzip=$urc)"
+            ires=1
+            continue
+        fi
+        say "镜像写入完成: $iname"
+    done < "$IMAN"
+    return $ires
+}
+
+flash_images || fatalf "镜像写入失败，请检查后重新刷入（可用备份恢复）"
+
+# ---------- 7. 挂载 /system ----------
+mount_system() {
+    if [ -n "$SYSROOT" ]; then
+        t_mkdir "$SYSROOT/system" || return 1
+        SYSTEM_MOUNTED=1
+        return 0
+    fi
+    mounted=0
+    while read -r _mdev mpoint _mrest; do
+        if [ "$mpoint" = "/system" ]; then mounted=1; fi
+    done < /proc/mounts
+    if [ "$mounted" = "1" ]; then
+        t_mount -o rw,remount /system 2>/dev/null || true
+    else
+        t_mkdir /system 2>/dev/null || true
+        if [ -n "$SYSTEM_DEV" ] && [ -e "$SYSTEM_DEV" ]; then
+            t_mount -t "$SYSTEM_FS" -o rw "$SYSTEM_DEV" /system 2>/dev/null || \
+                t_mount -o rw "$SYSTEM_DEV" /system 2>/dev/null || true
+        fi
+    fi
+    if ( : > /system/.carroot_wtest ) 2>/dev/null; then
+        t_rm /system/.carroot_wtest 2>/dev/null
+        SYSTEM_MOUNTED=1
+        return 0
+    fi
+    # 已挂载但只读时，尝试卸载后重挂
+    if [ -n "$SYSTEM_DEV" ] && [ -e "$SYSTEM_DEV" ]; then
+        t_umount /system 2>/dev/null || true
+        t_mount -t "$SYSTEM_FS" -o rw "$SYSTEM_DEV" /system 2>/dev/null || \
+            t_mount -o rw "$SYSTEM_DEV" /system 2>/dev/null || true
+        if ( : > /system/.carroot_wtest ) 2>/dev/null; then
+            t_rm /system/.carroot_wtest 2>/dev/null
+            SYSTEM_MOUNTED=1
+            return 0
+        fi
+    fi
+    return 1
+}
+
+set_context() {
+    sctx="$1"
+    sf="$2"
+    if [ -z "$sctx" ] || [ "$sctx" = "-" ]; then sctx="u:object_r:system_file:s0"; fi
+    if [ -n "$BB" ] && "$BB" chcon "$sctx" "$sf" 2>/dev/null; then return 0; fi
+    for sc in /system/bin/chcon /system/xbin/chcon /sbin/chcon; do
+        if [ -x "$sc" ] && "$sc" "$sctx" "$sf" 2>/dev/null; then return 0; fi
+    done
+    if [ -x /system/bin/toybox ] && /system/bin/toybox chcon "$sctx" "$sf" 2>/dev/null; then return 0; fi
+    return 1
+}
+
+# ---------- 8. 写入 root 组件 ----------
+install_payload() {
+    PMAN="$WORK/payload/manifest.tsv"
+    if [ ! -f "$PMAN" ]; then
+        say "包内无 payload/manifest.tsv，跳过 root 组件写入"
+        return 0
+    fi
+    SYS="${SYSROOT}/system"
+    TAB=$(printf '\t')
+    failed=0
+    while IFS="$TAB" read -r kind rel mode uid gid ctx target; do
+        [ -n "$kind" ] || continue
+        case "$kind" in
+            F)
+                src="$WORK/payload/system/$rel"
+                dst="$SYS/$rel"
+                if [ ! -f "$src" ]; then
+                    say "ERROR: 包内缺少 payload/system/$rel"
+                    failed=1
+                    continue
+                fi
+                ddir="${dst%/*}"
+                [ "$ddir" = "$dst" ] && ddir="$SYS"
+                if ! t_mkdir "$ddir"; then
+                    say "ERROR: 无法创建目录 $ddir"
+                    failed=1
+                    continue
+                fi
+                if ! t_cp -f "$src" "$dst"; then
+                    say "ERROR: 复制失败 $dst"
+                    failed=1
+                    continue
+                fi
+                if [ -n "$uid" ] && [ "$uid" != "-" ]; then
+                    t_chown "$uid:${gid:-0}" "$dst" 2>/dev/null || true
+                fi
+                if [ -n "$mode" ] && [ "$mode" != "-" ]; then
+                    t_chmod "$mode" "$dst" 2>/dev/null || true
+                fi
+                set_context "$ctx" "$dst" || true
+                say "写入 /system/$rel (mode=${mode:-?})"
+                ;;
+            L)
+                dst="$SYS/$rel"
+                ddir="${dst%/*}"
+                t_mkdir "$ddir" 2>/dev/null || { failed=1; continue; }
+                t_rm "$dst" 2>/dev/null
+                if ! t_ln "$target" "$dst"; then
+                    say "ERROR: 创建符号链接失败 $dst -> $target"
+                    failed=1
+                    continue
+                fi
+                say "链接 /system/$rel -> $target"
+                ;;
+            D)
+                t_mkdir "$SYS/$rel" 2>/dev/null || failed=1
+                ;;
+        esac
+    done < "$PMAN"
+    if [ -e "$SYS/xbin/su" ] || [ -e "$SYS/bin/su" ]; then
+        say "su 已就位"
+    else
+        say "警告: 安装后未发现 su（请检查 manifest.tsv）"
+    fi
+    return $failed
+}
+
+mount_system || fatalf "无法将 /system 挂载为可写（设备: ${SYSTEM_DEV:-未知}）"
+say "/system 已可写"
+
+install_payload || fatalf "写入 root 组件失败"
+unmount_system
+say "安装完成: ${PACKAGE_NAME:-carroot}，重启后生效"
+cleanup
+exit 0
