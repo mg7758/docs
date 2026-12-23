@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/view_bg" android:background="@color/tgl_global_title_bar_color" android:layout_width="fill_parent" android:layout_height="fill_parent" android:alpha="0.0" />
+    <ImageView android:id="@id/iv_close" android:padding="@dimen/banner_close_padding" android:layout_width="@dimen/banner_close_size" android:layout_height="@dimen/banner_close_size" android:src="@drawable/banner_close" />
+    <include android:layout_gravity="bottom" android:id="@id/view_search" android:layout_width="fill_parent" android:layout_height="@dimen/index_search_height" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="11.0dip" layout="@layout/tgl_view_top_bar_search" />
+    <com.sdk.doutu.bitmap.view.GifView android:layout_gravity="right" android:id="@id/gif_help_pic" android:visibility="gone" android:layout_width="48.0dip" android:layout_height="55.0dip" />
+</merge>

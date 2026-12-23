@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="61.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="1.0dip">
+            <ImageView android:background="@drawable/child_bg_left" android:layout_width="104.0dip" android:layout_height="fill_parent" />
+            <ImageView android:background="@drawable/child_bg_right" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="24.0dip" android:paddingTop="19.0dip" android:paddingRight="24.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <Button android:textSize="13.0sp" android:textColor="#ff5f6267" android:gravity="center" android:id="@id/app_download_cancel" android:background="@drawable/button_white" android:focusable="true" android:clickable="true" android:layout_width="124.0dip" android:layout_height="32.0dip" android:layout_marginRight="24.0dip" android:text="@string/app_cancel_downloading" android:layout_weight="1.0" style="?android:borderlessButtonStyle" />
+            <Button android:textSize="13.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/app_more_info" android:background="@drawable/button_orange" android:focusable="true" android:clickable="true" android:layout_width="124.0dip" android:layout_height="32.0dip" android:text="@string/app_more_details" android:layout_weight="1.0" style="?android:borderlessButtonStyle" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

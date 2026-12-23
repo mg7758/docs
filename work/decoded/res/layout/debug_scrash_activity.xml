@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:id="@id/anr" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="ANR" android:onClick="onClickANR" />
+    <Button android:id="@id/crash" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="JAVA CRASH" android:onClick="onClickCrash" />
+    <Button android:id="@id/crash_custom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="JAVA CRASH 自定义" android:onClick="onClickCrash" />
+</LinearLayout>

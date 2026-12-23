@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_all" android:background="@color/tgl_detail_popup_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/rl_msg_space" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="88.0dip" android:layout_alignParentBottom="true">
+        <TextView android:textSize="10.0dip" android:textColor="#ffff3b3b" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:text="最多输入20个字" />
+        <RelativeLayout android:layout_gravity="bottom" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="30.0dip">
+            <EditText android:textSize="15.0dip" android:textColorHint="#7f909090" android:id="@id/et_settext" android:background="@null" android:layout_width="fill_parent" android:layout_height="27.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="105.0dip" android:layout_centerVertical="true" android:textCursorDrawable="@drawable/cursor" />
+            <ImageView android:id="@id/tgl_id_search_clear" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="66.0dip" android:src="@drawable/tgl_edit_cleaner" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="15.0dip" android:textColor="@color/tgl_edit_popu_ok_unclickable" android:id="@id/tv_done" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="21.0dip" android:text="确定" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </FrameLayout>
+</RelativeLayout>

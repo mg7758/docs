@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/expression_preview_ly" android:background="@drawable/expression_preview_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sogou.gif.BaseGifImageView android:layout_gravity="center" android:id="@id/expression_preview_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/transparent" android:scaleType="fitCenter" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/black" android:gravity="center" android:id="@id/expression_preview_desc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="4.0dip" android:text="" android:singleLine="true" />
+</LinearLayout>

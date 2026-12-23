@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingLeft="10.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBox android:id="@id/warning_dialog_checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
+    <TextView android:textSize="16.0dip" android:id="@id/warning_dialog_nolonger" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="@string/msg_nolonger_warning" android:layout_toRightOf="@id/warning_dialog_checkbox" android:layout_alignBaseline="@id/warning_dialog_checkbox" android:layout_alignBottom="@id/warning_dialog_checkbox" />
+</RelativeLayout>

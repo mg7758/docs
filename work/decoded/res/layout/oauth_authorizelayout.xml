@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/container" android:background="@drawable/account_activity_title_bar" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/top_layout" android:background="#fff6f6f6" android:layout_width="fill_parent" android:layout_height="@dimen/titleBarDefaultHeight">
+        <include android:id="@id/title_bar" android:layout_width="fill_parent" android:layout_height="@dimen/titleBarDefaultHeight" layout="@layout/oauth_vivo_common_header_view" />
+        <View android:id="@id/title_bottom_line" android:background="@color/account_title_line_bg" android:layout_width="fill_parent" android:layout_height="@dimen/account_title_line_height" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/layout_web_content" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/top_layout">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+            <RelativeLayout android:id="@id/webview_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </ScrollView>
+        <RelativeLayout android:id="@id/layout_error_page" android:background="#ffffffff" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/iv_net_error" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="136.0dip" android:src="@drawable/account_webview_connect_fail" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="14.0sp" android:textColor="#ff969799" android:id="@id/tv_net_error_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="17.0dip" android:text="@string/vivo_account_webview_error_hint" android:layout_below="@id/iv_net_error" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="15.0sp" android:textColor="#ff0988f0" android:id="@id/comm_retry_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" android:text="@string/vivo_account_webview_refresh" android:layout_below="@id/tv_net_error_hint" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <com.bbk.account.oauth.activity.WebProgressBar android:id="@id/web_progress" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_below="@id/top_layout" />
+</RelativeLayout>

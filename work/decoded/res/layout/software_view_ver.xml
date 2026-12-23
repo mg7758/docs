@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/m_color_item_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/color_item_divider" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_below="@id/head" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/head" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:gravity="center_vertical" android:id="@id/app_icon" android:layout_width="78.0dip" android:layout_height="78.0dip" android:layout_marginTop="9.0dip" />
+        <TextView android:textSize="18.0dip" android:textColor="@color/m_color_text_bold" android:ellipsize="end" android:id="@id/app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:maxEms="4" android:singleLine="true" />
+        <com.sogou.androidtool.view.MultiStateButton android:textSize="14.0dip" android:textColor="@color/m_color_text_white" android:gravity="center" android:id="@id/app_btn" android:layout_width="63.0dip" android:layout_height="27.0dip" android:layout_marginTop="10.0dip" android:layout_marginBottom="13.0dip" android:text="安装" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+        <TextView android:textSize="11.0dip" android:textColor="#ff78a001" android:ellipsize="end" android:gravity="center" android:id="@id/ins_num" android:background="@color/m_color_bg_green" android:layout_width="51.0dip" android:layout_height="21.0dip" android:text="3223万人" android:maxEms="6" android:singleLine="true" />
+        <TextView android:background="@color/m_color_divider_green" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    </LinearLayout>
+</RelativeLayout>

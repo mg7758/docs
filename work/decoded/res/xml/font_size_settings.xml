@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/my_font_setting"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sohu.inputmethod.settings.ui.VolumeBarPreference android:title="@string/title_font_size" android:key="@string/pref_new_word_text_size" android:defaultValue="4" app:causeKBDCreate="true" app:leftLabel="@string/txt_leftlabel_font_size" app:maxValue="8" app:rightLabel="@string/txt_rightlabel_font_size" />
+</PreferenceScreen>

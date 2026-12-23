@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/theme_item_layout" android:background="@color/white" android:paddingTop="4.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/background" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/image_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" android:layout_alignParentTop="true">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/image_frame" android:background="@color/white" android:layout_width="168.0dip" android:layout_height="138.0dip" android:layout_centerHorizontal="true">
+                <ImageView android:id="@id/square_preview" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/warning" android:scaleType="fitCenter" />
+            </LinearLayout>
+            <View android:gravity="center" android:id="@id/image_frame_bg" android:background="@drawable/theme_bg" android:layout_width="168.0dip" android:layout_height="138.0dip" android:layout_centerHorizontal="true" />
+            <ImageView android:id="@id/skin_operate_icon" android:visibility="gone" android:layout_width="22.0dip" android:layout_height="22.0dip" android:scaleType="centerCrop" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+            <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/skin_pre_label" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:layout_width="168.0dip" android:layout_height="30.0dip" android:layout_marginTop="108.0dip" android:layout_centerHorizontal="true">
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/skin_animation" android:visibility="gone" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginRight="3.0dip" android:src="@drawable/skin_ani" android:scaleType="fitCenter" android:layout_alignParentLeft="true" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/skin_sound" android:visibility="gone" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginRight="3.0dip" android:src="@drawable/skin_sound" android:scaleType="fitCenter" android:layout_toRightOf="@id/skin_animation" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/skin_lock" android:visibility="gone" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@drawable/skin_lock" android:scaleType="fitCenter" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <ImageView android:id="@id/tag_install" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginRight="1.0dip" android:src="@drawable/theme_start_logo" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+        <ImageView android:id="@id/tag_recommend" android:paddingLeft="8.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/theme_recommend_logo" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+        <ImageView android:id="@id/tag_delete" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/delete_circle_button_selector" android:scaleType="fitCenter" android:layout_alignTop="@id/image_layout" android:layout_alignRight="@id/image_layout" />
+        <RelativeLayout android:paddingLeft="8.0dip" android:paddingTop="8.0dip" android:paddingRight="8.0dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/image_layout" android:layout_centerHorizontal="true">
+            <TextView android:textSize="@dimen/home_font_size_2" android:textColor="@color/home_font_color_1" android:ellipsize="end" android:id="@id/theme_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxEms="20" android:singleLine="true" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

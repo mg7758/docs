@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="52.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/top_bar_divider" android:background="@color/home_divider_line_0" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_alignParentBottom="true" />
+    <TextView android:textSize="@dimen/home_font_size_0" android:textColor="@color/home_font_color_0" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_title" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:singleLine="true" android:layout_above="@id/top_bar_divider" />
+    <ImageView android:id="@id/iv_right_est" android:background="@drawable/drawable_home_back" android:visibility="invisible" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/home_share" android:scaleType="center" android:layout_above="@id/top_bar_divider" android:layout_alignParentRight="true" />
+    <ImageView android:id="@id/iv_right_er" android:background="@drawable/drawable_home_back" android:visibility="invisible" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/home_share" android:scaleType="center" android:layout_toLeftOf="@id/iv_right_est" android:layout_above="@id/top_bar_divider" />
+</RelativeLayout>

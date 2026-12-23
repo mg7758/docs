@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:roundiv="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/bubble_fl_item" android:background="@drawable/bubble_shape_bg" android:padding="1.0px" android:layout_width="@dimen/bubble_item_width" android:layout_height="70.0dip" android:layout_centerHorizontal="true">
+        <com.sogou.common_components.ui.FilletImageView android:layout_gravity="center_horizontal" android:id="@id/bubble_iv_item" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:layout_centerHorizontal="true" roundiv:left_bottom_radius="2.0dip" roundiv:left_top_radius="2.0dip" roundiv:right_bottom_radius="2.0dip" roundiv:right_top_radius="2.0dip" />
+        <ImageView android:layout_gravity="center" android:id="@id/bubble_iv_lock" android:layout_width="23.0dip" android:layout_height="23.0dip" android:src="@drawable/bubble_share_lock" android:scaleType="centerInside" />
+    </FrameLayout>
+    <TextView android:textSize="12.0dip" android:textColor="#ff616161" android:layout_gravity="center_horizontal" android:id="@id/bubble_tv_item" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxLength="10" android:layout_below="@id/bubble_fl_item" android:layout_centerHorizontal="true" />
+</RelativeLayout>

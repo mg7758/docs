@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/download_titlebar" android:layout_width="fill_parent" android:layout_height="@dimen/hotwords_action_bar_height" android:layout_alignParentTop="true" layout="@layout/hotwords_actionbar_container" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/white_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/download_titlebar">
+        <base.sogou.mobile.hotwordsbase.mini.preference.ui.bounce.BounceView android:background="@color/hotwords_bounce_scroll_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" style="@style/GlobalScrollBar">
+            <base.sogou.mobile.hotwordsbase.mini.preference.ui.bounce.BounceListView android:id="@id/list" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="@color/hotwords_transparent" />
+        </base.sogou.mobile.hotwordsbase.mini.preference.ui.bounce.BounceView>
+    </LinearLayout>
+    <ImageView android:id="@id/download_page_empty_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_download_page_empty" android:scaleType="centerInside" android:layout_centerInParent="true" android:contentDescription="@null" />
+</RelativeLayout>

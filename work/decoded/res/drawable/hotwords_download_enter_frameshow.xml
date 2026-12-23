@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="63" android:drawable="@drawable/hotwords_download_enter_start_normal_01" />
+    <item android:duration="63" android:drawable="@drawable/hotwords_download_enter_start_normal_02" />
+    <item android:duration="63" android:drawable="@drawable/hotwords_download_enter_start_normal_03" />
+    <item android:duration="63" android:drawable="@drawable/hotwords_download_enter_start_normal_04" />
+    <item android:duration="63" android:drawable="@drawable/hotwords_download_enter_start_normal_05" />
+    <item android:duration="63" android:drawable="@drawable/hotwords_download_enter_start_normal_06" />
+    <item android:duration="63" android:drawable="@drawable/hotwords_download_enter_start_normal_07" />
+    <item android:duration="63" android:drawable="@drawable/hotwords_download_enter_start_normal_08" />
+    <item android:duration="63" android:drawable="@drawable/hotwords_download_enter_start_normal_09" />
+    <item android:duration="63" android:drawable="@drawable/hotwords_download_enter_start_normal_10" />
+    <item android:duration="63" android:drawable="@drawable/hotwords_download_enter_start_normal_11" />
+    <item android:duration="63" android:drawable="@drawable/hotwords_download_enter_start_normal_12" />
+    <item android:duration="63" android:drawable="@drawable/hotwords_download_enter_start_normal_13" />
+    <item android:duration="63" android:drawable="@drawable/hotwords_download_enter_start_normal_14" />
+    <item android:duration="63" android:drawable="@drawable/hotwords_download_enter_start_normal_15" />
+    <item android:duration="63" android:drawable="@drawable/hotwords_download_enter_start_normal_16" />
+</animation-list>

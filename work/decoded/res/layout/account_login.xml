@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/account_login_root_view" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/account_login_back" android:background="@drawable/drawable_home_back" android:padding="17.0dip" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/account_login_back" android:layout_alignParentLeft="true" />
+            <ImageView android:id="@id/account_login_close" android:background="@drawable/drawable_home_back" android:padding="17.0dip" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/account_login_close" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <ImageView android:layout_gravity="center_horizontal" android:layout_width="62.0dip" android:layout_height="62.0dip" android:src="@drawable/logo" />
+        <TextView android:textSize="18.0dip" android:textColor="#ff333333" android:layout_gravity="center_horizontal" android:id="@id/account_login_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/login_title" />
+        <TextView android:textSize="14.0dip" android:textColor="#ff333333" android:layout_gravity="center_horizontal" android:id="@id/account_login_content" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="轻松同步多账号数据" />
+        <RelativeLayout android:paddingLeft="50.0dip" android:paddingRight="50.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="290.0dip" android:minHeight="290.0dip">
+            <RelativeLayout android:id="@id/account_login_layout" android:visibility="visible" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="11.0dip" android:textColor="#ff666666" android:gravity="center" android:id="@id/tv_verify_union" android:background="@drawable/bg_certification" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginTop="25.0dip" android:layout_centerHorizontal="true" />
+                <RelativeLayout android:id="@id/et_phone_number_layout" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/tv_verify_union">
+                    <EditText android:textAppearance="?android:textAppearanceMedium" android:textSize="21.0dip" android:textColor="#ff333333" android:textColorHint="#ffadadad" android:id="@id/et_phone_number" android:background="@null" android:layout_width="fill_parent" android:layout_height="42.0dip" android:hint="@string/type_in_phone_number" android:singleLine="true" android:maxLength="13" android:digits="\ 0123456789" android:inputType="number" android:textCursorDrawable="@drawable/account_login_cursor" />
+                    <ImageView android:id="@id/btn_phone_number_clear" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/drawable_clear_key_word" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <TextView android:textSize="13.0dip" android:textColor="#ffff713d" android:id="@id/tv_phone_number_show_status" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <ImageView android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="-1.0dip" android:layout_below="@id/et_phone_number_layout" />
+                <Button android:textSize="18.0dip" android:textColor="#ffffffff" android:id="@id/btn_login_by_phone_number" android:background="@drawable/button_login_by_phone" android:layout_width="fill_parent" android:layout_height="42.0dip" android:layout_marginTop="18.0dip" android:text="@string/login_by_phone_number" android:layout_below="@id/et_phone_number_layout" style="?android:borderlessButtonStyle" />
+                <RelativeLayout android:id="@id/account_login_privacy_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_below="@id/btn_login_by_phone_number">
+                    <FrameLayout android:id="@id/fl_account_privacy" android:paddingTop="6.0dip" android:paddingRight="6.0dip" android:paddingBottom="6.0dip" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <CheckBox android:id="@id/account_login_privacy_checkbox" android:background="@drawable/guide_privacy_checkbox" android:layout_width="18.0dip" android:layout_height="18.0dip" android:checked="false" android:button="@null" />
+                    </FrameLayout>
+                    <TextView android:textSize="12.0dip" android:textColor="#ff999999" android:id="@id/account_privacy_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_toRightOf="@id/fl_account_privacy" android:layout_alignParentTop="true" />
+                </RelativeLayout>
+                <TextView android:textSize="13.0dip" android:textColor="#ffff713d" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/btn_change_number" android:background="@drawable/button_change_number_login" android:layout_width="100.0dip" android:layout_height="32.0dip" android:layout_marginTop="50.0dip" android:text="@string/login_change_number" android:layout_below="@id/account_login_privacy_layout" android:layout_centerHorizontal="true" style="?android:borderlessButtonStyle" />
+                <ImageView android:id="@id/iv_login_tip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-7.0dip" android:src="@drawable/login_tip" android:layout_below="@id/account_login_privacy_layout" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <ProgressBar android:id="@id/account_login_phone_number_loading" android:visibility="visible" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="105.0dip" android:progressDrawable="@drawable/account_login_loading" android:layout_centerHorizontal="true" style="?android:progressBarStyle" />
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/account_login_bottom_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/account_login_bottom_button" android:paddingLeft="39.0dip" android:paddingRight="39.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="41.0dip">
+            <ImageView android:layout_gravity="center_vertical" android:background="#ffdedede" android:layout_width="wrap_content" android:layout_height="1.0dip" android:layout_weight="33.0" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="4.0" />
+            <TextView android:textSize="13.0dip" android:textColor="#ff666666" android:ellipsize="end" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/login_type" android:singleLine="true" android:includeFontPadding="false" />
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginLeft="4.0dip" android:src="@drawable/account_up" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="4.0" />
+            <ImageView android:layout_gravity="center_vertical" android:background="#ffdedede" android:layout_width="wrap_content" android:layout_height="1.0dip" android:layout_weight="33.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/account_login_bottom_tittle" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="2.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_vertical" android:background="#ff999999" android:layout_width="wrap_content" android:layout_height="1.0px" android:layout_weight="33.0" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="4.0" />
+            <TextView android:textSize="13.0dip" android:textColor="#ff999999" android:ellipsize="end" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/login_type" android:singleLine="true" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="4.0" />
+            <ImageView android:layout_gravity="center_vertical" android:background="#ff999999" android:layout_width="wrap_content" android:layout_height="1.0px" android:layout_weight="33.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/account_bottom_ll" android:paddingBottom="28.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:id="@id/account_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/account_layout_2" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

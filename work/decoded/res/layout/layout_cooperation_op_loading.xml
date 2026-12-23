@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#b3000000" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:id="@id/loading_close" android:background="@drawable/pop_tip_close" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <RelativeLayout android:id="@id/loading_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:id="@id/loading_image" android:layout_width="140.0dip" android:layout_height="140.0dip" android:src="@drawable/sogou_loading_runing_dog" android:scaleType="centerCrop" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/sogou_error_tip_text_color" android:gravity="center" android:id="@id/loading_tips" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="30.0dip" android:text="@string/cooperation_op_loading" android:maxLines="2" android:includeFontPadding="false" android:layout_below="@id/loading_image" android:layout_centerHorizontal="true" android:lineSpacingExtra="3.0dip" />
+    </RelativeLayout>
+</RelativeLayout>

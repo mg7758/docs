@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_dict_and_passport" android:key="@string/pref_dict_operation_entry" android:summary="@string/sum_dict_and_passport"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceScreen android:title="@string/title_sync_dict_entry" android:key="@string/pref_sync_dict_entry" />
+    <PreferenceScreen android:title="@string/title_cell_dict_download" android:key="@string/pref_cell_dict_download" />
+    <PreferenceScreen android:title="@string/title_lbs_dict_download" android:key="@string/pref_lbs_dict_download" />
+    <PreferenceScreen android:title="@string/title_dict_contacts" android:key="@string/pref_new_dict_contacts" android:widgetLayout="@layout/dict_preference_layout">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.DictContactsSettings" />
+    </PreferenceScreen>
+    <CheckBoxPreference android:title="@string/title_auto_upgrade_dict" android:key="@string/pref_auto_upgrade_dict" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+</PreferenceScreen>

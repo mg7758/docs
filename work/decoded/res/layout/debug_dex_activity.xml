@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/debug_remote_dex_down_text" android:text="远程测试下载" style="@style/ActionTextViewStyle" />
+    <TextView android:id="@id/debug_remote_dex_down_tips" style="@style/TipsTextViewStyle" />
+    <TextView android:id="@id/debug_remote_dex_execute_text" android:text="远程测试执行" style="@style/ActionTextViewStyle" />
+    <TextView android:id="@id/debug_remote_dex_execute_tips" style="@style/TipsTextViewStyle" />
+    <TextView android:id="@id/debug_local_dex_execute_text" android:text="本地测试执行" style="@style/ActionTextViewStyle" />
+    <TextView android:textSize="16.0sp" android:gravity="center" android:layout_gravity="center" android:id="@id/debug_local_dex_execute_hint" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="/sdcard/sogou/debug/dex/debug_dex_local.jar" />
+    <TextView android:id="@id/debug_local_dex_execute_tips" style="@style/TipsTextViewStyle" />
+    <TextView android:id="@id/debug_network_diagnostics_text" android:text="@string/title_network_diagnostics" style="@style/ActionTextViewStyle" />
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="hotword_change_btn_width">114.0px</dimen>
+    <dimen name="hotword_content_height">72.0px</dimen>
+    <dimen name="hotword_image_magin">10.0px</dimen>
+    <dimen name="hotword_image_size">52.0px</dimen>
+    <dimen name="hotword_item_height">74.0px</dimen>
+    <dimen name="hotword_margin">18.0px</dimen>
+    <dimen name="hotword_tag_textsize">28.0px</dimen>
+    <dimen name="hotword_tag_width">52.0px</dimen>
+    <dimen name="hugecard_recommend_item_marginright">12.0dip</dimen>
+</resources>

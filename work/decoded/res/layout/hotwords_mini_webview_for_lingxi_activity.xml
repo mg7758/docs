@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#7f000000" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:background="@color/hotwords_white" android:layout_width="fill_parent" android:layout_height="16.0dip" android:layout_alignBottom="@id/brower_title" />
+        <RelativeLayout android:id="@id/brower_title" android:background="@drawable/hotwords_mini_flx_webview_round_background" android:layout_width="fill_parent" android:layout_height="28.0dip">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/browser_icon" />
+                <TextView android:textSize="14.0dip" android:textColor="#ffb1b1b1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:text="@string/hotwords_sogou_inputmethod" />
+            </LinearLayout>
+        </RelativeLayout>
+        <TextView android:background="@color/hotwords_white" android:layout_width="fill_parent" android:layout_height="24.0dip" android:layout_alignTop="@id/hotwords_mini_browser_toolbar_lingxi" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/hotwords_mini_browser_toolbar_lingxi" android:background="@drawable/hotwords_mini_flx_webview_round_background" android:paddingLeft="3.0dip" android:paddingRight="3.0dip" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_alignParentBottom="true">
+            <ImageView android:id="@id/hotwords_mini_browser_go_back_lingxi" android:background="@drawable/mini_browser_toolbar_background_selector" android:padding="15.0dip" android:clickable="true" android:layout_width="18.0dip" android:layout_height="fill_parent" android:src="@drawable/mini_flx_browser_toolbar_back_selector" android:layout_weight="1.0" android:contentDescription="@null" />
+            <ImageView android:id="@id/hotwords_mini_browser_forward_lingxi" android:background="@drawable/mini_browser_toolbar_background_selector" android:padding="15.0dip" android:clickable="true" android:layout_width="18.0dip" android:layout_height="fill_parent" android:src="@drawable/mini_flx_browser_toolbar_forward_selector" android:layout_weight="1.0" android:contentDescription="@null" />
+            <ImageView android:id="@id/hotwords_mini_browser_share_lingxi" android:background="@drawable/mini_browser_toolbar_background_selector" android:padding="15.0dip" android:clickable="true" android:layout_width="18.0dip" android:layout_height="fill_parent" android:src="@drawable/browser_share" android:layout_weight="1.0" android:contentDescription="@null" />
+            <ImageView android:id="@id/hotwords_mini_browser_refresh_lingxi" android:background="@drawable/mini_browser_toolbar_background_selector" android:padding="15.0dip" android:clickable="true" android:layout_width="18.0dip" android:layout_height="fill_parent" android:src="@drawable/browser_refresh" android:layout_weight="1.0" android:contentDescription="@null" />
+            <ImageView android:id="@id/hotwords_mini_webview_close_btn_lingxi" android:background="@drawable/mini_browser_toolbar_background_selector" android:padding="15.0dip" android:clickable="true" android:layout_width="18.0dip" android:layout_height="fill_parent" android:src="@drawable/browser_close" android:layout_weight="1.0" android:contentDescription="@null" />
+        </LinearLayout>
+        <base.sogou.mobile.hotwordsbase.ui.WebViewContainer android:id="@id/hotwords_mini_webview_layout_lingxi" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/hotwords_mini_browser_toolbar_lingxi" android:layout_below="@id/brower_title" />
+        <include android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/hotwords_mini_browser_toolbar_lingxi" android:layout_below="@id/brower_title" layout="@layout/hotwords_loading_state" />
+        <ImageView android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="4.0dip" android:src="@drawable/browser_shadow" android:scaleType="fitXY" android:layout_above="@id/hotwords_mini_browser_toolbar_lingxi" />
+        <ImageView android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="4.0dip" android:src="@drawable/browser_shadow_up" android:scaleType="fitXY" android:layout_below="@id/brower_title" />
+    </RelativeLayout>
+</RelativeLayout>

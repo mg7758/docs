@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="left" android:orientation="horizontal" android:id="@id/title_bar_layout" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:id="@id/linear_back_img" android:background="@drawable/where_is_qr_back_bg" android:layout_width="53.0dip" android:layout_height="fill_parent">
+            <ImageView android:layout_gravity="center" android:id="@id/iv_back_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/home_back_white" />
+        </LinearLayout>
+        <TextView android:textSize="18.0dip" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_title_where_is_connect" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_tltle_where_is_code" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/linear_cross_platform_guide" android:background="@color/transparent" android:visibility="visible" android:layout_width="294.0dip" android:layout_height="326.0dip" android:layout_marginTop="85.0dip">
+        <TextView android:textSize="16.0dip" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_cross_platform_guide_detail1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_guilde_detail1" android:maxLines="1" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_cross_platform_guide_detail2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_guilde_detail2" android:maxLines="1" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_cross_platform_guide" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25.0dip" android:src="@drawable/cross_platform_guide" />
+    </LinearLayout>
+    <TextView android:textSize="14.0dip" android:textColor="@color/go_to_scan_button_stroke" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_go_to_scan" android:background="@drawable/drawable_go_to_scan" android:layout_width="160.0dip" android:layout_height="30.0dip" android:layout_marginTop="38.0dip" android:text="@string/str_go_to_scan" />
+</LinearLayout>

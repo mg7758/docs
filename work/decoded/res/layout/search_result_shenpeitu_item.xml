@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="76.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:background="@drawable/search_result_shenpeitu_bg" android:layout_width="fill_parent" android:layout_height="64.0dip" android:layout_marginTop="8.0dip" android:layout_marginBottom="4.0dip">
+        <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="29.0dip" android:layout_marginTop="13.0dip" android:text="@string/search_result_shenpeitu_note" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="29.0dip" android:layout_marginTop="35.0dip" android:text="@string/search_result_shenpeitu_note_1" />
+        <TextView android:textSize="14.0dip" android:textColor="#ff2ccaf1" android:gravity="center" android:layout_gravity="right" android:id="@id/btn_go_shenpeitu" android:background="@drawable/search_result_shenpeitu" android:layout_width="72.0dip" android:layout_height="32.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:text="@string/search_result_shenpeitu_note_2" />
+    </FrameLayout>
+</FrameLayout>

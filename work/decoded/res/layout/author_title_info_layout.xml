@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/author_icon_ly" android:background="@drawable/author_main_title" android:layout_width="fill_parent" android:layout_height="142.0dip">
+            <ImageView android:id="@id/icon_bottom_arc" android:background="@drawable/author_main_arc" android:layout_width="fill_parent" android:layout_height="20.0dip" android:layout_alignParentBottom="true" />
+            <ImageView android:id="@id/author_icon" android:layout_width="60.0dip" android:layout_height="60.0dip" android:layout_marginBottom="-10.0dip" android:scaleType="centerCrop" android:layout_above="@id/icon_bottom_arc" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="-6.0dip" android:layout_below="@id/author_icon_ly">
+            <TextView android:textSize="@dimen/home_font_size_1" android:textColor="@color/home_font_color_0" android:ellipsize="end" android:id="@id/author_name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6.0dip" android:singleLine="true" android:layout_centerHorizontal="true" android:lineSpacingExtra="0.0dip" />
+            <TextView android:textSize="@dimen/home_font_size_3" android:textColor="@color/home_font_color_1" android:ellipsize="end" android:id="@id/author_fans_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:singleLine="true" android:layout_below="@id/author_name_tv" android:layout_centerHorizontal="true" android:lineSpacingExtra="0.0dip" />
+            <Button android:textSize="@dimen/home_font_size_2" android:textColor="@color/white" android:gravity="center" android:id="@id/author_follow_button" android:background="@drawable/button_orange" android:layout_width="64.0dip" android:layout_height="28.0dip" android:text="@string/author_main_follow_text" android:layout_below="@id/author_fans_num" android:layout_centerHorizontal="true" style="?android:borderlessButtonStyle" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/home_font_size_2" android:textColor="@color/home_font_color_1" android:gravity="center_horizontal" android:id="@id/author_description" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="10.0dip" android:lineSpacingExtra="5.0dip" />
+</LinearLayout>

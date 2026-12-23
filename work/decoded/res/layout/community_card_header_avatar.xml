@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/fl_user_avatar_container" android:layout_width="54.0dip" android:layout_height="54.0dip" android:layout_centerVertical="true">
+        <com.sogou.inputmethod.community.ui.view.CircleImageView android:layout_gravity="center" android:id="@id/iv_card_user_avatar" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_margin="2.0dip" />
+        <ImageView android:id="@id/iv_card_user_special_mark" android:layout_width="54.0dip" android:layout_height="54.0dip" />
+    </FrameLayout>
+    <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:ellipsize="end" android:layout_gravity="center" android:id="@id/tv_avatar_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:layout_toRightOf="@id/fl_user_avatar_container" android:layout_alignBaseline="@id/fl_user_avatar_container" android:layout_centerVertical="true" />
+</RelativeLayout>

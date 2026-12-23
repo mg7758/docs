@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <SurfaceView android:id="@id/preview_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+    <FrameLayout android:id="@id/capture_land_title" android:background="@color/translucent" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_alignParentTop="true">
+        <TextView android:textSize="19.0sp" android:textColor="@color/result_text" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/msg_scanning" />
+        <FrameLayout android:layout_width="57.0dip" android:layout_height="40.0dip">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/btn_back" android:background="@drawable/qr_back_img" android:layout_width="57.0dip" android:layout_height="40.0dip" android:scaleType="centerInside" />
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:src="@drawable/qr_back" android:scaleType="centerInside" />
+        </FrameLayout>
+        <TextView android:layout_gravity="center_vertical" android:background="@drawable/title_devide" android:layout_width="1.0dip" android:layout_height="36.0dip" android:layout_marginLeft="59.0dip" />
+        <LinearLayout android:layout_gravity="right" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:layout_gravity="center_vertical" android:background="@drawable/title_devide" android:layout_width="1.0dip" android:layout_height="36.0dip" />
+            <FrameLayout android:layout_width="57.0dip" android:layout_height="40.0dip">
+                <ImageView android:layout_gravity="center" android:id="@id/btn_scan_pic" android:background="@drawable/qr_back_img" android:layout_width="55.0dip" android:layout_height="54.0dip" android:scaleType="centerInside" />
+                <ImageView android:layout_gravity="center_vertical" android:layout_width="25.0dip" android:layout_height="20.0dip" android:layout_marginLeft="20.0dip" android:src="@drawable/scan_pic_icon" android:scaleType="centerInside" />
+            </FrameLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <RelativeLayout android:id="@id/tip_layout" android:layout_width="133.0dip" android:layout_height="43.0dip" android:layout_marginTop="-4.0dip" android:layout_marginRight="5.0dip" android:layout_below="@id/capture_land_title" android:layout_alignRight="@id/capture_land_title">
+        <ImageView android:id="@id/triangle_up" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:src="@drawable/scan_triangle_up" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/capture_pop_content_layout" android:background="@drawable/scan_pic_bg" android:layout_width="133.0dip" android:layout_height="36.0dip" android:layout_below="@id/triangle_up">
+            <TextView android:textColor="@color/scan_qr_pic" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/cancelTipContent" android:paddingLeft="3.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/button_scan_pic" />
+            <TextView android:layout_gravity="center_vertical" android:background="@drawable/title_devide" android:layout_width="1.0dip" android:layout_height="25.0dip" android:layout_marginLeft="10.0dip" />
+            <FrameLayout android:layout_gravity="center_vertical" android:layout_width="45.0dip" android:layout_height="38.0dip">
+                <ImageView android:layout_gravity="center" android:id="@id/cancel_capture_pop" android:background="@drawable/transparent" android:layout_width="45.0dip" android:layout_height="38.0dip" android:layout_marginLeft="5.0dip" android:scaleType="centerInside" />
+                <ImageView android:layout_gravity="center_vertical" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="15.0dip" android:src="@drawable/scan_pic_cancel_tip" android:scaleType="centerInside" />
+            </FrameLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <FrameLayout android:id="@id/viewfinder_view_container" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="horizontal" android:paddingBottom="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <TextView android:textSize="15.0sp" android:layout_gravity="center" android:id="@id/scan_tip" android:paddingLeft="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/msg_default_status" />
+    </LinearLayout>
+</RelativeLayout>

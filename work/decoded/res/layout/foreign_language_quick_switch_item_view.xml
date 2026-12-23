@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sohu.inputmethod.foreigninput.views.QuickSwitchSettingItemView android:layout_width="51.329987dip" android:layout_height="60.329987dip" android:layout_marginRight="14.665985dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/quick_switch_item_bg" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:textSize="15.332977dip" android:textColor="#99515151" android:layout_gravity="end|bottom|center" android:id="@id/quick_switch_to_language" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.666595dip" android:layout_marginBottom="11.332977dip" />
+    <TextView android:textSize="18.0dip" android:textColor="#99515151" android:layout_gravity="end|bottom|center" android:id="@id/quick_switch_to_language_zang" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.666595dip" android:layout_marginBottom="7.0dip" />
+    <TextView android:textSize="15.332977dip" android:textColor="#99515151" android:layout_gravity="end|bottom|center" android:id="@id/quick_switch_to_language_han" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="11.332977dip" android:layout_marginBottom="11.0dip" />
+    <TextView android:textSize="20.0dip" android:textColor="#99515151" android:layout_gravity="end|bottom|center" android:id="@id/quick_switch_to_language_wei" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:layout_marginBottom="11.0dip" />
+    <TextView android:textSize="15.332977dip" android:textColor="#99515151" android:layout_gravity="end|bottom|center" android:id="@id/quick_switch_to_language_zhuyin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.665985dip" android:layout_marginBottom="11.0dip" />
+</com.sohu.inputmethod.foreigninput.views.QuickSwitchSettingItemView>

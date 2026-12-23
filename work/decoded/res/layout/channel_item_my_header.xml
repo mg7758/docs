@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="26.0dip" android:layout_marginBottom="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dip" android:textColor="#ff222222" android:id="@id/my_channel_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:text="@string/my_channel" android:includeFontPadding="false" android:layout_centerVertical="true" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/channel_tip" android:id="@id/my_channel_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:text="@string/my_channel_tips" android:includeFontPadding="false" android:layout_toRightOf="@id/my_channel_title" android:layout_alignBottom="@id/my_channel_title" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/channel_item_selected" android:gravity="center" android:id="@id/my_channel_btn_edit" android:background="@drawable/bg_btn_my_channel_edit" android:layout_width="46.0dip" android:layout_height="24.0dip" android:layout_marginRight="6.0dip" android:text="@string/channel_edit" android:includeFontPadding="false" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

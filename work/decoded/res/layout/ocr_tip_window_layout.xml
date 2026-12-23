@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="41.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:background="@drawable/ocr_tip_bg_left" android:layout_width="20.0dip" android:layout_height="41.0dip" />
+    <LinearLayout android:id="@id/center_layout" android:background="@drawable/ocr_tip_bg_center" android:layout_width="wrap_content" android:layout_height="41.0dip">
+        <TextView android:textSize="16.0dip" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/result_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip" android:text="@string/ocr_first_scanning_tip_text" />
+    </LinearLayout>
+    <ImageView android:background="@drawable/ocr_tip_bg_right" android:layout_width="20.0dip" android:layout_height="41.0dip" />
+</LinearLayout>

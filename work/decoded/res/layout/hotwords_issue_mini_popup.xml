@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/hotwords_issue_mini_tip_bg" android:layout_width="fill_parent" android:layout_height="57.0dip" android:minHeight="57.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/hotwords_issue_mini_tip_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:src="@anim/hotwords_mini_upgrade_loading" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <ImageView android:textSize="@dimen/hotwords_tip_ok_button_text_size" android:textColor="@color/hotwords_tip_ok_button_text_color" android:id="@id/hotwords_issue_mini_tip_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="17.0dip" android:src="@drawable/hotwords_issue_mini_tip_close" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <TextView android:textSize="16.0sp" android:textColor="#ff37362d" android:ellipsize="end" android:id="@id/hotwords_issue_mini_tip_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:maxLines="1" android:layout_toLeftOf="@id/hotwords_issue_mini_tip_close" android:layout_toRightOf="@id/hotwords_issue_mini_tip_icon" android:layout_centerVertical="true" />
+</RelativeLayout>

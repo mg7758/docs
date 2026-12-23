@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layout_top_bar" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_alignParentTop="true" layout="@layout/exp_home_top_bar" />
+    <View android:id="@id/title_divide_line" android:background="@color/home_divider_line_0" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_below="@id/layout_top_bar" />
+    <com.sogou.expressionplugin.expression.author.AuthorMoreListView android:id="@id/content_list" android:focusable="true" android:scrollbars="none" android:fadingEdge="none" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:stackFromBottom="false" android:transcriptMode="disabled" android:cacheColorHint="@color/transparent" android:divider="@color/home_divider_line_0" android:dividerHeight="0.0px" android:layout_below="@id/title_divide_line" android:fastScrollEnabled="false" android:overScrollMode="never" />
+    <include android:id="@id/error_page" android:background="@color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/layout_top_bar" android:layout_centerHorizontal="true" android:layout_centerVertical="true" layout="@layout/sogou_error_page_exp" />
+    <RelativeLayout android:gravity="center" android:id="@id/loading_page" android:background="@color/white" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/layout_top_bar">
+        <include android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/sogou_loading_page" />
+    </RelativeLayout>
+</RelativeLayout>

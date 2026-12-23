@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sogou.expressionplugin.doutu.ui.DoutuMainRecyclerView android:id="@id/exppkg_detail_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.sogou.expressionplugin.ui.view.BottomShareView android:id="@id/fl_share_unlock" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="1.0dip" />
+</FrameLayout>

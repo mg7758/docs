@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layout_top_bar" android:layout_width="fill_parent" android:layout_height="52.0dip" layout="@layout/dict_top_bar" />
+    <View android:background="@color/ic_related_news_divide_line_color" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <RelativeLayout android:id="@id/main_layout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:id="@id/exp_repo_list_ly" android:background="@color/white" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ListView android:scrollbarThumbVertical="@drawable/scroll_bar" android:scrollbarStyle="outsideOverlay" android:id="@id/expression_list" android:focusable="true" android:fadingEdge="none" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="@color/transparent" android:divider="@color/transparent" android:dividerHeight="0.0px" android:overScrollMode="never" />
+        </RelativeLayout>
+        <include android:id="@id/error_page" android:background="@color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true" layout="@layout/sogou_error_page" />
+        <RelativeLayout android:gravity="center" android:id="@id/loading_page" android:background="@color/white" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <include android:id="@id/loading_page_running_dog" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/sogou_loading_page" />
+        </RelativeLayout>
+    </RelativeLayout>
+</LinearLayout>

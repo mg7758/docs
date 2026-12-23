@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_help_category"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceScreen android:title="@string/title_help" android:key="@string/pref_user_help_screen" />
+    <PreferenceScreen android:title="@string/title_question_answer" android:key="@string/pref_user_question_answer_screen" />
+    <PreferenceScreen android:title="@string/title_feedback" android:key="@string/pref_user_feedback_and_complaint" />
+    <CheckBoxPreference android:title="@string/title_user_experience_improvement" android:key="@string/pref_user_experience_improvement" android:summary="@string/sum_user_experience_improvement" />
+</PreferenceScreen>

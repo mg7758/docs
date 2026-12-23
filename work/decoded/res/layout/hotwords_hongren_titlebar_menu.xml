@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/hotwords_hongren_share_layout" android:background="@drawable/hotwords_hongren_menu_share" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/hotwords_hongren_share_icon" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:src="@drawable/hotwords_toolbar_hongren_share" android:scaleType="centerCrop" android:layout_centerVertical="true" />
+    <TextView android:textSize="18.0sp" android:textColor="@color/hotwords_white" android:id="@id/hotwords_hongren_share_text" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:text="@string/hotwords_menu_share" android:layout_toRightOf="@id/hotwords_hongren_share_icon" android:layout_centerVertical="true" />
+</RelativeLayout>

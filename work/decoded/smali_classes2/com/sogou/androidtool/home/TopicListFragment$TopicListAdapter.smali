@@ -1,0 +1,514 @@
+.class public Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;
+.super Landroid/widget/BaseAdapter;
+.source "SogouSource"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/sogou/androidtool/home/TopicListFragment;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0xa
+    name = "TopicListAdapter"
+.end annotation
+
+
+# static fields
+.field public static changeQuickRedirect:Lcom/meituan/robust/ChangeQuickRedirect;
+
+
+# instance fields
+.field public formatString:Ljava/lang/String;
+
+.field public mContext:Landroid/content/Context;
+
+.field public mInflater:Landroid/view/LayoutInflater;
+
+.field public mTopicList:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/sogou/androidtool/model/Topic;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Landroid/widget/BaseAdapter;-><init>()V
+
+    const/16 v0, 0x3d58
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->i(I)V
+
+    .line 2
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v1, p0, Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;->mTopicList:Ljava/util/List;
+
+    .line 3
+    iput-object p1, p0, Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;->mContext:Landroid/content/Context;
+
+    .line 4
+    invoke-static {p1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+
+    move-result-object v1
+
+    iput-object v1, p0, Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;->mInflater:Landroid/view/LayoutInflater;
+
+    .line 5
+    sget v1, Lcom/sogou/androidtool/lib/R$string;->m_topic_count_format:I
+
+    invoke-virtual {p1, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;->formatString:Ljava/lang/String;
+
+    .line 6
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public addData(Ljava/util/List;)V
+    .locals 9
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lcom/sogou/androidtool/model/Topic;",
+            ">;)V"
+        }
+    .end annotation
+
+    const/16 v0, 0x3d59
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->i(I)V
+
+    const/4 v1, 0x1
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    const/4 v3, 0x0
+
+    aput-object p1, v2, v3
+
+    sget-object v4, Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;->changeQuickRedirect:Lcom/meituan/robust/ChangeQuickRedirect;
+
+    new-array v7, v1, [Ljava/lang/Class;
+
+    const-class v1, Ljava/util/List;
+
+    aput-object v1, v7, v3
+
+    sget-object v8, Ljava/lang/Void;->TYPE:Ljava/lang/Class;
+
+    const/4 v5, 0x0
+
+    const/16 v6, 0x601
+
+    move-object v3, p0
+
+    invoke-static/range {v2 .. v8}, Lcom/meituan/robust/PatchProxy;->proxy([Ljava/lang/Object;Ljava/lang/Object;Lcom/meituan/robust/ChangeQuickRedirect;ZI[Ljava/lang/Class;Ljava/lang/Class;)Lcom/meituan/robust/PatchProxyResult;
+
+    move-result-object v1
+
+    iget-boolean v1, v1, Lcom/meituan/robust/PatchProxyResult;->isSupported:Z
+
+    if-eqz v1, :cond_0
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-void
+
+    .line 1
+    :cond_0
+    iget-object v1, p0, Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;->mTopicList:Ljava/util/List;
+
+    invoke-interface {v1, p1}, Ljava/util/List;->addAll(Ljava/util/Collection;)Z
+
+    .line 2
+    invoke-virtual {p0}, Landroid/widget/BaseAdapter;->notifyDataSetChanged()V
+
+    .line 3
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-void
+.end method
+
+.method public getCount()I
+    .locals 9
+
+    const/16 v0, 0x3d5a
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->i(I)V
+
+    const/4 v1, 0x0
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    sget-object v4, Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;->changeQuickRedirect:Lcom/meituan/robust/ChangeQuickRedirect;
+
+    new-array v7, v1, [Ljava/lang/Class;
+
+    sget-object v8, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
+    const/4 v5, 0x0
+
+    const/16 v6, 0x602
+
+    move-object v3, p0
+
+    invoke-static/range {v2 .. v8}, Lcom/meituan/robust/PatchProxy;->proxy([Ljava/lang/Object;Ljava/lang/Object;Lcom/meituan/robust/ChangeQuickRedirect;ZI[Ljava/lang/Class;Ljava/lang/Class;)Lcom/meituan/robust/PatchProxyResult;
+
+    move-result-object v1
+
+    iget-boolean v2, v1, Lcom/meituan/robust/PatchProxyResult;->isSupported:Z
+
+    if-eqz v2, :cond_0
+
+    iget-object v1, v1, Lcom/meituan/robust/PatchProxyResult;->result:Ljava/lang/Object;
+
+    check-cast v1, Ljava/lang/Integer;
+
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    move-result v1
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return v1
+
+    .line 1
+    :cond_0
+    iget-object v1, p0, Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;->mTopicList:Ljava/util/List;
+
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v1
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return v1
+.end method
+
+.method public getItem(I)Lcom/sogou/androidtool/model/Topic;
+    .locals 9
+
+    const/16 v0, 0x3d5b
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->i(I)V
+
+    const/4 v1, 0x1
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    new-instance v3, Ljava/lang/Integer;
+
+    invoke-direct {v3, p1}, Ljava/lang/Integer;-><init>(I)V
+
+    const/4 v4, 0x0
+
+    aput-object v3, v2, v4
+
+    sget-object v5, Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;->changeQuickRedirect:Lcom/meituan/robust/ChangeQuickRedirect;
+
+    new-array v7, v1, [Ljava/lang/Class;
+
+    sget-object v1, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
+    aput-object v1, v7, v4
+
+    const-class v8, Lcom/sogou/androidtool/model/Topic;
+
+    const/4 v1, 0x0
+
+    const/16 v6, 0x603
+
+    move-object v3, p0
+
+    move-object v4, v5
+
+    move v5, v1
+
+    invoke-static/range {v2 .. v8}, Lcom/meituan/robust/PatchProxy;->proxy([Ljava/lang/Object;Ljava/lang/Object;Lcom/meituan/robust/ChangeQuickRedirect;ZI[Ljava/lang/Class;Ljava/lang/Class;)Lcom/meituan/robust/PatchProxyResult;
+
+    move-result-object v1
+
+    iget-boolean v2, v1, Lcom/meituan/robust/PatchProxyResult;->isSupported:Z
+
+    if-eqz v2, :cond_0
+
+    iget-object p1, v1, Lcom/meituan/robust/PatchProxyResult;->result:Ljava/lang/Object;
+
+    check-cast p1, Lcom/sogou/androidtool/model/Topic;
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-object p1
+
+    .line 2
+    :cond_0
+    iget-object v1, p0, Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;->mTopicList:Ljava/util/List;
+
+    invoke-interface {v1, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/sogou/androidtool/model/Topic;
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-object p1
+.end method
+
+.method public bridge synthetic getItem(I)Ljava/lang/Object;
+    .locals 1
+
+    const/16 v0, 0x3d5d
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->i(I)V
+
+    .line 1
+    invoke-virtual {p0, p1}, Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;->getItem(I)Lcom/sogou/androidtool/model/Topic;
+
+    move-result-object p1
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-object p1
+.end method
+
+.method public getItemId(I)J
+    .locals 2
+
+    int-to-long v0, p1
+
+    return-wide v0
+.end method
+
+.method public getView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
+    .locals 12
+
+    const/16 v0, 0x3d5c
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->i(I)V
+
+    const/4 v1, 0x3
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    new-instance v3, Ljava/lang/Integer;
+
+    invoke-direct {v3, p1}, Ljava/lang/Integer;-><init>(I)V
+
+    const/4 v9, 0x0
+
+    aput-object v3, v2, v9
+
+    const/4 v10, 0x1
+
+    aput-object p2, v2, v10
+
+    const/4 v11, 0x2
+
+    aput-object p3, v2, v11
+
+    sget-object v4, Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;->changeQuickRedirect:Lcom/meituan/robust/ChangeQuickRedirect;
+
+    new-array v7, v1, [Ljava/lang/Class;
+
+    sget-object v1, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
+    aput-object v1, v7, v9
+
+    const-class v1, Landroid/view/View;
+
+    aput-object v1, v7, v10
+
+    const-class v1, Landroid/view/ViewGroup;
+
+    aput-object v1, v7, v11
+
+    const-class v8, Landroid/view/View;
+
+    const/4 v5, 0x0
+
+    const/16 v6, 0x604
+
+    move-object v3, p0
+
+    invoke-static/range {v2 .. v8}, Lcom/meituan/robust/PatchProxy;->proxy([Ljava/lang/Object;Ljava/lang/Object;Lcom/meituan/robust/ChangeQuickRedirect;ZI[Ljava/lang/Class;Ljava/lang/Class;)Lcom/meituan/robust/PatchProxyResult;
+
+    move-result-object v1
+
+    iget-boolean v2, v1, Lcom/meituan/robust/PatchProxyResult;->isSupported:Z
+
+    if-eqz v2, :cond_0
+
+    iget-object p1, v1, Lcom/meituan/robust/PatchProxyResult;->result:Ljava/lang/Object;
+
+    check-cast p1, Landroid/view/View;
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-object p1
+
+    :cond_0
+    if-nez p2, :cond_1
+
+    .line 1
+    iget-object p2, p0, Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;->mInflater:Landroid/view/LayoutInflater;
+
+    sget v1, Lcom/sogou/androidtool/lib/R$layout;->list_item_topic:I
+
+    invoke-virtual {p2, v1, p3, v9}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object p2
+
+    .line 2
+    new-instance p3, Lcom/sogou/androidtool/home/TopicListFragment$ViewHolder;
+
+    const/4 v1, 0x0
+
+    invoke-direct {p3, v1}, Lcom/sogou/androidtool/home/TopicListFragment$ViewHolder;-><init>(Lcom/sogou/androidtool/home/TopicListFragment$1;)V
+
+    .line 3
+    sget v1, Lcom/sogou/androidtool/lib/R$id;->topic_icon:I
+
+    invoke-virtual {p2, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/widget/ImageView;
+
+    iput-object v1, p3, Lcom/sogou/androidtool/home/TopicListFragment$ViewHolder;->topicIcon:Landroid/widget/ImageView;
+
+    .line 4
+    sget v1, Lcom/sogou/androidtool/lib/R$id;->topic_title:I
+
+    invoke-virtual {p2, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/widget/TextView;
+
+    iput-object v1, p3, Lcom/sogou/androidtool/home/TopicListFragment$ViewHolder;->topicTitleText:Landroid/widget/TextView;
+
+    .line 5
+    sget v1, Lcom/sogou/androidtool/lib/R$id;->topic_count:I
+
+    invoke-virtual {p2, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/widget/TextView;
+
+    iput-object v1, p3, Lcom/sogou/androidtool/home/TopicListFragment$ViewHolder;->topicCountText:Landroid/widget/TextView;
+
+    .line 6
+    invoke-virtual {p2, p3}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+
+    .line 7
+    :cond_1
+    invoke-virtual {p2}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object p3
+
+    check-cast p3, Lcom/sogou/androidtool/home/TopicListFragment$ViewHolder;
+
+    .line 8
+    invoke-virtual {p0, p1}, Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;->getItem(I)Lcom/sogou/androidtool/model/Topic;
+
+    move-result-object p1
+
+    .line 9
+    iget-object v1, p0, Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;->mContext:Landroid/content/Context;
+
+    invoke-static {v1}, Lcom/bumptech/glide/Glide;->Cc(Landroid/content/Context;)LRs;
+
+    move-result-object v1
+
+    iget-object v2, p1, Lcom/sogou/androidtool/model/Topic;->image:Ljava/lang/String;
+
+    .line 10
+    invoke-virtual {v1, v2}, LRs;->F(Ljava/lang/Object;)LOs;
+
+    move-result-object v1
+
+    new-instance v2, Lkx;
+
+    invoke-direct {v2}, Lkx;-><init>()V
+
+    sget v3, Lcom/sogou/androidtool/lib/R$drawable;->app_placeholder:I
+
+    .line 11
+    invoke-virtual {v2, v3}, Lkx;->tk(I)Lkx;
+
+    move-result-object v2
+
+    sget v3, Lcom/sogou/androidtool/lib/R$drawable;->app_placeholder:I
+
+    .line 12
+    invoke-virtual {v2, v3}, Lkx;->error(I)Lkx;
+
+    move-result-object v2
+
+    .line 13
+    invoke-virtual {v1, v2}, LOs;->b(Lkx;)LOs;
+
+    move-result-object v1
+
+    iget-object v2, p3, Lcom/sogou/androidtool/home/TopicListFragment$ViewHolder;->topicIcon:Landroid/widget/ImageView;
+
+    .line 14
+    invoke-virtual {v1, v2}, LOs;->h(Landroid/widget/ImageView;)Lxx;
+
+    .line 15
+    iget-object v1, p3, Lcom/sogou/androidtool/home/TopicListFragment$ViewHolder;->topicTitleText:Landroid/widget/TextView;
+
+    iget-object v2, p1, Lcom/sogou/androidtool/model/Topic;->name:Ljava/lang/String;
+
+    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 16
+    iget-object p3, p3, Lcom/sogou/androidtool/home/TopicListFragment$ViewHolder;->topicCountText:Landroid/widget/TextView;
+
+    iget-object v1, p0, Lcom/sogou/androidtool/home/TopicListFragment$TopicListAdapter;->formatString:Ljava/lang/String;
+
+    new-array v2, v11, [Ljava/lang/Object;
+
+    iget v3, p1, Lcom/sogou/androidtool/model/Topic;->appCount:I
+
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v3
+
+    aput-object v3, v2, v9
+
+    iget-object p1, p1, Lcom/sogou/androidtool/model/Topic;->downloadCount:Ljava/lang/String;
+
+    aput-object p1, v2, v10
+
+    invoke-static {v1, v2}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p3, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 17
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-object p2
+.end method

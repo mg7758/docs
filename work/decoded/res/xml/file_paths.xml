@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-path name="externalshare" path="." />
+    <files_path name="fileshare" path="." />
+    <cache-path name="cacheshare" path="." />
+</paths>

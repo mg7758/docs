@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sohu.inputmethod.flx.view.util.FlxRelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/fanlingxi_mini_card_error_container" android:clickable="false" android:layout_width="360.0dip" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+        <TextView android:textSize="14.0sp" android:textColor="#ff8f8f8f" android:gravity="center" android:id="@id/fanlingxi_mini_card_error_text" android:background="@android:color/transparent" android:layout_width="175.0dip" android:layout_height="fill_parent" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</com.sohu.inputmethod.flx.view.util.FlxRelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sohu.inputmethod.flx.view.FanLingxiKeyboard android:id="@id/fanlingxi_keyboard" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <HorizontalScrollView android:id="@id/fanlingxi_h_scroll_view" android:background="#fff8f8f8" android:scrollbars="none" android:fadingEdge="none" android:layout_width="fill_parent" android:layout_height="58.0dip" android:overScrollMode="never">
+        <LinearLayout android:orientation="horizontal" android:id="@id/fanlingxi_tab_linearlayout" android:background="#fff8f8f8" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </HorizontalScrollView>
+    <TextView android:id="@id/fanlingxi_bottom_shadow" android:background="@drawable/platform_shadow_up" android:layout_width="fill_parent" android:layout_height="2.0dip" />
+    <RelativeLayout android:id="@id/fanlingxi_mix_card_alert_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</RelativeLayout>

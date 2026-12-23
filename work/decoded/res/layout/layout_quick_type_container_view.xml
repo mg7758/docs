@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerVertical="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="10.0dip" android:textStyle="bold" android:textColor="#ffff713d" android:ellipsize="end" android:gravity="center|right" android:id="@id/quick_type_text" android:visibility="gone" android:layout_width="46.0dip" android:layout_height="14.0dip" android:text="智能回复" android:lines="1" android:includeFontPadding="false" android:layout_centerVertical="true" android:importantForAccessibility="no" />
+    <RelativeLayout android:id="@id/vpa_card_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="46.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:importantForAccessibility="no" />
+</RelativeLayout>

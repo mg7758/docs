@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/log_root" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="horizontal" android:background="@color/deep_grey" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/logo_log_feedback" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginLeft="45.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="25.0dip" android:src="@drawable/logo" />
+        <TextView android:textAppearance="?android:textAppearanceLarge" android:textColor="@color/footnote_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="15.0dip" android:text="@string/txt_title_log_feedback" android:lines="1" android:layout_toRightOf="@id/logo_log_feedback" android:lineSpacingExtra="2.0dip" />
+    </RelativeLayout>
+    <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="25.0dip" android:layout_marginRight="25.0dip" android:layout_centerInParent="true">
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/tv_crash_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/txt_content_log_feedback" />
+    </RelativeLayout>
+    <RelativeLayout android:orientation="horizontal" android:id="@id/forth_frame_log_feedback" android:background="@color/deep_grey" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_alignParentBottom="true">
+        <Button android:textAppearance="?android:textAppearanceMedium" android:gravity="center" android:id="@id/btn_cancle_log_feedback" android:layout_width="145.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/btn_discard" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <Button android:textAppearance="?android:textAppearanceMedium" android:gravity="center" android:id="@id/btn_send_log_feedback" android:layout_width="145.0dip" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:text="@string/btn_send" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:orientation="vertical" android:paddingBottom="25.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="25.0dip" android:layout_marginRight="25.0dip" android:layout_above="@id/forth_frame_log_feedback">
+        <TextView android:textAppearance="?android:textAppearanceSmall" android:textSize="14.0dip" android:textColor="@color/feedback_private_tip_color" android:id="@id/txtview_privacy_log_feedback" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_privacy_log_feedback" />
+        <TextView android:textAppearance="?android:textAppearanceSmall" android:textSize="14.0dip" android:textColor="@color/feedback_private_tip_color" android:id="@id/txtview_privacy_url_log_feedback" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_privacy_url_log_feedback" android:layout_below="@id/txtview_privacy_log_feedback" />
+    </RelativeLayout>
+</RelativeLayout>

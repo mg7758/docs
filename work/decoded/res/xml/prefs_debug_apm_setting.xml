@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_debug_apm_setting" android:key="@string/pref_debug_apm_local_setting"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="性能监控配置">
+        <CheckBoxPreference android:title="本地配置" android:key="@string/pref_debug_apm_local_enable" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="调试悬浮窗" android:key="@string/pref_debug_apm_lacal_float_enable" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="Logcat" android:key="@string/pref_debug_apm_local_log_enable" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="具体配置" />
+    <PreferenceCategory android:title="卡顿" android:key="@string/pref_debug_apm_local_trace_setting">
+        <CheckBoxPreference android:id="@id/apm_trace_evil" android:title="帧卡顿" android:key="@string/pref_debug_apm_local_trace_evil_enable" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+        <EditTextPreference android:title="帧卡顿阈值" android:key="@string/pref_debug_apm_local_trace_evil_threshold" android:summary="单位ms" android:dialogTitle="帧卡顿阈值/ms" android:dialogMessage="阈值不得低于100，否则默认100ms" android:inputType="number" />
+        <CheckBoxPreference android:id="@id/apm_trace_anr" android:title="ANR" android:key="@string/pref_debug_apm_local_trace_anr_enable" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="资源（谨慎开启）" android:key="@string/pref_debug_apm_local_resource_setting">
+        <CheckBoxPreference android:id="@id/apm_resource" android:title="资源监控" android:key="@string/pref_debug_apm_local_resource_enable" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="IO（谨慎开启）" android:key="@string/pref_debug_apm_local_io_setting">
+        <CheckBoxPreference android:id="@id/apm_io" android:title="IO监控" android:key="@string/pref_debug_apm_local_io_enable" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="线程（谨慎开启）" android:key="@string/pref_debug_apm_local_thread_setting">
+        <CheckBoxPreference android:id="@id/apm_thread" android:title="线程监控" android:key="@string/pref_debug_apm_local_thread_enable" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+    </PreferenceCategory>
+</PreferenceScreen>

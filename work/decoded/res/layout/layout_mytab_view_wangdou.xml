@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/mytab_rl_wangdou" android:background="@drawable/wangdou_bg" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="115.0dip" android:importantForAccessibility="no"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="#ff666666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:importantForAccessibility="no" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+        <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="0.25" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_mytab_wangdou" android:focusable="true" android:clickable="true" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:minWidth="100.0dip" android:layout_weight="1.0" android:importantForAccessibility="no">
+            <com.sogou.inputmethod.score.homepage.view.NumberScrollTextView android:textSize="25.0dip" android:textColor="@color/pinkish_orange" android:id="@id/tv_mytab_wangdou_sum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:importantForAccessibility="no" />
+            <TextView android:textSize="13.0dip" android:textColor="#ff666666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/score_my_wangdou" android:importantForAccessibility="no" />
+            <TextView android:textSize="10.0dip" android:textColor="#ff999999" android:id="@id/tv_mytab_wangdou_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLength="12" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <RelativeLayout android:orientation="vertical" android:id="@id/rl_mytab_wangdou_today" android:focusable="true" android:clickable="true" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minWidth="100.0dip" android:layout_weight="1.0" android:importantForAccessibility="no">
+            <com.sogou.inputmethod.score.homepage.view.NumberScrollTextView android:textSize="25.0dip" android:textColor="@color/pinkish_orange" android:gravity="center" android:id="@id/tv_mytab_wangdou_today_get" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:text="--" android:layout_centerHorizontal="true" android:importantForAccessibility="no" />
+            <ImageView android:id="@id/iv_mytab_collect" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="-5.0dip" android:layout_marginBottom="-43.0dip" android:src="@drawable/mytab_collect" android:layout_toRightOf="@id/tv_mytab_wangdou_today_get" android:layout_above="@id/tv_mytab_wangdou_today_get" />
+            <TextView android:textSize="13.0dip" android:textColor="#ff666666" android:id="@id/tv_mytab_today_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/score_today_get" android:layout_below="@id/tv_mytab_wangdou_today_get" android:layout_centerHorizontal="true" android:importantForAccessibility="no" />
+            <TextView android:textSize="10.0dip" android:textColor="#ff999999" android:id="@id/tv_mytab_wangdou_got_yestoday" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLength="12" android:layout_below="@id/tv_mytab_today_title" android:layout_centerHorizontal="true" android:importantForAccessibility="no" />
+        </RelativeLayout>
+        <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="0.25" />
+    </LinearLayout>
+</RelativeLayout>

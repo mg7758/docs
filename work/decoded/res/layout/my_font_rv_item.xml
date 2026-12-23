@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingLeft="4.0dip" android:paddingTop="6.0dip" android:paddingRight="4.0dip" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/fl" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/font_item_bg" android:layout_width="fill_parent" android:layout_height="64.0dip" android:layout_margin="3.0dip" android:scaleType="fitXY" android:layout_alignParentTop="true" />
+        <TextView android:textSize="19.0sp" android:textColor="#38333333" android:layout_gravity="center" android:id="@id/default_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_start_sogou" android:layout_centerHorizontal="true" />
+    </FrameLayout>
+    <TextView android:textSize="13.0sp" android:textColor="#ff333333" android:id="@id/font_item_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="默认字体" android:layout_below="@id/fl" android:layout_alignLeft="@id/fl" />
+    <ImageView android:id="@id/tag_delete" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" android:src="@drawable/delete_circle_button_selector" android:scaleType="fitCenter" android:layout_alignTop="@id/fl" android:layout_alignRight="@id/fl" />
+    <ImageView android:id="@id/tag_install" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:src="@drawable/theme_start_logo" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+</RelativeLayout>

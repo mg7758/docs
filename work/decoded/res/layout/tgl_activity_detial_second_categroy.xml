@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/fl_all" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/rl_top" layout="@layout/tgl_view_title_bar" />
+    <FrameLayout android:id="@id/fl_fragment" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/tgl_top_bar_item_height" android:layout_marginBottom="0.0dip" />
+    <FrameLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/fl_bottom" android:background="@drawable/detial_package_bottom_bg" android:paddingTop="12.0dip" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="60.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="#ff303030" android:gravity="center" android:id="@id/tv_bomb" android:layout_width="60.0dip" android:layout_height="fill_parent" android:layout_marginLeft="13.0dip" android:text="@string/tgl_boom" android:drawableLeft="@drawable/exp_package_bomb_icon" />
+        <TextView android:textSize="14.0dip" android:textColor="#ff303030" android:gravity="center" android:id="@id/tv_share" android:layout_width="60.0dip" android:layout_height="fill_parent" android:layout_marginLeft="104.0dip" android:text="@string/tgl_share" android:drawableLeft="@drawable/detial_package_share_icon" />
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="180.0dip">
+            <TextView android:textSize="14.0dip" android:textColor="@color/detial_package_save_text_color_selector" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_save_exp" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/tgl_save_exp_package" android:drawableLeft="@drawable/detial_package_save_icon" android:drawablePadding="5.0dip" />
+        </FrameLayout>
+        <View android:background="#ffe9e9e9" android:layout_width="1.0dip" android:layout_height="fill_parent" android:layout_marginLeft="87.0dip" android:layout_marginTop="2.0dip" />
+        <View android:background="#ffe9e9e9" android:layout_width="1.0dip" android:layout_height="fill_parent" android:layout_marginLeft="179.0dip" android:layout_marginTop="2.0dip" />
+    </FrameLayout>
+    <View android:layout_gravity="bottom|center" android:id="@id/save_anim" android:background="@drawable/save_package_succ_icon" android:visibility="gone" android:layout_width="91.0dip" android:layout_height="91.0dip" android:layout_marginBottom="72.0dip" />
+</FrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="66.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="#ffff463c" android:gravity="center_vertical" android:id="@id/passport_activity_get_check_code" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/passport_string_get_check_code" android:layout_alignParentRight="true" />
+    <View android:id="@id/passport_activity_register_divide" android:background="#ffe4e4e4" android:layout_width="@dimen/x1" android:layout_height="14.0dip" android:layout_marginRight="12.0dip" android:layout_toLeftOf="@id/passport_activity_get_check_code" android:layout_centerVertical="true" />
+    <EditText android:textSize="16.0sp" android:textColor="#ff000000" android:textColorHint="#ffcccccc" android:id="@id/passport_activity_ed_check_code" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent" android:hint="@string/passport_string_sms_code" android:layout_toLeftOf="@id/passport_activity_register_divide" android:inputType="number" />
+</RelativeLayout>

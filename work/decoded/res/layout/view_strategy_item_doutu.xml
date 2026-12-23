@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_doutu_icon" android:background="@drawable/doutu_bg_frame_1px" android:padding="1.0px" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@color/doutu_item_base" android:scaleType="centerCrop" android:layout_centerHorizontal="true"
+      xmlns:android="http://schemas.android.com/apk/res/android" />
+    <View android:layout_gravity="right" android:id="@id/iv_lock" android:background="@drawable/icon_lock" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="7.299988dip" android:layout_marginRight="7.299988dip" />
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="right" android:id="@id/view_animation" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="7.299988dip" android:layout_marginRight="7.299988dip" android:scaleType="centerInside" />
+</FrameLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/flx_vpa_correction_header" android:layout_width="fill_parent" android:layout_height="44.0dip">
+        <View android:id="@id/header_top_line" android:background="#ffbdbdbd" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_alignParentTop="true" />
+        <TextView android:textSize="18.0dip" android:textColor="#ff616161" android:id="@id/flx_vpa_correction_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="逐字校对" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/flx_vpa_correction_back_btn" android:background="@drawable/vpa_correction_panel_back_selector" android:layout_width="38.0dip" android:layout_height="38.0dip" android:layout_marginRight="10.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <View android:id="@id/header_line" android:background="#ffbdbdbd" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/flx_vpa_correction_content" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/flx_vpa_correction_webview" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="412.0dip" />
+        <include android:id="@id/fanlingxi_vpa_panel_loading" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" layout="@layout/flx_mini_program_loading_layout" />
+    </RelativeLayout>
+</LinearLayout>

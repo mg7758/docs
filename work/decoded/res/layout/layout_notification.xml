@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="63.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/item_ocr" android:background="@drawable/twenty_percent_black_bg" android:paddingTop="@dimen/notification_item_padding_top" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <ImageView android:id="@id/iv_item_icon_ocr" android:layout_width="wrap_content" android:layout_height="@dimen/notification_pic_height" />
+            <TextView android:textSize="@dimen/notification_item_text_size" android:id="@id/tv_item_name_ocr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/notification_item_name_margin" android:singleLine="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/item_doutu" android:background="@drawable/twenty_percent_black_bg" android:paddingTop="@dimen/notification_item_padding_top" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <ImageView android:id="@id/iv_item_icon_doutu" android:layout_width="wrap_content" android:layout_height="@dimen/notification_pic_height" />
+            <TextView android:textSize="@dimen/notification_item_text_size" android:id="@id/tv_item_name_doutu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/notification_item_name_margin" android:singleLine="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/item_search" android:background="@drawable/twenty_percent_black_bg" android:paddingTop="@dimen/notification_item_padding_top" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <ImageView android:id="@id/iv_item_icon_search" android:layout_width="wrap_content" android:layout_height="@dimen/notification_pic_height" />
+            <TextView android:textSize="@dimen/notification_item_text_size" android:id="@id/tv_item_name_search" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/notification_item_name_margin" android:singleLine="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/item_recommend" android:background="@drawable/twenty_percent_black_bg" android:paddingTop="@dimen/notification_item_padding_top" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <ImageView android:id="@id/iv_item_icon_recommend" android:layout_width="wrap_content" android:layout_height="@dimen/notification_pic_height" />
+            <TextView android:textSize="@dimen/notification_item_text_size" android:id="@id/tv_item_name_recommend" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/notification_item_name_margin" android:singleLine="true" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/iv_notification_setting" android:background="@drawable/twenty_percent_black_bg" android:paddingTop="@dimen/notification_item_padding_top" android:layout_width="61.0dip" android:layout_height="fill_parent" android:src="@drawable/ic_notificationi_setting_black" android:scaleType="center" />
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/flx_mini_program_web_head" android:layout_width="fill_parent" android:layout_height="44.0dip">
+        <View android:background="#ffbdbdbd" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <ImageView android:id="@id/flx_mini_program_web_back_view" android:background="@null" android:padding="14.0dip" android:layout_width="44.0dip" android:layout_height="fill_parent" android:src="@drawable/browser_back" />
+        <TextView android:textSize="18.0sp" android:textColor="#ff515151" android:ellipsize="end" android:gravity="center|left" android:id="@id/flx_mini_program_web_title_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="1.0px" android:layout_marginRight="60.0dip" android:maxLines="1" android:layout_toRightOf="@id/flx_mini_program_web_back_view" android:lineSpacingExtra="2.0sp" />
+        <ImageView android:id="@id/flx_mini_program_web_keyboard_view" android:background="@drawable/fanlingxi_mini_program_bar_right_selector" android:layout_width="47.0dip" android:layout_height="fill_parent" android:layout_marginTop="1.0px" android:src="@drawable/fanlingxi_mini_program_close" android:layout_alignParentRight="true" />
+        <ImageView android:id="@id/flx_mini_program_web_share_view" android:background="@drawable/fanlingxi_mini_program_bar_left_selector" android:focusable="true" android:clickable="true" android:layout_width="47.0dip" android:layout_height="fill_parent" android:layout_marginTop="1.0px" android:src="@drawable/fanlingxi_mini_program_share" android:layout_toLeftOf="@id/flx_mini_program_web_keyboard_view" />
+        <View android:background="#ffbdbdbd" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/flx_mini_program_web_webview" android:layout_width="fill_parent" android:layout_height="448.0dip" android:layout_below="@id/flx_mini_program_web_head" />
+    <ProgressBar android:id="@id/flx_mini_program_web_progress" android:layout_width="fill_parent" android:layout_height="1.0dip" android:progressDrawable="@drawable/flx_mini_program_web_progress_bar" android:layout_below="@id/flx_mini_program_web_head" style="?android:progressBarStyleHorizontal" />
+    <include android:id="@id/fanlingxi_mini_web_program_loading" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/flx_mini_program_web_head" android:layout_alignBottom="@id/flx_mini_program_web_webview" layout="@layout/flx_mini_program_loading_layout" />
+    <RelativeLayout android:gravity="center" android:id="@id/fanlingxi_mini_web_program_notice_container" android:background="#00000000" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignBottom="@id/flx_mini_program_web_webview" />
+</RelativeLayout>

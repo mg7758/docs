@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/theme_preview_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+        <RelativeLayout android:id="@id/rl_theme_preview" android:layout_width="168.0dip" android:layout_height="138.0dip">
+            <ImageView android:id="@id/theme_preview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </RelativeLayout>
+        <View android:id="@id/theme_preview_bg" android:background="@drawable/theme_bg" android:layout_width="168.0dip" android:layout_height="138.0dip" />
+    </RelativeLayout>
+    <TextView android:textSize="14.0sp" android:textColor="#ff5f6267" android:ellipsize="end" android:gravity="center" android:id="@id/theme_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.299988dip" android:maxEms="10" android:singleLine="true" android:layout_below="@id/theme_preview_container" android:layout_centerHorizontal="true" />
+</RelativeLayout>

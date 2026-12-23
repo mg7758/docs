@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="58.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/fanlingxi_tab_icon" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="13.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="10.0dip" android:textColor="@drawable/flx_tab_text_color" android:gravity="center|top" android:id="@id/fanlingxi_tab_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_below="@id/fanlingxi_tab_icon" />
+</RelativeLayout>

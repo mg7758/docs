@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/hotwords_white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/hotwords_hongren_close" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_hongren_close_selector" android:scaleType="centerCrop" android:layout_alignParentLeft="true" />
+    <ImageView android:id="@id/hotwords_hongren_menu" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_hongren_menu_selector" android:scaleType="centerCrop" android:layout_alignParentRight="true" />
+    <TextView android:textSize="18.0sp" android:textColor="#ff777777" android:ellipsize="end" android:gravity="center" android:id="@id/hotwords_hongren_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_toLeftOf="@id/hotwords_hongren_menu" android:layout_toRightOf="@id/hotwords_hongren_close" android:layout_centerVertical="true" />
+    <View android:background="#ffd1d1d1" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_alignParentBottom="true" />
+</RelativeLayout>

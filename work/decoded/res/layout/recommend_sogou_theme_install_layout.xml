@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/recommend_sogou_launcher_text_color" android:gravity="center_horizontal" android:id="@id/tv_recommend_sogou_theme_install_url" android:background="@drawable/recommend_sogou_theme_install_bg" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" android:layout_centerHorizontal="true" />
+</RelativeLayout>

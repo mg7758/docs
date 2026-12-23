@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_dict_contacts" android:key="@string/pref_new_dict_contacts"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceScreen android:title="@string/title_dict_contacts_sync" android:key="@string/pref_dict_contacts_sync" android:widgetLayout="@layout/dict_preference_layout" />
+    <PreferenceScreen android:title="@string/title_dict_contacts_clear" android:key="@string/pref_dict_contacts_clear" />
+    <CheckBoxPreference android:title="@string/title_dict_contacts_autosync" android:key="@string/pref_dict_contacts_autosync_new" android:summary="@string/sum_dict_contacts_autosync" android:defaultValue="false" />
+    <CheckBoxPreference android:title="@string/title_dict_contacts_prediction" android:key="@string/pref_dict_contacts_prediction" android:defaultValue="true" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+</PreferenceScreen>

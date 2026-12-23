@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_top" android:background="@color/tgl_new_title_bar_bg_color" android:layout_width="fill_parent" android:layout_height="@dimen/tgl_top_bar_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_back" android:layout_width="46.0dip" android:layout_height="46.0dip" android:src="@drawable/page_back_icon" android:layout_centerVertical="true" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/commen_black_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/tv_page_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="60.0dip" android:layout_marginRight="60.0dip" android:singleLine="true" android:layout_centerInParent="true" />
+    <View android:id="@id/view_title_fenge" android:background="@color/tgl_fragment_letu_peitu_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_alignParentBottom="true" />
+</RelativeLayout>

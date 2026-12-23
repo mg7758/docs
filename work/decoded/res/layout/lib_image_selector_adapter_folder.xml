@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="88.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_image" android:background="@android:color/white" android:layout_width="64.0dip" android:layout_height="64.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" android:scaleType="centerCrop" />
+    <ImageView android:id="@id/iv_select" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lib_image_folder_back" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/content_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_toLeftOf="@id/iv_select" android:layout_toRightOf="@id/iv_image" android:layout_centerVertical="true">
+        <TextView android:textSize="17.0sp" android:textColor="@color/item_text_color" android:id="@id/tv_folder_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/channel_tip" android:id="@id/tv_folder_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:singleLine="true" />
+    </LinearLayout>
+    <View android:background="@color/setting_divideline_color" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_alignLeft="@id/content_layout" android:layout_alignParentBottom="true" />
+</RelativeLayout>

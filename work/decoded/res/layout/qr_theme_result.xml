@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_horizontal" android:background="@color/app_bg_white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:baselineAligned="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/title_layout" android:paddingLeft="40.0dip" android:paddingTop="70.0dip" android:paddingRight="40.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="100.0dip" android:layout_height="100.0dip">
+            <ImageView android:layout_gravity="center" android:id="@id/theme_barcode_image_view" android:background="@drawable/warning" android:layout_width="100.0dip" android:layout_height="100.0dip" android:layout_marginBottom="4.0dip" android:src="@drawable/square_bound" android:scaleType="fitXY" android:adjustViewBounds="true" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:id="@id/theme_button_layout" android:background="@drawable/result_button_bg" android:layout_width="fill_parent" android:layout_height="68.0dip" android:layout_alignParentBottom="true">
+        <Button android:textSize="21.0sp" android:textColor="@color/status_text" android:id="@id/start_theme" android:background="@drawable/button_orange" android:layout_width="300.0dip" android:layout_height="44.0dip" android:layout_marginTop="6.0dip" android:text="@string/button_theme_start" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:id="@id/theme_title_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dip" android:layout_below="@id/title_layout" android:layout_centerHorizontal="true">
+        <TextView android:textSize="18.0sp" android:textColor="@color/QR_result_title_color" android:ellipsize="end" android:layout_gravity="center_horizontal" android:id="@id/theme_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/type_theme_scan_result" android:singleLine="true" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/bar_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/theme_title_layout" android:layout_alignLeft="@id/theme_title_layout" android:layout_alignRight="@id/theme_title_layout" android:layout_centerHorizontal="true">
+        <View android:background="@color/QR_result_divider_color" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="2.0dip" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:layout_below="@id/bar_layout" android:layout_centerHorizontal="true">
+        <TextView android:textSize="15.0sp" android:textColor="@color/QR_result_content_color" android:layout_gravity="center_horizontal" android:id="@id/theme_contents_text_view" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</RelativeLayout>

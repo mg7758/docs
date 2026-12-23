@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/fanlingxi_tips_top_bg" android:background="@drawable/flx_tips_bg" android:layout_width="fill_parent" android:layout_height="57.0dip" android:layout_alignParentTop="true">
+        <TextView android:textSize="14.0dip" android:textColor="#ffffffff" android:ellipsize="end" android:gravity="center|left|top" android:id="@id/fanlingxi_passive_tips" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="5.0dip" android:text="@string/flx_passive_tips" android:maxLines="2" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+    </RelativeLayout>
+    <TextView android:id="@id/fanlingxi_tips_bottom_triangle" android:background="@drawable/flx_tips_bg_triangle" android:layout_width="12.0dip" android:layout_height="6.0dip" android:layout_marginLeft="30.0dip" android:layout_below="@id/fanlingxi_tips_top_bg" android:layout_alignParentLeft="true" />
+    <TextView android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/fanlingxi_tips_bottom_triangle" />
+</RelativeLayout>

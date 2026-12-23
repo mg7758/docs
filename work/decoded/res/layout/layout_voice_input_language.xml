@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_container" android:background="#ba000000" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_switch_language" android:background="@color/white" android:layout_width="@dimen/sogou_dialog_voice_setting_width" android:layout_height="@dimen/sogou_dialog_voice_setting_height">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/voice_title_linear" android:paddingLeft="16.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/sogou_dialog_title_height">
+            <ImageView android:id="@id/voice_iv_title_logo" android:layout_width="@dimen/sogou_dialog_title_logo_height" android:layout_height="@dimen/sogou_dialog_title_logo_height" android:src="@drawable/setting_popupview_logo" android:scaleType="centerInside" />
+            <TextView android:textSize="@dimen/sogou_dialog_title_font_size" android:textColor="@color/sogou_dialog_title_color" android:id="@id/voice_tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sogou_dialog_title_logo_margin_right" android:text="@string/str_voice_lanuage_choice" />
+        </LinearLayout>
+        <View android:id="@id/voice_devider" android:background="@color/sogou_dialog_divideline_color" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <android.support.v7.widget.RecyclerView android:id="@id/voice_input_language_list" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <RelativeLayout android:id="@id/voice_translate_guide_layout" android:layout_width="fill_parent" android:layout_height="@dimen/sogou_dialog_title_height">
+            <View android:id="@id/voice_devider2" android:background="@color/sogou_dialog_divideline_color" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <TextView android:id="@id/translate_guide_text" android:layout_width="wrap_content" android:layout_height="@dimen/sogou_dialog_title_height" android:layout_marginLeft="16.0dip" android:text="翻译升级，3种语言供选择" style="@style/style_voice_setting_text_title" />
+            <TextView android:id="@id/go_translate_view" android:layout_width="wrap_content" android:layout_height="@dimen/sogou_dialog_title_height" android:layout_marginRight="16.0dip" android:text="前往" android:layout_alignParentRight="true" style="@style/style_voice_setting_text_title" />
+        </RelativeLayout>> </LinearLayout>
+</LinearLayout>

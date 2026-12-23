@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:background="@drawable/tgl_loading_popup_layer" android:layout_width="wrap_content" android:layout_height="90.0dip">
+        <ProgressBar android:layout_gravity="center_vertical" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginLeft="25.0dip" android:indeterminateDrawable="@drawable/tgl_my_progress_drawable" android:indeterminateDuration="700" />
+        <TextView android:textSize="16.0dip" android:textColor="@android:color/white" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="25.0dip" android:text="正在生成图片..." />
+    </LinearLayout>
+</FrameLayout>

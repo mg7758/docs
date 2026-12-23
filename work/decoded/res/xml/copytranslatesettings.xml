@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBoxPreference android:title="@string/title_copy_translate" android:key="@string/pref_copy_auto_translate_enable" android:defaultValue="true" android:summaryOn="@string/sum_copy_translate_on" android:summaryOff="@string/sum_copy_translate_off" />
+</PreferenceScreen>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_debug_switch_setting" android:key="@string/pref_debug_switch_setting" android:summary="@string/sum_debug_switch_setting"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/title_fanlingxi_debug_setting">
+        <CheckBoxPreference android:title="@string/title_fanlingxi_debug" android:key="@string/pref_fanlingxi_debug_enable" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="@string/title_alarm_delay" android:key="@string/pref_alarm_delay_time_test" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/title_input_switch">
+        <CheckBoxPreference android:title="@string/title_upush_switch_test" android:key="@string/pref_upush_switch_test" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="@string/title_earthshock_long_link_test" android:key="@string/pref_earthshock_long_link_test" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/fl_all" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@color/tgl_new_title_bar_bg_color" android:layout_width="fill_parent" android:layout_height="@dimen/tgl_top_bar_item_height">
+        <ImageView android:id="@id/iv_back" android:layout_width="46.0dip" android:layout_height="46.0dip" android:layout_marginLeft="0.0dip" android:src="@drawable/page_back_icon" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/fl_fragment" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

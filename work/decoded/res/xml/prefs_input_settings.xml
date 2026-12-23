@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_input_settings" android:key="@string/pref_input_settings_screen" android:summary="@string/sum_input_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/title_cn_ime">
+        <PreferenceScreen android:title="@string/title_fuzzy_settings" android:key="@string/pref_fuzzy_settings" android:summary="@string/sum_fuzzy_settings">
+            <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.FuzzyCodeSettings" />
+        </PreferenceScreen>
+        <CheckBoxPreference android:title="@string/title_cn_prediction" android:key="@string/pref_cn_prediction" android:summaryOn="@string/sum_on_cn_prediction" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="@string/title_space_commit_association" android:key="@string/pref_space_commit_association" android:summaryOn="@string/sum_on_space_commit_association" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="@string/title_cht_settings" android:key="@string/pref_cht" android:summaryOn="@string/sum_cht_settings" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="@string/title_smart_correct" android:key="@string/pref_smart_correct_setting" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="@string/title_context_aware_adjust" android:key="@string/pref_context_aware_adjust" android:summary="@string/sum_context_aware_adjust" />
+        <PreferenceScreen android:title="@string/cloud_input_title" android:key="@string/pref_new_cloudinput_state_set">
+            <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.CloudInputSettings" />
+        </PreferenceScreen>
+        <PreferenceScreen android:title="@string/title_wubi_input" android:key="@string/pref_wubi_input">
+            <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.WubiSettings" />
+        </PreferenceScreen>
+        <PreferenceScreen android:title="@string/title_double_input" android:key="@string/pref_double_input" android:summary="@string/sum_off">
+            <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.DoubleInputSettings" />
+            <com.sohu.inputmethod.settings.ui.UrlPreference android:key="@string/pref_double_input_getmore" />
+        </PreferenceScreen>
+        <CheckBoxPreference android:title="@string/title_rare_word" android:key="@string/pref_rare_word" android:summaryOn="@string/sum_on_rare_word" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="@string/title_sentence_assoc" android:key="@string/pref_sentence_assoc" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/title_en_ime">
+        <CheckBoxPreference android:title="@string/title_en_prediction" android:key="@string/pref_en_prediction" android:summaryOn="@string/sum_on_en_prediction" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="@string/title_en_association" android:key="@string/pref_en_association" android:summaryOn="@string/sum_on_en_association" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="@string/title_en_correct" android:key="@string/pref_en_correct" android:summaryOn="@string/sum_on_en_correct" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="@string/pref_title_en_synonym" android:key="@string/pref_en_synonym" android:summary="@string/pref_tip_en_synonym" />
+        <CheckBoxPreference android:title="@string/title_en_auto_space" android:key="@string/pref_auto_space" android:summary="@string/sum_en_auto_space" />
+        <CheckBoxPreference android:title="@string/title_en_space_double_click_as_period" android:key="@string/pref_space_double_click_as_period" android:summary="@string/sum_en_space_double_click_as_period" />
+        <CheckBoxPreference android:title="@string/title_auto_cap" android:key="@string/pref_auto_cap" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="@string/title_auto_lock_capital" android:key="auto_lock_capital" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off_auto_lock_capital" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/title_num_ime">
+        <CheckBoxPreference android:title="@string/title_num_auto_calculate" android:key="@string/pref_num_calculate" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/title_symbol">
+        <PreferenceScreen android:title="@string/title_user_symbol">
+            <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.UserSymbolSettings" />
+        </PreferenceScreen>
+        <CheckBoxPreference android:title="@string/title_symbol_pair" android:key="@string/pref_symbol_pair" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="@string/title_symbol_common_use" android:key="@string/pref_symbol_common_use" android:summary="@string/summary_symbol_common_use" />
+        <CheckBoxPreference android:title="@string/title_symbol_common_use_for_nine_keys" android:key="@string/pref_symbol_common_use_for_nine_keys" android:summary="@string/summary_symbol_common_use_for_nine_keys" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/title_expression_input">
+        <CheckBoxPreference android:title="@string/title_expression_pic_input" android:key="@string/pref_expression_pic_enable" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="@string/title_expression_emoji_input" android:key="@string/pref_expression_emoji_enable" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/title_gesture_input">
+        <CheckBoxPreference android:title="@string/title_dian_hua" android:key="@string/pref_dian_hua" android:summary="@string/sum_dian_hua" />
+        <CheckBoxPreference android:title="@string/title_slide_cursor_enable" android:key="@string/pref_slide_move_cursor_enable" android:summary="@string/sum_slide_cursor_enable" />
+        <CheckBoxPreference android:title="@string/title_slide_candidates_enable" android:key="@string/pref_slide_move_candidates_enable" android:summary="@string/sum_slide_candidates_enable" />
+        <CheckBoxPreference android:title="@string/title_slide_input" android:key="@string/pref_slide_input_enable" android:summary="@string/sum_slide_input" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/title_translate">
+        <CheckBoxPreference android:title="@string/title_copy_translate" android:key="@string/pref_copy_auto_translate_enable" android:defaultValue="false" android:shouldDisableView="true" android:summaryOn="@string/sum_copy_translate_on" android:summaryOff="@string/sum_copy_translate_off" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root_view" android:layout_width="360.0dip" android:layout_height="277.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/close_btn" android:layout_width="44.0dip" android:layout_height="44.0dip" android:src="@drawable/selector_trick_close" android:scaleType="center" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <com.sogou.gif.BaseGifImageView android:id="@id/gif_img" android:layout_width="270.0dip" android:layout_height="160.0dip" android:layout_marginTop="66.0dip" />
+</RelativeLayout>

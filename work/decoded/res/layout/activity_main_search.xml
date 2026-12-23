@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ly_main_search_area" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <ImageView android:id="@id/iv_back_img" android:background="@drawable/drawable_home_back" android:layout_width="53.0dip" android:layout_height="fill_parent" android:src="@drawable/home_back" android:scaleType="center" android:onClick="onClickBack" />
+        <RelativeLayout android:gravity="center" android:id="@id/layout_search" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <EditText android:textSize="@dimen/home_font_size_2" android:textColor="@color/home_font_color_1" android:textColorHint="@color/symbol_divider_text" android:id="@id/et_key_word" android:background="@drawable/shap_home_search_edit" android:paddingLeft="10.0dip" android:paddingRight="36.0dip" android:focusable="true" android:layout_width="fill_parent" android:layout_height="30.0dip" android:hint="@string/entrance_searchbox_hint_text" android:singleLine="true" android:drawableLeft="@drawable/sogou_searchbox_logo" android:drawablePadding="8.0dip" android:imeOptions="actionSearch" />
+            <ImageButton android:id="@id/btn_clear" android:background="@null" android:padding="9.0dip" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginRight="2.0dip" android:src="@drawable/drawable_clear_key_word" android:layout_alignRight="@id/et_key_word" />
+        </RelativeLayout>
+        <TextView android:textSize="16.0sp" android:textColor="@color/search_button_text_color" android:gravity="center" android:id="@id/btn_search" android:background="@drawable/drawable_home_back" android:layout_width="52.0dip" android:layout_height="fill_parent" android:text="@string/cu_search" />
+    </LinearLayout>
+    <View android:background="@color/home_divider_line_0" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_alignBottom="@id/ly_main_search_area" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ly_search_tab" android:layout_width="fill_parent" android:layout_height="42.0dip" android:layout_below="@id/ly_main_search_area">
+        <TextView android:textSize="16.0dip" android:textColor="@color/home_font_color_1" android:gravity="center" android:id="@id/tv_search_website" android:background="@drawable/gamekeyboard_keyboard_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/str_search_website" android:layout_weight="1.0" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/home_font_color_1" android:gravity="center" android:id="@id/tv_search_dict" android:background="@drawable/gamekeyboard_keyboard_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/title_setting_celldict" android:layout_weight="1.0" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/home_font_color_1" android:gravity="center" android:id="@id/tv_search_skin" android:background="@drawable/gamekeyboard_keyboard_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/app_home_tab_theme_title" android:layout_weight="1.0" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/home_font_color_1" android:gravity="center" android:id="@id/tv_search_expression" android:background="@drawable/gamekeyboard_keyboard_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/app_home_tab_expression_title" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View android:id="@id/res_divide" android:background="@color/home_divider_line_0" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_below="@id/ly_search_tab" />
+    <FrameLayout android:id="@id/ly_fragment_container" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/res_divide" />
+</RelativeLayout>

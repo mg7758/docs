@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/white_bg" android:paddingTop="13.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <ImageView android:id="@id/hotwords_menu_send_icon" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_share_selector" android:layout_centerHorizontal="true" android:contentDescription="@null" />
+        <TextView android:textSize="@dimen/hotwords_toolbar_menu_item_text_size" android:textColor="@color/hotwords_toolbar_menu_item_text_color" android:gravity="center_horizontal" android:id="@id/hotwords_menu_send" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:text="@string/hotwords_toolbar_menu_send" android:layout_below="@id/hotwords_menu_send_icon" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <ImageView android:id="@id/hotwords_menu_copy_icon" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_copy_selector" android:layout_centerHorizontal="true" android:contentDescription="@null" />
+        <TextView android:textSize="@dimen/hotwords_toolbar_menu_item_text_size" android:textColor="@color/hotwords_toolbar_menu_item_text_color" android:gravity="center_horizontal" android:id="@id/hotwords_menu_copy" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:text="@string/hotwords_toolbar_menu_copy" android:layout_below="@id/hotwords_menu_copy_icon" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <ImageView android:id="@id/hotwords_menu_setting_icon" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_setting_selector" android:layout_centerHorizontal="true" android:contentDescription="@null" />
+        <TextView android:textSize="@dimen/hotwords_toolbar_menu_item_text_size" android:textColor="@color/hotwords_toolbar_menu_item_text_color" android:gravity="center_horizontal" android:id="@id/hotwords_menu_setting" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:text="@string/hotwords_toolbar_menu_setting" android:layout_below="@id/hotwords_menu_setting_icon" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <ImageView android:id="@id/hotwords_menu_exit_icon" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_exit_selector" android:layout_centerHorizontal="true" android:contentDescription="@null" />
+        <TextView android:textSize="@dimen/hotwords_toolbar_menu_item_text_size" android:textColor="@color/hotwords_toolbar_menu_item_text_color" android:gravity="center_horizontal" android:id="@id/hotwords_menu_exit" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:text="@string/hotwords_toolbar_menu_exit" android:layout_below="@id/hotwords_menu_exit_icon" />
+    </RelativeLayout>
+</LinearLayout>

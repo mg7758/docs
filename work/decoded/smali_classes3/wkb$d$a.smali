@@ -1,0 +1,138 @@
+.class public Lwkb$d$a;
+.super Ljava/lang/Object;
+.source "SogouSource"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lwkb$d;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = "KeyboardInfo"
+.end annotation
+
+
+# static fields
+.field public static changeQuickRedirect:Lcom/meituan/robust/ChangeQuickRedirect;
+
+
+# instance fields
+.field public IRf:Ljava/lang/String;
+
+.field public keyboardScript:Ljava/lang/String;
+
+.field public keyboardType:I
+
+.field public final synthetic this$1:Lwkb$d;
+
+
+# direct methods
+.method public constructor <init>(Lwkb$d;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lwkb$d$a;->this$1:Lwkb$d;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public toString()Ljava/lang/String;
+    .locals 9
+
+    const v0, 0xbc8c
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->i(I)V
+
+    const/4 v1, 0x0
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    sget-object v4, Lwkb$d$a;->changeQuickRedirect:Lcom/meituan/robust/ChangeQuickRedirect;
+
+    new-array v7, v1, [Ljava/lang/Class;
+
+    const-class v8, Ljava/lang/String;
+
+    const/4 v5, 0x0
+
+    const/16 v6, 0x7742
+
+    move-object v3, p0
+
+    invoke-static/range {v2 .. v8}, Lcom/meituan/robust/PatchProxy;->proxy([Ljava/lang/Object;Ljava/lang/Object;Lcom/meituan/robust/ChangeQuickRedirect;ZI[Ljava/lang/Class;Ljava/lang/Class;)Lcom/meituan/robust/PatchProxyResult;
+
+    move-result-object v1
+
+    iget-boolean v2, v1, Lcom/meituan/robust/PatchProxyResult;->isSupported:Z
+
+    if-eqz v2, :cond_0
+
+    iget-object v1, v1, Lcom/meituan/robust/PatchProxyResult;->result:Ljava/lang/Object;
+
+    check-cast v1, Ljava/lang/String;
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-object v1
+
+    .line 1
+    :cond_0
+    new-instance v1, Ljava/lang/StringBuffer;
+
+    const-string v2, "KeyboardInfo{"
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuffer;-><init>(Ljava/lang/String;)V
+
+    const-string v2, "keyboardType="
+
+    .line 2
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+
+    iget v2, p0, Lwkb$d$a;->keyboardType:I
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuffer;->append(I)Ljava/lang/StringBuffer;
+
+    const-string v2, ", keyboardName=\'"
+
+    .line 3
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+
+    iget-object v2, p0, Lwkb$d$a;->IRf:Ljava/lang/String;
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+
+    const/16 v2, 0x27
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuffer;->append(C)Ljava/lang/StringBuffer;
+
+    const-string v3, ", keyboardScript=\'"
+
+    .line 4
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+
+    iget-object v3, p0, Lwkb$d$a;->keyboardScript:Ljava/lang/String;
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuffer;->append(C)Ljava/lang/StringBuffer;
+
+    const/16 v2, 0x7d
+
+    .line 5
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuffer;->append(C)Ljava/lang/StringBuffer;
+
+    .line 6
+    invoke-virtual {v1}, Ljava/lang/StringBuffer;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-object v1
+.end method

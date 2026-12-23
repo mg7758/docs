@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black_10" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/relative_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:id="@id/iv_background" android:background="@color/white" android:layout_width="283.0dip" android:layout_height="91.0dip" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/iv_image" android:paddingBottom="4.0dip" android:layout_width="283.0dip" android:layout_height="46.0dip" android:src="@drawable/foreign_refresh_picture" android:layout_above="@id/tv_toast" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_toast" android:paddingBottom="19.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="更新语言引擎，体验全新联想输入" android:layout_alignBottom="@id/iv_background" android:layout_centerHorizontal="true" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/relative_function" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="23.0dip" android:layout_below="@id/iv_background" android:layout_centerHorizontal="true">
+            <TextView android:textSize="16.0dip" android:textColor="@color/white" android:gravity="center" android:id="@id/button_cancel" android:background="@drawable/emoji_update_button_background" android:layout_width="109.0dip" android:layout_height="32.0dip" android:text="@string/close" />
+            <TextView android:textSize="16.0dip" android:textColor="@color/white" android:gravity="center" android:id="@id/button_ok" android:background="@drawable/button_orange" android:layout_width="109.0dip" android:layout_height="32.0dip" android:layout_marginLeft="19.0dip" android:text="@string/btn_upgrade_sw" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0dip" android:textColor="@color/commen_black_text_color" android:gravity="center" android:layout_gravity="bottom" android:id="@id/tv_cancel" android:layout_width="54.0dip" android:layout_height="28.0dip" android:layout_marginLeft="16.0dip" android:layout_marginBottom="16.0dip" android:text="@string/tgl_cancel_str" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/commen_black_text_color" android:gravity="center" android:layout_gravity="bottom|center|right" android:id="@id/tv_send" android:layout_width="54.0dip" android:layout_height="28.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip" android:text="@string/tgl_text_send" />
+    <View android:layout_gravity="bottom|center|right" android:id="@id/view_booming" android:background="@drawable/booming" android:visibility="gone" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginRight="36.0dip" android:layout_marginBottom="23.0dip" />
+</merge>

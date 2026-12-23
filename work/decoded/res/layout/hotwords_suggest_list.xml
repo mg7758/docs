@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base.sogou.mobile.hotwordsbase.ui.SuggestionContentLayout android:background="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ListView android:id="@id/suggest_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:listSelector="@drawable/hotwords_transparent" android:cacheColorHint="@color/hotwords_transparent" android:divider="@drawable/hotwords_shape_suggest_listitem_divider" android:dividerHeight="1.0dip" android:layout_alignParentTop="true" android:footerDividersEnabled="true" style="@style/GlobalScrollBar" />
+</base.sogou.mobile.hotwordsbase.ui.SuggestionContentLayout>

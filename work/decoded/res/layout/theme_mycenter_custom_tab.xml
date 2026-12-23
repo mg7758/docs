@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_theme_custom_options" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginTop="14.0dip" android:layout_alignParentTop="true">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_theme_custom_camera" android:background="@drawable/button_white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" android:layout_weight="1.0">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_custom_theme_camera" android:scaleType="center" />
+            <TextView android:textColor="@color/home_font_color_0" android:gravity="center|left" android:id="@id/tv_theme_custom_camera" android:layout_width="wrap_content" android:layout_height="38.0dip" android:layout_marginLeft="14.0dip" android:text="@string/my_center_theme_camera" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_theme_custom_album" android:background="@drawable/button_white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_weight="1.0">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_custom_theme_album" android:scaleType="center" />
+            <TextView android:textColor="@color/home_font_color_0" android:gravity="center|left" android:id="@id/tv_theme_custom_album" android:layout_width="wrap_content" android:layout_height="38.0dip" android:layout_marginLeft="14.0dip" android:text="@string/my_center_theme_album" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.sogou.theme.ThemeListView android:scrollbarAlwaysDrawVerticalTrack="true" android:id="@id/theme_list" android:background="@color/white" android:paddingTop="10.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@drawable/theme_list_selector" android:drawSelectorOnTop="false" android:cacheColorHint="#00000000" android:divider="@color/transparent" android:dividerHeight="0.0dip" android:layout_below="@id/ll_theme_custom_options" />
+</RelativeLayout>

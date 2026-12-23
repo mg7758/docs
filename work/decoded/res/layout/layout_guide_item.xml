@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/selector_bg_guide_item" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:descendantFocusability="afterDescendants" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_guide_item_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="9.0dip" android:layout_marginRight="9.0dip" android:layout_marginBottom="8.0dip" android:scaleType="center" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/color_guide_text_selector" android:id="@id/tv_guide_item_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/guide_py9" />
+</LinearLayout>

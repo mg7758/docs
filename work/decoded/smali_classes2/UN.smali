@@ -1,0 +1,148 @@
+.class public LUN;
+.super Ljava/lang/Object;
+.source "SogouSource"
+
+
+# static fields
+.field public static changeQuickRedirect:Lcom/meituan/robust/ChangeQuickRedirect;
+
+
+# instance fields
+.field public body:Ljava/lang/String;
+
+.field public encrypt:Z
+
+.field public method:I
+
+.field public url:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;ILjava/lang/String;Z)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    iput-object p1, p0, LUN;->url:Ljava/lang/String;
+
+    .line 3
+    iput p2, p0, LUN;->method:I
+
+    .line 4
+    iput-object p3, p0, LUN;->body:Ljava/lang/String;
+
+    .line 5
+    iput-boolean p4, p0, LUN;->encrypt:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public toString()Ljava/lang/String;
+    .locals 9
+
+    const/16 v0, 0x567f
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->i(I)V
+
+    const/4 v1, 0x0
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    sget-object v4, LUN;->changeQuickRedirect:Lcom/meituan/robust/ChangeQuickRedirect;
+
+    new-array v7, v1, [Ljava/lang/Class;
+
+    const-class v8, Ljava/lang/String;
+
+    const/4 v5, 0x0
+
+    const/16 v6, 0x1d4a
+
+    move-object v3, p0
+
+    invoke-static/range {v2 .. v8}, Lcom/meituan/robust/PatchProxy;->proxy([Ljava/lang/Object;Ljava/lang/Object;Lcom/meituan/robust/ChangeQuickRedirect;ZI[Ljava/lang/Class;Ljava/lang/Class;)Lcom/meituan/robust/PatchProxyResult;
+
+    move-result-object v1
+
+    iget-boolean v2, v1, Lcom/meituan/robust/PatchProxyResult;->isSupported:Z
+
+    if-eqz v2, :cond_0
+
+    iget-object v1, v1, Lcom/meituan/robust/PatchProxyResult;->result:Ljava/lang/Object;
+
+    check-cast v1, Ljava/lang/String;
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-object v1
+
+    .line 1
+    :cond_0
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "DebugRequestConfig{url=\'"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v2, p0, LUN;->url:Ljava/lang/String;
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/16 v2, 0x27
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    const-string v3, ", method="
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v3, p0, LUN;->method:I
+
+    if-nez v3, :cond_1
+
+    const-string v3, "get"
+
+    goto :goto_0
+
+    :cond_1
+    const-string v3, "post"
+
+    :goto_0
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, ", encrypt="
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v3, p0, LUN;->encrypt:Z
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v3, ", body=\'"
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v3, p0, LUN;->body:Ljava/lang/String;
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    const/16 v2, 0x7d
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-object v1
+.end method

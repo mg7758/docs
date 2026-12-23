@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/cropimage_view" android:background="@color/wallpaper_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/crop_image_button_area" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="fill_parent" android:layout_height="70.0dip" android:layout_alignParentBottom="true">
+        <Button android:textSize="18.0sp" android:textColor="#ff5f6267" android:id="@id/crop_image_cancel" android:background="@drawable/button_white" android:layout_width="0.0dip" android:layout_height="45.0dip" android:layout_marginLeft="25.0dip" android:layout_marginRight="25.0dip" android:text="@string/cancel" android:layout_weight="1.0" style="?android:borderlessButtonStyle" />
+        <Button android:textSize="18.0sp" android:textColor="@color/white" android:id="@id/crop_image_ok" android:background="@drawable/button_orange" android:layout_width="0.0dip" android:layout_height="45.0dip" android:layout_marginLeft="25.0dip" android:layout_marginRight="25.0dip" android:text="@string/ok" android:layout_weight="1.0" style="?android:borderlessButtonStyle" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/crop_image_button_area">
+        <view android:id="@id/crop_image_image" android:layout_width="fill_parent" android:layout_height="fill_parent" class="com.sohu.inputmethod.wallpaper.CropImageView" />
+    </LinearLayout>
+</RelativeLayout>

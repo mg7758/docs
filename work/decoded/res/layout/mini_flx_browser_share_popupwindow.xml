@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/translucent_background" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/content" android:background="@drawable/mini_share_popupwidow_background" android:layout_width="fill_parent" android:layout_height="169.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="#ff777777" android:gravity="center" android:id="@id/share_hint" android:background="#fff8f8f8" android:layout_width="fill_parent" android:layout_height="30.0dip" android:text="@string/flx_popup_share_title" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/share_icon" android:layout_width="fill_parent" android:layout_height="65.0dip" android:layout_marginTop="14.0dip" android:layout_below="@id/share_hint">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="84.0dip" android:layout_height="wrap_content">
+                <ImageView android:id="@id/wx_share_btn" android:clickable="true" android:layout_width="45.0dip" android:layout_height="45.0dip" android:src="@drawable/flx_share_wx" />
+                <TextView android:textSize="12.0dip" android:textColor="#ffadadad" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="@string/flx_share_to_weixin" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="84.0dip" android:layout_height="wrap_content">
+                <ImageView android:id="@id/qq_share_btn" android:clickable="true" android:layout_width="45.0dip" android:layout_height="45.0dip" android:src="@drawable/flx_share_qq" />
+                <TextView android:textSize="12.0dip" android:textColor="#ffadadad" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="@string/flx_share_to_qq" />
+            </LinearLayout>
+        </LinearLayout>
+        <Button android:textSize="16.0dip" android:textColor="#ff5f6267" android:gravity="center" android:id="@id/dismiss" android:background="@drawable/button_white" android:layout_width="280.0dip" android:layout_height="30.0dip" android:layout_marginTop="16.0dip" android:text="@string/title_cell_cancel_button" android:layout_below="@id/share_icon" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</RelativeLayout>

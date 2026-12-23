@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Symbols>
+    <Category column="1" comment="" name="UserDefinedCN" user="true">
+        <Symbol text="，" />
+        <Symbol text="。" />
+        <Symbol text="？" />
+        <Symbol text="！" />
+        <Symbol text="…" />
+        <Symbol text="：" />
+        <Symbol text="；" />
+        <Symbol text="~" />
+        <Symbol text="." />
+        <Symbol text="-" />
+        <Symbol text="\@" />
+    </Category>
+    <Category column="1" comment="" name="UserDefinedEN" user="true">
+        <Symbol text="," />
+        <Symbol text="." />
+        <Symbol text="\@" />
+        <Symbol text=":" />
+        <Symbol text="/" />
+        <Symbol text="~" />
+        <Symbol text="-" />
+        <Symbol text="_" />
+    </Category>
+    <Category column="1" comment="" name="UserDefinedNum" user="true">
+        <Symbol text="%" />
+        <Symbol text="/" />
+        <Symbol text="-" />
+        <Symbol text="+" />
+        <Symbol text="*" />
+        <Symbol text=":" />
+        <Symbol text="\#" />
+        <Symbol text="_" />
+    </Category>
+    <Category column="1" name="Expression" user="true">
+        <Symbol text=":)" />
+        <Symbol text=":(" />
+        <Symbol text=":P" />
+        <Symbol text=":D" />
+        <Symbol text="B-)" />
+        <Symbol text="-_-!" />
+        <Symbol text="=_=" />
+        <Symbol text="+_+" />
+    </Category>
+    <Category column="1" name="URI" user="true">
+        <Symbol text="." />
+        <Symbol text="/" />
+        <Symbol text="www." />
+        <Symbol text=".com" />
+        <Symbol text=".cn" />
+        <Symbol text="http://" />
+        <Symbol text="wap." />
+        <Symbol text="ftp://" />
+    </Category>
+    <Category column="1" name="Email" user="true">
+        <Symbol text="." />
+        <Symbol text="\@" />
+        <Symbol text="-" />
+        <Symbol text="_" />
+        <Symbol text=".com" />
+        <Symbol text=".cn" />
+        <Symbol text=".net" />
+        <Symbol text=".org" />
+    </Category>
+    <Category column="1" name="Phone" user="true">
+        <Symbol text="+" />
+        <Symbol text="." />
+        <Symbol text="*" />
+        <Symbol text="\#" />
+        <Symbol text="-" />
+        <Symbol text="(" />
+        <Symbol text=")" />
+        <Symbol text="P" />
+    </Category>
+    <Category column="1" name="DateTime" user="true">
+        <Symbol text=":" />
+        <Symbol text="/" />
+        <Symbol text="-" />
+        <Symbol text="." />
+        <Symbol text="+" />
+        <Symbol text="," />
+        <Symbol text="am" />
+        <Symbol text="pm" />
+    </Category>
+    <Category column="1" name="KoreanNine" user="true">
+        <Symbol text="," />
+        <Symbol text="." />
+        <Symbol text="\?" />
+        <Symbol text="~" />
+        <Symbol text="!" />
+        <Symbol text=":" />
+        <Symbol text=";" />
+        <Symbol text="-" />
+        <Symbol text="\@" />
+    </Category>
+</Symbols>

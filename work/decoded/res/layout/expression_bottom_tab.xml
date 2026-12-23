@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="@drawable/expression_tab_bg" android:layout_width="fill_parent" android:layout_height="36.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/top_divider_line" android:background="@color/top_separate_line_color" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <com.sogou.expressionplugin.expression.tab.ExpressionTabImageView android:id="@id/expression_collect_button" android:layout_width="54.0dip" android:layout_height="36.0dip" />
+    <com.sogou.expressionplugin.ui.view.bottom.ExpBottomMenuRV android:id="@id/rv_menu" android:scrollbars="none" android:fadingEdge="horizontal" android:fadingEdgeLength="5.0dip" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="54.0dip" android:layout_marginRight="52.0dip" android:overScrollMode="never" />
+    <View android:layout_gravity="right" android:id="@id/expression_tab_separate_line_shadow" android:background="@drawable/expression_tab_separate_line" android:layout_width="4.0dip" android:layout_height="fill_parent" android:layout_marginRight="52.0dip" />
+    <View android:layout_gravity="right" android:id="@id/expression_tab_separate_line" android:background="@color/expression_symbol_panel_divider" android:layout_width="1.0px" android:layout_height="fill_parent" android:layout_marginRight="52.0dip" />
+    <View android:id="@id/expression_tab_collect_separate_line" android:background="@color/expression_symbol_panel_divider" android:layout_width="1.0px" android:layout_height="fill_parent" android:layout_marginLeft="54.0dip" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" />
+</merge>

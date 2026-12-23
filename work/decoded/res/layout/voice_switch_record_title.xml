@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/custom_dialog_content_text_color" android:ellipsize="end" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.699982dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="5.0dip" android:maxWidth="84.0dip" android:maxLines="1" android:layout_alignParentTop="true" />
+    <View android:layout_gravity="center_horizontal" android:id="@id/line" android:background="@drawable/voice_round_line" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_marginLeft="22.0dip" android:layout_marginRight="22.0dip" android:layout_below="@id/title" android:layout_centerHorizontal="true" />
+</RelativeLayout>

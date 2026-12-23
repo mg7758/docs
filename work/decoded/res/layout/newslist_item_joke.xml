@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/joke_item" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:id="@id/joke_item_nopic" layout="@layout/newslist_item_nopic" />
+        <include android:id="@id/joke_item_onepic" layout="@layout/newslist_item_onesmallpic" />
+        <include android:id="@id/joke_item_threepic" layout="@layout/newslist_item_threepic" />
+    </FrameLayout>
+</LinearLayout>

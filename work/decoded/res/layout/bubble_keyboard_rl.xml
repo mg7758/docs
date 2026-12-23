@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/bubble_bottom_line" android:background="#ffc8c8c8" android:layout_width="fill_parent" android:layout_height="0.30000007dip" android:layout_above="@id/bubble_bottom_rv" />
+    <com.sohu.inputmethod.bubble.keyboard.BubbleBottomMenuRv android:orientation="horizontal" android:id="@id/bubble_bottom_rv" android:layout_width="fill_parent" android:layout_height="37.0dip" android:layout_alignParentBottom="true" />
+    <com.sohu.inputmethod.bubble.keyboard.BubbleRecyclerView android:id="@id/bubble_rv" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/bubble_bottom_line" />
+    <com.sogou.common_components.ui.SogouKeyboardErrorPage android:id="@id/bubble_keyboard_error" android:background="#fffefefe" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <View android:id="@id/clipboard_topline" android:background="@drawable/platform_shadow_up" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_below="@id/bubble_rv" android:layout_alignParentTop="true" />
+</merge>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/item_highlight_bkg" android:clickable="true" android:layout_width="fill_parent" android:layout_height="80.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/appIcon" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginLeft="13.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="10.0dip" android:layout_centerVertical="true" />
+    <TextView android:textSize="16.0sp" android:textColor="#ff111111" android:ellipsize="end" android:id="@id/appName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="19.0dip" android:maxEms="8" android:singleLine="true" android:includeFontPadding="false" android:layout_toRightOf="@id/appIcon" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/gray_aa" android:ellipsize="end" android:id="@id/appDescription" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:singleLine="true" android:includeFontPadding="false" android:drawableLeft="@drawable/icon_tuiguang" android:drawablePadding="5.0dip" android:layout_toLeftOf="@id/downlayout" android:layout_toRightOf="@id/appIcon" android:layout_below="@id/appName" />
+    <LinearLayout android:gravity="right" android:id="@id/downlayout" android:layout_width="80.0dip" android:layout_height="fill_parent" android:layout_marginRight="13.0dip" android:minWidth="80.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <com.sogou.androidtool.view.MultiStateButton android:layout_gravity="center_vertical" android:id="@id/downloadButton" android:layout_width="63.0dip" android:layout_height="29.0dip" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_vpa_settings" android:key="@string/vpa_settings_entry" android:summary="@string/sum_vpa_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

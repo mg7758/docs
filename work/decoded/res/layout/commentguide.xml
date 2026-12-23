@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/comment_guide_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/comment_guide_big_icon" android:layout_width="320.0dip" android:layout_height="146.0dip">
+        <ImageView android:id="@id/btn_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/comment_guide_close" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <RelativeLayout android:background="@color/white" android:layout_width="320.0dip" android:layout_height="114.0dip">
+        <TextView android:textSize="18.0sp" android:textColor="#ff333333" android:id="@id/comment_guide_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="16.0sp" android:textColor="#ff5f6267" android:gravity="center" android:id="@id/btn_left" android:background="@drawable/comment_guide_btn_bg_left" android:layout_width="137.0dip" android:layout_height="37.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="30.0dip" android:text="吐槽一下" android:layout_below="@id/comment_guide_text" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/btn_right" android:background="@drawable/comment_guide_btn_bg_right" android:focusable="true" android:clickable="true" android:layout_width="137.0dip" android:layout_height="37.0dip" android:layout_marginLeft="14.0dip" android:text="五星鼓励" android:layout_toRightOf="@id/btn_left" android:layout_alignTop="@id/btn_left" />
+    </RelativeLayout>
+</LinearLayout>

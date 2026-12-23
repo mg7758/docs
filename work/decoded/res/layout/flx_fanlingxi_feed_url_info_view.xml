@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/flx_feed_move_imageview" android:background="@drawable/flx_feed_layout_move_bar_background" android:layout_width="fill_parent" android:layout_height="21.0dip" />
+    <include android:id="@id/flx_feed_view_front_bar" android:layout_width="fill_parent" android:layout_height="38.0dip" android:layout_below="@id/flx_feed_move_imageview" layout="@layout/flx_fanlingxi_feed_news_head_layout" />
+    <RelativeLayout android:id="@id/flx_news_webview_parent_layout" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/flx_feed_view_front_bar" />
+    <ProgressBar android:id="@id/flx_feed_url_loading_bar" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0dip" android:max="100" android:progress="0" android:secondaryProgress="0" android:layout_below="@id/flx_feed_view_front_bar" style="@style/flx_video_player_progressbar" />
+    <com.sohu.inputmethod.flx.feedflow.view.FeedLoadingLayout android:id="@id/flx_feed_flow_loading_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/flx_feed_view_front_bar" />
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <android.support.v7.widget.RecyclerView android:id="@id/flx_pager_recycler_view" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" android:splitMotionEvents="false" />
+    <ImageView android:id="@id/flx_feed_fun_share_image" android:visibility="gone" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip" android:src="@drawable/flx_feed_fun_share" android:layout_alignBottom="@id/flx_pager_recycler_view" android:layout_alignParentRight="true" />
+    <include android:id="@id/flx_pager_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignLeft="@id/flx_pager_recycler_view" android:layout_alignTop="@id/flx_pager_recycler_view" android:layout_alignRight="@id/flx_pager_recycler_view" android:layout_alignBottom="@id/flx_pager_recycler_view" layout="@layout/flx_mini_program_loading_layout" />
+</RelativeLayout>

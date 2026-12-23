@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dip" android:textColor="@color/select_tab_text_color" android:id="@id/tab_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/indicator" android:layout_width="10.0dip" android:layout_height="3.0dip" android:src="@drawable/selector_home_underline" android:text="TextView" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

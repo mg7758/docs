@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/white" android:focusable="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/plugin_loading_header" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/plugin_loading_header" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/plugin_load_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/plugin_loading_header">
+        <ImageView android:id="@id/plugin_loading_activity_im" android:background="@drawable/wz_failed" android:layout_width="100.0dip" android:layout_height="100.0dip" />
+        <TextView android:textColor="@color/black" android:gravity="center" android:focusable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/plugin_load_failed_msg" />
+    </LinearLayout>
+</RelativeLayout>

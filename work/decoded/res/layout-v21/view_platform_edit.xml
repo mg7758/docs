@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/layout_container" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/bg_candidate_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitXY" />
+    <ImageView android:id="@id/bg_container_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitXY" />
+    <RelativeLayout android:id="@id/rl_platform_fuction" android:background="@null" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_alignParentTop="true">
+        <RelativeLayout android:id="@id/rl_candidate_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/iv_platform_logo" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+            <android.support.v7.widget.RecyclerView android:orientation="horizontal" android:id="@id/rv_platform_function_container" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_toLeftOf="@id/iv_platform_close" android:layout_toRightOf="@id/iv_platform_logo" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_platform_modify" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="10.0dip" android:layout_toLeftOf="@id/v_divide">
+                <ImageView android:id="@id/iv_platform_modify" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_platform_modify" />
+                <TextView android:id="@id/tv_platform_modify" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/custom_function_title" />
+            </LinearLayout>
+            <ImageView android:id="@id/v_divide" android:layout_width="1.0px" android:layout_height="fill_parent" android:layout_marginRight="10.0dip" android:layout_toLeftOf="@id/iv_platform_close" android:alpha="20.0" />
+            <ImageView android:id="@id/iv_platform_close" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/composing_editor_back" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/rl_platform_container" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" android:layout_below="@id/rl_platform_fuction">
+        <android.support.v7.widget.RecyclerView android:id="@id/rv_platform_container" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/rl_platform_buttons" android:layout_alignParentTop="true" />
+        <View android:id="@id/v_platform_btn_divider" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_above="@id/rl_platform_buttons" />
+        <RelativeLayout android:id="@id/rl_platform_buttons" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_alignParentBottom="true" android:elevation="2.0dip">
+            <TextView android:textColor="@color/platform_orange" android:gravity="center" android:id="@id/tv_platform_default" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/setting_reset_default" android:layout_alignParentLeft="true" />
+            <Button android:textColor="@color/platform_orange" android:gravity="center" android:id="@id/btn_platform_cancel" android:background="@drawable/button_change_number_login" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/button_cancel" android:layout_toLeftOf="@id/btn_platform_confirm" style="?android:borderlessButtonStyle" />
+            <Button android:textColor="@color/white" android:gravity="center" android:id="@id/btn_platform_confirm" android:background="@drawable/button_orange" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_keyboard_resize_ok_button" android:layout_alignParentRight="true" style="?android:borderlessButtonStyle" />
+            <View android:id="@id/v_platform_cancel" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignLeft="@id/btn_platform_cancel" android:layout_alignTop="@id/btn_platform_cancel" android:layout_alignRight="@id/btn_platform_cancel" android:layout_alignBottom="@id/btn_platform_cancel" />
+            <View android:id="@id/v_platform_confirm" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignLeft="@id/btn_platform_confirm" android:layout_alignTop="@id/btn_platform_confirm" android:layout_alignRight="@id/btn_platform_confirm" android:layout_alignBottom="@id/btn_platform_confirm" />
+            <TextView android:gravity="center" android:id="@id/tv_platform_default_f" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/setting_reset_default" android:layout_alignLeft="@id/tv_platform_default" android:layout_alignTop="@id/tv_platform_default" android:layout_alignRight="@id/tv_platform_default" android:layout_alignBottom="@id/tv_platform_default" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

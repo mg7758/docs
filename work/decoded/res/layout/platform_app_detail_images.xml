@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/platform_app_detail_images_bg" android:padding="1.0dip" android:layout_width="106.0dip" android:layout_height="fill_parent" android:layout_marginRight="4.0dip">
+        <ImageView android:id="@id/platform_app_detail_image" android:background="@drawable/temp_no_img_s" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/platform_app_detail_image_default_ly" android:background="@drawable/platform_app_detail_images_default_bg" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/platform_app_detail_default_image" android:background="@drawable/platform_app_detail_default_image" android:layout_width="40.0dip" android:layout_height="40.0dip" />
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/platform_app_detail_image_refresh_ly" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="48.0dip">
+                <ImageView android:id="@id/platform_app_detail_image_refresh_image" android:background="@drawable/refresh_enable" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginRight="3.0dip" />
+                <TextView android:textAppearance="?android:textAppearanceMedium" android:textSize="12.0sp" android:textColor="#ff878787" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/platform_app_detail_images_reload" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

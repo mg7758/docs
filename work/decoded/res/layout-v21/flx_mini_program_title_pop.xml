@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#00ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/fanlingxi_mini_program_title_pop_trangle" android:layout_width="126.0dip" android:layout_height="5.5999756dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:elevation="5.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/flx_mini_program_title_pop_share" android:background="@drawable/flx_mini_program_title_pop_share_selector" android:focusable="true" android:clickable="true" android:layout_width="126.0dip" android:layout_height="46.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:elevation="5.0dip">
+        <View android:background="@drawable/fanlingxi_mini_program_title_pop_share" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="14.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff616161" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="分享" android:includeFontPadding="false" android:letterSpacing="0.0" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/flx_mini_program_title_pop_edit" android:background="@drawable/flx_mini_program_title_pop_edit_selector" android:focusable="true" android:clickable="true" android:layout_width="126.0dip" android:layout_height="46.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="10.0dip" android:elevation="5.0dip">
+        <View android:background="@drawable/fanlingxi_mini_program_title_pop_edit" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="14.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff616161" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="定制工具栏" android:includeFontPadding="false" android:letterSpacing="0.0" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="200">
+        <layer-list>
+            <item android:drawable="@drawable/keyboard_loading_animation_background" />
+            <item android:drawable="@drawable/keyboard_loading_animation_1" />
+        </layer-list>
+    </item>
+    <item android:duration="200">
+        <layer-list>
+            <item android:drawable="@drawable/keyboard_loading_animation_background" />
+            <item android:drawable="@drawable/keyboard_loading_animation_2" />
+        </layer-list>
+    </item>
+    <item android:duration="200">
+        <layer-list>
+            <item android:drawable="@drawable/keyboard_loading_animation_background" />
+            <item android:drawable="@drawable/keyboard_loading_animation_3" />
+        </layer-list>
+    </item>
+</animation-list>

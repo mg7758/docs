@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+        <ImageView android:layout_gravity="center|top" android:id="@id/flx_footer_arrow" android:visibility="visible" android:layout_width="12.699982dip" android:layout_height="20.699982dip" android:src="@drawable/feed_flow_refresh_arrow_up" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:gravity="center|top" android:id="@id/flx_footer_loading_text" android:layout_width="wrap_content" android:layout_height="20.699982dip" android:layout_marginLeft="7.0dip" android:text="上拉返回列表" />
+    </LinearLayout>
+</RelativeLayout>

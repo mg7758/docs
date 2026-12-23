@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/sixty_percent_black_transparent" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/foreign_keyboards_content" android:background="@color/white" android:paddingBottom="@dimen/voice_setting_padding_bottom" android:layout_width="@dimen/sogou_dialog_voice_setting_width" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/foreign_title_linear" android:layout_width="fill_parent" android:layout_height="@dimen/sogou_dialog_title_height">
+            <ImageView android:id="@id/foreign_iv_title_logo" android:layout_width="@dimen/sogou_dialog_title_logo_height" android:layout_height="@dimen/sogou_dialog_title_logo_height" android:layout_marginLeft="@dimen/sogou_dialog_title_logo_margin_left" android:layout_marginRight="@dimen/sogou_dialog_title_logo_margin_right" android:src="@drawable/setting_popupview_logo" android:scaleType="centerInside" />
+            <TextView android:textSize="@dimen/sogou_dialog_title_font_size" android:textColor="@color/sogou_dialog_title_color" android:id="@id/foreign_tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/foreign_keyboard_select_title" android:layout_centerVertical="true" />
+        </LinearLayout>
+        <View android:id="@id/foreign_devider" android:background="@color/sogou_dialog_divideline_color" android:layout_width="fill_parent" android:layout_height="@dimen/language_choice_item_dividing_line_size" />
+        <ListView android:id="@id/foreign_choice_detail_item" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:divider="@null" android:dividerHeight="@dimen/language_choice_item_margin_top" android:overScrollMode="never" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_item" android:background="@drawable/tgl_square_item_white_bg" android:layout_width="@dimen/tgl_search_result_biaoqingbao_item_width" android:layout_height="@dimen/tgl_search_result_biaoqingbao_rv_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sdk.doutu.bitmap.view.GifView android:id="@id/giv_cover" android:layout_width="@dimen/tgl_search_result_biaoqingbao_item_width" android:layout_height="@dimen/tgl_search_result_biaoqingbao_item_width" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/commen_black_text_color_80" android:ellipsize="end" android:gravity="center" android:id="@id/tv_name" android:layout_width="@dimen/tgl_search_result_biaoqingbao_item_width" android:layout_height="17.0dip" android:layout_marginTop="67.0dip" android:maxLines="1" />
+    <TextView android:textSize="10.0dip" android:textColor="@color/white" android:gravity="center" android:layout_gravity="right" android:id="@id/tv_set_icon" android:background="@drawable/search_result_set_icon" android:layout_width="24.0dip" android:layout_height="13.0dip" android:text="@string/search_result_set_note" />
+</FrameLayout>

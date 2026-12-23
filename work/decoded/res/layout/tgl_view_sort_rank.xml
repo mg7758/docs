@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_content" android:paddingLeft="@dimen/index_navigator_padding_left" android:paddingTop="22.0dip" android:paddingRight="@dimen/index_navigator_padding_left" android:clipChildren="true" android:layout_width="fill_parent" android:layout_height="@dimen/index_navigator_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="11.0dip" android:textColor="#ff606060" android:gravity="center_horizontal" android:id="@id/tv_shen_pei_tu" android:layout_width="@dimen/index_navigator_icon_width" android:layout_height="fill_parent" android:text="神配图" android:drawableTop="@drawable/tgl_index_shenpeitu" android:drawablePadding="1.0dip" />
+    <TextView android:textSize="11.0dip" android:textColor="#ff606060" android:gravity="center_horizontal" android:id="@id/tv_exp_boom" android:layout_width="@dimen/index_navigator_icon_width" android:layout_height="fill_parent" android:text="@string/tgl_exp_boom" android:drawableTop="@drawable/tgl_index_exp_boom" android:drawablePadding="1.0dip" />
+    <TextView android:textSize="11.0dip" android:textColor="#ff606060" android:gravity="center_horizontal" android:id="@id/tv_sort" android:layout_width="@dimen/index_navigator_icon_width" android:layout_height="wrap_content" android:text="分类" android:drawableTop="@drawable/tgl_index_sort" android:drawablePadding="1.0dip" />
+    <TextView android:textSize="11.0dip" android:textColor="#ff606060" android:gravity="center_horizontal" android:id="@id/tv_diy" android:layout_width="@dimen/index_navigator_icon_width" android:layout_height="fill_parent" android:text="暴漫DIY" android:drawableTop="@drawable/tgl_index_diy" android:drawablePadding="1.0dip" />
+</FrameLayout>

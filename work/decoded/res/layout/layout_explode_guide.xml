@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/seventy_percent_black_transparent" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/close_btn" android:layout_width="44.0dip" android:layout_height="44.0dip" android:src="@drawable/selector_trick_close" android:scaleType="center" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <RelativeLayout android:gravity="center" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/iv_explode_guide" android:layout_width="240.0dip" android:layout_height="160.0dip" android:src="@drawable/ic_explode_guide" />
+    </RelativeLayout>
+</RelativeLayout>

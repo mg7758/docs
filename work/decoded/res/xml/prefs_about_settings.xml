@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_about"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceScreen android:title="@string/version_information">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.AboutActivity" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_sms_share" android:key="@string/pref_sms_share" android:summary="@string/sum_sms_share" />
+    <PreferenceScreen android:title="@string/txt_privacy_declaration" android:key="@string/pref_user_privacy_screen" />
+    <PreferenceScreen android:title="@string/txt_user_protocol" android:key="@string/pref_user_agreement_screen" />
+    <PreferenceScreen android:title="@string/title_permission_declaration">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.PermissionDeclarationActivity" />
+    </PreferenceScreen>
+</PreferenceScreen>

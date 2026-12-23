@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sogou.lib_image.imagepreview.view.DragCloseContainer android:gravity="center" android:orientation="vertical" android:id="@id/drag_container" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.sogou.lib_image.imagepreview.view.ScaleView android:id="@id/gif_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerInside" />
+        <ImageView android:id="@id/preview_error_page" android:background="#ff0f0f0f" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="240.0dip" android:layout_marginBottom="240.0dip" />
+    </com.sogou.lib_image.imagepreview.view.DragCloseContainer>
+    <ProgressBar android:layout_gravity="center" android:id="@id/progress_view" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+</FrameLayout>

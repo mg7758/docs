@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <android.support.v7.widget.RecyclerView android:id="@id/rv" android:layout_width="fill_parent" android:layout_height="89.0dip" android:layout_marginTop="@dimen/boom_model_height" />
+    <TextView android:textSize="12.0dip" android:textColor="#80323232" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/tv_tip" android:layout_width="90.0dip" android:layout_height="17.0dip" android:layout_marginBottom="22.0dip" android:text="@string/move_delete_tip" />
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/fl_delete" android:background="#e6f04b4b" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <View android:layout_gravity="center" android:background="@drawable/tgl_delete_white" android:layout_width="48.0dip" android:layout_height="48.0dip" />
+    </FrameLayout>
+</merge>

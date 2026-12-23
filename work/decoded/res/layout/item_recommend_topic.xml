@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingLeft="6.0dip" android:paddingTop="6.0dip" android:paddingRight="6.0dip" android:clickable="true" android:descendantFocusability="afterDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/color_item_divider" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_below="@id/head" />
+    <RelativeLayout android:id="@id/head" android:background="@color/m_color_item_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/image" android:background="@color/m_color_item_bg" android:layout_width="fill_parent" android:layout_height="86.0dip" android:layout_marginLeft="0.0dip" android:layout_marginTop="0.0dip" android:layout_marginRight="0.0dip" android:adjustViewBounds="true" android:layout_alignParentTop="true" />
+        <RelativeLayout android:orientation="horizontal" android:id="@id/app_list" android:layout_width="fill_parent" android:layout_height="74.0dip" android:layout_marginLeft="6.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="0.0dip" android:layout_below="@id/image">
+            <LinearLayout android:orientation="horizontal" android:id="@id/gallery_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="2.0dip" android:layout_toLeftOf="@id/vertical_divider" android:layout_alignParentLeft="true" />
+            <View android:layout_gravity="center_vertical" android:id="@id/vertical_divider" android:background="@color/m_color_child_divider" android:layout_width="1.0dip" android:layout_height="60.0dip" android:layout_marginBottom="9.0dip" android:layout_toLeftOf="@id/btn_more" />
+            <LinearLayout android:id="@id/btn_more" android:background="@drawable/btn_more_selector" android:paddingLeft="12.0dip" android:clickable="true" android:layout_width="wrap_content" android:layout_height="60.0dip" android:layout_marginRight="6.0dip" android:layout_alignParentRight="true">
+                <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dip" android:src="@drawable/btn_more" />
+            </LinearLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

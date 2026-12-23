@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="44.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/candidate_multimedia" android:padding="10.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:src="@drawable/skin_maker_multimedia" android:scaleType="centerInside" android:layout_weight="1.0" />
+    <ImageView android:id="@id/candidate_expression" android:padding="10.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:src="@drawable/skin_maker_expression" android:scaleType="centerInside" android:layout_weight="1.0" />
+    <ImageView android:id="@id/candidate_switch" android:padding="10.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:src="@drawable/skin_maker_switch" android:scaleType="centerInside" android:layout_weight="1.0" />
+    <ImageView android:id="@id/candidate_voice" android:padding="10.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:src="@drawable/skin_maker_voice" android:scaleType="centerInside" android:layout_weight="1.0" />
+    <ImageView android:id="@id/candidate_fanlingxi" android:padding="10.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:src="@drawable/skin_maker_fanlingxi" android:scaleType="centerInside" android:layout_weight="1.0" />
+    <ImageView android:id="@id/candidate_close" android:padding="10.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:src="@drawable/skin_maker_close" android:scaleType="centerInside" android:layout_weight="1.0" />
+    <RelativeLayout android:id="@id/candidate_code_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/preview_candidate_code" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:textSize="20.0sp" android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="你好" android:layout_weight="1.0" />
+            <TextView android:textSize="20.0sp" android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="你敢" android:layout_weight="1.0" />
+            <TextView android:textSize="20.0sp" android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="你号" android:layout_weight="1.0" />
+            <TextView android:textSize="20.0sp" android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="你干" android:layout_weight="1.0" />
+            <TextView android:textSize="20.0sp" android:gravity="center" android:paddingRight="35.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="你喊" android:maxLines="1" android:layout_weight="1.0" />
+        </LinearLayout>
+        <ImageView android:id="@id/candidate_more" android:clickable="true" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="15.0dip" android:src="@drawable/skin_maker_close" android:scaleType="centerInside" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</LinearLayout>

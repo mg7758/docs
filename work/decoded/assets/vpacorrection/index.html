@@ -1,0 +1,239 @@
+<!DOCTYPE html ><html lang="zh-cmn-Hans"><head><meta charset="UTF-8"><title></title><meta name="keywords" content="搜狗输入法"><meta name="description" itemprop="description" content="搜狗输入法"><meta name="keywords" content="搜狗输入法" class="keyWords"><meta id="meta_share_title" itemprop="name" content="" class="share_title"><meta itemprop="image" content="" class="share_img"><meta property="og:image" content="" class="share_img"><meta name="robots" content="noindex, nofollow"><meta http-equiv="X-UA-Compatible" content="IE=10;chrome=1;"><meta name="viewport" content="width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1"><script type="text/javascript">// TODO Resize font-size
+            (function(win){
+                var normalsize = 32;
+                var html = document.getElementsByTagName("html")[0];
+                var fs = parseInt(getStyle(html, 'fontSize'));
+                function getStyle(obj, attr) {
+                    if (obj.currentStyle) {
+                        return obj.currentStyle[attr];
+                    }else {
+                        return getComputedStyle(obj, false)[attr];
+                    }
+                }
+                function setUnitA() {
+                    var ios = navigator.userAgent.match(/(iPad|iPhone|iPod)/g);
+                    if(ios){
+                        return ;
+                    }else{
+                        if(fs>0){
+                            var finalsize = normalsize / fs * normalsize;
+                            document.documentElement.style.fontSize = finalsize+"px";
+                        }else{
+                            return;
+                        }
+                    }
+                }
+                
+                var h = null;
+                window.addEventListener("resize", function () {
+                    clearTimeout(h);
+                    h = setTimeout(setUnitA, 300);
+                }, false);
+                setUnitA();
+            })(window);</script><link href="http://cdn.staticfile.org/emoji/0.2.2/emoji.css" rel="stylesheet" type="text/css"><script src="http://cdn.staticfile.org/emoji/0.2.2/emoji.js"></script><link rel="stylesheet" href="static/c/demo-3ba7a012ec.css"><script src="static/j/qq-wechat-emotion-parser-da909338ec.min.js"></script><script src="static/j/jquery.1.8-2964033253.3.min.js"></script><script src="static/j/index-9d6befe386.js?r=0"></script><style>html,body{
+        		background: rgb(239, 239, 243);
+        	}
+        	.wrapper{
+        		width: 100%;
+        		height: 100%;
+        		overflow: auto;
+        	}
+        	.bottomfixed{width: 100%;background: #fff;position: fixed;bottom: 0;left: 0;height: 43px;line-height:42px;padding-top:1px;font-size: 14px;color: rgb(51, 51, 51);
+				box-sizing: border-box;padding-left: 12px;padding-right: 10px;
+			}
+        	.content{padding: 5px 12px 43px;
+        		text-indent: 2em;font-size: 18px;line-height: 46px;color: rgb( 85, 85, 85);
+        	}
+        	.content .tag{text-indent: 0em;display: inline-block;height: 24px;line-height: 24px;padding: 6px;background: #FFFFFF;position:relative;border-radius: 5px;margin: 0 3px;color:  rgb(51, 51, 51);cursor:pointer; -webkit-touch-callout:none; -webkit-text-size-adjust:none; -webkit-tap-highlight-color:transparent; -webkit-user-select:none ;}
+        	.content .tag span{
+        		color:rgb(153, 153, 153);
+			}
+			.content .tag span.arr{
+				display: inline-block;width: 13px;height: 4px;margin:10px 2px 0;
+				background: url(./static/i/arrblack.png) no-repeat 0 0;
+				background-size: 100%;vertical-align: top;
+			}
+			.content .tag.on span{
+				color: rgba(255,255,255,0.6);
+			}
+			.content .tag.on span.arr{
+				background: url(./static/i/arrfff.png) no-repeat 0 0;background-size: 100%;
+			}
+        	.content .tag.on{
+        		background: rgb(254, 103, 46);color: #fff;
+        	}
+			.tag:after{
+				border: 1px solid #bfbfbf;
+				content: ' ';
+				width: 100%;
+				height:100%;
+				position: absolute;
+				left: -0px;
+				top: -0px;
+				-webkit-transform-origin: 0 0  ;
+				transform-origin: 0 0;
+				border-radius: 5px;
+				box-sizing: border-box;
+			}
+			.tag.on:after{
+				border-color:rgb(254, 103, 46);
+			}
+			.bottomfixed:after {
+				border-top: 1px solid #bfbfbf;
+				content: ' ';
+				display: block;
+				width: 100%;
+				position: absolute;
+				left: 0;
+				top: 0;
+				-webkit-transform-origin: left top;
+				transform-origin: left top;
+			}
+			.gcs-checkbox+label:after{
+				border: 2px solid #bfbfbf;
+				content: ' ';
+				width: 100%;
+				height:100%;
+				position: absolute;
+				left: -0px;
+				top: -0px;
+				-webkit-transform-origin: 0 0  ;
+				transform-origin: 0 0;
+				border-radius: 50%;
+				box-sizing: border-box;	
+			}
+			.gcs-checkbox:checked+label:after{
+				border-color:rgb(254, 103, 46);
+			}
+			@media only screen and (-webkit-min-device-pixel-ratio: 2.0),
+			only screen and (min--moz-device-pixel-ratio: 2.0),
+			only screen and (-o-min-device-pixel-ratio: 200/100),
+			only screen and (min-device-pixel-ratio: 2.0) {
+				.bottomfixed:after {
+					
+					-webkit-transform: scaleY(0.5);
+					transform: scaleY(0.5);
+				}
+				.tag:after{
+					width: 200%;
+					height:200%;
+					border-radius: 10px;
+					-webkit-transform: scale(0.5);
+					transform: scale(0.5);
+				}
+				.gcs-checkbox+label:after{
+					width: 200%;
+					height:200%;
+					-webkit-transform: scale(0.5);
+					transform: scale(0.5);
+				}
+			}
+
+			/* 三倍屏 适配 */
+
+			@media only screen and (-webkit-min-device-pixel-ratio: 2.5),
+			only screen and (min--moz-device-pixel-ratio: 2.5),
+			only screen and (-o-min-device-pixel-ratio: 250/100),
+			only screen and (min-device-pixel-ratio: 2.5) {
+				.bottomfixed:after{
+					-webkit-transform: scaleY(0.33333334);
+					transform: scaleY(0.33333334);
+				}
+				.tag:after{
+					width: 300%;
+					height:300%;
+					border-radius: 15px;
+					-webkit-transform: scale(0.33333334);
+					transform: scale(0.33333334);
+				}
+				.gcs-checkbox+label:after{
+					width: 300%;
+					height:300%;
+					-webkit-transform: scale(0.33333334);
+					transform: scale(0.33333334);
+				}
+			}</style><style>.unknown {
+        		padding: 0;
+				display: inline-block;
+				height: 24px;
+				line-height: 24px;
+        		background:url(./static/i/dashed.png) repeat 0 0;
+				background-size: auto 100%;
+				text-indent: 0;
+				letter-spacing: 0;
+                text-align: center;
+        	}
+        	.btn {
+        		float: right;
+    		    border-width: 0px;
+			    width: 62px;
+			    height: 30px;
+				line-height: 30px;
+			    background: rgb(187, 187, 187);
+			    border: none;
+			    border-radius: 3px;
+			    -moz-box-shadow: none;
+			    -webkit-box-shadow: none;
+			    box-shadow: none;
+			    font-size: 14px;
+			    color: #FFFFFF;
+				margin-top: 6px;
+				-webkit-user-select:none;
+				-moz-user-select:none;
+				-ms-user-select:none;
+				user-select:none;
+        	}
+			.btn.on{
+				background: rgb(254, 103, 46);
+			}
+			.btn.on:active{opacity: 0.2;}
+        	.tip {
+        		float: right;
+				line-height: 42px;
+    		    margin-right: 10px;
+				color: rgb(153,153,153);
+				font-size: 14px;
+        	}
+        	.displaynone {
+        		display: none;
+        	}
+        	.fl {
+        		float: left;
+        	}
+        	/* input[type="checkbox"] {
+        		vertical-align: middle;
+			    width: 16px;
+			    height: 17px;
+			    -webkit-appearance: radio;
+        	} */
+			input[type="checkbox"] {
+        		vertical-align: middle;
+			    width: 18px;
+			    height: 18px;
+			    -webkit-appearance: radio;
+				background: transparent;
+				border-radius: 50%;
+				border: 1px solid rgb(153, 153, 153);
+				position: relative;
+				z-index: 8;
+        	}
+			.gcs-checkbox {opacity: 0;}
+			.gcs-checkbox+label {margin-left:-18px;background-color: white;border-radius: 50%;width: 18px;height: 18px;display: inline-block;text-align: center;line-height: 16px;position: relative;}
+			.gcs-checkbox:checked+label {cursor: pointer;background:rgb( 254, 103, 46) url(./static/i/radioright.png) no-repeat 50% 50% ;background-size: 9px auto; }
+			.checkNum{color: rgb(255, 0, 0);}
+			.color68{color: rgb(68, 68, 68);}
+			.bold{font-weight: bold}
+			.counter{
+				vertical-align: top;
+			}
+			.checkboxLabel{
+				display: -webkit-flex;
+				display: flex;float: left;
+				justify-content: center;
+				align-items: center;
+			}
+			.spanfont{
+				color:rgb(68,68,68);
+				padding-left: 5px;font-size: 14px
+			}
+			.noErr{margin-right:10px;}</style></head><body><div class="wrapper"><div class="mainWrap"><div class="content"></div><div class="summary bottomfixed"><button class="btn">更改</button> <span class="counter"><label class="checkboxLabel"><input type="checkbox" id="checkAll" value="unchecked" class="gcs-checkbox color68"><label></label><span class="spanfont">全选</span></label> <span class="tip">已选中 <span class="checkNum">0</span><span class="color58">/</span><span class="counterNum color68">0</span> 处错误</span> </span><span class="noErr fr displaynone color68">没有发现错误</span></div></div></div><div style="left: -9999px; top: -9999px; position: fixed; background: url(./static/i/arrfff.png) no-repeat 0 0;"></div></body><script>document.body.addEventListener('touchstart', function () {});</script></html>

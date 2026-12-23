@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/error_content" android:layout_width="260.0dip" android:layout_height="330.0dip" android:layout_centerInParent="true">
+        <ImageView android:id="@id/error_image" android:layout_width="140.0dip" android:layout_height="140.0dip" android:src="@drawable/news_error_img_no_network" android:scaleType="centerCrop" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/sogou_error_tip_text_color" android:gravity="center" android:id="@id/error_tips" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="30.0dip" android:text="@string/news_network_unavailable" android:maxLines="2" android:includeFontPadding="false" android:layout_below="@id/error_image" android:layout_centerHorizontal="true" android:lineSpacingExtra="3.0dip" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/error_two_button_ly" android:paddingLeft="18.0dip" android:paddingRight="18.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/error_tips">
+            <TextView android:textSize="14.0dip" android:textColor="#ff5f6267" android:gravity="center" android:id="@id/error_btn_left" android:background="@drawable/button_white" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:text="@string/news_common_refresh" android:includeFontPadding="false" android:layout_weight="1.0" />
+            <TextView android:textSize="14.0dip" android:textColor="#ff5f6267" android:gravity="center" android:id="@id/error_btn_right" android:background="@drawable/button_white" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:text="@string/news_check_network" android:includeFontPadding="false" android:layout_weight="1.0" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

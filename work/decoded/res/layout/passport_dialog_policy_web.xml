@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/passport_dialog_policy_web" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_alignParentTop="true">
+            <ImageView android:id="@id/passport_dialog_policy_web_back" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/passport_btn_back" android:layout_centerVertical="true" />
+            <TextView android:textSize="18.0sp" android:textColor="@android:color/black" android:id="@id/passport_dialog_policy_web_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/passport_dialog_policy_web_back" android:layout_centerInParent="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <ProgressBar android:id="@id/passport_dialog_policy_Bar" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="3.0dip" android:progressDrawable="@drawable/passport_webview_progress" style="?android:progressBarStyleHorizontal" />
+        <WebView android:id="@id/passport_dialog_policy_webview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </LinearLayout>
+</RelativeLayout>

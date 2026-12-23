@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@color/seventy_percent_black_transparent" android:layout_width="268.0dip" android:layout_height="90.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/guide_shift_image" android:layout_width="90.0dip" android:layout_height="90.0dip" android:src="@drawable/guide_shift_image" />
+    <TextView android:textSize="24.0sp" android:textColor="@color/color_guide_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/guide_shift_click" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/color_guide_text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/guide_shift_click_tail" />
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set android:fillAfter="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <translate android:interpolator="@android:anim/accelerate_decelerate_interpolator" android:duration="100" android:fromYDelta="0.0" android:toYDelta="-30.0" />
+    <translate android:interpolator="@android:anim/accelerate_decelerate_interpolator" android:duration="100" android:startOffset="100" android:fromYDelta="0.0" android:toYDelta="42.0" />
+    <translate android:interpolator="@android:anim/accelerate_decelerate_interpolator" android:duration="100" android:startOffset="200" android:fromYDelta="0.0" android:toYDelta="-32.0" />
+    <translate android:interpolator="@android:anim/accelerate_decelerate_interpolator" android:duration="100" android:startOffset="300" android:fromYDelta="0.0" android:toYDelta="22.0" />
+    <translate android:interpolator="@android:anim/accelerate_decelerate_interpolator" android:duration="100" android:startOffset="400" android:fromYDelta="0.0" android:toYDelta="-17.0" />
+    <translate android:interpolator="@android:anim/accelerate_decelerate_interpolator" android:duration="100" android:startOffset="500" android:fromYDelta="0.0" android:toYDelta="15.0" />
+</set>

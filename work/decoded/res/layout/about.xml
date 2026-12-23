@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentTop="true" android:isScrollContainer="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="15.0dip" android:paddingTop="15.0dip" android:paddingRight="15.0dip" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textAppearance="?android:textAppearanceLarge" android:id="@id/sogouinput_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/about_row1" />
+            <TextView android:textAppearance="?android:textAppearanceLarge" android:id="@id/about_version" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/sogou_input_build" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/build_id" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/core_version_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/about_row_core_build" />
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/core_version_code" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/core_build" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/dict_version_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/about_row_dict_build" />
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/dict_version_code" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dict_build" />
+        </LinearLayout>
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/sogou_android_platform" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/about_row2" />
+        <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/sogou_copyright_url" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/about_row3" />
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/sogou_copyright" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/about_row4" />
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_official_website" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/sogou_input_offical_site" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/about_row5" />
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:autoLink="all" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/about_row6" />
+        </LinearLayout>
+        <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <TextView android:textAppearance="?android:textAppearanceSmall" android:textColorLink="#ffffffff" android:id="@id/sogou_soft_mobile_data" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/about_row7" />
+        <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <TextView android:textAppearance="?android:textAppearanceSmall" android:textColorLink="#ffffffff" android:id="@id/sogou_patch_install_status" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/about_row8" />
+    </LinearLayout>
+</ScrollView>

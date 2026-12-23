@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center" android:orientation="vertical" android:background="@color/app_bg_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center|left" android:orientation="horizontal" android:id="@id/title_bar_layout" android:background="@color/app_bg_white" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:id="@id/title_bar_back" android:background="@drawable/drawable_home_back" android:layout_width="53.0dip" android:layout_height="fill_parent">
+            <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/home_back" />
+        </LinearLayout>
+        <TextView android:textSize="18.0dip" android:textColor="@color/connect_pc_title_color" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dip" android:text="@string/home_logout_cooperation" />
+    </LinearLayout>
+    <WebView android:id="@id/coorperation_webview" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="2.0px" android:layout_below="@id/title_bar_layout" />
+    <include android:id="@id/error_page" android:background="@color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/title_bar_layout" android:layout_centerHorizontal="true" android:layout_centerVertical="true" layout="@layout/sogou_error_page" />
+    <RelativeLayout android:gravity="center" android:id="@id/loading_page" android:background="@color/white" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/title_bar_layout" android:layout_alignParentBottom="true">
+        <include android:id="@id/loading_page_running_dog" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/sogou_loading_page" />
+    </RelativeLayout>
+    <View android:background="@color/sogou_dialog_divideline_color" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_below="@id/title_bar_layout" />
+</RelativeLayout>

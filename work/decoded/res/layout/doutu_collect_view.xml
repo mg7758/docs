@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/expression_tab_layout" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_alignParentBottom="true">
+        <com.sogou.expressionplugin.expression.ExpressionTabScrollView android:orientation="horizontal" android:id="@id/expression_tab_scroll_view" android:background="@color/white" android:visibility="visible" android:scrollbars="none" android:fadingEdge="horizontal" android:fadingEdgeLength="5.0dip" android:clickable="true" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginRight="59.5dip" android:overScrollMode="never">
+            <LinearLayout android:orientation="horizontal" android:id="@id/ll_collect_pkg_tab" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </com.sogou.expressionplugin.expression.ExpressionTabScrollView>
+        <TextView android:textSize="14.0dip" android:textColor="#fffb7341" android:gravity="center" android:layout_gravity="right" android:id="@id/expression_tab_more" android:layout_width="54.0dip" android:layout_height="fill_parent" android:text="更多" />
+        <View android:layout_gravity="right" android:id="@id/expression_tab_separator_line" android:background="@drawable/expression_tab_separate_line" android:layout_width="4.0dip" android:layout_height="fill_parent" android:layout_marginRight="52.0dip" />
+        <View android:layout_gravity="right" android:id="@id/expression_tab_separate_line" android:background="@color/expression_symbol_panel_divider" android:layout_width="1.0px" android:layout_height="fill_parent" android:layout_marginRight="52.0dip" />
+    </FrameLayout>
+    <com.sogou.expressionplugin.doutu.ui.DoutuNormalRecyclerView android:id="@id/exppkg_detail_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/expression_tab_layout" />
+    <TextView android:id="@id/pkg_tab_interval" android:background="#ffbdbdbd" android:layout_width="fill_parent" android:layout_height="0.30000007dip" android:layout_above="@id/expression_tab_layout" />
+</RelativeLayout>

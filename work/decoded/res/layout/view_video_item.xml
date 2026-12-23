@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_doutu_icon" android:background="@drawable/doutu_bg_frame_1px" android:padding="1.0px" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@color/doutu_item_base" android:scaleType="centerCrop" android:layout_centerHorizontal="true"
+      xmlns:android="http://schemas.android.com/apk/res/android" />
+    <View android:layout_gravity="right" android:id="@id/view_play" android:background="@drawable/video_play" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginTop="6.299988dip" android:layout_marginRight="6.299988dip" />
+</merge>

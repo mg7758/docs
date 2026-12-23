@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#fff6f6f6" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/banner_group" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/layout_title_bar">
+        <com.sogou.common_components.ui.AutoScrollViewPager android:id="@id/banner" android:layout_width="fill_parent" android:layout_height="120.0dip" />
+        <com.sogou.common_components.ui.DotsView android:layout_gravity="bottom|center|right" android:id="@id/banner_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="14.0dip" android:layout_marginBottom="5.0dip" app:dotMargin="6.0dip" app:dotRadius="3.0dip" />
+    </FrameLayout>
+</LinearLayout>

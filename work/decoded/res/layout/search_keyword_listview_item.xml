@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@drawable/bg_searchkey_selector" android:clickable="false" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="45.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/search_keyword_item_icon" android:background="@null" android:layout_width="45.0dip" android:layout_height="45.0dip" android:scaleType="centerCrop" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/gray_11" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/search_keyword_item" android:layout_width="0.0dip" android:layout_height="42.0dip" android:ems="20" android:singleLine="true" android:layout_weight="1.0" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/search_keyword_item_remove" android:paddingLeft="10.0dip" android:paddingRight="16.0dip" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="0.0dip" android:src="@drawable/search_icon_del" />
+</LinearLayout>

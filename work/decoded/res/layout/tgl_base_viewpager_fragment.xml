@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ll_all" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tl="http://schemas.android.com/apk/res-auto">
+    <android.support.v4.view.ViewPager android:id="@id/vp_fragment" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/tgl_top_bar_item_height" />
+    <com.sdk.flyco.tablayout.SlidingTabLayout android:layout_gravity="center_horizontal" android:id="@id/stl_type" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="@dimen/tgl_top_bar_item_height" android:layout_marginTop="0.0dip" tl:tl_indicator_color="#ffffd109" tl:tl_indicator_corner_radius="4.0dip" tl:tl_indicator_height="4.0dip" tl:tl_indicator_style="NORMAL" tl:tl_indicator_width="16.0dip" tl:tl_indicator_width_equal_title="true" tl:tl_tab_padding="13.25dip" tl:tl_tab_space_equal="false" tl:tl_textSelectColor="@color/commen_black_text_color" tl:tl_textUnselectColor="#ff909090" tl:tl_textsize="15.0dip" tl:tl_two_tab_center="false" tl:tl_underline_color="#ffe9e9e9" tl:tl_underline_height="0.0dip" />
+</FrameLayout>

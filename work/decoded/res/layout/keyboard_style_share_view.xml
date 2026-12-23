@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/share_view_root" android:background="@drawable/shape_keyboard_style_view_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0dip" android:textColor="@color/white_gray" android:gravity="center" android:id="@id/share_close" android:background="@drawable/shape_keyboard_style_view_close_bg" android:layout_width="fill_parent" android:layout_height="43.0dip" android:text="@string/cancel" android:layout_alignParentBottom="true" />
+    <RelativeLayout android:id="@id/rl_share_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.649994dip" android:layout_marginTop="46.299988dip" android:layout_marginRight="16.649994dip" android:layout_marginBottom="43.0dip" android:layout_above="@id/share_close">
+        <RelativeLayout android:id="@id/rl_share_title" android:layout_width="fill_parent" android:layout_height="16.0dip" android:layout_centerHorizontal="true">
+            <TextView android:textSize="13.0dip" android:textColor="@color/white_gray" android:gravity="center" android:id="@id/tv_share_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lib_share_title" android:layout_centerHorizontal="true" />
+            <View android:id="@id/v_line_left" android:background="@color/theme_share_divider" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="9.0dip" android:layout_marginRight="20.0dip" android:layout_toLeftOf="@id/tv_share_title" android:layout_centerVertical="true" />
+            <View android:id="@id/v_line_right" android:background="@color/theme_share_divider" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="20.0dip" android:layout_marginRight="9.0dip" android:layout_toRightOf="@id/tv_share_title" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <android.support.v4.view.ViewPager android:id="@id/share_viewpager" android:layout_width="fill_parent" android:layout_height="88.0dip" android:layout_below="@id/rl_share_title" android:overScrollMode="never" />
+    </RelativeLayout>
+    <com.sogou.common_components.ui.DotsView android:id="@id/page_indicator" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.699982dip" android:layout_above="@id/share_close" android:layout_centerHorizontal="true" app:dotMargin="6.0dip" app:dotRadius="2.5dip" app:selectedDotColor="#4c000000" app:unSelectedDotColor="#19000000" />
+</RelativeLayout>

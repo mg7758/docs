@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_result_all" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sdk.doutu.design.CoordinatorLayout android:id="@id/cl_all" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.sdk.doutu.design.AppBarLayout android:id="@id/appbar" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.sdk.doutu.design.CollapsingToolbarLayout android:id="@id/collapsingToolbar" android:layout_width="fill_parent" android:layout_height="fill_parent" app:tgl_layout_scrollFlags="scroll">
+                <FrameLayout android:id="@id/fl_result_header" android:background="@android:color/white" android:paddingTop="17.0dip" android:layout_width="fill_parent" android:layout_height="168.0dip">
+                    <TextView android:textSize="14.0dip" android:textColor="@color/commen_black_text_color_80" android:gravity="center_vertical" android:id="@id/tv_header_name" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginLeft="@dimen/tgl_page_left_right_padding" android:text="@string/tgl_relate_biaoqing" android:drawableLeft="@drawable/related_package_icon" android:drawablePadding="4.0dip" />
+                    <android.support.v7.widget.RecyclerView android:id="@id/rv_relate_biaoqingbao" android:layout_width="fill_parent" android:layout_height="@dimen/tgl_search_result_biaoqingbao_rv_height" android:layout_marginLeft="@dimen/tgl_page_left_right_padding" android:layout_marginTop="32.0dip" android:layout_marginRight="@dimen/tgl_page_left_right_padding" />
+                    <TextView android:textSize="14.0dip" android:textColor="@color/commen_black_text_color" android:gravity="left" android:layout_gravity="bottom" android:background="@android:color/white" android:paddingTop="6.0dip" android:paddingBottom="2.0dip" android:layout_width="fill_parent" android:layout_height="28.0dip" android:layout_marginLeft="@dimen/tgl_page_left_right_padding" android:text="@string/tgl_search_choose_title" android:drawableLeft="@drawable/search_result_biaoqing_icon" android:drawablePadding="4.0dip" />
+                </FrameLayout>
+            </com.sdk.doutu.design.CollapsingToolbarLayout>
+            <android.support.v7.widget.RecyclerView android:id="@id/rv_search_filter" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="46.0dip" />
+        </com.sdk.doutu.design.AppBarLayout>
+        <FrameLayout android:id="@id/fl_search_result" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/tgl_appbar_scrolling_view_behavior" />
+    </com.sdk.doutu.design.CoordinatorLayout>
+</FrameLayout>

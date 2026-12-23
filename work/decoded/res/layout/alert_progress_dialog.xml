@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/alert_dialog_top" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/progress_area" android:layout_width="fill_parent" android:layout_height="@dimen/sogou_dialog_content_height_5" android:layout_marginTop="@dimen/sogou_dialog_title_logo_margin_top">
+        <ProgressBar android:id="@id/progress" android:paddingLeft="@dimen/sogou_dialog_title_logo_margin_left" android:paddingRight="@dimen/sogou_dialog_title_logo_margin_left" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true" android:layout_centerVertical="true" style="?android:progressBarStyleHorizontal" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/progress_info" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/progress_area">
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:gravity="center_vertical" android:id="@id/progress_percent" android:paddingLeft="@dimen/sogou_dialog_title_logo_margin_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" " android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:gravity="center_vertical" android:id="@id/progress_number" android:paddingRight="@dimen/sogou_dialog_title_logo_margin_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" " android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <TextView android:textAppearance="?android:textAppearanceMedium" android:layout_gravity="center_vertical" android:id="@android:id/message" android:paddingTop="@dimen/sogou_dialog_title_logo_margin_top" android:paddingBottom="@dimen/sogou_dialog_title_logo_margin_top" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sogou_dialog_title_logo_margin_left" android:layout_marginRight="@dimen/sogou_dialog_title_logo_margin_left" android:text="" android:layout_below="@id/progress_info" android:layout_alignParentLeft="true" />
+</RelativeLayout>

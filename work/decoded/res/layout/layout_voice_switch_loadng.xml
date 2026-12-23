@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:layout_gravity="center" android:id="@id/iv_loading" android:layout_width="20.0dip" android:layout_height="20.0dip" android:scaleType="centerCrop" android:indeterminateDrawable="@drawable/voice_switch_load" style="?android:progressBarStyle" />
+    <TextView android:textSize="14.0dip" android:textColor="#ff8f8f8f" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="19.0dip" android:text="启动中" />
+</LinearLayout>

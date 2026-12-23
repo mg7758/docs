@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/pre_card_header" android:layout_width="fill_parent" android:layout_height="54.0dip" layout="@layout/community_card_header_top" />
+    <TextView android:id="@id/no_header_divider" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="24.0dip" />
+    <com.sogou.inputmethod.community.ui.view.VoiceView android:id="@id/card_voice_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="49.0dip" android:layout_marginLeft="10.0dip" android:layout_marginBottom="4.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:id="@id/tv_card_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="\#上班时,女朋友发消息说xxxx" android:maxLines="3" />
+    <com.sogou.common_components.ui.image.CornerImageView android:id="@id/card_iv_image" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="8.0dip" android:scaleType="centerCrop" app:border_color="#ffe5e5e5" app:border_width="0.5dip" app:corner_bottom_left_radius="13.0dip" app:corner_bottom_right_radius="13.0dip" app:corner_top_left_radius="13.0dip" app:corner_top_right_radius="13.0dip" />
+    <include layout="@layout/community_card_vote_container" />
+</LinearLayout>

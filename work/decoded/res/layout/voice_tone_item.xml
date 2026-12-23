@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/tone_item" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/tone_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_native" />
+    <ImageView android:id="@id/tone_selected_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/voice_config_chosen" android:layout_alignRight="@id/tone_icon" android:layout_alignBottom="@id/tone_icon" />
+</RelativeLayout>

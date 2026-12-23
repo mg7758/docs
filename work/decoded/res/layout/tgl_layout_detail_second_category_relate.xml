@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/tgl_detail_exp_related_height" android:layout_marginBottom="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/commen_black_text_color_80" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="44.0dip" android:layout_marginLeft="@dimen/tgl_page_left_right_padding" android:text="@string/tgl_relate_biaoqing" android:drawableLeft="@drawable/related_package_icon" android:drawablePadding="4.0dip" />
+    <android.support.v7.widget.RecyclerView android:id="@id/rv_relate_biaoqing" android:layout_width="fill_parent" android:layout_height="@dimen/tgl_detail_exp_rv_height" android:layout_marginLeft="@dimen/tgl_page_left_right_padding" android:layout_marginTop="44.0dip" android:layout_marginRight="@dimen/tgl_page_left_right_padding" android:layout_marginBottom="12.0dip" />
+</FrameLayout>

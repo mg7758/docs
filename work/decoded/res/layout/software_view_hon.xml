@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:background="@color/m_color_item_bg" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="0.0dip" android:layout_marginBottom="6.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/app_icon" android:layout_width="59.0dip" android:layout_height="59.0dip" android:layout_marginRight="@dimen/hugecard_recommend_item_marginright" />
+    <TextView android:textSize="15.0dip" android:textColor="@color/m_color_text_bold" android:ellipsize="end" android:gravity="center" android:id="@id/app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:layout_marginBottom="8.0dip" android:maxEms="4" android:singleLine="true" android:layout_toRightOf="@id/app_icon" />
+    <com.sogou.androidtool.view.MultiStateTextButton android:textSize="14.0dip" android:textColor="@color/m_color_text_white" android:gravity="center" android:id="@id/app_btn" android:layout_width="63.0dip" android:layout_height="27.0dip" android:layout_toRightOf="@id/app_icon" android:layout_below="@id/app_name" />
+</RelativeLayout>

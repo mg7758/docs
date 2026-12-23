@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="233.0dip" android:layout_marginTop="3.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="0.2071">
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_Q" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_W" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_E" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_R" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_T" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_Y" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_U" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_I" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_O" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_P" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_weight="0.2071">
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_A" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_S" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_D" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_F" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_G" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_H" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_J" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_K" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_L" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="0.2071">
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_fenci" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.5" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_Z" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_X" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_C" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_V" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_B" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_N" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_M" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_backspace" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.5" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/candidate_code_26" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="0.2071">
+        <LinearLayout android:orientation="horizontal" android:id="@id/candidate_code_26_fg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_symbol" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.5" />
+            <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_number" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.1" />
+            <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_douhao" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+            <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_space" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="2.8" />
+            <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_juhao" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+            <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:gravity="center" android:id="@id/key_code_26_py" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="123" android:layout_weight="1.1" />
+            <com.sohu.inputmethod.skinmaker.SkinPreviewItem android:id="@id/key_code_26_enter" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.5" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

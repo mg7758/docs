@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/hotwords_web_popup_favourite_bg_selector" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="#ffffffff" android:ellipsize="end" android:gravity="center|left" android:id="@id/expand_message" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="21.0dip" android:layout_marginRight="54.0dip" android:text="把搜狐放在桌面，第一时间知道热点新闻大事件" android:lines="2" android:layout_centerVertical="true" android:lineSpacingExtra="2.0dip" />
+</RelativeLayout>

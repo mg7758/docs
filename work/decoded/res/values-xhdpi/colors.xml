@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#ffffffff</color>
+    <color name="activity_background_color">#fff2f2f2</color>
+    <color name="black_color_5">#0c000000</color>
+    <color name="bomb_model_color">#ff3b3933</color>
+    <color name="comment_content">#ff222222</color>
+    <color name="edit_gray_color">#fff4f4f4</color>
+    <color name="text_style_text_color_white">#ffbdbdbd</color>
+    <color name="tgl_choose_photo_dialog_bg">#61000000</color>
+    <color name="tgl_manger_choosed_layer_color">#2e4c4c4c</color>
+    <color name="tgl_manger_text_color">#ff393939</color>
+    <color name="tgl_search_text_color">#ff2e2e2e</color>
+    <color name="tgl_search_text_uneable_color">#4d2e2e2e</color>
+    <color name="tgl_switch_mode_selected_false">#fff1f1f1</color>
+    <color name="tgl_switch_mode_text_selected">#ff2e2e2e</color>
+    <color name="tgl_switch_mode_text_unselected">#4d2d2d2d</color>
+    <color name="theme_name_color">#cd2e2e2e</color>
+    <color name="web_progress_color">#fffb9400</color>
+    <color name="white_60">#99ffffff</color>
+</resources>

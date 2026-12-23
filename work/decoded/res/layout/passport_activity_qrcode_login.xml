@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="121.0dip" android:layout_height="118.0dip" android:layout_marginTop="58.0dip" android:src="@drawable/passport_activity_icon_account" />
+    <TextView android:textSize="18.0sp" android:textColor="#ff555555" android:id="@id/passport_activity_qr_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="#ff555555" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:text="@string/passport_string_qr_code_login_notice" />
+    <Button android:textSize="18.0sp" android:textColor="#ffffffff" android:id="@id/passport_activity_qr_confirm" android:background="@drawable/passport_activity_confirm_btn" android:layout_width="335.0dip" android:layout_height="47.0dip" android:layout_marginTop="50.0dip" android:text="@string/passport_string_qr_code_confirm_login" />
+    <Button android:textSize="18.0sp" android:textColor="#ffb1b1b1" android:id="@id/passport_activity_qr_cancel_login" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/passport_string_cancel_login" />
+</LinearLayout>

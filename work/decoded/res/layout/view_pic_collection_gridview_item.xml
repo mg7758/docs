@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="162.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/item_pic_collection_gridview_imageview" android:background="#ff333333" android:layout_width="fill_parent" android:layout_height="106.0dip" />
+    <TextView android:textSize="12.0sp" android:textColor="#ffededed" android:ellipsize="end" android:id="@id/item_pic_collection_gridview_textview" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="8.0dip" android:maxLines="2" android:layout_below="@id/item_pic_collection_gridview_imageview" android:layout_alignParentBottom="true" android:lineSpacingMultiplier="1.1" />
+</RelativeLayout>

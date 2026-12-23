@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/white" android:paddingTop="@dimen/skin_share_top" android:layout_width="fill_parent" android:layout_height="@dimen/skin_share_h"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_share_title" android:layout_width="fill_parent" android:layout_height="@dimen/theme_share_title_h" android:layout_above="@id/ll_share_icons">
+        <TextView android:textSize="13.0dip" android:textColor="@color/white_gray" android:id="@id/tv_skin_share" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/theme_share_title" android:layout_centerInParent="true" />
+        <View android:id="@id/v_share_tv_l" android:background="@color/theme_share_divider" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="@dimen/theme_share_text_margin_out" android:layout_marginRight="@dimen/theme_share_text_margin_in" android:layout_toLeftOf="@id/tv_skin_share" android:layout_centerVertical="true" />
+        <View android:id="@id/v_share_tv_r" android:background="@color/theme_share_divider" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="@dimen/theme_share_text_margin_in" android:layout_marginRight="@dimen/theme_share_text_margin_out" android:layout_toRightOf="@id/tv_skin_share" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/ll_share_icons" android:paddingLeft="@dimen/theme_share_icons_padding" android:paddingRight="@dimen/theme_share_icons_padding" android:layout_width="fill_parent" android:layout_height="@dimen/theme_share_icons_ll_h" android:layout_marginTop="@dimen/theme_share_icons_margin_t" android:layout_alignParentBottom="true" />
+</RelativeLayout>

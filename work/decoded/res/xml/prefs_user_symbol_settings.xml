@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_user_symbol"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceScreen android:title="@string/title_user_symbol_list_cn" android:summary="@string/sum_user_symbol_list_cn">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:mimeType="UserDefinedCN" android:action="android.intent.action.MAIN" android:data="@string/txt_user_symbol_cn" android:targetClass="com.sohu.inputmethod.settings.UserSymbolList" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_user_symbol_list_en" android:summary="@string/sum_user_symbol_list_en">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:mimeType="UserDefinedEN" android:action="android.intent.action.MAIN" android:data="@string/txt_user_symbol_en" android:targetClass="com.sohu.inputmethod.settings.UserSymbolList" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_user_symbol_list_num" android:summary="@string/sum_user_symbol_list_num">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:mimeType="UserDefinedNum" android:action="android.intent.action.MAIN" android:data="@string/txt_user_symbol_num" android:targetClass="com.sohu.inputmethod.settings.UserSymbolList" />
+    </PreferenceScreen>
+</PreferenceScreen>

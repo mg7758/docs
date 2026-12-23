@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="470.0dip" android:layout_alignParentBottom="true">
+        <TextView android:textSize="14.0sp" android:textColor="@color/update_close_text_color" android:id="@id/back" android:paddingRight="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="回首页" android:layout_alignParentRight="true" />
+        <RelativeLayout android:orientation="vertical" android:id="@id/ly_update" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="22.0dip">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="18.0sp" android:textColor="@color/gray_33" android:id="@id/tv_update_state" android:paddingLeft="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="正在升级的应用" />
+                <View android:id="@id/span" android:background="#ffd4d4d4" android:layout_width="0.5dip" android:layout_height="12.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/update_back_text_color" android:id="@id/tv_continue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="继续升级" />
+            </LinearLayout>
+            <android.support.v7.widget.RecyclerView android:id="@id/rcv_update_icon_list" android:layout_width="fill_parent" android:layout_height="34.0dip" android:layout_marginTop="6.0dip" android:layout_below="@id/title" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <TextView android:textSize="18.0sp" android:textColor="@color/gray_33" android:id="@id/recomm_title" android:paddingLeft="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:text="相关应用推荐" android:layout_below="@id/ly_update" />
+        <android.support.v7.widget.RecyclerView android:id="@id/rcv_romm_app_list" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" android:layout_below="@id/recomm_title" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/nodata_ly" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/ly_update">
+            <TextView android:textSize="14.0sp" android:textColor="#ff888888" android:gravity="center_horizontal" android:id="@id/nodata_img" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="暂时没有更多应用推荐给你了 ～" android:includeFontPadding="false" android:drawableTop="@drawable/not_found" android:drawablePadding="0.0dip" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/tip_divider" android:background="@color/card_detail_comment_tip_divider_color" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="20.0dip" />
+    <ImageView android:id="@id/tip_icon" android:layout_width="@dimen/card_detail_tip_width" android:layout_height="@dimen/card_detail_tip_height" android:layout_marginLeft="@dimen/card_detail_comment_tip_margin" android:layout_marginTop="7.0dip" android:layout_marginRight="@dimen/card_detail_comment_tip_margin" android:layout_marginBottom="@dimen/card_detail_tip_bottom_margin" android:src="@drawable/best_answer" android:scaleType="fitStart" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/card_bkg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/topic_icon" android:background="#ffe5e5e5" android:layout_width="fill_parent" android:layout_height="140.0dip" android:layout_marginBottom="13.0dip" android:scaleType="fitXY" android:adjustViewBounds="true" />
+    <TextView android:textSize="16.0dip" android:textColor="#ff111111" android:ellipsize="end" android:id="@id/topic_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:layout_marginRight="13.0dip" android:layout_marginBottom="8.0dip" android:singleLine="true" android:includeFontPadding="false" />
+    <TextView android:textSize="12.0dip" android:textColor="#ffaaaaaa" android:ellipsize="end" android:id="@id/topic_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:layout_marginRight="13.0dip" android:layout_marginBottom="13.0dip" android:singleLine="true" android:includeFontPadding="false" />
+</LinearLayout>

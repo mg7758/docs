@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageButton android:id="@id/actionbar_home_up" android:background="@color/hotwords_transparent" android:layout_width="45.0dip" android:layout_height="fill_parent" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/actionbar_actions" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true">
+        <LinearLayout android:orientation="horizontal" android:id="@id/actionbar_actionviews_layout" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+        <ImageButton android:layout_gravity="center_vertical" android:id="@id/actionbar_overflow_btn" android:background="@color/hotwords_transparent" android:layout_width="@dimen/hotwords_action_item_width" android:layout_height="fill_parent" android:src="@drawable/hotwords_actionbar_overflow_btn_bg" android:contentDescription="@null" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/actionbar_title_layout" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_toLeftOf="@id/actionbar_actions" android:layout_toRightOf="@id/actionbar_home_up">
+        <TextView android:textSize="18.0sp" android:ellipsize="end" android:gravity="center" android:id="@id/actionbar_title" android:layout_width="wrap_content" android:layout_height="fill_parent" android:singleLine="true" />
+    </LinearLayout>
+</merge>

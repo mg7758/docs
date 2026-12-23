@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/main_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/appmanager_tab_title" android:layout_width="fill_parent" android:layout_height="53.0dip" android:layout_alignParentTop="true" layout="@layout/app_manager_tab_title" />
+    <RelativeLayout android:id="@id/app_tab_layout" android:background="@drawable/app_manager_tab_title_bg" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="54.0dip" android:layout_below="@id/appmanager_tab_title">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="53.0dip" android:layout_centerInParent="true">
+            <LinearLayout android:orientation="vertical" android:id="@id/tab_downloading" android:focusable="true" android:clickable="true" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="53.0dip" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="50.0dip">
+                    <ImageView android:id="@id/tab_downloading_image" android:paddingRight="7.0dip" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="19.0dip" android:src="@drawable/app_downloading_tab_src_selector" android:scaleType="centerInside" />
+                    <TextView android:textSize="15.0sp" android:textColor="@drawable/app_manager_tab_title_text_color_selector" android:gravity="left" android:layout_gravity="center_vertical" android:id="@id/tab_downloading_title_text" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_manage_downloading" android:singleLine="true" />
+                </LinearLayout>
+                <ImageView android:id="@id/tab_downloading_bottom_line" android:background="@drawable/tab_line_bg_selector" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="3.0dip" />
+            </LinearLayout>
+            <TextView android:layout_gravity="center_vertical" android:background="@drawable/app_manager_tab_title_separator" android:layout_width="2.0dip" android:layout_height="fill_parent" />
+            <LinearLayout android:orientation="vertical" android:id="@id/tab_downloaded" android:focusable="true" android:clickable="true" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="53.0dip" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="50.0dip">
+                    <ImageView android:id="@id/tab_downloaded_image" android:paddingRight="7.0dip" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="19.0dip" android:src="@drawable/app_downloaded_tab_src_selector" android:scaleType="centerInside" />
+                    <TextView android:textSize="15.0sp" android:textColor="@drawable/app_manager_tab_title_text_color_selector" android:gravity="left" android:id="@id/tab_downloaded_title_text" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_manage_downloaded" android:singleLine="true" />
+                </LinearLayout>
+                <ImageView android:id="@id/tab_downloaded_bottom_line" android:background="@drawable/tab_line_bg_selector" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="3.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:background="@drawable/app_manager_tab_base_line" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/show_download_layout" android:background="@color/app_bg_white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/app_tab_layout" />
+    <RelativeLayout android:gravity="center" android:id="@id/no_result_page" android:background="@color/app_bg_white" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/app_tab_layout">
+        <ImageView android:id="@id/no_result_image" android:background="@drawable/app_manager_no_result_image" android:layout_width="231.0dip" android:layout_height="200.0dip" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_topic_title_bg" android:layout_width="fill_parent" android:layout_height="@dimen/topic_title_bg_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_title_bg" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="@dimen/topic_title_bg_height" android:scaleType="centerCrop" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_topic_title_container" android:layout_width="fill_parent" android:layout_height="@dimen/topic_page_title_height" android:layout_marginLeft="@dimen/topic_padding_left" android:layout_marginTop="@dimen/topic_page_title_top_margin" android:layout_marginRight="@dimen/topic_padding_right">
+        <TextView android:textSize="@dimen/topic_page_title_textsize" android:textColor="@color/white" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_topic_name" android:layout_width="wrap_content" android:layout_height="fill_parent" android:lines="1" android:letterSpacing="0.01" />
+        <TextView android:textSize="@dimen/topic_page_commit_count_textsize" android:textColor="@color/topic_page_commit_color" android:gravity="center" android:id="@id/tv_topic_commit_num" android:background="@drawable/bg_topic_commit_count" android:layout_width="@dimen/topic_page_commit_count_width" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/topic_page_commit_left" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/topic_page_summary_textsize" android:textColor="@color/white" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_topic_content" android:layout_width="wrap_content" android:layout_height="@dimen/topic_page_summary_height" android:layout_marginLeft="@dimen/topic_padding_left" android:layout_marginRight="@dimen/topic_padding_right" android:lines="1" android:layout_below="@id/ll_topic_title_container" android:letterSpacing="0.01" />
+    <ImageView android:background="@drawable/bg_topic_title_bottom" android:layout_width="fill_parent" android:layout_height="@dimen/topic_page_summary_height" android:layout_alignParentBottom="true" />
+</RelativeLayout>

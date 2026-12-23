@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/expression_item_layout" android:background="@color/white" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="70.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center" android:id="@id/cell_search_list_footer_progress_ly" android:layout_width="fill_parent" android:layout_height="70.0dip">
+        <ProgressBar android:id="@id/cell_search_list_footer_progressbar" android:visibility="visible" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_centerInParent="true" style="@style/plugin_progressbar" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/home_font_color_1" android:id="@id/cell_search_list_footer_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cu_loading" android:layout_toRightOf="@id/cell_search_list_footer_progressbar" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <Button android:textSize="14.0sp" android:textColor="@color/home_font_color_1" android:gravity="center" android:id="@id/cell_search_list_footer_more_btn" android:background="@drawable/transparent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="70.0dip" android:text="@string/cu_more" />
+</RelativeLayout>

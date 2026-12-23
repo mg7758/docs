@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/layout_tips" android:background="#fff5f5f5" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="80.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="#ff999999" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_tip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="40.0dip" android:layout_marginRight="40.0dip" android:text="抱歉，应主管机关要求，暂停7天“快手”的下载服务，4月12日即可恢复下载。" android:includeFontPadding="false" />
+    </LinearLayout>
+    <ExpandableListView android:id="@id/result_list" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="#00000000" android:cacheColorHint="#00000000" android:groupIndicator="@null" android:divider="@android:color/transparent" android:layout_above="@id/keyword_rec_view" android:layout_below="@id/layout_tips" />
+    <com.sogou.androidtool.view.ScrollTextViewLayout android:id="@id/keyword_rec_view" android:background="@color/background_color" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+    <com.sogou.androidtool.view.LoadingView android:layout_gravity="center" android:id="@id/loading" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ScrollView android:id="@id/nodata" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="154.0dip">
+                <TextView android:textSize="14.0sp" android:textColor="#ff888888" android:gravity="center_horizontal" android:id="@id/nodata_img" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="没有找到相应结果～" android:includeFontPadding="false" android:drawableTop="@drawable/not_found" android:drawablePadding="0.0dip" />
+            </LinearLayout>
+            <com.sogou.androidtool.search.SearchResultRecommendView android:id="@id/mSearchRecommendView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/nodata_img" android:layout_alignParentBottom="true" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

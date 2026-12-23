@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/tip_triangle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/cand_tip_arrow" android:layout_alignParentLeft="true" />
+    <RelativeLayout android:background="@drawable/composing_editor_tip_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/tip_triangle" android:layout_alignParentRight="true">
+        <ProgressBar android:id="@id/tip_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminateDrawable="@drawable/flx_loading_image" android:layout_alignParentLeft="true" android:layout_centerVertical="true" style="?android:progressBarStyle" />
+        <TextView android:textColor="@color/white" android:id="@id/tip_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="220.0dip" android:singleLine="true" android:includeFontPadding="false" android:layout_toRightOf="@id/tip_loading" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/close_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/drawable_cand_op_tip_close" android:scaleType="centerInside" android:layout_toRightOf="@id/tip_text" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layout_top_bar" android:layout_width="fill_parent" android:layout_height="52.0dip" android:layout_alignParentTop="true" layout="@layout/exp_home_top_bar" />
+    <com.sogou.expressionplugin.expression.ExpressionPreviewScrollView android:id="@id/symbol_preview_main_page" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/layout_top_bar">
+        <LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/symbol_preview_info_ly" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/symbol_preview_icon" android:background="@drawable/transparent" android:layout_width="112.0dip" android:layout_height="134.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/warning" android:scaleType="center" android:contentDescription="@string/sogou_ime_name" />
+                <View android:background="@drawable/theme_bg" android:layout_width="112.0dip" android:layout_height="134.0dip" android:layout_alignLeft="@id/symbol_preview_icon" android:layout_alignTop="@id/symbol_preview_icon" />
+                <TextView android:textSize="@dimen/sogou_dialog_btn_font_size" android:textColor="@color/home_font_color_0" android:ellipsize="end" android:id="@id/symbol_preview_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="21.0dip" android:layout_marginRight="16.0dip" android:singleLine="true" android:includeFontPadding="false" android:layout_toRightOf="@id/symbol_preview_icon" android:layout_alignParentTop="true" />
+                <RelativeLayout android:orientation="horizontal" android:id="@id/symbol_preview_size_user_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginRight="16.0dip" android:layout_toRightOf="@id/symbol_preview_icon" android:layout_below="@id/symbol_preview_name">
+                    <TextView android:textSize="@dimen/home_font_size_4" android:textColor="@color/home_font_color_1" android:ellipsize="end" android:id="@id/symbol_preview_user_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+                    <View android:id="@id/symbol_divider_1" android:background="@color/symbol_divider_line" android:layout_width="1.0dip" android:layout_height="10.0dip" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" android:layout_toRightOf="@id/symbol_preview_user_num" android:layout_centerInParent="true" />
+                    <TextView android:textSize="@dimen/home_font_size_4" android:textColor="@color/home_font_color_1" android:ellipsize="end" android:id="@id/symbol_preview_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.91M" android:singleLine="true" android:includeFontPadding="false" android:layout_toRightOf="@id/symbol_divider_1" android:layout_centerInParent="true" />
+                </RelativeLayout>
+                <RelativeLayout android:orientation="horizontal" android:id="@id/symbol_preview_product" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginRight="16.0dip" android:layout_toRightOf="@id/symbol_preview_icon" android:layout_below="@id/symbol_preview_size_user_num">
+                    <TextView android:textSize="@dimen/semob_promote_text_size" android:textColor="@color/home_font_color_1" android:ellipsize="end" android:id="@id/symbol_preview_producer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_centerVertical="true" />
+                    <ImageView android:id="@id/exp_preview_arrow_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:src="@drawable/mycenter_author_go" android:layout_toRightOf="@id/symbol_preview_producer" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <RelativeLayout android:layout_width="92.0dip" android:layout_height="28.0dip" android:layout_toRightOf="@id/symbol_preview_icon" android:layout_alignBottom="@id/symbol_preview_icon">
+                    <ProgressBar android:id="@id/symbol_preview_download_progress_bar" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="fill_parent" android:layout_height="40.0dip" android:indeterminateOnly="false" android:progressDrawable="@drawable/expression_download_progress_bar" style="?android:progressBarStyleHorizontal" />
+                    <TextView android:textSize="@dimen/home_font_size_4" android:textColor="@color/white" android:gravity="center" android:id="@id/symbol_preview_download_btn" android:background="@drawable/button_orange" android:layout_width="fill_parent" android:layout_height="40.0dip" android:text="@string/cu_download" />
+                </RelativeLayout>
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/home_font_size_2" android:textColor="@color/home_font_color_1" android:id="@id/symbol_preview_description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="16.0dip" android:layout_below="@id/symbol_preview_info_ly" android:lineSpacingExtra="4.0dip" />
+            <RelativeLayout android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="23.0dip">
+                <TextView android:textSize="@dimen/home_font_size_3" android:textColor="@color/symbol_divider_text" android:id="@id/symbol_divider_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/symbol_preview_divide_title" />
+                <TextView android:background="@color/home_divider_line_0" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="4.0dip" android:layout_marginTop="2.0dip" android:layout_toRightOf="@id/symbol_divider_text" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <com.sogou.expressionplugin.expression.SymbolPreviewView android:orientation="vertical" android:id="@id/symbol_preview_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" />
+            <RelativeLayout android:background="@color/symbol_divider_line_0" android:paddingTop="1.0px" android:paddingBottom="1.0px" android:layout_width="fill_parent" android:layout_height="8.0dip" android:layout_marginTop="12.0dip">
+                <TextView android:background="@color/entrance_recommend_content_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/symbol_preview_author_ly" android:paddingLeft="16.0dip" android:paddingRight="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:paddingTop="26.0dip" android:paddingBottom="26.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/symbol_preview_author_icon" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_centerVertical="true" />
+                    <Button android:textSize="@dimen/home_font_size_3" android:textColor="@color/expression_orange_text_color" android:gravity="center" android:id="@id/follow_author_btn" android:background="@drawable/exp_download_btn" android:layout_width="56.0dip" android:layout_height="26.0dip" android:text="@string/author_main_follow_text" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="?android:borderlessButtonStyle" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="48.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="20.0dip" android:layout_toLeftOf="@id/follow_author_btn" android:layout_toRightOf="@id/symbol_preview_author_icon">
+                        <RelativeLayout android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_weight="1.0">
+                            <TextView android:textSize="@dimen/home_font_size_1" android:textColor="@color/home_font_color_0" android:ellipsize="end" android:id="@id/symbol_preview_author_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+                            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:src="@drawable/mycenter_author_go" android:layout_toRightOf="@id/symbol_preview_author_name" android:layout_centerInParent="true" />
+                        </RelativeLayout>
+                        <RelativeLayout android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_weight="1.0">
+                            <TextView android:textSize="14.0dip" android:textColor="@color/home_font_color_1" android:ellipsize="end" android:gravity="bottom" android:id="@id/symbol_preview_author_description" android:paddingBottom="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_alignParentBottom="true" />
+                        </RelativeLayout>
+                    </LinearLayout>
+                </RelativeLayout>
+            </RelativeLayout>
+        </LinearLayout>
+    </com.sogou.expressionplugin.expression.ExpressionPreviewScrollView>
+    <include android:id="@id/error_page" android:background="@color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/layout_top_bar" android:layout_centerHorizontal="true" android:layout_centerVertical="true" layout="@layout/sogou_error_page_exp" />
+    <RelativeLayout android:gravity="center" android:id="@id/loading_page" android:background="@color/white" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/layout_top_bar">
+        <include android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/sogou_loading_page" />
+    </RelativeLayout>
+</RelativeLayout>

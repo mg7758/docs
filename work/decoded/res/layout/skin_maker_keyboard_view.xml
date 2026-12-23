@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/keyboard_view" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/skin_bar_layout" android:background="@drawable/skin_maker_slide_bar_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+        <RelativeLayout android:id="@id/skin_slide_bar_layout" android:layout_width="fill_parent" android:layout_height="42.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+            <ImageView android:id="@id/skin_bar_left" android:layout_width="18.299988dip" android:layout_height="18.299988dip" android:layout_marginLeft="16.0dip" android:src="@drawable/skin_blur_min" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/skin_bar_right" android:layout_width="18.299988dip" android:layout_height="18.299988dip" android:layout_marginRight="16.0dip" android:src="@drawable/skin_blur_max" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <com.sohu.inputmethod.keyboardhandwrite.SettingSlideBar android:id="@id/skin_bar_slide_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_toLeftOf="@id/skin_bar_right" android:layout_toRightOf="@id/skin_bar_left" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/skin_color_bar_layout" android:paddingTop="6.0dip" android:paddingBottom="6.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="62.0dip" android:layout_alignParentTop="true">
+            <com.sohu.inputmethod.skinmaker.ColorSeekBarView android:id="@id/skin_bar_color_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" />
+            <com.sohu.inputmethod.skinmaker.ColorSeekBarView android:id="@id/skin_bar_lightness_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/skin_keyboard_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/skin_bar_layout" android:layout_centerHorizontal="true" />
+</RelativeLayout>

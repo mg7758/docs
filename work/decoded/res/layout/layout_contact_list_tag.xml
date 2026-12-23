@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_dialog_white_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textColor="#ff2c2e31" android:gravity="center_vertical" android:id="@id/tv_contact_tag" android:background="#fff2f2f2" android:paddingLeft="16.0dip" android:clickable="false" android:layout_width="fill_parent" android:layout_height="28.0dip" android:text="@string/about_row1"
+      xmlns:android="http://schemas.android.com/apk/res/android" />
+</LinearLayout>

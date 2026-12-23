@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="#ff999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="全部评论" android:letterSpacing="0.01" />
+    <TextView android:textSize="14.0sp" android:textColor="#ffff713d" android:id="@id/tv_sub_commit_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10W" android:letterSpacing="0.01" />
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/more_commnet_icon" android:scaleType="centerInside" />
+</LinearLayout>

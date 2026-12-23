@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/layout_app_details" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:gravity="center" android:layout_gravity="center" android:id="@id/no_data" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="应用找不到了" />
+    <com.sogou.androidtool.view.observablescrollview.TouchInterceptionFrameLayout android:id="@id/container" android:descendantFocusability="afterDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="60.0dip">
+        <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <FrameLayout android:id="@id/header" android:layout_width="fill_parent" android:layout_height="82.0dip">
+                <ImageView android:id="@id/img_banner" android:layout_width="fill_parent" android:layout_height="82.0dip" android:scaleType="fitXY" />
+                <com.sogou.androidtool.details.AppInfoLayout android:layout_gravity="bottom" android:id="@id/app_info_layout" android:layout_width="fill_parent" android:layout_height="65.0dip" android:layout_marginBottom="10.0dip" />
+                <View android:id="@id/overlay" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="82.0dip" />
+            </FrameLayout>
+            <FrameLayout android:orientation="vertical" android:id="@id/layout_tab_group" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="82.0dip">
+                <com.sogou.androidtool.view.SliderTabLayout android:id="@id/tab_group" android:background="@drawable/tab_group_bkg" android:layout_width="fill_parent" android:layout_height="@dimen/header_bar_height" />
+            </FrameLayout>
+            <FrameLayout android:orientation="vertical" android:id="@id/detail_body" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="117.0dip">
+                <com.sogou.androidtool.view.AppDetailViewPager android:id="@id/view_pager" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" />
+            </FrameLayout>
+        </RelativeLayout>
+    </com.sogou.androidtool.view.observablescrollview.TouchInterceptionFrameLayout>
+    <RelativeLayout android:layout_gravity="bottom" android:id="@id/layout_details_body" android:background="@drawable/bg_white_with_up_line" android:layout_width="fill_parent" android:layout_height="61.0dip">
+        <com.sogou.androidtool.view.MultiStateTextButton android:textSize="16.0sp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/app_download_layout" android:clickable="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="15.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="10.0dip" />
+    </RelativeLayout>
+</FrameLayout>

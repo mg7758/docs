@@ -1,0 +1,15 @@
+{
+	"g_core":
+	{
+		"fileinfo":false,
+		"resource":false,
+		"io":false,
+		"trace":true,
+		"thread": false
+	},
+	"trace_detail":{
+		"evilThresholdMs":1000
+	},
+	"random_control_time":0,
+	"timestamp":0
+}

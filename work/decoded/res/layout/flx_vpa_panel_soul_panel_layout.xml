@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/flx_vpa_panel_webview" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="412.0dip" />
+    <ImageView android:id="@id/flx_vpa_panel_tips_view" android:background="@drawable/vpa_soul_panel_question_mark_selector" android:visibility="gone" android:layout_width="35.0dip" android:layout_height="35.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="6.0dip" android:layout_alignParentLeft="true" />
+    <ImageView android:id="@id/flx_vpa_panel_tips_view_unclickable" android:background="@null" android:visibility="gone" android:layout_width="35.0dip" android:layout_height="35.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="6.0dip" android:src="@drawable/vpa_soul_panel_question_mark_unclickable" android:layout_alignParentLeft="true" />
+    <ImageView android:id="@id/flx_vpa_panel_back_view" android:background="@drawable/vpa_soul_panel_back_selector" android:layout_width="35.0dip" android:layout_height="35.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="10.0dip" android:layout_alignParentRight="true" />
+    <ImageView android:id="@id/flx_vpa_panel_back_view_unclickable" android:background="@null" android:visibility="gone" android:layout_width="35.0dip" android:layout_height="35.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/vpa_soul_panel_back_unclickable" android:layout_alignParentRight="true" />
+    <include android:id="@id/fanlingxi_vpa_panel_loading" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" layout="@layout/flx_mini_program_loading_layout" />
+</RelativeLayout>

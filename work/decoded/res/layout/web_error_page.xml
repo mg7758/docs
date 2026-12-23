@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_erro_page" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_erro_titlebar" android:background="#4c000000" android:clickable="true" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <ImageView android:id="@id/iv_erro_back" android:background="@drawable/drawable_home_back" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/topic_back_white" android:scaleType="center" android:layout_centerVertical="true" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/erro_page_title" android:layout_centerInParent="true" />
+        <ImageView android:layout_width="fill_parent" android:layout_height="2.0px" android:src="@drawable/seperate_bar_line" android:scaleType="fitXY" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <ImageView android:layout_gravity="center_horizontal" android:layout_width="104.0dip" android:layout_height="104.0dip" android:src="@drawable/news_error_img_no_result" />
+        <TextView android:textSize="15.0dip" android:textColor="#ff9f9f9f" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="28.0dip" android:text="@string/erro_page_tips" />
+    </LinearLayout>
+</RelativeLayout>

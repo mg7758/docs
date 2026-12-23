@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="92.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/home_mine_item_bg" android:layout_width="fill_parent" android:layout_height="58.0dip" android:layout_alignParentBottom="true">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ImageView android:id="@id/coop_item_scan_logo" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/scan_cooperation_logo" android:layout_centerVertical="true" />
+            <TextView android:textSize="16.0sp" android:textColor="#fffb7341" android:gravity="center" android:id="@id/coop_item_scan_text" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="10.0dip" android:text="@string/str_scan_code" android:maxLines="1" android:includeFontPadding="false" />
+        </LinearLayout>
+        <View android:background="@color/sogou_dialog_divideline_color" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_alignParentTop="true" />
+        <View android:background="@color/sogou_dialog_divideline_color" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/app_theme_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sogou.androidtool.view.tab.TabLayout android:id="@id/view_pager_tab" android:background="@color/app_theme_color" android:layout_width="fill_parent" android:layout_height="38.0dip" app:stl_defaultTabBackground="@drawable/item_highlight_bkg" app:stl_defaultTabTextColor="@color/select_tab_text_color" app:stl_defaultTabTextHorizontalPadding="16.5dip" app:stl_defaultTabTextSize="15.0dip" app:stl_indicatorColor="@color/m_color_text_blue" app:stl_indicatorCornerRadius="1.0dip" app:stl_indicatorInFront="true" app:stl_indicatorInterpolation="linear" app:stl_indicatorThickness="3.0dip" app:stl_indicatorWidth="10.0dip" app:stl_indicatorWithoutPadding="true" app:stl_underlineColor="@color/color_line_divider" app:stl_underlineThickness="0.70000005dip" />
+    <android.support.v4.view.ViewPager android:id="@id/view_pager" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

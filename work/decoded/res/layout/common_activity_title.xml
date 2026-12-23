@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="horizontal" android:id="@id/common_rl_title" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/common_title_iv" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/title_close" android:scaleType="centerInside" />
+        <TextView android:textSize="18.0dip" android:textColor="#ff2c2e31" android:id="@id/common_title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/common_title_iv" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/common_title_right_iv" android:visibility="gone" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/title_close" android:scaleType="centerInside" android:layout_alignParentRight="true" />
+        <TextView android:textSize="16.0dip" android:textColor="#ff5f6267" android:gravity="end" android:id="@id/tv_right_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.699982dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:lineSpacingExtra="0.0sp" />
+    </RelativeLayout>
+    <View android:id="@id/common_title_line" android:background="@color/white_three" android:layout_width="fill_parent" android:layout_height="0.70000005dip" android:layout_below="@id/common_rl_title" />
+    <FrameLayout android:id="@id/common_contentview" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/common_title_line" />
+    <com.sogou.common_components.ui.SogouErrorPageNew android:id="@id/common_error" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/common_title_line" />
+    <include android:id="@id/common_loading" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/common_title_line" layout="@layout/sogou_loading_page_normal" />
+</RelativeLayout>

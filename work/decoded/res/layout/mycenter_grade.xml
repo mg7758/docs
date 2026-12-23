@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:selectline="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layout_top_bar" android:layout_width="fill_parent" android:layout_height="52.0dip" android:layout_alignParentTop="true" layout="@layout/home_top_bar" />
+    <RelativeLayout android:id="@id/layout_main_container" android:background="#ffffffff" android:paddingBottom="0.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/layout_top_bar">
+        <LinearLayout android:id="@id/layout_tab" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_alignParentTop="true">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/tab_left" android:focusable="true" android:clickable="true" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/home_font_size_1" android:textColor="@color/home_font_color_1" android:gravity="center" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/mycenter_grade_tab_left_title" android:singleLine="true" />
+            </LinearLayout>
+            <RelativeLayout android:gravity="center" android:id="@id/tab_right" android:focusable="true" android:clickable="true" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/home_font_size_1" android:textColor="@color/home_font_color_1" android:gravity="center" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mycenter_medal_tab_left_title" android:singleLine="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <com.sohu.inputmethod.sogou.SogouTabSelectLine android:id="@id/tab_line" android:layout_width="fill_parent" android:layout_height="3.0dip" android:layout_below="@id/layout_tab" />
+        <android.support.v4.view.ViewPager android:id="@id/container_tabviews_mycenter_grade" android:background="@color/app_bg_white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="0.0dip" android:layout_below="@id/tab_line" android:overScrollMode="never" selectline:fg_color="@color/home_tab_select" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/layout_loading_container" android:background="#ffffffff" android:paddingBottom="0.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/layout_top_bar">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/layout_loading" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true">
+            <ProgressBar android:id="@id/download_progress" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginRight="10.0dip" style="@style/sogouime_progressbar" />
+            <TextView android:textSize="16.0sp" android:textColor="#ff949494" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mycenter_loading_text" android:layout_centerHorizontal="true" />
+        </LinearLayout>
+        <include android:id="@id/error_page" android:background="@color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerHorizontal="true" android:layout_centerVertical="true" layout="@layout/sogou_error_page" />
+    </RelativeLayout>
+</RelativeLayout>

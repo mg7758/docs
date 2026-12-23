@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/disable" android:background="@drawable/item_highlight_bkg" android:layout_width="fill_parent" android:layout_height="45.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dip" android:textColor="#ff111111" android:gravity="center_vertical" android:id="@id/disable_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:text="@string/m_disable_apps" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/disable_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="3.0dip" android:src="@drawable/ic_disupdate_more" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

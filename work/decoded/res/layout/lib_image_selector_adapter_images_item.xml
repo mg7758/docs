@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="3.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sogou.lib_image.imageselector.view.SquareImageView android:layout_gravity="center" android:id="@id/iv_image" android:background="@color/square_image_bg_color" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" />
+    <com.sogou.lib_image.imageselector.view.SquareImageView android:layout_gravity="center" android:id="@id/iv_masking" android:background="@color/square_image_mask_color" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ImageView android:layout_gravity="right" android:id="@id/iv_select" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/image_selector_un_select" />
+</FrameLayout>

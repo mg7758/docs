@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#00000000" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/translate_backgroud_view" android:background="#ff000000" android:layout_width="fill_parent" android:layout_height="fill_parent" android:alpha="0.0" />
+    <RelativeLayout android:id="@id/brower_translate_outside_view" android:background="@drawable/hotwords_mini_flx_webview_round_background" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerHorizontal="true">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="14.0dip" android:layout_marginTop="3.5dip" android:layout_centerHorizontal="true">
+            <ImageView android:id="@id/browser_icon_view" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/browser_ani_sogou_lable" />
+            <TextView android:textSize="10.0sp" android:textColor="#ff666666" android:ellipsize="end" android:id="@id/browser_translate_outside_title" android:layout_width="wrap_content" android:layout_height="14.0dip" android:layout_marginLeft="5.0dip" android:maxWidth="165.0dip" android:text="搜狗输入法" android:singleLine="true" />
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/translate_second_backgroud_view" android:background="#ff000000" android:layout_width="fill_parent" android:layout_height="fill_parent" android:alpha="0.1" />
+    <RelativeLayout android:id="@id/brower_translate_main_view" android:background="@drawable/hotwords_mini_flx_webview_round_background" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="21.0dip">
+        <RelativeLayout android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <include android:id="@id/loading_page_running_dog" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/hotwords_sogou_loading_page" />
+            <ImageView android:id="@id/translate_close_button" android:visibility="invisible" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/browser_ani_close_select" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/hotwords_browser_toolbar_lingxi" android:background="@drawable/browser_ani_toolbar_background" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="46.0dip" android:layout_alignParentBottom="true">
+            <ImageView android:background="@drawable/browser_ani_back_select" android:layout_width="44.0dip" android:layout_height="44.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="1.0dip" android:layout_alignParentLeft="true" />
+            <ImageView android:background="@drawable/browser_ani_safari_select" android:layout_width="44.0dip" android:layout_height="44.0dip" android:layout_marginTop="1.0dip" android:layout_marginRight="144.0dip" android:layout_alignParentRight="true" />
+            <ImageView android:background="@drawable/browser_ani_refresh_select" android:layout_width="44.0dip" android:layout_height="44.0dip" android:layout_marginTop="1.0dip" android:layout_marginRight="80.0dip" android:layout_alignParentRight="true" />
+            <ImageView android:background="@drawable/browser_ani_share_select" android:layout_width="44.0dip" android:layout_height="44.0dip" android:layout_marginTop="1.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

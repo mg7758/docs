@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sohu.inputmethod.gamekeyboard.gamepad.GamepadVoiceView android:id="@id/gp_voice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+    <com.sohu.inputmethod.gamekeyboard.gamepad.GamepadMenuView android:id="@id/gp_menu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="46.0dip" android:layout_centerVertical="true" />
+    <com.sohu.inputmethod.gamekeyboard.gamepad.GamePadKeyboardContainer android:id="@id/gp_keboard" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

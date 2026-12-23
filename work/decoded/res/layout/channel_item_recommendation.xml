@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:id="@id/commend_channel_item" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/app_topic_channel_tag_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="3.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="@color/item_text_color" android:gravity="center" android:layout_gravity="center" android:id="@id/commend_channel_item_id" android:layout_width="fill_parent" android:layout_height="46.0dip" />
+    </LinearLayout>
+</RelativeLayout>

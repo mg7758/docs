@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sogou.inputmethod.community.card.ui.CardDetailRecyclerView android:id="@id/rv_topic_list" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/rl_topic_title" android:layout_width="fill_parent" android:layout_height="@dimen/topic_title_bar_height" android:layout_alignParentTop="true">
+        <TextView android:textSize="@dimen/commit_content_text_size" android:textColor="@color/commit_content_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/tv_topic_title" android:background="@drawable/topic_list_title_shadows_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:id="@id/icon_back" android:layout_width="@dimen/topic_title_bar_height" android:layout_height="@dimen/topic_title_bar_height" android:src="@drawable/topic_list_back" android:scaleType="centerInside" android:layout_alignParentLeft="true" />
+        <ImageView android:id="@id/icon_share" android:layout_width="@dimen/topic_title_bar_height" android:layout_height="@dimen/topic_title_bar_height" android:src="@drawable/topic_list_share" android:scaleType="centerInside" android:layout_alignTop="@id/icon_back" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <com.sogou.common_components.ui.SogouLoadingPage android:id="@id/topic_list_loading_page" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_card_voice_container" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="10.0dip" android:layout_height="3.0dip" android:src="@drawable/rect_top_angle" />
+    <RelativeLayout android:orientation="horizontal" android:background="@drawable/voice_item_bg" android:layout_width="fill_parent" android:layout_height="46.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/tv_voice_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="58&quot;" android:layout_centerVertical="true" />
+        <com.sogou.inputmethod.community.ui.view.WaveView android:id="@id/wv_voice_state" android:layout_width="165.0dip" android:layout_height="16.0dip" android:layout_marginLeft="10.0dip" android:layout_toRightOf="@id/tv_voice_time" android:layout_centerVertical="true" app:wave_color="#ffff702e" app:wave_num="34" />
+        <ImageView android:id="@id/iv_voice_loading" android:visibility="gone" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/voice_loading" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/iv_voice_play" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/voice_play_state" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/iv_voice_pause" android:visibility="gone" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/voice_pause_state" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</LinearLayout>

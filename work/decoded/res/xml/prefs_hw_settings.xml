@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_hw_settings" android:key="@string/pref_hw_settings" android:summary="@string/sum_hw_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <CheckBoxPreference android:title="@string/title_hw_mark_pinyin" android:key="@string/pref_hw_mark_pinyin_enabled" android:summary="@string/sum_hw_mark_pinyin" android:defaultValue="false" />
+    <CheckBoxPreference android:title="@string/title_hw_mark_emoji" android:key="@string/pref_hw_mark_emoji_enabled" android:summary="@string/sum_hw_mark_emoji" android:defaultValue="true" />
+    <ListPreference android:entries="@array/show_popup_port_hw_mode" android:title="@string/title_hw_port_recognize_mode" android:key="@string/pref_hw_port_recognize_mode_new" android:defaultValue="3" android:entryValues="@array/show_popup_port_hw_mode_value" />
+    <ListPreference android:entries="@array/show_popup_land_hw_mode" android:title="@string/title_hw_land_recognize_mode" android:key="@string/pref_hw_land_recognize_mode_new" android:defaultValue="4" android:entryValues="@array/show_popup_land_hw_mode_value" />
+    <ListPreference android:entries="@array/show_popup_hw_effect_list" android:title="@string/title_hw_stroke_effect" android:key="@string/pref_hw_stroke_effect_set_new" android:defaultValue="@string/value_show_hw_stroke_effect_new" android:entryValues="@array/show_popup_hw_effect_list_value" />
+    <com.sohu.inputmethod.settings.GestureColorPreference android:title="@string/setting_track_color_title" android:key="@string/pref_gesture_color" android:widgetLayout="@layout/gesture_color_block" app:entries="@array/gesture_stroke_color" app:entryValues="@array/gesture_stroke_color_value" />
+    <com.sohu.inputmethod.settings.ui.VolumeBarPreference android:title="@string/title_gesture_stroke_width" android:key="@string/pref_hw_stroke_width" android:defaultValue="5" app:leftLabel="@string/txt_leftlabel_stroke_width" app:maxValue="10" app:rightLabel="@string/txt_rightlabel_stroke_width" />
+    <com.sohu.inputmethod.settings.ui.GestureReleasePreference android:title="@string/title_gesture_release_time" android:key="@string/pref_gesture_release_time" android:defaultValue="500" app:leftLabel="@string/txt_leftlabel_gesture_rlstime" app:maxValue="10" app:rightLabel="@string/txt_rightlabel_gesture_rlstime" />
+</PreferenceScreen>

@@ -1,0 +1,31 @@
+
+Top unreachable packages:
+  2765398 B  kept  939/1043  com/sohu/inputmethod
+  1094756 B  kept 1258/1397  com/sogou/androidtool
+   836746 B  kept  626/ 685  com/sogou/passportsdk
+  3180393 B  kept  507/ 997  android/support/v4
+   209693 B  kept 1059/1095  com/sdk/doutu
+   664752 B  kept  462/ 552  android/support/v7
+   215069 B  kept   68/  77  com/sogou/common_components
+   374345 B  kept  217/ 233  com/sogou/expressionplugin
+   298888 B  kept  189/ 237  com/sogou/udp
+    22962 B  kept  157/ 161  com/sogou/inputmethod
+   427442 B  kept  123/ 157  base/sogou/mobile
+   839788 B  kept  119/ 181  com/sogou/speech
+    81018 B  kept   55/  61  android/support/constraint
+     1715 B  kept  154/ 157  com/huawei/updatesdk
+    43736 B  kept  119/ 133  com/typany/shell
+    98597 B  kept  166/ 180  com/google/gson
+   451713 B  kept  103/ 167  com/sina/weibo
+    24564 B  kept   25/  27  com/sogou/theme
+      319 B  kept   90/  91  com/sogou/plus
+    49153 B  kept   90/  94  com/sogou/m
+    51100 B  kept  187/ 219  com/huawei/hms
+   162413 B  kept   74/  90  com/tencent/open
+    17024 B  kept   67/  69  com/tencent/connect
+    15297 B  kept   35/  38  net/sqlcipher/database
+   150633 B  kept   76/ 115  com/tencent/mm
+     1016 B  kept   43/  45  cn/com/chinatelecom
+    12332 B  kept   62/  66  com/xiaomi/account
+    29970 B  kept   24/  50  android/support/graphics
+      271 B  kept   19/  20  com/unicom/xiaowo

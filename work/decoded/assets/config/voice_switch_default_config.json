@@ -1,0 +1,96 @@
+{
+  "code": 0,
+  "data": {
+    "voice": {
+      "date": "20181224112700",
+      "content": [{
+        "id": 0,
+        "title": "明星",
+        "speaks": [{
+          "id": 1,
+          "name": "偶像-测试",
+          "icon": "http://img.shouji.sogou.com/wapdl/hole/201904/01/2019040114380101666662.png",
+          "url": "http://pic03.sogoucdn.com/s3/a/100540022/guchubeijing.mp3",
+          "type": 0,
+          "desc": "测试一下显示效果嘻嘻嘻'"
+        },
+          {
+            "id": 2,
+            "name": "玲玲",
+            "icon": "http://sssssss",
+            "url": "http://aaaaa",
+            "type": 0,
+            "desc": "aaaaa"
+
+          },
+          {
+            "id": 3,
+            "name": "大幂幂",
+            "icon": "http://sssssss",
+            "url": "http://aaaaa",
+            "type": 0,
+            "desc": "aaaaa"
+
+          }
+        ]
+      },
+
+        {
+          "id": 1,
+          "title": "鬼畜",
+          "speaks": [{
+            "id": 1,
+            "name": "抖音小段子抖音小段子1",
+            "icon": "http://sssssss",
+            "url": "http://aaaaa",
+            "type": 1,
+            "desc": "aaaaa"
+          },
+            {
+              "id": 2,
+              "name": "抖音小段子抖音小段子2",
+              "icon": "http://sssssss",
+              "url": "http://aaaaa",
+              "type": 1,
+              "desc": "aaaaa"
+
+            },
+            {
+              "id": 3,
+              "name": "抖音小段子抖音小段子3",
+              "icon": "http://sssssss",
+              "url": "http://aaaaa",
+              "type": 1,
+              "desc": "aaaaa"
+            },
+            {
+              "id": 4,
+              "name": "抖音小段子抖音小段子4",
+              "icon": "http://sssssss",
+              "url": "http://aaaaa",
+              "type": 1,
+              "desc": "aaaaa"
+            },
+            {
+              "id": 5,
+              "name": "抖音小段子抖音小段子5",
+              "icon": "http://sssssss",
+              "url": "http://aaaaa",
+              "type": 1,
+              "desc": "aaaaa"
+            },
+            {
+              "id": 6,
+              "name": "抖音小段子抖音小段子6",
+              "icon": "http://sssssss",
+              "url": "http://aaaaa",
+              "type": 1,
+              "desc": "aaaaa"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "msg": "success"
+}

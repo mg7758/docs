@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="hotword_change_btn_width">50.0dip</dimen>
+    <dimen name="hotword_content_height">28.0dip</dimen>
+    <dimen name="hotword_image_magin">4.0dip</dimen>
+    <dimen name="hotword_image_size">20.0dip</dimen>
+    <dimen name="hotword_item_height">30.0dip</dimen>
+    <dimen name="hotword_margin">8.0dip</dimen>
+    <dimen name="hotword_tag_textsize">10.0dip</dimen>
+    <dimen name="hotword_tag_width">24.0dip</dimen>
+    <dimen name="hotwords_download_enter_end_y">81.0dip</dimen>
+    <dimen name="hotwords_download_enter_start_y">141.0dip</dimen>
+</resources>

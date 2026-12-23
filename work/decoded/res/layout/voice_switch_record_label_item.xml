@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/voice_switch_item_label_layout" android:layout_width="106.0dip" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="2.0dip">
+        <ImageView android:id="@id/voice_switch_item_label_img" android:layout_width="61.0dip" android:layout_height="61.0dip" android:src="@drawable/voice_switch_label_icon_default" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/voice_switch_item_label_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="96.0dip" android:maxLines="1" />
+    </LinearLayout>
+    <ImageView android:id="@id/voice_switch_item_play_animition" android:background="@drawable/voice_switch_record_send_play" android:layout_width="7.6999817dip" android:layout_height="12.699982dip" android:layout_marginTop="15.699982dip" android:layout_marginRight="15.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <ImageView android:id="@id/voice_switch_item_lock" android:background="@drawable/voice_switch_item_lock" android:visibility="gone" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginRight="11.699982dip" android:layout_marginBottom="11.699982dip" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    <ImageView android:id="@id/disable_image" android:background="@drawable/voice_label_disable_rectangle" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="5.0dip" />
+    <ImageView android:id="@id/iv_voice_switch_new_label" android:layout_width="66.0dip" android:layout_height="23.0dip" android:src="@drawable/voice_switch_new_label" android:scaleType="fitStart" />
+</RelativeLayout>

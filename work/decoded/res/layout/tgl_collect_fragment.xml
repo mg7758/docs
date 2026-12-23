@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ll_all" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/tgl_base_viewpager_fragment" />
+    <View android:layout_gravity="right" android:id="@id/view_manger" android:background="@drawable/tgl_manger" android:layout_width="@dimen/tgl_manger_size" android:layout_height="@dimen/tgl_manger_size" android:layout_marginTop="@dimen/tgl_manger_icon_top" android:layout_marginRight="@dimen/tgl_manger_icon_right" />
+    <View android:layout_gravity="right" android:id="@id/view_lianfa" android:background="@drawable/lianfa_entr" android:layout_width="@dimen/tgl_lianfa_icon_size" android:layout_height="@dimen/tgl_lianfa_icon_size" android:layout_marginTop="@dimen/tgl_lianfa_icon_top" android:layout_marginRight="@dimen/tgl_lianfa_icon_right" />
+</FrameLayout>

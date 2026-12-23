@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/title_bar_layout" android:background="@drawable/hotwords_toolbar_bkg" android:layout_width="fill_parent" android:layout_height="@dimen/hotwords_hongren_titlebar_height" android:layout_alignParentTop="true">
+        <RelativeLayout android:id="@id/hotwords_go_back_layout" android:layout_width="wrap_content" android:layout_height="fill_parent">
+            <ImageView android:id="@id/hotwords_go_back" android:paddingLeft="22.0dip" android:paddingRight="22.0dip" android:clickable="true" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/hotwords_display_back_selector" android:scaleType="centerInside" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <TextView android:textSize="18.0sp" android:textColor="#ff444444" android:gravity="center" android:id="@id/hotwords_titlbar_title" android:layout_width="fill_parent" android:layout_height="fill_parent" android:singleLine="true" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/hotwords_webview_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/title_bar_layout" />
+</RelativeLayout>

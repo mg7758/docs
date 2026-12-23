@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/sixty_percent_black_transparent" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_keyboard_resize_tip_container" android:background="@drawable/rect_white_radius" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_keyboard_resize_tip_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/keyboard_height_resize_tip" />
+        <Button android:textSize="16.0dip" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/bt_keyboard_resize_tip" android:background="@drawable/button_orange_normal" android:layout_width="110.0dip" android:layout_height="32.0dip" android:layout_marginTop="10.0dip" android:layout_marginBottom="16.0dip" android:text="@string/btn_i_know" style="?android:borderlessButtonStyle" />
+    </LinearLayout>
+</LinearLayout>

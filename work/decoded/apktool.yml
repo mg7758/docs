@@ -1,0 +1,39 @@
+version: 2.11.1
+apkFileName: orig.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+  minSdkVersion: 16
+  targetSdkVersion: 28
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 1180
+  versionName: 10.6
+sharedLibrary: false
+sparseResources: false
+compactEntries: false
+doNotCompress:
+- jpg
+- mp3
+- png
+- webp
+- androidsupportmultidexversion.txt
+- assets/appmall
+- assets/beaconcomp/1
+- assets/beaconcomp/9
+- assets/beaconcomp/comp_list
+- assets/com.tencent.open.config.json
+- assets/dictmd5
+- assets/libwbsafeedit
+- assets/libwbsafeedit_64
+- assets/libwbsafeedit_x86
+- assets/libwbsafeedit_x86_64
+- assets/robust.apkhash
+- okhttp3/internal/publicsuffix/publicsuffixes.gz
+- proto/vpr.proto
+- res/drawable/c_buoycircle_hide_guide.gif

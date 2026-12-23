@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/keyboard_main_root" android:tag="layout/layout_music_keyboard_main_0" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/title_divider" android:background="#ffbdbdbd" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_alignParentTop="true" />
+    <RelativeLayout android:id="@id/main_title" android:layout_width="fill_parent" android:layout_height="42.0dip" android:layout_below="@id/title_divider">
+        <TextView android:textSize="18.0sp" android:textColor="#ff515151" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="@string/music_keyboard" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/go_back" android:padding="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/back" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:alpha="0.65" />
+        <View android:id="@id/divider" android:background="#ffcccccc" android:layout_width="1.0px" android:layout_height="fill_parent" android:layout_marginLeft="3.0dip" android:layout_marginTop="7.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="7.0dip" android:layout_toLeftOf="@id/go_back" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/setting" android:padding="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/music_setting" android:layout_toLeftOf="@id/divider" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <View android:id="@id/main_title_devider" android:background="@drawable/platform_shadow_up" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_below="@id/main_title" />
+    <com.sohu.inputmethod.sogou.music.view.CommonScrollView android:id="@id/sv_music_main" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/main_title_devider">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <RelativeLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="13.0dip">
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff666666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="@string/my_music_keyboard" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                    <TextView android:textSize="13.0sp" android:textColor="#ffff672e" android:id="@id/manage" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/manage" android:includeFontPadding="false" android:layout_alignParentRight="true" />
+                </RelativeLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <com.sohu.inputmethod.sogou.music.view.AutoHeightViewpager android:id="@id/pager" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    <com.sogou.common_components.ui.DotsView android:layout_gravity="center_horizontal" android:id="@id/dots" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" app:dotMargin="6.0dip" app:dotRadius="3.0dip" app:selectedDotColor="#ffff672e" app:unSelectedDotColor="#50333333" />
+                </LinearLayout>
+                <View android:background="#fff6f6f6" android:layout_width="fill_parent" android:layout_height="7.0dip" android:layout_marginTop="7.0dip" />
+                <RelativeLayout android:id="@id/rl_square_container" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="500.0dip" />
+            </LinearLayout>
+        </RelativeLayout>
+    </com.sohu.inputmethod.sogou.music.view.CommonScrollView>
+    <com.sohu.inputmethod.sogou.music.view.CommonHorizontalScrollView android:id="@id/square_title_scroll_hover" android:background="@color/music_square_bg" android:paddingLeft="12.0dip" android:paddingTop="10.0dip" android:paddingRight="12.0dip" android:paddingBottom="10.0dip" android:visibility="gone" android:scrollbars="none" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/main_title_devider">
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_square_title" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </com.sohu.inputmethod.sogou.music.view.CommonHorizontalScrollView>
+    <RelativeLayout android:id="@id/key_vibrate_settings" android:background="@color/music_square_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/main_title">
+        <RelativeLayout android:id="@id/vibrate_seek_container" android:background="@drawable/key_vibrate_container_bg" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="30.0dip" android:layout_marginRight="12.0dip">
+            <ImageView android:id="@id/icon_vibration_right" android:layout_width="39.0dip" android:layout_height="30.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/music_key_vibrate_settings_on" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <SeekBar android:id="@id/seek_vibrate" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="53.0dip" android:maxHeight="3.0dip" android:max="50" android:progressDrawable="@drawable/key_vibrate_progress_color" android:minHeight="3.0dip" android:thumb="@drawable/setting_track_ball" android:layout_toLeftOf="@id/icon_vibration_right" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="10.0dip" android:textColor="#ff999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="68.0dip" android:layout_marginBottom="1.0dip" android:text="@string/txt_leftlabel_vibrate" android:layout_alignParentBottom="true" />
+            <TextView android:textSize="10.0dip" android:textColor="#ff999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="15.0dip" android:layout_marginBottom="1.0dip" android:text="@string/txt_rightlabel_vibrate" android:layout_toLeftOf="@id/icon_vibration_right" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/rl_icon_vibration_left" android:background="@drawable/key_vibrate_left_bg" android:layout_width="60.0dip" android:layout_height="60.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="30.0dip" android:layout_marginRight="12.0dip">
+            <ImageView android:id="@id/icon_vibration_left" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="20.0dip" android:src="@drawable/music_key_vibrate_left" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

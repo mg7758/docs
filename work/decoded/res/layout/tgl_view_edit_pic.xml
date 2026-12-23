@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sdk.doutu.bitmap.view.TouchGifView android:id="@id/gv" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <View android:id="@id/view_layer" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <View android:layout_gravity="right" android:id="@id/view_choose" android:background="@drawable/pic_choose_bg" android:layout_width="20.0dip" android:layout_height="20.0dip" />
+</merge>

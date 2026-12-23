@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/voice_setting_header_padding_top"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:id="@id/translate_setting_item_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:text="@string/str_voice_no_timelimit" style="@style/style_voice_setting_small_textview" />
+        <TextView android:id="@id/translate_setting_item_remark" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:text="@string/translate_bar_auto_mode_tip" style="@style/style_voice_setting_text_remark" />
+    </LinearLayout>
+    <ImageView android:id="@id/translate_setting_item_check" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/voice_item_select" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

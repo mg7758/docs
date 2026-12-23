@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/music_list_root" android:tag="layout/layout_music_list_0" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/top" android:layout_width="fill_parent" android:layout_height="45.0dip">
+        <TextView android:textSize="18.0sp" android:textColor="#ff515151" android:id="@id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/go_back" android:padding="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/back" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:alpha="0.65" />
+        <View android:id="@id/divider1" android:background="#ffcccccc" android:layout_width="1.0px" android:layout_height="fill_parent" android:layout_marginLeft="3.0dip" android:layout_marginTop="7.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="7.0dip" android:layout_toLeftOf="@id/go_back" />
+        <ImageView android:id="@id/share" android:padding="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/music_share_grey" android:layout_toLeftOf="@id/divider1" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_title" android:background="#48000000" android:layout_width="fill_parent" android:layout_height="100.0dip">
+        <ImageView android:layout_width="69.0dip" android:layout_height="69.0dip" android:layout_marginLeft="15.0dip" android:src="@drawable/bg_music_list_title_icon" android:layout_centerVertical="true" />
+        <com.sogou.common_components.ui.FilletImageView android:id="@id/icon" android:layout_width="67.0dip" android:layout_height="67.0dip" android:layout_marginLeft="16.0dip" android:scaleType="fitXY" android:layout_centerVertical="true" app:radius="3.0dip" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_toRightOf="@id/icon" android:layout_alignTop="@id/icon" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/white" android:id="@id/extra" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/title" android:layout_alignLeft="@id/title" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/music_inuse_btn_text_color_selector" android:gravity="center" android:id="@id/inuse" android:background="@drawable/bg_btn_music_inuse_selector" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="32.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="18.0dip" android:minWidth="89.0dip" android:text="@string/music_inuse" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <android.support.v7.widget.RecyclerView android:id="@id/recv_music_list" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <include android:id="@id/error_page" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/music_error_page" />
+        <include android:id="@id/loading_page_running_dog" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/music_loading_page" />
+    </RelativeLayout>
+</LinearLayout>

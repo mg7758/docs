@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/empty_view" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/tgl_black50_color" android:ellipsize="end" android:gravity="center" android:id="@id/tv_des" android:layout_width="fill_parent" android:layout_height="30.0dip" android:layout_marginTop="278.0dip" android:text="@string/tgl_has_no_collection" android:singleLine="true" android:layout_centerHorizontal="true" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_holder" android:background="@drawable/tgl_no_content_hold_image" android:layout_width="@dimen/tgl_no_network_image_width" android:layout_height="@dimen/tgl_no_network_image_height" android:layout_marginTop="33.0dip" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/commen_black_text_color" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tgl_empty_text1" android:background="@drawable/tgl_set_net_bg" android:layout_width="180.0dip" android:layout_height="48.0dip" android:layout_marginTop="332.0dip" android:text="去收藏" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/commen_black_text_color" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tgl_empty_text2" android:background="@drawable/tgl_set_net_bg" android:layout_width="180.0dip" android:layout_height="48.0dip" android:layout_marginTop="402.0dip" android:text="自建表情包" />
+</FrameLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/fanlingxi_mini_card_content_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+        <View android:id="@id/fanlingxi_mini_card_content_line" android:background="#ffbdbdbd" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_alignParentTop="true" />
+        <ImageView android:id="@id/fanlingxi_mini_card_search_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerInside" android:layout_below="@id/fanlingxi_mini_card_content_line" android:layout_alignParentLeft="true" />
+        <ImageView android:id="@id/fanlingxi_mini_card_close_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerInside" android:layout_below="@id/fanlingxi_mini_card_content_line" android:layout_alignParentRight="true" />
+        <RelativeLayout android:gravity="center_vertical" android:id="@id/fanlingxi_mini_card_content_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="2.0dip" android:layout_marginBottom="3.0dip" android:layout_toLeftOf="@id/fanlingxi_mini_card_close_icon" android:layout_toRightOf="@id/fanlingxi_mini_card_search_icon" android:layout_below="@id/fanlingxi_mini_card_content_line" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/fanlingxi_mini_card_result_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/fanlingxi_mini_card_content_layout">
+        <View android:id="@id/fanlingxi_mini_card_result_line" android:background="#ffbdbdbd" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_alignParentTop="true" />
+        <ImageView android:id="@id/fanlingxi_mini_card_back_icon" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_below="@id/fanlingxi_mini_card_result_line" android:layout_alignParentRight="true" />
+        <ImageView android:id="@id/fanlingxi_mini_card_fadding_icon" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_toLeftOf="@id/fanlingxi_mini_card_back_icon" android:layout_below="@id/fanlingxi_mini_card_result_line" />
+        <ImageView android:id="@id/fanlingxi_mini_card_shadow_icon" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_toLeftOf="@id/fanlingxi_mini_card_fadding_icon" android:layout_below="@id/fanlingxi_mini_card_result_line" />
+        <TextView android:gravity="center_vertical" android:id="@id/fanlingxi_mini_card_result_text" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toLeftOf="@id/fanlingxi_mini_card_shadow_icon" android:layout_below="@id/fanlingxi_mini_card_result_line" android:layout_alignParentLeft="true" />
+    </RelativeLayout>
+</RelativeLayout>

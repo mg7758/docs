@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/app_theme_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/layout_clean_recomment" android:background="@drawable/bg_white_with_up_line" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_alignParentBottom="true">
+        <Button android:textSize="16.0dip" android:textColor="@color/m_color_text_white" android:id="@id/btn_clean_recommend" android:background="@drawable/btn_multi_old_blue_selector" android:layout_width="fill_parent" android:layout_height="40.0dip" android:text="xx垃圾急需清理" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <ListView android:id="@id/list_view_app_uninstall" android:background="#fff1f1f1" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="#00000000" android:divider="@null" android:layout_above="@id/layout_clean_recomment" />
+    <com.sogou.androidtool.view.LoadingView android:id="@id/loading_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+    <Button android:textSize="16.0dip" android:textColor="@android:color/white" android:id="@id/jump_to_market" android:background="@drawable/sl_main_download_btn_bg" android:padding="8.0dip" android:visibility="gone" android:layout_width="200.0dip" android:layout_height="40.0dip" android:text="@string/m_update_button_gotomain" android:layout_centerInParent="true" />
+</RelativeLayout>

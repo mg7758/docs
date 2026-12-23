@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_search_hot_item" android:background="@drawable/tgl_square_item_bg" android:layout_width="fill_parent" android:layout_height="@dimen/tgl_search_hot_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/commen_black_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/tv_id" android:layout_width="16.0dip" android:layout_height="24.0dip" android:layout_marginLeft="@dimen/tgl_page_left_right_padding" android:layout_marginTop="8.0dip" android:singleLine="true" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/commen_black_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/tv_word" android:layout_width="wrap_content" android:layout_height="@dimen/tgl_search_hot_item_height" android:layout_marginLeft="@dimen/tgl_search_hot_item_word_left_margin" android:layout_marginRight="@dimen/tgl_page_left_right_padding" android:singleLine="true" android:drawablePadding="12.0dip" />
+</FrameLayout>

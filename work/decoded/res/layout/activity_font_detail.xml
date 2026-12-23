@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layout_top_bar" android:layout_width="fill_parent" android:layout_height="52.0dip" android:layout_alignParentTop="true" layout="@layout/font_detail_top_bar" />
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/font_price_state" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="53.299988dip" android:layout_alignParentBottom="true">
+        <RelativeLayout android:id="@id/font_price_rl" android:layout_width="wrap_content" android:layout_height="33.299988dip" android:layout_marginLeft="16.0dip" android:layout_centerVertical="true">
+            <TextView android:textSize="24.0sp" android:textColor="#ffff5f30" android:gravity="center_vertical" android:id="@id/font_real_price" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+            <TextView android:textSize="14.0sp" android:textColor="#ffcfcfcf" android:id="@id/font_origin_price" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="10.0dip" android:layout_toRightOf="@id/font_real_price" android:layout_alignBaseline="@id/font_real_price" />
+        </RelativeLayout>
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/font_unlock_tip_anim" android:visibility="gone" android:layout_width="140.0dip" android:layout_height="32.0dip" android:layout_marginLeft="10.699982dip" android:layout_centerVertical="true" app:lottie_autoPlay="false" app:lottie_fileName="lottie/font_share_unlock_tip.json" app:lottie_loop="false" />
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/font_unlock_btn_anim" android:visibility="gone" android:layout_width="120.0dip" android:layout_height="36.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:lottie_autoPlay="false" app:lottie_fileName="lottie/font_share_btn.json" app:lottie_loop="false" />
+        <RelativeLayout android:id="@id/font_state_rl" android:layout_width="120.0dip" android:layout_height="36.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <com.airbnb.lottie.LottieAnimationView android:id="@id/font_download_anim" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" app:lottie_autoPlay="false" app:lottie_fileName="lottie/font_download.json" app:lottie_imageAssetsFolder="lottie/font_download_images" app:lottie_loop="false" />
+            <TextView android:textSize="17.299988sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/font_state" android:background="@drawable/button_orange" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/font_detail_state_need_download" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/font_detail_preview_rl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/font_price_state" android:layout_below="@id/layout_top_bar">
+        <ScrollView android:id="@id/font_detail_preview" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never">
+            <LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="18.0sp" android:textColor="#ff2c2e31" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/font_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+                <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+                    <TextView android:textSize="13.0sp" android:textColor="#ff999999" android:id="@id/font_author_tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/font_detail_author" />
+                    <TextView android:textSize="13.0sp" android:textColor="#ff999999" android:ellipsize="end" android:id="@id/font_author" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:maxEms="8" android:singleLine="true" />
+                    <View android:layout_gravity="center_vertical" android:id="@id/font_divider_1" android:background="@color/symbol_divider_text" android:layout_width="1.0dip" android:layout_height="12.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" />
+                    <TextView android:textSize="13.0sp" android:textColor="#ff999999" android:id="@id/font_download_tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/font_detail_download_num" />
+                    <TextView android:textSize="13.0sp" android:textColor="#ff999999" android:id="@id/font_download_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" />
+                </LinearLayout>
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <RelativeLayout android:gravity="center" android:id="@id/font_preview_ly" android:paddingLeft="3.0px" android:paddingTop="3.0px" android:paddingRight="3.0px" android:paddingBottom="3.0px" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.299988dip" android:layout_marginRight="16.0dip" android:minHeight="120.0dip" android:layout_centerHorizontal="true" xmlns:launcher="http://schemas.android.com/apk/res-auto">
+                        <com.sogou.common_components.ui.AdvertisementViewGroup android:id="@id/multi_image_layout" android:scrollbars="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerHorizontal="true" android:fadeScrollbars="true" launcher:defaultScreen="0" />
+                        <ImageView android:id="@id/gif_play_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/theme_preview_gif_play" android:layout_centerInParent="true" />
+                        <com.sogou.theme.ThemePreviewVideoPlayView android:id="@id/font_preiew_video_play" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+                        <RelativeLayout android:gravity="center" android:id="@id/image_indicator_layout" android:background="@drawable/transparent" android:paddingRight="14.0dip" android:layout_width="fill_parent" android:layout_height="16.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+                    </RelativeLayout>
+                    <LinearLayout android:orientation="horizontal" android:id="@id/font_preview_bg" android:background="@drawable/theme_preview_fg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignLeft="@id/font_preview_ly" android:layout_alignTop="@id/font_preview_ly" android:layout_alignRight="@id/font_preview_ly" android:layout_alignBottom="@id/font_preview_ly" />
+                    <TextView android:textSize="13.0sp" android:textColor="#ff999999" android:id="@id/font_version_tips" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="46.0dip" android:layout_marginRight="46.0dip" android:layout_centerInParent="true" />
+                </RelativeLayout>
+                <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:ellipsize="end" android:id="@id/font_description" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="12.0dip" android:maxEms="1000" android:lineSpacingExtra="6.0sp" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/font_tag" android:layout_width="fill_parent" android:layout_height="27.299988dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="17.0dip" />
+                <View android:background="#fff8f8f8" android:layout_width="fill_parent" android:layout_height="6.6999817dip" />
+                <LinearLayout android:gravity="center_vertical" android:id="@id/font_recommend_title" android:layout_width="fill_parent" android:layout_height="51.0dip">
+                    <TextView android:textSize="17.299988sp" android:textColor="#ff2c2e31" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="@string/font_detail_recommend" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/font_recommend_views" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <View android:id="@id/theme_divider" android:background="#fff8f8f8" android:layout_width="fill_parent" android:layout_height="6.6999817dip" />
+                <LinearLayout android:gravity="center_vertical" android:id="@id/theme_recommend_title" android:layout_width="fill_parent" android:layout_height="51.0dip">
+                    <TextView android:textSize="17.299988sp" android:textColor="#ff2c2e31" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="@string/font_detail_theme_recommend" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/theme_recommend_views" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="33.0dip" />
+            </LinearLayout>
+        </ScrollView>
+        <View android:id="@id/font_shadow" android:background="@drawable/skin_bar_layout_shadow" android:layout_width="fill_parent" android:layout_height="16.0dip" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <include android:id="@id/error_page" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/layout_top_bar" layout="@layout/sogou_error_page" />
+    <include android:id="@id/loading_page_running_dog" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/layout_top_bar" layout="@layout/sogou_loading_page" />
+</RelativeLayout>

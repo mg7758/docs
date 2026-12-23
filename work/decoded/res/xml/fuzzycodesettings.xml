@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_fuzzy_settings" android:key="pref_fuzzy_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBoxPreference android:title="@string/title_enable_fuzzy_code" android:key="@string/pref_all_fuzzy" android:defaultValue="false" />
+    <PreferenceCategory android:title="@string/title_enable_single_fuzzy">
+        <CheckBoxPreference android:title="zh = z" android:key="@string/pref_fuzzy_z_zh" />
+        <CheckBoxPreference android:title="ch = c" android:key="@string/pref_fuzzy_c_ch" />
+        <CheckBoxPreference android:title="sh = s" android:key="@string/pref_fuzzy_s_sh" />
+        <CheckBoxPreference android:title="n = l" android:key="@string/pref_fuzzy_n_l" />
+        <CheckBoxPreference android:title="h = f" android:key="@string/pref_fuzzy_h_f" />
+        <CheckBoxPreference android:title="r = l" android:key="@string/pref_fuzzy_r_l" />
+        <CheckBoxPreference android:title="k = g" android:key="@string/pref_fuzzy_k_g" />
+        <CheckBoxPreference android:title="ang = an" android:key="@string/pref_fuzzy_ang_an" />
+        <CheckBoxPreference android:title="eng = en" android:key="@string/pref_fuzzy_eng_en" />
+        <CheckBoxPreference android:title="ing = in" android:key="@string/pref_fuzzy_ing_in" />
+        <CheckBoxPreference android:title="iang = ian" android:key="@string/pref_fuzzy_iang_ian" />
+        <CheckBoxPreference android:title="uang = uan" android:key="@string/pref_fuzzy_uang_uan" />
+    </PreferenceCategory>
+</PreferenceScreen>

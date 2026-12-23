@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/sogou_ime_settings" android:key="@string/pref_root_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceScreen android:title="@string/title_input_settings" android:key="@string/pref_input_settings_screen" android:summary="@string/sum_input_settings">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.InputSettings" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_language_settings" android:key="@string/pref_input_language_screen" android:summary="@string/sum_language_settings">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.foreigninput.views.UpdateLanguageActivity" />
+    </PreferenceScreen>
+    <PreferenceScreen android:layout="@layout/keyboard_setting_screen_layout" android:key="@string/pref_keyboardSettings_screen">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.KeyboardSettings" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_hw_settings" android:key="@string/pref_hw_settings" android:summary="@string/sum_hw_settings">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.HandWritingSettings" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_voice_settings" android:key="@string/pref_voice_settings" android:summary="@string/sum_voice_settings">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.VoiceSettings" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_dict_and_passport" android:key="@string/pref_dict_operation_entry" android:summary="@string/sum_dict_and_passport" android:widgetLayout="@layout/dict_preference_layout">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.DictSettings" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_account_and_passport" android:key="@string/pref_account_operation_entry">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.account.AccountActivity" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_vpa_settings" android:key="@string/vpa_settings_entry" android:summary="@string/sum_vpa_settings">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.VpaSettings" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/talkback_setting_title" android:key="@string/talkback_setting_key">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.TalkbackSettings" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/shortcutphrases_title" android:key="@string/pref_sphrases_operation_entry">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.sogou.home.HomeSPhrasesActivity" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_data_sync" android:key="@string/pref_data_sync_entry">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.DataSyncSettings" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_other_settings" android:key="@string/pref_other_settings">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.OtherSettings" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_help_category">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.HelpSettings" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_about">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.AboutSettings" />
+    </PreferenceScreen>
+    <PreferenceScreen android:layout="@layout/inspect_version_info" android:key="@string/pref_update_software" />
+    <PreferenceScreen android:layout="@layout/recover_default_setting" android:key="@string/pref_settings_reset" />
+    <PreferenceScreen android:layout="@layout/clear_user_dict" android:key="@string/pref_clear_user_dict" />
+</PreferenceScreen>

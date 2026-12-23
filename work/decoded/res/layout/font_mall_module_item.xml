@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/font_item_ly" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/font_preview_rl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+            <ImageView android:id="@id/font_preview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </RelativeLayout>
+        <View android:id="@id/font_preview_bg" android:background="@drawable/theme_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <ImageView android:id="@id/font_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+        <TextView android:textSize="13.299988sp" android:textColor="#ff2c2e31" android:ellipsize="end" android:id="@id/font_name" android:layout_width="133.29999dip" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:maxEms="10" android:singleLine="true" android:layout_below="@id/font_preview_rl" />
+        <TextView android:textSize="16.0sp" android:textColor="#ff2c2e31" android:gravity="center_vertical" android:id="@id/font_real_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="18.0dip" android:layout_below="@id/font_name" />
+        <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:gravity="center" android:id="@id/font_origin_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_toRightOf="@id/font_real_price" android:layout_below="@id/font_name" android:layout_alignBaseline="@id/font_real_price" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/ll_content" android:background="@drawable/tgl_edit_text_board_bg" android:layout_width="fill_parent" android:layout_height="@dimen/tgl_edit_text_board_height">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/pull_down" />
+        <FrameLayout android:id="@id/fl_text_color" android:layout_width="fill_parent" android:layout_height="60.0dip">
+            <TextView android:textSize="14.0dip" android:textColor="@color/white_60" android:gravity="right" android:layout_gravity="center_vertical" android:id="@id/tv_text_color" android:layout_width="61.0dip" android:layout_height="wrap_content" android:text="字颜色:" />
+            <android.support.v7.widget.RecyclerView android:layout_gravity="center_vertical" android:id="@id/rv_text_color" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="75.0dip" android:overScrollMode="never" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/fl_bg_color" android:layout_width="fill_parent" android:layout_height="60.0dip">
+            <TextView android:textSize="14.0dip" android:textColor="@color/white_60" android:gravity="right" android:layout_gravity="center_vertical" android:id="@id/tv_bg_color" android:layout_width="61.0dip" android:layout_height="wrap_content" android:text="背景色:" />
+            <android.support.v7.widget.RecyclerView android:layout_gravity="center_vertical" android:id="@id/rv_bg_color" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="75.0dip" android:overScrollMode="never" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/fl_text_font" android:layout_width="fill_parent" android:layout_height="60.0dip">
+            <TextView android:textSize="14.0dip" android:textColor="@color/white_60" android:gravity="right" android:layout_gravity="center_vertical" android:id="@id/tv_font_color" android:layout_width="61.0dip" android:layout_height="wrap_content" android:text="字体:" />
+            <android.support.v7.widget.RecyclerView android:id="@id/rv_text_font" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="75.0dip" android:overScrollMode="never" />
+        </FrameLayout>
+    </LinearLayout>
+</merge>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/play_videoview_container" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+        <com.sohu.inputmethod.flx.feedflow.view.FlxTextureView android:id="@id/play_video_texturetview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/video_thumb_controller" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/video_thumb_image" android:background="#ff000000" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:cropToPadding="true" />
+        <ImageView android:id="@id/video_thumb_play_button" android:clickable="true" android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@drawable/video_play_icon" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <include android:id="@id/rl_volume" layout="@layout/flx_volume_hint_layout" />
+    <include android:id="@id/rl_light" layout="@layout/flx_light_hint_layout" />
+    <include android:id="@id/rl_progress" layout="@layout/flx_progress_hint_layout" />
+    <ProgressBar android:id="@id/media_controller_loading" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_centerInParent="true" style="@style/video_loading_progressbar" />
+    <RelativeLayout android:id="@id/rl_video_controller_container" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:id="@id/rl_video_controller" android:background="@drawable/flx_feed_video_controller_bg" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:background="#1a000000" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <TextView android:textSize="17.0dip" android:textColor="@color/white" android:ellipsize="marquee" android:gravity="center_vertical" android:id="@id/media_controller_video_title" android:paddingLeft="10.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="52.0dip" android:singleLine="true" />
+            <ImageView android:id="@id/media_controller_play" android:clickable="true" android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@drawable/video_play_icon" android:layout_centerInParent="true" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/white" android:id="@id/tv_media_controller_replay" android:paddingTop="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="重播" android:layout_below="@id/media_controller_play" android:layout_centerHorizontal="true" />
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_alignParentBottom="true">
+                <TextView android:textSize="12.0dip" android:textColor="@color/white" android:gravity="center" android:id="@id/media_controller_cur_time" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_marginRight="11.0dip" android:text="00:00" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                <RelativeLayout android:id="@id/rl_full_screen" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true">
+                    <ImageView android:id="@id/media_controller_full_screen" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginRight="20.0dip" android:src="@drawable/video_play_to_full_screen" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="12.0dip" android:textColor="@color/white" android:id="@id/media_controller_time_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginRight="16.0dip" android:text="00:00" android:layout_toLeftOf="@id/rl_full_screen" android:layout_centerVertical="true" />
+                <SeekBar android:id="@id/media_controller_seek_bar" android:paddingTop="2.0dip" android:paddingBottom="2.0dip" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="2.0dip" android:max="1000" android:minHeight="2.0dip" android:thumb="@drawable/video_progress_thumb_normal" android:thumbOffset="0.0dip" android:layout_toLeftOf="@id/media_controller_time_total" android:layout_toRightOf="@id/media_controller_cur_time" android:layout_centerVertical="true" android:splitTrack="false" style="@style/flx_video_player_progressbar" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+    <ProgressBar android:id="@id/pb_video_player_progress" android:layout_width="fill_parent" android:layout_height="2.0dip" android:max="1000" android:progress="0" android:secondaryProgress="0" android:layout_alignParentBottom="true" style="@style/flx_video_player_progressbar" />
+    <include android:id="@id/media_dialog_view" android:visibility="gone" layout="@layout/flx_video_news_dialog_view" />
+</merge>

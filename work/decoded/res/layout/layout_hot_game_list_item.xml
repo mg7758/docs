@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/card_bkg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/item_guide" layout="@layout/item_hot_game_guide" />
+    <include android:id="@id/item_first" layout="@layout/item_hot_game_card" />
+    <View android:background="#ffebebeb" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <include android:id="@id/item_second" layout="@layout/item_hot_game_normal" />
+    <View android:background="#ffebebeb" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <include android:id="@id/item_third" layout="@layout/item_hot_game_normal" />
+    <TextView android:background="#ffd8d8d8" android:layout_width="fill_parent" android:layout_height="2.0dip" />
+    <TextView android:background="@color/app_theme_color" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+</LinearLayout>

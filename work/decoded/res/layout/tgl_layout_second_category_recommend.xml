@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/ll_root" android:background="@drawable/tgl_square_item_white_bg" android:paddingLeft="16.0dip" android:paddingTop="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0dip" android:textColor="@color/commen_black_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/tv_name" android:paddingLeft="9.0dip" android:paddingRight="11.0dip" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginRight="40.0dip" android:maxLines="1" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/commen_black_text_color" android:ellipsize="end" android:gravity="center" android:layout_gravity="right" android:id="@id/tv_count" android:layout_width="wrap_content" android:layout_height="20.0dip" android:maxLines="1" android:drawableRight="@drawable/new_rank_num_arrow" android:drawablePadding="4.0dip" />
+    <FrameLayout android:id="@id/fl_0" android:background="@drawable/three_grid_pic_border_bg" android:padding="13.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+        <com.sdk.doutu.bitmap.view.TouchGifView android:id="@id/gv_0" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/fl_1" android:background="@drawable/three_grid_pic_border_bg" android:padding="13.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+        <com.sdk.doutu.bitmap.view.TouchGifView android:id="@id/gv_1" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/fl_2" android:background="@drawable/three_grid_pic_border_bg" android:padding="13.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+        <com.sdk.doutu.bitmap.view.TouchGifView android:id="@id/gv_2" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/fl_3" android:background="@drawable/three_grid_pic_border_bg" android:padding="13.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+        <com.sdk.doutu.bitmap.view.TouchGifView android:id="@id/gv_3" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/fl_4" android:background="@drawable/three_grid_pic_border_bg" android:padding="13.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+        <com.sdk.doutu.bitmap.view.TouchGifView android:id="@id/gv_4" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/fl_5" android:background="@drawable/three_grid_pic_border_bg" android:padding="13.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+        <com.sdk.doutu.bitmap.view.TouchGifView android:id="@id/gv_5" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</FrameLayout>

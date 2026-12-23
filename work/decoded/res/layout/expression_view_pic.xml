@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/expression_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sogou.expressionplugin.pic.PicPackageDetailView android:id="@id/pic_detail_result" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="36.0dip" />
+    <com.sogou.expressionplugin.expression.ExpressionBottomTab android:layout_gravity="bottom" android:id="@id/expression_tab_layout" android:layout_width="fill_parent" android:layout_height="37.0dip" />
+</FrameLayout>

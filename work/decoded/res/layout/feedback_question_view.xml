@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:id="@id/feedback_question_tip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="14.0dip" android:layout_marginBottom="11.0dip" />
+    <RadioGroup android:orientation="horizontal" android:id="@id/feedback_question_radiogroup" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="17.0dip" android:weightSum="100.0">
+        <RadioButton android:textSize="16.0sp" android:textColor="#ff5f6267" android:id="@id/feedback_question_one_radiobutton" android:background="@null" android:layout_width="20.0dip" android:layout_height="20.0dip" android:checked="false" android:button="@null" android:drawableLeft="@drawable/guide_privacy_checkbox" android:drawablePadding="6.0dip" android:layout_weight="33.0" />
+        <RadioButton android:textSize="16.0sp" android:textColor="#ff5f6267" android:id="@id/feedback_question_two_radiobutton" android:background="@null" android:layout_width="20.0dip" android:layout_height="20.0dip" android:checked="false" android:button="@null" android:drawableLeft="@drawable/guide_privacy_checkbox" android:drawablePadding="6.0dip" android:layout_weight="33.0" />
+        <RadioButton android:textSize="16.0sp" android:textColor="#ff5f6267" android:id="@id/feedback_question_three_radiobutton" android:background="@null" android:layout_width="20.0dip" android:layout_height="20.0dip" android:checked="false" android:button="@null" android:drawableLeft="@drawable/guide_privacy_checkbox" android:drawablePadding="6.0dip" android:layout_weight="33.0" />
+    </RadioGroup>
+</LinearLayout>

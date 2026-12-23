@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:weightSum="100.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginTop="23.0dip" android:layout_weight="50.0">
+        <TextView android:textAppearance="?android:textAppearanceSmall" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="23.0dip" android:text="@string/title_fullscreen_setting_tip" />
+        <ImageView android:id="@id/iv_left_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="19.0dip" android:src="@drawable/fullscreen_layout" android:scaleType="fitCenter" />
+        <CheckBox android:id="@id/cx_left_option" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="15.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginTop="23.0dip" android:layout_weight="50.0">
+        <TextView android:textAppearance="?android:textAppearanceSmall" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="23.0dip" android:text="@string/title_standard_setting_tip" />
+        <ImageView android:id="@id/iv_right_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="28.299988dip" android:src="@drawable/standard_layout" android:scaleType="fitCenter" />
+        <CheckBox android:id="@id/cx_right_option" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="15.0dip" />
+    </LinearLayout>
+</LinearLayout>

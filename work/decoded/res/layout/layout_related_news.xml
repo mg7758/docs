@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/related_news_title_bg_selector" android:paddingLeft="@dimen/news_list_item_padding_left_related" android:paddingRight="@dimen/news_list_item_padding_right_related" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/divide_line_related_news" android:background="@color/ic_related_news_divide_line_color" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/news_preview_title_color" android:ellipsize="end" android:id="@id/txt_related_news_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dip" android:layout_marginBottom="11.0dip" android:text="title" android:maxLines="3" android:includeFontPadding="false" android:lineSpacingExtra="8.0dip" />
+</LinearLayout>

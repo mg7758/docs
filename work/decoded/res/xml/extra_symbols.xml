@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Symbols>
+    <Category column="1" name="Expression" user="true">
+        <Symbol text=":)" />
+        <Symbol text=":(" />
+        <Symbol text=":P" />
+        <Symbol text=":D" />
+        <Symbol text="B-)" />
+        <Symbol text="-_-!" />
+        <Symbol text="=_=" />
+        <Symbol text="+_+" />
+    </Category>
+    <Category column="1" name="Phone" user="true">
+        <Symbol text="+" />
+        <Symbol text="." />
+        <Symbol text="-" />
+        <Symbol text="(" />
+        <Symbol text=")" />
+        <Symbol text="*" />
+        <Symbol text="\#" />
+        <Symbol text="^" />
+    </Category>
+    <Category column="1" name="URI" user="true">
+        <Symbol text="." />
+        <Symbol text="/" />
+        <Symbol text="www." />
+        <Symbol text=".com" />
+        <Symbol text=".cn" />
+        <Symbol text="http://" />
+        <Symbol text="wap." />
+        <Symbol text="ftp://" />
+    </Category>
+    <Category column="1" name="Email" user="true">
+        <Symbol text="." />
+        <Symbol text="\@" />
+        <Symbol text="-" />
+        <Symbol text="_" />
+        <Symbol text=".com" />
+        <Symbol text=".cn" />
+        <Symbol text=".net" />
+        <Symbol text=".org" />
+    </Category>
+    <Category column="1" name="DateTime" user="true">
+        <Symbol text=":" />
+        <Symbol text="/" />
+        <Symbol text="-" />
+        <Symbol text="." />
+        <Symbol text="+" />
+        <Symbol text="," />
+        <Symbol text="AM" />
+        <Symbol text="PM" />
+    </Category>
+</Symbols>

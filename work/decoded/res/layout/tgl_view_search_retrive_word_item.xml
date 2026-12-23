@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_search_retrive_item" android:background="@drawable/tgl_square_item_bg" android:layout_width="fill_parent" android:layout_height="@dimen/tgl_search_retrive_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/tgl_comment_content" android:ellipsize="end" android:gravity="center" android:id="@id/tv_word" android:layout_width="wrap_content" android:layout_height="@dimen/tgl_search_retrive_item_height" android:layout_marginLeft="@dimen/tgl_search_retrive_item_left_margin" android:layout_marginRight="@dimen/tgl_search_hot_item_word_right_margin" android:singleLine="true" />
+    <TextView android:textSize="11.0dip" android:textColor="@color/tgl_comment_content" android:gravity="center" android:id="@id/tv_biaoqing_tag" android:background="@drawable/tgl_search_history_rect" android:layout_width="37.0dip" android:layout_height="17.0dip" android:layout_marginTop="14.5dip" android:text="@string/tgl_search_hot_item_biaoqingbao_tag" />
+    <View android:id="@id/v_top_line" android:background="#ffe6e6e6" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="@dimen/tgl_search_retrive_item_left_margin" />
+</FrameLayout>

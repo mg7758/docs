@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base.sogou.mobile.hotwordsbase.mini.titlebar.ui.TitleBar android:id="@id/title_bar_layout" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/title_bar_top" style="@style/TitleBarLinearLayout">
+        <TextView android:id="@id/title_bar_normal" android:hint="@string/hotwords_titlebar_hint_text" style="@style/TitleBarTextView" />
+        <TextView android:textSize="@dimen/hotwords_titlebar_lingxi_close_size" android:textColor="@color/hotwords_url_search_action_text_color_selector" android:gravity="center_vertical" android:id="@id/hotwords_lingxi_close" android:paddingLeft="6.0dip" android:visibility="gone" android:clickable="true" android:layout_width="@dimen/hotwords_titlebar_lingxi_close_width" android:layout_height="fill_parent" android:text="@string/hotwords_titlebar_lingxi_close_bt" />
+        <TextView android:id="@id/lingxi_search_tv" android:visibility="gone" android:hint="@string/hotwords_titlebar_hint_text" android:drawableLeft="@drawable/hotwords_home_lingxi_search_icon" android:drawablePadding="7.0dip" style="@style/TitleBarTextView" />
+        <ImageView android:id="@id/title_bar_refresh" android:visibility="gone" android:layout_width="@dimen/hotwords_titlebar_action_width" android:layout_height="fill_parent" android:layout_marginLeft="7.0dip" android:scaleType="centerInside" android:contentDescription="@null" />
+    </LinearLayout>
+</base.sogou.mobile.hotwordsbase.mini.titlebar.ui.TitleBar>

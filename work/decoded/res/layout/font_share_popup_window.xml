@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/translucent_background" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/font_share_rl" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="126.69998dip" android:layout_alignParentBottom="true" />
+    <View android:id="@id/outside_view" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/font_share_rl" />
+</RelativeLayout>

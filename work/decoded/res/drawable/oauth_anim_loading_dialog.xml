@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="100" android:drawable="@mipmap/c" />
+    <item android:duration="100" android:drawable="@mipmap/g" />
+    <item android:duration="100" android:drawable="@mipmap/h" />
+    <item android:duration="100" android:drawable="@mipmap/i" />
+    <item android:duration="100" android:drawable="@mipmap/j" />
+    <item android:duration="100" android:drawable="@mipmap/k" />
+    <item android:duration="100" android:drawable="@mipmap/l" />
+    <item android:duration="100" android:drawable="@mipmap/m" />
+    <item android:duration="100" android:drawable="@mipmap/n" />
+    <item android:duration="100" android:drawable="@mipmap/d" />
+    <item android:duration="100" android:drawable="@mipmap/e" />
+    <item android:duration="100" android:drawable="@mipmap/f" />
+</animation-list>

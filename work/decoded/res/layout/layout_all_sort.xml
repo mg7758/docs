@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:background="#fff8f8f8" android:layout_width="fill_parent" android:layout_height="@dimen/tgl_top_bar_item_height">
+        <ImageView android:layout_gravity="center|right" android:id="@id/iv_close" android:padding="8.0dip" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/popu_close_icon" />
+    </FrameLayout>
+    <android.support.v7.widget.RecyclerView android:id="@id/rv_sort" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/tgl_top_bar_item_height" />
+</merge>

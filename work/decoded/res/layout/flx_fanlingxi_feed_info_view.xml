@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/flx_feed_move_imageview" android:background="@drawable/flx_feed_layout_move_bar_background" android:layout_width="fill_parent" android:layout_height="21.0dip" />
+    <include android:id="@id/flx_feed_view_front_bar" android:layout_width="fill_parent" android:layout_height="38.0dip" android:layout_below="@id/flx_feed_move_imageview" layout="@layout/flx_fanlingxi_feed_news_head_layout" />
+    <com.sohu.inputmethod.flx.feedflow.view.WebNewsDetailsScrollView android:id="@id/flx_feed_view_scroll_layout" android:background="#fff6f6f6" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/flx_feed_view_front_bar">
+        <RelativeLayout android:id="@id/flx_feed_web_headerView" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:textSize="20.0sp" android:textColor="#ff2c2e31" android:ellipsize="end" android:id="@id/flx_feed_news_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="16.0dip" android:maxLines="3" />
+            <TextView android:textColor="#ff999999" android:id="@id/flx_feed_news_source" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="7.0dip" android:layout_marginRight="7.0dip" android:minLines="1" android:layout_below="@id/flx_feed_news_title" />
+        </RelativeLayout>
+        <WebView android:id="@id/flx_feed_view_web" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/flx_feed_web_headerView" />
+        <LinearLayout android:orientation="vertical" android:id="@id/flx_feed_more_info_layout" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.sohu.inputmethod.flx.feedflow.view.WebNewsDetailsScrollView>
+    <com.sohu.inputmethod.flx.feedflow.view.FeedLoadingLayout android:id="@id/flx_feed_flow_loading_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/flx_feed_view_front_bar" />
+</RelativeLayout>

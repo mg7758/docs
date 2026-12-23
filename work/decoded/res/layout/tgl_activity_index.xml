@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_all" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sdk.doutu.design.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.sdk.doutu.design.AppBarLayout android:id="@id/appbar" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.sdk.doutu.view.IndexTopView android:id="@id/top_view" android:layout_width="fill_parent" android:layout_height="@dimen/search_no_banner_height" android:minHeight="@dimen/search_no_banner_height" app:tgl_layout_scrollFlags="exitUntilCollapsed|scroll" />
+        </com.sdk.doutu.design.AppBarLayout>
+        <FrameLayout android:id="@id/fl_fragment" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/tgl_appbar_scrolling_view_behavior" />
+    </com.sdk.doutu.design.CoordinatorLayout>
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/fl_bottom" android:background="@drawable/tgl_index_bottom_bg" android:layout_width="fill_parent" android:layout_height="46.0dip" android:layout_marginLeft="@dimen/tgl_page_left_right_padding" android:layout_marginRight="@dimen/tgl_page_left_right_padding">
+        <TextView android:textSize="13.0dip" android:textColor="@color/commen_black_text_color" android:gravity="center" android:layout_gravity="left" android:id="@id/tv_history" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="30.0dip" android:text="历史记录" android:drawableLeft="@drawable/tgl_recent_record" android:drawablePadding="4.0dip" />
+        <TextView android:textSize="13.0dip" android:textColor="@color/commen_black_text_color" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_collect" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="我的收藏" android:drawableLeft="@drawable/tgl_collect" android:drawablePadding="4.0dip" />
+        <TextView android:textSize="13.0dip" android:textColor="@color/commen_black_text_color" android:gravity="center" android:layout_gravity="right" android:id="@id/tv_work" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="30.0dip" android:text="我的作品" android:drawableLeft="@drawable/tgl_work" android:drawablePadding="4.0dip" />
+    </FrameLayout>
+    <View android:id="@id/mask" android:background="@color/tgl_index_dialog_background" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

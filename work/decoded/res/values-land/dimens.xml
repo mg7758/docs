@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_action_bar_default_height_material">48.0dip</dimen>
+    <dimen name="abc_action_bar_progress_bar_size">32.0dip</dimen>
+    <dimen name="abc_text_size_subtitle_material_toolbar">12.0dip</dimen>
+    <dimen name="abc_text_size_title_material_toolbar">14.0dip</dimen>
+    <dimen name="composing_height">16.0dip</dimen>
+    <dimen name="platform_score_padding_top">30.0dip</dimen>
+    <dimen name="platform_settings_login_padding_top">95.0dip</dimen>
+    <dimen name="platform_view_height">256.0dip</dimen>
+</resources>

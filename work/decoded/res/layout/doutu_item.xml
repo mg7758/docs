@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/doutu_item_layout" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/background" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/image_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip" android:layout_alignParentTop="true">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/image_frame" android:layout_width="104.0dip" android:layout_height="104.0dip" android:layout_centerHorizontal="true">
+                <com.sogou.expressionplugin.expression.author.AuthorDoutuImageView android:id="@id/square_preview" android:layout_width="104.0dip" android:layout_height="104.0dip" android:src="@drawable/warning" android:scaleType="fitXY" />
+            </LinearLayout>
+            <View android:gravity="center" android:id="@id/image_frame_bg" android:background="@drawable/theme_bg" android:layout_width="104.0dip" android:layout_height="104.0dip" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <ImageView android:id="@id/tag_new" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginRight="1.0dip" android:src="@drawable/entrance_new_hotword_tip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</RelativeLayout>

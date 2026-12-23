@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:background="#ffa1a1a1" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <ProgressBar android:layout_width="32.0dip" android:layout_height="32.0dip" style="@style/sogouime_progressbar" />
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="#ff000000" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="9.0dip" android:text="@string/sum_theme_refreshing" />
+    </LinearLayout>
+</LinearLayout>

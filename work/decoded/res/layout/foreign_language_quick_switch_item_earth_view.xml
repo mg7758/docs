@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sohu.inputmethod.foreigninput.views.QuickSwitchSettingItemEarthView android:background="@drawable/quick_switch_item_earth_bg" android:layout_width="51.329987dip" android:layout_height="60.329987dip" android:layout_marginRight="14.665985dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

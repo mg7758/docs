@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_card_detail_content_container" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/card_detail_container" android:layout_width="fill_parent" android:layout_height="54.0dip" android:layout_below="@id/card_detail_title">
+        <FrameLayout android:id="@id/user_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip">
+            <com.sogou.inputmethod.community.ui.view.CircleImageView android:layout_gravity="center" android:id="@id/icon_head" android:layout_width="34.0dip" android:layout_height="34.0dip" />
+            <ImageView android:layout_gravity="center" android:id="@id/icon_head_front" android:layout_width="54.0dip" android:layout_height="54.0dip" android:scaleType="centerInside" />
+        </FrameLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/user_info" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toRightOf="@id/user_icon">
+            <TextView android:textColor="#ff333333" android:id="@id/user_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+            <TextView android:textColor="#ff666666" android:ellipsize="end" android:id="@id/user_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        </LinearLayout>
+    </RelativeLayout>
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:background="@drawable/card_detail_header_content_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" android:scaleType="fitXY" />
+        <RelativeLayout android:paddingLeft="16.0dip" android:paddingTop="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="24.0dip" android:layout_marginTop="9.0dip" android:layout_marginBottom="16.0dip" android:layout_below="@id/card_detail_title_content">
+                <LinearLayout android:background="@drawable/topic_text_bg" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginLeft="16.0dip">
+                    <TextView android:textSize="@dimen/card_topic_text_size" android:textColor="@color/card_topic_text_color" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/card_topic_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="11.0dip" android:text="热门" />
+                    <ImageView android:layout_gravity="center_vertical" android:layout_width="12.0dip" android:layout_height="18.0dip" android:layout_marginLeft="3.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/card_detail_title_topic_row" android:scaleType="centerInside" />
+                </LinearLayout>
+                <TextView android:textSize="11.0dip" android:textColor="#ff999999" android:id="@id/card_detail_comment_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:text="12-13 16:42" />
+                <TextView android:textSize="11.0dip" android:textColor="#ff999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="  ｜  " />
+                <TextView android:textSize="11.0dip" android:textColor="#ff999999" android:id="@id/card_detail_comment_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:text="100万" />
+            </LinearLayout>
+            <com.sogou.inputmethod.community.ui.view.PreCardHeaderContainer android:id="@id/card_detail_title_content" android:background="@drawable/card_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginRight="16.0dip" />
+        </RelativeLayout>
+    </FrameLayout>
+</LinearLayout>

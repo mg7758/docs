@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sogou.inputmethod.score.box.BoxLottieView android:id="@id/box_lottie" android:layout_width="375.0dip" android:layout_height="375.0dip" android:layout_marginTop="19.699982dip" android:layout_centerHorizontal="true" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_box_result" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="98.29999dip">
+            <ImageView android:layout_width="135.0dip" android:layout_height="169.0dip" />
+        </RelativeLayout>
+        <TextView android:textSize="12.0dip" android:textColor="@color/white" android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.6999817dip" android:text="恭喜你抽得" />
+        <TextView android:textSize="18.0dip" android:textColor="@color/white" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/tv_book_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLength="10" android:shadowColor="#80f95050" android:shadowDy="2.0" android:shadowRadius="4.0" />
+        <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <Button android:textSize="18.0dip" android:textColor="@color/white" android:gravity="center" android:id="@id/bt_edit_address" android:background="@drawable/score_orange_button" android:layout_width="260.0dip" android:layout_height="42.0dip" android:layout_marginTop="20.0dip" android:text="@string/score_bt_address" style="?android:borderlessButtonStyle" />
+        <TextView android:textSize="11.0dip" android:textColor="#ff999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="18.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="18.0dip" android:text="@string/score_box_rules" android:lineSpacingExtra="9.0sp" />
+    </LinearLayout>
+</RelativeLayout>

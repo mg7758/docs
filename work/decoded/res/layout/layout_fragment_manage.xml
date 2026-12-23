@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@android:color/white" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:background="@color/gray_f5" android:layout_width="fill_parent" android:layout_height="8.0dip" />
+        <RelativeLayout android:id="@id/update_tab" android:background="@drawable/item_highlight_bkg" android:layout_width="fill_parent" android:layout_height="70.0dip">
+            <ImageView android:id="@id/ic_update" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginLeft="20.0dip" android:src="@drawable/icon_yygl" android:layout_centerVertical="true" />
+            <TextView android:textSize="16.0sp" android:textColor="#ff555555" android:id="@id/app_manage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/m_app_update" android:layout_toRightOf="@id/ic_update" android:layout_centerVertical="true" />
+            <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/update_number" android:background="@drawable/bg_red_poo" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="12.0dip" android:layout_marginLeft="5.0dip" android:minWidth="12.0dip" android:includeFontPadding="false" android:layout_toRightOf="@id/app_manage" android:layout_centerVertical="true" />
+            <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:ellipsize="end" android:id="@id/app_manage_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="15.0dip" android:singleLine="true" android:drawableRight="@drawable/ic_update_arrow" android:drawablePadding="5.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/ic_app1" android:visibility="invisible" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="7.0dip" android:scaleType="fitCenter" android:layout_toLeftOf="@id/app_manage_tip" android:layout_centerVertical="true" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/ic_app2" android:visibility="invisible" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="7.0dip" android:scaleType="fitCenter" android:layout_toLeftOf="@id/ic_app1" android:layout_centerVertical="true" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/ic_app3" android:visibility="invisible" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="7.0dip" android:scaleType="fitCenter" android:layout_toLeftOf="@id/ic_app2" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <View android:id="@id/tip_common" android:background="@color/gray_f5" android:layout_width="fill_parent" android:layout_height="8.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="120.0dip">
+            <RelativeLayout android:id="@id/rubbish_tab" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <TextView android:id="@id/cache" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/activity_cleancache_title" android:drawableTop="@drawable/icon_ljql" style="@style/ManageBottomText" />
+                <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:ellipsize="end" android:gravity="center" android:id="@id/app_cache_tip" android:background="@drawable/bg_red_poo" android:layout_width="wrap_content" android:layout_height="12.0dip" android:layout_marginTop="23.0dip" android:layout_marginRight="16.0dip" android:minWidth="12.0dip" android:singleLine="true" android:includeFontPadding="false" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="@color/gray_e8" android:layout_width="1.0px" android:layout_height="fill_parent" />
+            <RelativeLayout android:id="@id/manage_newversion" android:background="@drawable/item_highlight_bkg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <TextView android:id="@id/newversionlayout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/self_update_newversion" android:drawableTop="@drawable/icon_new_normal" style="@style/ManageBottomText" />
+                <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/newversiontag" android:background="@drawable/bg_red_poo" android:layout_width="wrap_content" android:layout_height="12.0dip" android:layout_marginTop="23.0dip" android:layout_marginRight="22.0dip" android:minWidth="12.0dip" android:text="NEW" android:includeFontPadding="false" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="@color/gray_e8" android:layout_width="1.0px" android:layout_height="fill_parent" />
+            <TextView android:id="@id/phone_acc" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="手机加速" android:drawableTop="@drawable/icon_phone_acc" android:layout_weight="1.0" style="@style/ManageBottomText" />
+        </LinearLayout>
+        <View android:id="@id/tip_advanced" android:background="@color/gray_e8" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="120.0dip">
+            <TextView android:id="@id/app_uninstall" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/app_uninstall" android:drawableTop="@drawable/icon_app_uninstall" android:layout_weight="1.0" style="@style/ManageBottomText" />
+            <View android:background="@color/gray_e8" android:layout_width="1.0px" android:layout_height="fill_parent" />
+            <TextView android:id="@id/apk_manage" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/apk_manage" android:drawableTop="@drawable/icon_app_manager" android:layout_weight="1.0" style="@style/ManageBottomText" />
+            <View android:background="@color/gray_e8" android:layout_width="1.0px" android:layout_height="fill_parent" />
+            <TextView android:id="@id/wechat_clean" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="微信专清" android:drawableTop="@drawable/icon_wechat_clean" android:layout_weight="1.0" style="@style/ManageBottomText" />
+        </LinearLayout>
+        <View android:id="@id/tip_ad" android:background="@color/gray_f5" android:layout_width="fill_parent" android:layout_height="8.0dip" />
+        <include android:id="@id/ad_layout_0" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="64.0dip" android:layout_marginTop="20.0dip" layout="@layout/list_item_manager_ad" />
+        <include android:id="@id/ad_layout_1" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="64.0dip" layout="@layout/list_item_manager_ad" />
+        <include android:id="@id/ad_layout_2" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="64.0dip" layout="@layout/list_item_manager_ad" />
+        <include android:id="@id/ad_layout_3" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="64.0dip" layout="@layout/list_item_manager_ad" />
+        <include android:id="@id/ad_layout_4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="64.0dip" layout="@layout/list_item_manager_ad" />
+        <LinearLayout android:orientation="vertical" android:id="@id/manage_second_panel" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/setting_layout" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="55.0dip" android:layout_weight="1.0">
+                <TextView android:id="@id/setting" android:layout_width="fill_parent" android:layout_height="55.0dip" android:text="@string/menu_trffic_setting_title" android:drawableLeft="@drawable/icon_setting_normal" android:drawableRight="@drawable/icon_arrow_right" android:layout_weight="1.0" style="@style/ManageCommonText" />
+                <ImageView android:id="@id/settings_new_tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="35.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

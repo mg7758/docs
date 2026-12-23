@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layout_top_bar" android:layout_width="fill_parent" android:layout_height="52.0dip" android:layout_alignParentTop="true" layout="@layout/home_top_bar" />
+    <RelativeLayout android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent"
+      xmlns:android="http://schemas.android.com/apk/res/android">
+        <include android:id="@id/layout_fail" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentTop="true" layout="@layout/sogou_error_page" />
+        <ScrollView android:layout_width="wrap_content" android:layout_height="fill_parent" android:fillViewport="true">
+            <LinearLayout android:orientation="vertical" android:id="@id/layout_sync_dict" android:paddingLeft="6.0dip" android:paddingBottom="50.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentTop="true">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="103.0dip">
+                    <RelativeLayout android:id="@id/layout_imagebutton" android:background="@drawable/mycenter_sync_dict_bg" android:layout_width="167.0dip" android:layout_height="167.0dip" android:layout_centerHorizontal="true">
+                        <ImageView android:id="@id/iv_center" android:background="@drawable/drawable_mycenter_sync_dict" android:layout_width="167.0dip" android:layout_height="167.0dip" android:src="@drawable/drawable_mycenter_sync_dict_icon" android:scaleType="center" android:layout_centerHorizontal="true" />
+                        <ImageView android:id="@id/iv_rotating" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/drawable_pc_sync_dict_rotating" android:scaleType="center" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <TextView android:textSize="@dimen/home_font_size_2" android:textColor="@color/home_font_color_2" android:id="@id/tv_descri_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="22.0dip" android:text="累计同步xxx个词" android:layout_below="@id/layout_imagebutton" android:layout_centerHorizontal="true" />
+                    <TextView android:textSize="17.0sp" android:textColor="@color/home_font_color_0" android:id="@id/tv_descri_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_marginBottom="20.0dip" android:text="上次同步xxx个词" android:layout_below="@id/tv_descri_2" android:layout_centerHorizontal="true" />
+                    <TextView android:textSize="@dimen/home_font_size_2" android:textColor="@color/home_font_color_0" android:id="@id/tv_center" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/pc_go_to_sync_dict" android:layout_below="@id/layout_imagebutton" android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+                <RelativeLayout android:gravity="bottom" android:id="@id/layout_bottom" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="25.0dip" android:layout_marginRight="25.0dip">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_auto" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true">
+                        <ImageView android:id="@id/iv_auto" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/home_checkbox_icon_checked" android:scaleType="centerInside" />
+                        <TextView android:textSize="@dimen/home_font_size_1" android:textColor="@color/home_font_color_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="@string/pc_auto_sync_dict" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_clear" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+                        <TextView android:id="@id/iv_trash" android:background="@drawable/drawable_cu_trash" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerInside" />
+                        <TextView android:textSize="@dimen/home_font_size_1" android:textColor="@color/home_font_color_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="@string/pc_clear_dict" />
+                    </LinearLayout>
+                </RelativeLayout>
+            </LinearLayout>
+        </ScrollView>
+    </RelativeLayout>
+</LinearLayout>

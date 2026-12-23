@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/header_bg" android:background="@drawable/transparent" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/platform_header_divied_line" android:layout_width="fill_parent" android:layout_height="0.30000007dip" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_platform_user_head_container" android:paddingTop="3.0dip" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <FrameLayout android:layout_gravity="center" android:id="@id/fl_image_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/iv_user_head_avatar_bg" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+            <ImageView android:layout_gravity="center" android:id="@id/iv_user_head_avatar" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </FrameLayout>
+        <TextView android:layout_gravity="center_vertical" android:id="@id/tv_user_head_nickname" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <View android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_activity_container" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+        <View android:layout_gravity="center_vertical" android:id="@id/view_divide_line" android:layout_width="0.30000007dip" android:layout_height="30.699982dip" />
+        <ImageView android:id="@id/iv_user_head_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerInside" />
+    </LinearLayout>
+    <ImageView android:id="@id/shadow_icon" android:layout_width="fill_parent" android:layout_height="10.0dip" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/arrow_icon" android:paddingBottom="10.0dip" android:layout_width="20.0dip" android:layout_height="wrap_content" android:layout_marginBottom="3.0dip" android:scaleType="centerInside" />
+</LinearLayout>

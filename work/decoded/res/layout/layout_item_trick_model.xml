@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:id="@id/ly_trick_item_root" android:layout_width="fill_parent" android:layout_height="60.0dip" android:minHeight="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_weight="1.0">
+        <TextView android:textSize="14.0dip" android:textColor="@color/shortcutphrases_keyboard_item_text" android:id="@id/tv_trick_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="TextView" android:singleLine="true" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/select_language_titile_color" android:id="@id/tv_trick_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="TextView" android:singleLine="true" />
+    </LinearLayout>
+    <ImageView android:id="@id/iv_trick" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/ic_trick_check" android:scaleType="center" />
+</LinearLayout>

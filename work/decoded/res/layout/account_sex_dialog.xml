@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_sex_man" android:layout_width="fill_parent" android:layout_height="46.0dip">
+        <ImageView android:id="@id/iv_modify_sex_man" android:layout_width="19.299988dip" android:layout_height="19.299988dip" android:src="@drawable/modify_sex_man_state" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/modify_sex_normal_color" android:id="@id/tv_sex_man" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="9.0dip" android:text="@string/select_sex_man" />
+    </LinearLayout>
+    <View android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="0.30000007dip" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_sex_woman" android:layout_width="fill_parent" android:layout_height="46.0dip">
+        <ImageView android:id="@id/iv_modify_sex_woman" android:layout_width="19.299988dip" android:layout_height="19.299988dip" android:src="@drawable/modify_sex_woman_state" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/modify_sex_normal_color" android:id="@id/tv_sex_woman" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="9.0dip" android:text="@string/select_sex_woman" />
+    </LinearLayout>
+    <TextView android:textSize="14.0dip" android:textColor="#ff999999" android:gravity="center" android:id="@id/tv_sex_cancel" android:background="#fff2f3f4" android:layout_width="fill_parent" android:layout_height="43.299988dip" android:text="@string/title_cell_cancel_button" />
+</LinearLayout>

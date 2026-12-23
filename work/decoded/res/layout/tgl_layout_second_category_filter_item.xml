@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/fl_item" android:background="@drawable/tgl_square_item_white_bg" android:layout_width="fill_parent" android:layout_height="@dimen/tgl_biaoqing_class_filter_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sdk.doutu.bitmap.view.GifView android:id="@id/iv_first" android:layout_width="31.0dip" android:layout_height="31.0dip" android:layout_marginLeft="@dimen/tgl_page_left_right_padding" android:layout_marginTop="7.0dip" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/commen_black_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="63.0dip" android:layout_marginTop="0.0dip" android:layout_marginRight="24.0dip" android:maxLines="1" />
+</FrameLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/hotwords_mini_webview_darken_background_color" android:paddingLeft="15.0dip" android:paddingTop="15.0dip" android:paddingRight="15.0dip" android:paddingBottom="24.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/hotwords_mini_webview_round_corner_background" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="horizontal" android:id="@id/hotwords_mini_browser_toolbar" android:background="@drawable/hotwords_toolbar_bkg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <ImageView android:id="@id/hotwords_mini_browser_go_back" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_back_selector" android:layout_weight="1.0" android:contentDescription="@null" />
+            <ImageView android:id="@id/hotwords_mini_browser_forward" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_forward_selector" android:layout_weight="1.0" android:contentDescription="@null" />
+            <ImageView android:id="@id/hotwords_mini_browser_refresh" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_refresh_selector" android:layout_weight="1.0" android:contentDescription="@null" />
+        </LinearLayout>
+        <base.sogou.mobile.hotwordsbase.ui.SogouProgressBar android:id="@id/hotwords_mini_browser_progress_bar" android:visibility="gone" android:clickable="false" android:layout_width="fill_parent" android:layout_height="4.0dip" android:layout_alignParentTop="true" style="?android:progressBarStyleHorizontal" />
+        <base.sogou.mobile.hotwordsbase.ui.WebViewContainer android:id="@id/hotwords_mini_webview_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/hotwords_mini_browser_toolbar" />
+        <ImageView android:id="@id/hotwords_mini_webview_close_btn" android:background="@drawable/hotwords_mini_webview_close_selector" android:padding="6.0dip" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:contentDescription="@null" />
+        <include android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/hotwords_mini_browser_toolbar" android:layout_below="@id/hotwords_mini_browser_progress_bar" layout="@layout/hotwords_loading_state" />
+    </RelativeLayout>
+</RelativeLayout>

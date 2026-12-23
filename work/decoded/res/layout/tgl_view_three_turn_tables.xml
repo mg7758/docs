@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sdk.doutu.view.turntable.BannerRecyclerView android:id="@id/rv_body" android:layout_width="fill_parent" android:layout_height="@dimen/tgl_turn_table_rv_height" />
+    <com.sdk.doutu.view.turntable.BannerRecyclerView android:id="@id/rv_head" android:layout_width="fill_parent" android:layout_height="@dimen/tgl_turn_table_rv_height" android:layout_marginTop="@dimen/tgl_turn_table_arc_height" />
+    <com.sdk.doutu.view.turntable.BannerRecyclerView android:id="@id/rv_paster" android:layout_width="fill_parent" android:layout_height="@dimen/tgl_turn_table_rv_height" android:layout_marginTop="@dimen/tgl_turn_table_arc_double_height" />
+    <FrameLayout android:layout_gravity="bottom|center" android:id="@id/fl_choose_bg" android:layout_width="116.0dip" android:layout_height="49.0dip">
+        <TextView android:textSize="13.0dip" android:textColor="@color/tgl_comment_content" android:gravity="center" android:id="@id/tv_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/tgl_text_bg_color" />
+        <View android:layout_gravity="center_vertical" android:id="@id/view_bg" android:layout_width="@dimen/tgl_turn_table_array_size" android:layout_height="@dimen/tgl_turn_table_array_size" />
+        <View android:layout_gravity="center|right" android:background="@drawable/tgl_bottom_array" android:layout_width="7.0dip" android:layout_height="5.0dip" android:layout_marginRight="15.0dip" />
+    </FrameLayout>
+</merge>

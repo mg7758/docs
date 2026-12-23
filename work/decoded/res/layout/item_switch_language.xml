@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/item_switch_language_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ly_item" android:background="@drawable/selector_switch_item_bg" android:layout_width="fill_parent" android:layout_height="37.0dip">
+        <ImageView android:id="@id/iv_add_language" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="6.0dip" android:src="@drawable/selector_add_language" android:scaleType="center" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/switch_language_item_text_color" android:gravity="center" android:id="@id/tv_language_name" android:layout_width="wrap_content" android:layout_height="36.0dip" android:singleLine="true" />
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:id="@id/divide_lg" android:background="@color/color_dedede" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="18.0dip" android:layout_marginRight="18.0dip" />
+</FrameLayout>

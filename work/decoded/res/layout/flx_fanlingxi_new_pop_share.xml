@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="#00000000" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/flx_feed_share_layout" android:background="#b3000000" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="339.0dip" android:layout_alignParentBottom="true">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="128.0dip">
+            <View android:background="#ff6f6f6f" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="66.0dip" android:layout_toLeftOf="@id/flx_share_text" android:layout_centerVertical="true" />
+            <View android:background="#ff6f6f6f" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginRight="66.0dip" android:layout_toRightOf="@id/flx_share_text" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="13.0sp" android:textColor="#fff8f8f8" android:gravity="center" android:id="@id/flx_share_text" android:layout_width="80.0dip" android:layout_height="wrap_content" android:text="@string/flx_popup_share_title" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <LinearLayout android:id="@id/flx_feed_share_icons_layout" android:layout_width="fill_parent" android:layout_height="62.0dip" android:layout_marginLeft="57.0dip" android:layout_marginTop="18.0dip" android:layout_marginRight="57.0dip" android:layout_marginBottom="32.0dip">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="62.0dip" android:layout_weight="1.0">
+                <Button android:id="@id/fanlingxi_feed_share_to_qq" android:background="@drawable/flx_share_qq_white" android:padding="1.0dip" android:layout_width="62.0dip" android:layout_height="fill_parent" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="62.0dip" android:layout_weight="1.0">
+                <Button android:id="@id/fanlingxi_feed_share_to_wx" android:background="@drawable/flx_share_wx_white" android:padding="1.0dip" android:layout_width="62.0dip" android:layout_height="fill_parent" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="62.0dip" android:layout_weight="1.0">
+                <Button android:id="@id/fanlingxi_feed_share_to_timeline" android:background="@drawable/flx_share_wx_friend_white" android:padding="1.0dip" android:layout_width="62.0dip" android:layout_height="fill_parent" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/flx_feed_share_close" android:padding="7.5dip" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginRight="17.0dip" android:layout_marginBottom="292.0dip" android:src="@drawable/flx_new_share_close" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+</RelativeLayout>

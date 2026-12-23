@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:padding="@dimen/hotwords_dialog_margin_left_content" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="center" android:id="@id/text" android:layout_marginTop="10.0dip" style="@style/DialogContentText" />
+    <CheckBox android:textSize="@dimen/hotwords_dialog_content_sub_text_size" android:textColor="@color/hotwords_dialog_content_light_text_color" android:gravity="center" android:id="@id/check1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:checked="true" android:button="@drawable/hotwords_checkbox_selector" android:text="@string/hotwords_delete_all_download_source_file" android:textIsSelectable="false" />
+</LinearLayout>

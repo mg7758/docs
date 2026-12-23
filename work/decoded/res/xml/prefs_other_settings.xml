@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_other_settings" android:key="@string/pref_other_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceScreen android:title="@string/title_msg_notify" android:key="@string/pref_message_notify_key">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.NotificationSettings" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_advertisement" android:key="@string/pref_advertisement">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.AdvertisementSettings" />
+    </PreferenceScreen>
+</PreferenceScreen>

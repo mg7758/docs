@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true" android:drawable="@drawable/search_info_hot_class_bottom_icon_selected" />
+    <item android:drawable="@drawable/search_info_hot_class_bottom_unselected_icon" />
+</selector>

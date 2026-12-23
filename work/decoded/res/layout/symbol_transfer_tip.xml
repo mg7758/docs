@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="195.0dip" android:layout_height="66.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/popup_image" android:layout_width="195.0dip" android:layout_height="56.0dip" android:layout_marginTop="3.0dip" android:src="@drawable/ic_floatmode_switch_tip" android:scaleType="fitCenter" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+    <ImageView android:id="@id/tip_triangle" android:layout_width="19.0dip" android:layout_height="11.0dip" android:layout_marginLeft="40.0dip" android:src="@drawable/popup_tip_triangle" android:scaleType="fitCenter" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" />
+</RelativeLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/item_music_list_recv_0" android:background="@drawable/drawable_home_back" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="70.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/fr_icon" android:clipChildren="false" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_marginLeft="17.0dip" android:layout_centerVertical="true">
+        <com.sohu.inputmethod.sogou.music.view.RingView android:id="@id/ring_view" android:layout_width="fill_parent" android:layout_height="fill_parent" app:ballRadius="2.0dip" app:ringColor="#ffffa32e" />
+        <com.sohu.inputmethod.sogou.music.view.MusicRoundedImageView android:layout_gravity="center" android:id="@id/icon" android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@color/music_keyboard_place_holder" />
+        <ImageView android:layout_gravity="center" android:id="@id/btn_play" android:padding="12.0dip" android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@drawable/music_play_state_selector" />
+    </FrameLayout>
+    <android.support.constraint.ConstraintLayout android:id="@id/ll_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="11.0dip" android:layout_marginTop="15.0dip" android:layout_toRightOf="@id/fr_icon">
+        <TextView android:textSize="16.0sp" android:textColor="#ff333333" android:ellipsize="end" android:id="@id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="200.0dip" android:scrollHorizontally="true" android:singleLine="true" android:includeFontPadding="false" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.sohu.inputmethod.sogou.music.view.MusicView android:id="@id/music_view" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginLeft="15.0dip" app:color="#ffc6c6c7" app:columnCount="4" app:layout_constraintBottom_toBottomOf="@id/name" app:layout_constraintLeft_toRightOf="@id/name" app:layout_constraintTop_toTopOf="@id/name" />
+    </android.support.constraint.ConstraintLayout>
+    <TextView android:textSize="13.0sp" android:textColor="#ff999999" android:ellipsize="end" android:id="@id/extra" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxWidth="200.0dip" android:singleLine="true" android:layout_below="@id/ll_title" android:layout_alignLeft="@id/ll_title" />
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="17.0dip" android:src="@drawable/home_arrow_right" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <View android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentBottom="true" />
+</RelativeLayout>

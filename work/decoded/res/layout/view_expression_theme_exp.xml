@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/ll_item" android:background="@drawable/tgl_square_item_white_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="15.0dip" android:textColor="#ff222222" android:gravity="center_vertical" android:id="@id/tv_sort" android:layout_width="wrap_content" android:layout_height="@dimen/exp_title_height_32" android:layout_marginLeft="@dimen/tgl_page_left_right_padding" android:layout_marginTop="@dimen/exp_divide_height_7_5" android:singleLine="true" android:drawableLeft="@drawable/tgl_theme_icon" android:drawablePadding="3.0dip" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/commen_black_text_color" android:gravity="center" android:layout_gravity="right" android:id="@id/tv_count" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="@dimen/exp_title_height_32" android:layout_marginTop="@dimen/exp_divide_height_7_5" android:layout_marginRight="@dimen/tgl_page_left_right_padding" android:drawableRight="@drawable/new_rank_num_arrow" android:drawablePadding="4.0dip" />
+    <FrameLayout android:id="@id/fl_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="39.5dip" />
+</FrameLayout>

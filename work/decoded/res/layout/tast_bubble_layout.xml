@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/bubble_bg" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:textSize="10.0sp" android:textColor="#ff000000" android:id="@id/bubble_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="adsaddasdasdasd" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+</RelativeLayout>

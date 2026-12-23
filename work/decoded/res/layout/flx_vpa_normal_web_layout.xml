@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/flx_vpa_normal_web_layout" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="303.0dip" />
+    <TextView android:textSize="17.0dip" android:textStyle="bold" android:textColor="#ffffffff" android:id="@id/flx_vpa_normal_web_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="搜狗电影" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/flx_vpa_normal_web_back_view" android:background="@drawable/vpa_normal_web_back_selector" android:layout_width="35.0dip" android:layout_height="35.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="10.0dip" android:layout_alignParentRight="true" />
+    <include android:id="@id/flx_vpa_normal_web_loading_view" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" layout="@layout/flx_mini_program_loading_layout" />
+</RelativeLayout>

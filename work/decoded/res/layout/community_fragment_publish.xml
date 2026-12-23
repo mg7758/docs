@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <android.support.v7.widget.RecyclerView android:id="@id/rv_my_publish_list" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.sogou.common_components.ui.SogouLoadingPage android:id="@id/public_list_loading_page" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include android:id="@id/community_publish_error_page" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/sogou_error_page" />
+</RelativeLayout>

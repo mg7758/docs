@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/fanlingxi_mini_image_whole" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/fanlingxi_mini_image_content_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+            <View android:id="@id/fanlingxi_mini_image_line" android:background="#ffbdbdbd" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_alignParentTop="true" />
+            <RelativeLayout android:id="@id/fanlingxi_mini_image_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/fanlingxi_mini_image_line" android:layout_alignParentLeft="true" />
+            <ImageView android:id="@id/fanlingxi_mini_image_close_icon" android:layout_width="26.0dip" android:layout_height="26.0dip" android:src="@drawable/mini_image_close_normal" android:layout_below="@id/fanlingxi_mini_image_line" android:layout_alignParentLeft="true" />
+            <RelativeLayout android:id="@id/fanlingxi_mini_image_feedback" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/fanlingxi_mini_image_line" android:layout_alignParentLeft="true" />
+            <View android:id="@id/fanlingxi_mini_image_disabled_view" android:background="#00000000" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

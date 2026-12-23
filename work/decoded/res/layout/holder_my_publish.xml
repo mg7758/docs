@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/rl_my_publish_container" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_my_publish_container" android:background="@drawable/publish_dialog" android:layout_width="209.0dip" android:layout_height="wrap_content" android:layout_marginTop="23.0dip" android:layout_alignParentLeft="true">
+            <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:id="@id/tv_publish_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.299988dip" android:layout_marginRight="14.0dip" android:layout_marginBottom="5.6999817dip" />
+            <com.sogou.common_components.ui.image.CornerImageView android:id="@id/iv_publish_image" android:visibility="gone" android:layout_width="81.29999dip" android:layout_height="81.29999dip" android:layout_marginLeft="13.0dip" android:layout_marginBottom="10.0dip" android:scaleType="centerCrop" app:corner_bottom_left_radius="8.599976dip" app:corner_bottom_right_radius="8.599976dip" app:corner_top_left_radius="8.599976dip" app:corner_top_right_radius="8.599976dip" />
+        </LinearLayout>
+        <ImageView android:id="@id/iv_publish_to_topic" android:layout_width="6.0dip" android:layout_height="11.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/card_title_right_arrow" android:layout_alignTop="@id/ll_my_publish_container" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:id="@id/tv_public_topic_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:layout_marginTop="14.299988dip" android:layout_marginRight="34.0dip" android:layout_marginBottom="23.0dip" android:text="\#喜欢的女生说000000" />
+    <View android:background="#ffd8d8d8" android:layout_width="fill_parent" android:layout_height="0.30000007dip" />
+</LinearLayout>

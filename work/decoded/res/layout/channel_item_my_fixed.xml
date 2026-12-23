@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/commend_channel_item" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/item_text_color" android:gravity="center" android:layout_gravity="center" android:id="@id/my_channel_fixed_item_id" android:background="@drawable/bg_channel_normal" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_margin="6.0dip" />
+</RelativeLayout>

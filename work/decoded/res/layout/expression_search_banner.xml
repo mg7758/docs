@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/expression_keyboard_search_separator" android:background="@drawable/expression_search_banner_separator" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_alignParentBottom="true" />
+    <RelativeLayout android:id="@id/expression_keyboard_search_banner_ly" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="18.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="18.0dip" android:layout_marginBottom="12.0dip" android:layout_above="@id/expression_keyboard_search_separator">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/expression_keyboard_search_image" android:layout_width="17.0dip" android:layout_height="17.0dip" android:layout_marginLeft="14.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/expression_search_banner_image_normal" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+        <TextView android:textSize="16.0sp" android:textColor="#ffafb1b3" android:layout_gravity="center_vertical" android:id="@id/expression_keyboard_search_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/expression_search_banner_text" android:layout_toRightOf="@id/expression_keyboard_search_image" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</RelativeLayout>

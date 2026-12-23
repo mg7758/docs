@@ -1,0 +1,145 @@
+// Copyright 2018 Sogou Inc.
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+syntax = "proto3";
+
+package sogou.speech.vpr.v1;
+
+option cc_enable_arenas = true;
+option go_package = "golang.speech.sogou.com/apis/vpr/v1;vpr";
+option java_multiple_files = true;
+option java_outer_classname = "VprProto";
+option java_package = "com.sogou.speech.vpr.v1";
+option objc_class_prefix = "SPB";
+
+//Voice print recognition service.
+//VoicePrintVerification:
+//    1.client must call VoicePrintEnrollment upload user's voice data.
+//    2.VoiceEnrollment may call several times before VoicePrintEnrollmentResponse is ready.
+//      client call VoicePrintVerification Service without ready may cause an exception.
+//    3.Once VoicePrintEnrollmentResponse is Ready. client can call VoicePrintVerification
+//      to verify if the voice print match.
+//VoicePrintIdentification:
+//    1.NOT AVAILABLE YET.
+service vpr {
+
+    //The first request up the stream must be a VoicePrintConfig. and
+    //the following request must be bytes that present the user voice data.
+    //SPEEX encoding is preferred for a better precision rate. Client must upload
+    //5 rounds of user voice data (may be reconfigured later) to reach a ready state.
+    rpc VoicePrintEnrollment(stream VoicePrintRequest) returns (VoicePrintEnrollmentResponse);
+
+    //After VoicePrintEnrollment is ready, client can call VoicePrintVerification to
+    //verify if the voice print match. VoicePrintVerificationResponse's match field
+    //indicate the result.
+    rpc VoicePrintVerification(stream VoicePrintRequest) returns (VoicePrintVerificationResponse);
+
+    //Call ResetEnrollment to clear one's voice print. This action cannot be reversed.
+    //When you want reenroll, you should call this method first.
+    rpc ResetEnrollment(ResetEnrollmentRequest) returns (ResetEnrollmentResponse);
+
+}
+
+//Reset Enrollment Request.
+message ResetEnrollmentRequest {
+    //*Required* user id, use for enrollment and verification.
+    string user_id = 1;
+}
+
+//Reset Enrollment Response.
+message ResetEnrollmentResponse {
+
+    //Affected count
+    int32 result = 1;
+}
+
+//VoicePrintRequest
+message VoicePrintRequest {
+    //Up streaming request, which is either a streaming config or audio content.
+    oneof vpr_request {
+        //Client must provide information about the audio data first.
+        //NOTICE user_id must be set.
+        VoicePrintConfig config = 1;
+
+        //audio data in binary representation.
+        bytes audio_content = 2;
+
+    }
+
+}
+
+//VoicePrint Verification Response
+message VoicePrintVerificationResponse {
+
+    //if the voice matches the enrolled data.
+    bool match = 1;
+
+    //for debug.
+    float score = 2;
+
+}
+
+message VoicePrintConfig {
+    // Audio encoding of the data sent in the audio message. All encodings support
+    // only 1 channel (mono) audio. Only `FLAC` include a header that
+    // describes the bytes of audio that follow the header. The other encodings
+    // are raw audio bytes with no header.
+    //
+    // For best results, the audio source should be captured and transmitted using
+    // a lossless encoding (`FLAC` or `LINEAR16`). Recognition accuracy may be
+    // reduced if lossy codecs, which include the other codecs listed in
+    // this section, are used to capture or transmit the audio, particularly if
+    // background noise is present.
+    enum AudioEncoding {
+        // Not specified. Will return result status 400.
+        ENCODING_UNSPECIFIED = 0;
+
+        // Uncompressed 16-bit signed little-endian samples (Linear PCM).
+        LINEAR16 = 1;
+
+        // [`FLAC`](https://xiph.org/flac/documentation.html) (Free Lossless Audio
+        // Codec) is the recommended encoding because it is
+        // lossless--therefore recognition is not compromised--and
+        // requires only about half the bandwidth of `LINEAR16`. `FLAC` stream
+        // encoding only supports 16-bit samples, however, not all fields in
+        // `STREAMINFO` are supported.
+        FLAC = 2;
+
+        // Sogou specific speex format 16-bit samples 1 channel
+        SOGOU_SPEEX = 100;
+    }
+
+    // *Required* Encoding of audio data sent in all `RecognitionAudio` messages.
+    AudioEncoding encoding = 1;
+
+    // *Required* Sample rate in Hertz of the audio data sent in all
+    // `RecognitionAudio` messages. Valid values are only: 16000.
+    int32 sample_rate_hertz = 2;
+
+    // *Required* User id, use for enrollment and verification.
+    // Sogou Passport ID is recommanded.
+    string user_id = 3;
+
+}
+
+//Voice Print EnrollmentResponse
+message VoicePrintEnrollmentResponse {
+
+    //If enrollment is ready. if not ready, more enrollment is needed.
+    bool ready = 1;
+
+    //enrollment count.
+    int32 count = 2;
+
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/add_popup_ll" android:background="@drawable/add_to_package_popu_window_bg" android:layout_width="fill_parent" android:layout_height="@dimen/tgl_add_popu_height">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/pull_down" />
+        <TextView android:textSize="12.0dip" android:textColor="#ff2e2e2e" android:layout_gravity="center_horizontal" android:id="@id/tv_new_package_single" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="56.0dip" android:text="@string/tgl_create_compilation" android:drawableTop="@drawable/tgl_add_popu_new_icon" android:drawablePadding="8.0dip" />
+        <android.support.v7.widget.RecyclerView android:id="@id/recyvlerview_package" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+    </LinearLayout>
+</FrameLayout>

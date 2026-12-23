@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center_vertical" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="72.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/preview_item_icon" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginBottom="10.0dip" android:contentDescription="@string/sogou_ime_name" />
+    <TextView android:textSize="@dimen/home_font_size_2" android:textColor="#64000000" android:ellipsize="end" android:gravity="center" android:id="@id/preview_item_description" android:layout_width="48.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_below="@id/preview_item_icon" android:layout_centerHorizontal="true" />
+</RelativeLayout>

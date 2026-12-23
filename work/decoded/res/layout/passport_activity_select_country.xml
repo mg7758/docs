@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <android.support.v7.widget.RecyclerView android:layout_gravity="center" android:id="@id/passport_countryListView" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginRight="0.0dip" android:overScrollMode="never" />
+    <com.sogou.passportsdk.demo.test.ZSideBar android:layout_gravity="end" android:id="@id/passport_countryZSidebar" android:background="#00ffffff" android:layout_width="24.0dip" android:layout_height="fill_parent" android:layout_marginTop="52.0dip" app:fixStyle="styleMiddle" app:focusBgColor="#00ffffff" app:noteBgColor="#cff4f4f8" app:noteColor="#ff2b90ec" app:noteTextSize="38.0sp" />
+</FrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sohu.inputmethod.voiceinput.voiceswitch.view.VoiceTipText android:textSize="14.0dip" android:textColor="@color/slide_input_gesture_trail_color" android:gravity="center" android:id="@id/voice_switch_recording" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginTop="24.5dip" android:maxWidth="328.0dip" android:maxLines="1" android:layout_centerHorizontal="true" />
+    <com.sohu.inputmethod.voiceinput.voiceswitch.view.VoiceTipText android:textSize="14.0dip" android:textColor="@color/slide_input_gesture_trail_color" android:gravity="center" android:id="@id/voice_switch_recognized" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginTop="24.5dip" android:maxWidth="328.0dip" android:maxLines="1" android:layout_centerHorizontal="true" />
+    <com.sohu.inputmethod.voiceinput.voiceswitch.view.VoiceChangeRecordView android:id="@id/voice_switch_recording_wave_change" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:layout_alignParentBottom="true" />
+</RelativeLayout>

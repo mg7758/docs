@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/rl_buttom_manage" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="@dimen/tgl_manger_bottom_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/tgl_shadow_view" android:layout_width="fill_parent" android:layout_height="@dimen/tgl_manger_bottom_shadow_height" />
+    <TextView android:textSize="14.0dip" android:textColor="#ff909090" android:gravity="center" android:id="@id/tv_complete" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/tgl_manger_bottom_shadow_height" android:text="@string/tgl_edit_complete" />
+</FrameLayout>

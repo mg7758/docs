@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sohu.inputmethod.shortcutphrase.ShortcutPhrasesKeyboardView android:id="@id/layout_clipboard_root" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ListView android:scrollbarThumbVertical="@drawable/scroll_bar" android:id="@id/lv_clipboard_screen" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="#ffdedede" android:dividerHeight="1.0px" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_clipboard_nothing" android:background="@color/keyboard_bg" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:textSize="16.0dip" android:textColor="#ff8f8f8f" android:gravity="center" android:id="@id/tv_clipboard_null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/clipboard_is_null" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/shortcutphrases_keyboard_item_text" android:gravity="center" android:id="@id/tv_most_ten" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:layout_marginBottom="15.0dip" android:text="@string/clipboard_most_ten" />
+        </LinearLayout>
+        <TextView android:textColor="#ffffffff" android:id="@id/tv_toast" android:background="@drawable/sogou_toast_shape" android:paddingLeft="14.0dip" android:paddingTop="8.0dip" android:paddingRight="14.0dip" android:paddingBottom="8.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="50.0dip" android:text="showToast" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <View android:id="@id/clipboard_topline" android:background="@drawable/platform_shadow_up" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_alignParentTop="true" />
+    </com.sohu.inputmethod.shortcutphrase.ShortcutPhrasesKeyboardView>
+</RelativeLayout>

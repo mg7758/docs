@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:clickable="true" android:descendantFocusability="afterDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/color_item_divider" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_below="@id/head" />
+    <LinearLayout android:orientation="vertical" android:id="@id/head" android:background="@color/m_color_item_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="15.0dip" android:textColor="#ff333333" android:id="@id/group_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_marginTop="9.0dip" android:text="影音播放" />
+        <TextView android:textSize="13.0dip" android:textColor="@color/color_text_gray" android:id="@id/group_guide" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_marginTop="3.0dip" android:layout_marginBottom="4.0dip" android:text="影音播放..." />
+        <include android:id="@id/item_first" layout="@layout/item_essential_nor" />
+        <include android:id="@id/item_second" layout="@layout/item_essential_nor" />
+        <include android:id="@id/item_third" layout="@layout/item_essential_nor" />
+    </LinearLayout>
+</RelativeLayout>

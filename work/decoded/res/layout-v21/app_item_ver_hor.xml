@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/app_icon" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/m_color_text_black" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:maxEms="5" android:singleLine="true" android:includeFontPadding="false" android:letterSpacing="0.01" />
+    <TextView android:textSize="10.0dip" android:textColor="#ffaaaaaa" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/app_brief" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:maxEms="7" android:singleLine="true" android:includeFontPadding="false" android:letterSpacing="0.01" />
+    <com.sogou.androidtool.view.MultiStateButton android:textSize="13.0dip" android:textColor="@color/m_color_text_white" android:layout_gravity="center_horizontal" android:id="@id/app_btn" android:layout_width="50.0dip" android:layout_height="24.0dip" android:layout_marginLeft="15.0dip" android:layout_marginTop="3.0dip" android:layout_marginRight="15.0dip" android:text="安装" app:isRecommend_button="true" />
+</LinearLayout>

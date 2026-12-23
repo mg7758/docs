@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base.sogou.mobile.hotwordsbase.basefunction.HotwordsBaseFunctionToolbar android:orientation="horizontal" android:background="@drawable/hotwords_toolbar_bkg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/hotwords_go_back" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_back_selector" android:layout_weight="1.0" android:contentDescription="@null" />
+    <ImageView android:id="@id/hotwords_forward" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_forward_selector" android:layout_weight="1.0" android:contentDescription="@null" />
+    <ImageView android:id="@id/hotwords_menu" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_menu_selector" android:layout_weight="1.0" android:contentDescription="@null" />
+    <ImageView android:id="@id/hotwords_speedup" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_speedup_selector" android:layout_weight="1.0" android:contentDescription="@null" />
+    <ImageView android:id="@id/hotwords_refresh" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_refresh_selector" android:layout_weight="1.0" android:contentDescription="@null" />
+</base.sogou.mobile.hotwordsbase.basefunction.HotwordsBaseFunctionToolbar>

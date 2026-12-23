@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="317.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/community_home_banner_bg" android:layout_width="fill_parent" android:layout_height="317.0dip" android:src="@drawable/score_center_banner" android:scaleType="fitXY" />
+    <ImageView android:id="@id/score_center_back" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/score_back" android:scaleType="centerInside" android:layout_alignParentTop="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/my_share_task" android:background="#ffa3d5a6" android:visibility="gone" android:layout_width="90.0dip" android:layout_height="25.0dip" android:layout_centerVertical="true">
+        <TextView android:textSize="11.0dip" android:textColor="@color/white" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="分享领豆" />
+    </LinearLayout>
+    <ImageView android:id="@id/interaction_image_shadow" android:layout_width="135.0dip" android:layout_height="150.0dip" android:layout_marginBottom="98.0dip" android:src="@drawable/egg_shadow" android:scaleType="centerInside" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/interaction_image" android:layout_width="135.0dip" android:layout_height="150.0dip" android:layout_marginBottom="98.0dip" android:src="@drawable/score_egg" android:scaleType="centerInside" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/score_empty_egg" android:layout_width="135.0dip" android:layout_height="150.0dip" android:layout_marginBottom="98.0dip" android:src="@drawable/empty_egg" android:scaleType="centerInside" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <LinearLayout android:textColor="#ff000000" android:orientation="vertical" android:id="@id/t4" android:paddingBottom="4.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_marginBottom="112.0dip" android:layout_toRightOf="@id/interaction_image" android:layout_alignParentBottom="true">
+        <TextView android:textSize="9.0dip" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/t4_score" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/score_bubble_score_number" />
+        <ImageView android:gravity="center" android:id="@id/t4_image" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/score_bean" />
+        <TextView android:textSize="9.0dip" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/t4_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="打字" />
+    </LinearLayout>
+    <RelativeLayout android:orientation="vertical" android:id="@id/t5" android:paddingBottom="4.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="76.0dip" android:layout_marginRight="-12.0dip" android:layout_marginBottom="112.0dip" android:layout_toLeftOf="@id/interaction_image" android:layout_alignParentBottom="true">
+        <TextView android:textSize="9.0dip" android:textColor="#ffffec55" android:id="@id/t5_score" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/score_bubble_score_number" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/t5_image_2" android:clickable="true" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/task_bean_post" android:layout_below="@id/t5_score" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/t5_image_1" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/task_bean_pre" android:layout_below="@id/t5_score" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="9.0dip" android:textColor="#ffffffff" android:id="@id/t5_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/share_bubble_score_number" android:layout_below="@id/t5_image_1" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/t6" android:paddingBottom="4.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="76.0dip" android:layout_marginRight="-4.0dip" android:layout_marginBottom="112.0dip" android:layout_toLeftOf="@id/interaction_image" android:layout_alignParentBottom="true">
+        <TextView android:textSize="9.0dip" android:textColor="#ffffec55" android:layout_gravity="center_horizontal" android:id="@id/t6_score" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/score_bubble_score_number" />
+        <ImageView android:gravity="center" android:id="@id/t6_image" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/score_bean" />
+        <TextView android:textSize="9.0dip" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/t6_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="打字" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/t2" android:paddingTop="4.0dip" android:paddingBottom="4.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_marginTop="16.0dip" android:layout_centerHorizontal="true">
+        <TextView android:textSize="9.0dip" android:textColor="#ffffec55" android:layout_gravity="center_horizontal" android:id="@id/t2_score" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/score_bubble_score_number" />
+        <ImageView android:gravity="center" android:id="@id/t2_image" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/score_bean" />
+        <TextView android:textSize="9.0dip" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/t2_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="打字" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/t3" android:paddingTop="4.0dip" android:paddingBottom="4.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_marginLeft="-20.0dip" android:src="@drawable/score_bean" android:layout_toRightOf="@id/interaction_image" android:layout_above="@id/t4" android:layout_centerHorizontal="true">
+        <TextView android:textSize="9.0dip" android:textColor="#ffffec55" android:layout_gravity="center_horizontal" android:id="@id/t3_score" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/score_bubble_score_number" />
+        <ImageView android:gravity="center" android:id="@id/t3_image" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/score_bean" />
+        <TextView android:textSize="9.0dip" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/t3_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="打字" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/t1" android:paddingTop="4.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_marginRight="-20.0dip" android:layout_toLeftOf="@id/interaction_image" android:layout_above="@id/t5" android:layout_centerHorizontal="true">
+        <TextView android:textSize="9.0dip" android:textColor="#ffffec55" android:layout_gravity="center_horizontal" android:id="@id/t1_score" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/score_bubble_score_number" />
+        <ImageView android:gravity="center" android:id="@id/t1_image" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/score_bean" />
+        <TextView android:textSize="9.0dip" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/t1_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="打字" />
+    </LinearLayout>
+    <RelativeLayout android:orientation="vertical" android:id="@id/score_detail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="77.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <TextView android:textColor="#ff000000" android:id="@id/my_score_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/score_label" />
+        <com.sogou.inputmethod.score.homepage.view.NumberScrollTextView android:textStyle="bold" android:textColor="#ff000000" android:layout_gravity="center_horizontal" android:id="@id/my_score_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" android:text="0" android:layout_toRightOf="@id/my_score_label" />
+        <ImageView android:id="@id/my_score_detail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/score_right_arrow" android:layout_toRightOf="@id/my_score_count" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="56.0dip" android:layout_marginRight="7.0dip" android:layout_alignParentRight="true">
+        <ImageView android:id="@id/my_help" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/score_help" android:scaleType="fitXY" />
+        <ImageView android:id="@id/my_bag" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginTop="3.0dip" android:src="@drawable/welfare_bag" android:scaleType="fitXY" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/bubble_window" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-20.0dip" android:layout_above="@id/interaction_image" android:layout_centerHorizontal="true">
+        <TextView android:textSize="11.0dip" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/bubble_tips" android:background="@drawable/tips_bubble" android:paddingTop="6.0dip" android:paddingBottom="6.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:maxEms="15" />
+        <ImageView android:layout_gravity="center_horizontal" android:background="@drawable/score_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/first_guide_window" android:visibility="invisible" android:layout_width="220.0dip" android:layout_height="wrap_content" android:layout_marginBottom="-20.0dip" android:layout_above="@id/interaction_image" android:layout_centerHorizontal="true">
+        <ImageView android:layout_width="220.0dip" android:layout_height="61.0dip" android:src="@drawable/guide_tips" android:scaleType="fitXY" />
+        <ImageView android:id="@id/guide_tips_close" android:background="@color/transparent" android:layout_width="100.0dip" android:layout_height="61.0dip" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <com.sogou.inputmethod.score.homepage.view.BlindBoxTiTleView android:id="@id/blind_box_title_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+</RelativeLayout>

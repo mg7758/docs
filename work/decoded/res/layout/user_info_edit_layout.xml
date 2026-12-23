@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#42d8d8d8" android:layout_width="fill_parent" android:layout_height="fill_parent" android:splitMotionEvents="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/user_info_title" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="@dimen/score_center_detail_titlebar_height">
+        <ImageView android:id="@id/icon_back" android:layout_width="@dimen/score_center_detail_titlebar_height" android:layout_height="@dimen/score_center_detail_titlebar_height" android:src="@drawable/home_back" android:scaleType="centerInside" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="18.0dip" android:textColor="@color/score_title_text_color" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/score_center_text" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/user_info_edit_title_text" android:maxLines="1" android:layout_toRightOf="@id/icon_back" />
+        <View android:background="@color/devider_color" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <View android:id="@id/devide_top" android:background="@color/devider_color" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="10.0dip" android:layout_below="@id/user_info_title" />
+    <LinearLayout android:orientation="vertical" android:id="@id/info_panel" android:background="@color/white" android:paddingLeft="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/devide_top" android:splitMotionEvents="false">
+        <RelativeLayout android:id="@id/item_user_avatar" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="60.0dip">
+            <ImageView android:id="@id/user_avatar_right_arrow" android:background="@drawable/more_right" android:layout_width="6.0dip" android:layout_height="11.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <com.sogou.common_components.ui.image.CornerImageView android:id="@id/item_user_avatar_image" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="10.0dip" android:scaleType="centerCrop" android:layout_toLeftOf="@id/user_avatar_right_arrow" android:layout_centerVertical="true" app:is_circle="true" />
+            <TextView android:textSize="16.0dip" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_avatar_hint" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <View android:background="@color/devider_color" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <RelativeLayout android:id="@id/item_user_nickname" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="42.0dip">
+            <ImageView android:id="@id/user_nickname_right_arrow" android:background="@drawable/more_right" android:layout_width="6.0dip" android:layout_height="11.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="14.0dip" android:textColor="#ff999999" android:id="@id/item_user_nickname_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:layout_toLeftOf="@id/user_nickname_right_arrow" android:layout_centerVertical="true" />
+            <TextView android:textSize="16.0dip" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_nickname_hint" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <View android:background="@color/devider_color" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <RelativeLayout android:id="@id/item_user_gender" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="42.0dip">
+            <ImageView android:id="@id/user_gender_right_arrow" android:background="@drawable/more_right" android:layout_width="6.0dip" android:layout_height="11.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="14.0dip" android:textColor="#ff999999" android:id="@id/item_user_gender_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:layout_toLeftOf="@id/user_gender_right_arrow" android:layout_centerVertical="true" />
+            <TextView android:textSize="16.0dip" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_gender_hint" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <View android:background="@color/devider_color" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <RelativeLayout android:id="@id/item_user_birthdate" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="42.0dip">
+            <ImageView android:id="@id/user_birthdate_right_arrow" android:background="@drawable/more_right" android:layout_width="6.0dip" android:layout_height="11.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="14.0dip" android:textColor="#ff999999" android:id="@id/item_user_birthdate_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:layout_toLeftOf="@id/user_birthdate_right_arrow" android:layout_centerVertical="true" />
+            <TextView android:textSize="16.0dip" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_birthdate_hint" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <View android:background="@color/devider_color" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_below="@id/info_panel" />
+    <com.sogou.common_components.ui.SogouLoadingPage android:id="@id/user_info_edit_loading_page" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/user_info_title" />
+    <include android:id="@id/user_info_edit_error_page" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/user_info_title" layout="@layout/sogou_error_page" />
+</RelativeLayout>

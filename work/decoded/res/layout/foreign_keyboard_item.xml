@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/foreign_keyboard_item_linear" android:paddingLeft="@dimen/voice_detail_item_padding_left" android:paddingRight="@dimen/voice_detail_item_padding_right" android:layout_width="fill_parent" android:layout_height="@dimen/language_choice_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/foreign_keyboard_item_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_voice_putonghua" android:layout_weight="1.0" style="@style/style_voice_setting_item_textview" />
+    <ImageView android:id="@id/foreign_keyboard_item_iv" android:layout_width="@dimen/language_choice_item_checkbox_size" android:layout_height="@dimen/language_choice_item_checkbox_size" android:src="@drawable/voice_item_select" />
+</LinearLayout>

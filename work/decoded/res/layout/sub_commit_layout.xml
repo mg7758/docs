@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/sub_commit_bg" android:paddingLeft="@dimen/reply_left_padding" android:paddingTop="@dimen/reply_top_padding" android:paddingRight="@dimen/reply_right_padding" android:paddingBottom="@dimen/reply_bottom_padding" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <android.support.v7.widget.RecyclerView android:id="@id/rv_sub_commit" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sogou.inputmethod.community.card.ui.CardView android:id="@id/item_card_item" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_topic_item_divider" android:background="@drawable/topic_recyle_divider" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

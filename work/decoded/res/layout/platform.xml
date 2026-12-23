@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sohu.inputmethod.platform.PlatformScrollView android:orientation="vertical" android:id="@id/platform_scroll_view" android:visibility="visible" android:scrollbars="none" android:fadingEdge="horizontal" android:fadingEdgeLength="20.0dip" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.sohu.inputmethod.platform.PlatformView android:id="@id/platform_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/platform_person_center_entrance_view" />
+    </com.sohu.inputmethod.platform.PlatformScrollView>
+    <com.sohu.inputmethod.platform.user_score.PlatformUserHeadView android:id="@id/platform_user_header" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</RelativeLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android"> android:key="@string/pref_voice_settings"
+    android:summary="@string/sum_voice_settings"
+    android:title="@string/title_voice_settings"> <ListPreference android:entries="@array/voiceinput_speecharea_list" android:title="@string/title_choose_speech_area" android:key="@string/pref_key_speech_area" android:defaultValue="0" android:entryValues="@array/voiceinput_speecharea_list_index" />
+    <PreferenceScreen android:title="@string/title_pref_key_offline_speech_setting" android:key="@string/pref_key_offline_speech_switch" />
+    <ListPreference android:entries="@array/speech_punctuation_switch_list" android:title="@string/title_pref_key_speech_punctuation_switch" android:key="@string/pref_key_speech_punctuation_switch" android:defaultValue="0" android:entryValues="@array/speech_punctuation_switch_list_index" />
+    <CheckBoxPreference android:title="@string/title_direct_send_voice_in_qq_setting" android:key="@string/pref_direct_send_voice_in_qq" android:summaryOn="@string/summary_direct_send_voice_text_in_weixin" android:summaryOff="@string/sum_off" />
+    <CheckBoxPreference android:title="@string/title_direct_send_voice_text_in_weixin" android:key="@string/pref_direct_send_voice_text_in_weixin" android:summaryOn="@string/summary_direct_send_voice_text_in_weixin" android:summaryOff="@string/sum_off" />
+    <CheckBoxPreference android:title="@string/title_no_limit_for_voice_time" android:key="@string/pref_no_limit_for_voice_time" android:summaryOn="@string/str_voice_speak_anytime" android:summaryOff="@string/sum_off" />
+    <CheckBoxPreference android:title="@string/title_enable_speech_agc" android:key="@string/pref_key_enable_speech_agc" android:defaultValue="true" android:summaryOn="@string/summary_enable_speech_agc" android:summaryOff="@string/sum_off" />
+    <CheckBoxPreference android:title="@string/pref_voice_contacts_title" android:key="@string/pref_voice_contacts" android:defaultValue="false" android:summaryOn="@string/pref_voice_contacts_on" android:summaryOff="@string/pref_voice_contacts_off" />
+    <PreferenceScreen android:title="@string/pref_voice_user_dict_title" android:key="@string/pref_voice_user_dict" android:summary="@string/pref_voice_user_dict_content">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.activity.DictSettings" />
+    </PreferenceScreen>
+</PreferenceScreen>

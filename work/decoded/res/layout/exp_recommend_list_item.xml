@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/white" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="184.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/exp_preview_ly" android:layout_width="fill_parent" android:layout_height="120.0dip" android:layout_alignParentTop="true">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/exp_preview_list" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:background="@color/app_bg_white" android:paddingLeft="16.0dip" android:paddingTop="6.0dip" android:paddingRight="14.0dip" android:layout_width="fill_parent" android:layout_height="58.0dip" android:layout_below="@id/exp_preview_ly">
+        <RelativeLayout android:id="@id/exp_download_ly" android:paddingLeft="16.0dip" android:layout_width="66.0dip" android:layout_height="28.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <ProgressBar android:id="@id/exp_download_progress_bar" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:indeterminateOnly="false" android:progressDrawable="@drawable/expression_download_progress_bar" style="?android:progressBarStyleHorizontal" />
+            <TextView android:textSize="@dimen/home_font_size_3" android:textColor="#ffff6b3d" android:gravity="center" android:id="@id/exp_download_btn" android:background="@drawable/exp_download_btn" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/cu_download" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/exp_name_ly" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/exp_download_ly" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+            <TextView android:textSize="@dimen/home_font_size_1" android:textColor="#ff333333" android:ellipsize="end" android:id="@id/exp_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:singleLine="true" />
+            <ImageView android:id="@id/exp_exclusive_img" android:background="@drawable/exp_exclusive_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dip" />
+            <ImageView android:id="@id/exp_new_img" android:background="@drawable/exp_new_img" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/home_font_size_2" android:textColor="@color/home_font_color_1" android:ellipsize="end" android:id="@id/exp_description" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_toLeftOf="@id/exp_download_ly" android:layout_below="@id/exp_name_ly" />
+    </RelativeLayout>
+</RelativeLayout>

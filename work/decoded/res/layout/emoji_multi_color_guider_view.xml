@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/black_80" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="center_horizontal" android:id="@id/expression_tv_msg" android:background="@drawable/expression_multi_color_guider_text" android:layout_width="270.0dip" android:layout_height="39.0dip" android:layout_marginTop="44.0dip" />
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/expression_guider_item_container" android:background="@drawable/bg_rounded_frame_2px" android:layout_width="272.0dip" android:layout_height="54.0dip" android:layout_marginTop="101.0dip">
+        <View android:layout_gravity="center_vertical" android:id="@id/sep_line" android:background="#ffcccccc" android:layout_width="1.0dip" android:layout_height="fill_parent" android:layout_marginLeft="48.0dip" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" />
+    </FrameLayout>
+    <TextView android:textSize="16.0dip" android:textColor="@color/white" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/button_ok" android:background="@drawable/button_orange" android:layout_width="110.0dip" android:layout_height="32.0dip" android:layout_marginBottom="44.0dip" android:text="@string/voiceinput_iknew" />
+</FrameLayout>

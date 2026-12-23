@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/expression_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sogou.expressionplugin.symbol.SymbolRecyclerView android:scrollbarThumbVertical="@drawable/scroll_bar_gray" android:scrollbarStyle="outsideOverlay" android:id="@id/expression_symbol_rv" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="always" />
+    <RelativeLayout android:id="@id/error_layout" android:background="@drawable/expression_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <View android:id="@id/error_image" android:background="@drawable/sogou_error_img_no_result" android:visibility="gone" android:layout_width="90.0dip" android:layout_height="90.0dip" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="14.0dip" android:textColor="#ffaeaeae" android:id="@id/error_tip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="使用过的表情会出现在这里哦~" android:layout_below="@id/error_image" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="14.0dip" android:textColor="#ff5f6267" android:gravity="center" android:id="@id/error_btn" android:background="@drawable/button_white" android:visibility="gone" android:layout_width="78.0dip" android:layout_height="32.0dip" android:layout_marginTop="10.0dip" android:text="去收藏" android:layout_below="@id/error_tip" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</FrameLayout>

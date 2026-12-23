@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/hotwords_home_floating_tip_bg" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_margin="12.0dip" android:minHeight="60.0dip">
+        <ImageView android:textSize="@dimen/hotwords_tip_ok_button_text_size" android:textColor="@color/hotwords_tip_ok_button_text_color" android:id="@id/hotwords_home_floating_tip_close" android:layout_width="45.0dip" android:layout_height="wrap_content" android:src="@drawable/hotwords_home_floating_tip_close" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:textSize="@dimen/hotwords_tip_ok_button_text_size" android:textColor="@color/hotwords_tip_ok_button_text_color" android:id="@id/hotwords_home_floating_tip_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:src="@drawable/hotwords_home_floating_tip_setting_selector" android:layout_toLeftOf="@id/hotwords_home_floating_tip_close" android:layout_centerVertical="true" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff307eef" android:ellipsize="end" android:gravity="left" android:id="@id/hotwords_home_floating_tip_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="12.0dip" android:maxLines="1" android:layout_toLeftOf="@id/hotwords_home_floating_tip_setting" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</RelativeLayout>

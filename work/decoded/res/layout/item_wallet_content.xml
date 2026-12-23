@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="66.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/icon" android:background="@drawable/default_news_pic" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginTop="4.0dip" />
+    <TextView android:textSize="13.0dip" android:textColor="@color/custom_dialog_content_text_color" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:maxLines="1" android:includeFontPadding="false" />
+</merge>

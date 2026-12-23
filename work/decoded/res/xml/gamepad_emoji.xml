@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<expList>
+    <exppkg name="type_1" type="type_1">
+        <exp name="23491" other="[哭泣的脸]" pinyin="ku'qi'de'lian" softbank="58387" unified="1F622" />
+        <exp name="23573" other="[沉睡的脸]" pinyin="chen'shui'de'lian" softbank="58376" unified="1F62A" />
+        <exp name="24359" other="[面对吹吻]" pinyin="mian'dui'chui'wen" softbank="58392" unified="1F618" />
+        <exp name="24199" other="[微笑的面孔]" pinyin="wei'xiao'de'mian'kong" softbank="58388" unified="263A" />
+        <exp name="23795" other="[傻笑的脸]" pinyin="sha'xiao'de'lian" softbank="58370" unified="1F60F" />
+        <exp name="22727" other="[玫瑰]" pinyin="mei'gui" softbank="57394" unified="1F339" />
+        <exp name="22551" other="[笑着面对微笑的眼睛]" pinyin="xiao'zhuo'mian'dui'wei'xiao'de'yan'jing" softbank="58389" unified="1F604" />
+        <exp name="22573" other="[微笑面对微笑的眼睛]" pinyin="wei'xiao'mian'dui'wei'xiao'de'yan'jing" softbank="57430" unified="1F60A" />
+        <exp name="22569" other="[露齿微笑的脸大大的眼睛]" pinyin="lou'chi'wei'xiao'de'lian'da'da'de'yan'jing" softbank="57431" unified="1F603" />
+        <exp name="23335" other="[愤怒的脸]" pinyin="fen'nu'de'lian" softbank="57433" unified="1F620" />
+        <exp name="22557" other="[喜气洋洋的脸微笑的眼睛]" pinyin="xi'qi'yang'yang'de'lian'wei'xiao'de'yan'jing" softbank="58372" unified="1F601" />
+        <exp name="22587" other="[有角的愤怒的脸]" pinyin="you'jiao'de'fen'nu'de'lian" softbank="57626" unified="1F47F" />
+        <exp name="23551" other="[老女人]" pinyin="lao'nv'ren" softbank="58649" unified="1F475" />
+        <exp name="22853" other="[郁金香]" pinyin="yu'jin'xiang" softbank="58116" unified="1F337" />
+        <exp name="22583" other="[男孩]" pinyin="nan'hai" softbank="57345" unified="1F466" />
+        <exp name="23155" other="[芙蓉]" pinyin="fu'rong" softbank="58115" unified="1F33A" />
+        <exp name="26563" other="[眯着眼看脸舌头]" pinyin="mi'zhuo'yan'kan'lian'she'tou" softbank="58377" unified="1F61D" />
+        <exp name="25261" other="[悲伤但放心的脸]" pinyin="bei'shang'dan'fang'xin'de'lian" softbank="58369" unified="1F625" />
+        <exp name="23845" other="[樱花]" pinyin="ying'hua" softbank="57392" unified="1F338" />
+        <exp name="24591" other="[面对恐惧的尖叫]" pinyin="mian'dui'kong'ju'de'jian'jiao" softbank="57607" unified="1F631" />
+        <exp name="27813" other="[花束]" pinyin="hua'shu" softbank="58118" unified="1F490" />
+        <exp name="22559" other="[喜悦的泪水]" pinyin="xi'yue'de'lei'shui" softbank="58386" unified="1F602" />
+        <exp name="23315" other="[向日葵]" pinyin="xiang'ri'kui" softbank="58117" unified="1F33B" />
+        <exp name="24039" other="[四叶的三叶草]" pinyin="si'ye'de'san'ye'cao" softbank="57616" unified="1F340" />
+        <exp name="23959" other="[困惑的脸]" pinyin="kun'huo'de'lian" softbank="58375" unified="1F616" />
+        <exp name="23195" other="[猪脸]" pinyin="zhu'lian" softbank="57611" unified="1F437" />
+        <exp name="25475" other="[焦虑的脸汗水]" pinyin="jiao'lv'de'lian'han'shui" softbank="58383" unified="1F630" />
+        <exp name="22571" other="[微笑面对双眼爱心]" pinyin="wei'xiao'mian'dui'shuang'yan'ai'xin" softbank="57606" unified="1F60D" />
+        <exp name="23301" other="[红苹果]" pinyin="hong'ping'guo" softbank="58181" unified="1F34E" />
+        <exp name="23667" other="[撅嘴的脸]" pinyin="jue'zui'de'lian" softbank="58390" unified="1F621" />
+        <exp name="23661" other="[晚会烟花]" pinyin="wan'hui'yan'hua" softbank="58130" unified="1F389" />
+        <exp name="23295" other="[棕榈树]" pinyin="zong'lv'shu" softbank="58119" unified="1F334" />
+        <exp name="24141" other="[用丝带的心]" pinyin="yong'si'dai'de'xin" softbank="58423" unified="1F49D" />
+        <exp name="23381" other="[枫叶]" pinyin="feng'ye" softbank="57624" unified="1F341" />
+        <exp name="24805" other="[叶子在风中飘动]" pinyin="ye'zi'zai'feng'zhong'piao'dong" softbank="58439" unified="1F343" />
+        <exp name="24021" other="[包裹的礼物]" pinyin="bao'guo'de'li'wu" softbank="57618" unified="1F381" />
+        <exp name="23667" other="[撅嘴的脸]" pinyin="jue'zui'de'lian" softbank="58390" unified="1F621" />
+        <exp name="23433" other="[草莓]" pinyin="cao'mei" softbank="58183" unified="1F353" />
+        <exp name="24591" other="[面对恐惧的尖叫]" pinyin="mian'dui'kong'ju'de'jian'jiao" softbank="57607" unified="1F631" />
+        <exp name="24231" other="[大声哭泣的脸]" pinyin="da'sheng'ku'qi'de'lian" softbank="58385" unified="1F62D" />
+        <exp name="23811" other="[非娱乐性的脸]" pinyin="fei'yu'le'xing'de'lian" softbank="58382" unified="1F612" />
+        <exp name="23615" other="[可怕的脸]" pinyin="ke'pa'de'lian" softbank="58379" unified="1F628" />
+        <exp name="22973" other="[气球]" pinyin="qi'qiu" softbank="58128" unified="1F388" />
+        <exp name="23619" other="[泛红的脸]" pinyin="fan'hong'de'lian" softbank="58381" unified="1F633" />
+        <exp name="23281" other="[钱的袋子]" pinyin="qian'de'dai'zi" softbank="57647" unified="1F4B0" />
+        <exp name="27869" other="[松了一口气]" pinyin="song'le'yi'kou'qi" softbank="58378" unified="1F60C" />
+        <exp name="23849" other="[圣诞树]" pinyin="sheng'dan'shu" softbank="57395" unified="1F384" />
+        <exp name="25245" other="[亲吻闭着眼睛的脸]" pinyin="qin'wen'bi'zhuo'yan'jing'de'lian" softbank="58391" unified="1F61A" />
+        <exp name="23663" other="[沉思的处理]" pinyin="chen'si'de'chu'li" softbank="58371" unified="1F614" />
+        <exp name="27867" other="[生日蛋糕]" pinyin="sheng'ri'dan'gao" softbank="58187" unified="1F382" />
+        <exp name="23497" other="[捆的大米]" pinyin="kun'de'da'mi" softbank="58436" unified="1F33E" />
+        <exp name="22705" other="[火]" pinyin="huo" softbank="57629" unified="1F525" />
+        <exp name="23501" other="[落叶]" pinyin="luo'ye" softbank="57625" unified="1F342" />
+        <exp name="23213" other="[闪光]" pinyin="shan'guang" softbank="58158" unified="2728" />
+        <exp name="22869" other="[仙人掌]" pinyin="xian'ren'zhang" softbank="58120" unified="1F335" />
+        <exp name="24077" other="[坚持不懈的面孔]" pinyin="jian'chi'bu'xie'de'mian'kong" softbank="58374" unified="1F623" />
+        <exp name="24363" other="[垂头丧气的脸]" pinyin="chui'tou'sang'qi'de'lian" softbank="57608" unified="1F613" />
+        <exp name="24131" other="[失望的脸]" pinyin="shi'wang'de'lian" softbank="57432" unified="1F61E" />
+        <exp name="22561" other="[眨眼的脸]" pinyin="zha'yan'de'lian" softbank="58373" unified="1F609" />
+    </exppkg>
+</expList>

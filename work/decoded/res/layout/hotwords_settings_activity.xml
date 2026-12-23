@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/hotwords_setting_content_background_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@color/hotwords_setting_content_background_color" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/hotwords_settings_title_text_size" android:textColor="@color/hotwords_setting_title_text_color" android:gravity="center" android:id="@id/hotwords_settings_activity_title" android:background="@color/hotwords_setting_title_background_color" android:layout_width="fill_parent" android:layout_height="@dimen/hotwords_settings_title_height" android:minHeight="@dimen/hotwords_settings_title_height" android:text="@string/hotwords_setting_activity_title" />
+        <View style="@style/gray_separator_preference" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:paddingTop="31.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_setting_logo" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="15.0sp" android:textColor="#ffadadad" android:paddingTop="158.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hotwords_setting_support" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/hotwords_setting_item_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="36.0dip" android:layout_marginRight="12.0dip">
+            <TextView android:id="@id/introduce" android:text="@string/hotwords_setting_introduce" style="@style/setting_item" />
+            <View style="@style/gray_separator_preference" />
+            <TextView android:id="@id/feedback" android:text="@string/hotwords_setting_feedback" style="@style/setting_item" />
+            <View style="@style/gray_separator_preference" />
+            <TextView android:id="@id/help" android:text="@string/hotwords_setting_help" style="@style/setting_item" />
+            <View style="@style/gray_separator_preference" />
+            <TextView android:id="@id/push_setting" android:text="@string/hotwords_setting_push" style="@style/setting_item" />
+            <View android:id="@id/push_setting_line" style="@style/gray_separator_preference" />
+            <TextView android:id="@id/about" android:text="@string/hotwords_setting_about" style="@style/setting_item" />
+        </LinearLayout>
+        <RelativeLayout android:gravity="center_horizontal" android:layout_gravity="bottom|center" android:id="@id/hotwords_copy_right_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25.0dip" android:layout_marginBottom="15.0dip">
+            <TextView android:textSize="@dimen/hotwords_settings_copyright_textsize" android:textColor="@color/hotwords_setting_copyright_text_color" android:id="@id/hotwords_copyright" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hotwords_setting_copy_right" />
+            <ImageView android:id="@id/hotwords_copy_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" android:src="@drawable/hotwords_copyright_icon" android:layout_toRightOf="@id/hotwords_copyright" android:layout_centerVertical="true" android:contentDescription="@null" />
+            <TextView android:textSize="@dimen/hotwords_settings_copyright_textsize" android:textColor="@color/hotwords_setting_copyright_text_color" android:id="@id/hotwords_sogou_inc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hotwords_setting_copy_right_sogou_inc" android:layout_toRightOf="@id/hotwords_copy_icon" />
+        </RelativeLayout>
+    </LinearLayout>
+</ScrollView>

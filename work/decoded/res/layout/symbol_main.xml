@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/main_layout" android:background="@color/symbol_preview_content_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/symbol_list_ly" android:background="@color/white" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.sohu.inputmethod.expression.ExpressionRepoListView android:id="@id/symbol_list" android:focusable="true" android:scrollbars="none" android:fadingEdge="none" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="@color/transparent" android:divider="@color/home_divider_line_0" android:dividerHeight="1.0px" android:fastScrollEnabled="false" android:overScrollMode="never" />
+    </RelativeLayout>
+    <include android:id="@id/error_page" android:background="@color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerHorizontal="true" android:layout_centerVertical="true" layout="@layout/sogou_error_page" />
+    <RelativeLayout android:gravity="center" android:id="@id/loading_page" android:background="@color/white" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include android:id="@id/loading_page_running_dog" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/sogou_loading_page" />
+    </RelativeLayout>
+</RelativeLayout>

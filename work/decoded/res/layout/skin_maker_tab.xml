@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_horizontal" android:id="@id/tab" android:background="@drawable/skin_maker_tab_root_bg" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/shape_skin_maker_tab_bg" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginLeft="50.0dip" android:layout_marginRight="50.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+        <TextView android:textSize="13.0sp" android:textColor="@color/tab_indicator_color" android:gravity="center" android:id="@id/skin_bg" android:background="@drawable/skin_maker_tab_item_bg_s" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/skin_maker_background" android:layout_weight="1.0" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/tab_text_color" android:gravity="center" android:id="@id/skin_btn" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/skin_maker_key" android:layout_weight="1.0" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/tab_text_color" android:gravity="center" android:id="@id/skin_font" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/skin_maker_font" android:layout_weight="1.0" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/tab_text_color" android:gravity="center" android:id="@id/skin_sound" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/skin_maker_sound" android:layout_weight="1.0" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/tab_text_color" android:gravity="center" android:id="@id/skin_animation" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/skin_maker_effect" android:layout_weight="1.0" />
+    </LinearLayout>
+</RelativeLayout>

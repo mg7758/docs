@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_shortcutphrases_root" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sohu.inputmethod.shortcutphrase.ShortcutPhrasesKeyboardView android:id="@id/shortcutphrases_keboard_view" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:id="@id/layout_content" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/rl_shortcutphrases_tab" android:background="@drawable/expression_tab_bg" android:layout_width="fill_parent" android:layout_height="37.0dip" android:layout_alignParentBottom="true">
+                <HorizontalScrollView android:orientation="horizontal" android:id="@id/scoll_shortcutphrases_tab" android:visibility="visible" android:scrollbars="none" android:fadingEdge="horizontal" android:fadingEdgeLength="5.0dip" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="false" android:layout_toRightOf="@id/ll_shortcutphrases_local_add" android:overScrollMode="never">
+                    <LinearLayout android:orientation="horizontal" android:id="@id/ll_shortcutphrases_tab_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                </HorizontalScrollView>
+                <LinearLayout android:orientation="horizontal" android:id="@id/rl_shortcutphrases_add" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true">
+                    <TextView android:textColor="@color/expression_orange_text_color" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/iv_shortcutphrases_add" android:layout_width="52.0dip" android:layout_height="fill_parent" android:scaleType="fitCenter" android:text="@string/more" />
+                </LinearLayout>
+                <View android:layout_gravity="right" android:id="@id/v_shortcutphrases_separate_line" android:background="@drawable/expression_tab_separate_line" android:layout_width="4.0dip" android:layout_height="fill_parent" android:layout_toLeftOf="@id/rl_shortcutphrases_add" />
+                <View android:layout_gravity="right" android:id="@id/expression_tab_separate_line" android:background="@color/expression_symbol_panel_divider" android:layout_width="1.0px" android:layout_height="fill_parent" android:layout_toLeftOf="@id/rl_shortcutphrases_add" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/ll_shortcutphrases_local_add" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentLeft="true">
+                    <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/iv_shortcutphrases_local_add" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="52.0dip" android:layout_height="fill_parent" android:src="@drawable/icon_shortcut_add" android:scaleType="fitCenter" />
+                </LinearLayout>
+                <View android:layout_gravity="left" android:id="@id/v_shortcutphrases_local_separate_line" android:background="@drawable/expression_tab_separate_line_left" android:layout_width="4.0dip" android:layout_height="fill_parent" android:layout_toRightOf="@id/ll_shortcutphrases_local_add" />
+                <View android:layout_gravity="left" android:id="@id/expression_tab_separate_local_line" android:background="@color/expression_symbol_panel_divider" android:layout_width="1.0px" android:layout_height="fill_parent" android:layout_toRightOf="@id/ll_shortcutphrases_local_add" />
+            </RelativeLayout>
+            <ListView android:scrollbarThumbVertical="@drawable/scroll_bar" android:id="@id/lv_shortcutphrases_phrases" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="@color/shortcutphrases_keyboard_item_divide_line" android:dividerHeight="1.0px" android:layout_above="@id/rl_shortcutphrases_tab" android:layout_alignParentTop="true" />
+            <View android:id="@id/v_shortcutphrases_topline" android:background="@drawable/platform_shadow_up" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_alignParentTop="true" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/layout_loading" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ProgressBar android:id="@id/progressbar_shortcut_phrases_loading" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="8.0dip" android:indeterminateDrawable="@drawable/flx_loading_image" style="?android:progressBarStyle" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/shortcut_phrases_loading_message_color" android:id="@id/tv_shortcut_phrases_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/shortcut_phrases_loading_message" />
+            </LinearLayout>
+        </RelativeLayout>
+    </com.sohu.inputmethod.shortcutphrase.ShortcutPhrasesKeyboardView>
+</RelativeLayout>

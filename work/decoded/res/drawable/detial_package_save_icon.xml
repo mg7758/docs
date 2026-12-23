@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:drawable="@drawable/detial_package_save_unenable" />
+    <item android:state_selected="true" android:drawable="@drawable/detial_package_save_unselected" />
+    <item android:drawable="@drawable/detial_package_save_selected" />
+</selector>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/hotwords_address_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+        <FrameLayout android:layout_gravity="top" android:id="@id/titlebar_container" android:background="@color/hotwords_transparent" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include android:id="@id/titlebar" layout="@layout/hotwords_title_bar" />
+        </FrameLayout>
+    </RelativeLayout>
+    <include android:id="@id/hotwords_toolbar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/hotwords_mini_toolbar" />
+    <FrameLayout android:id="@id/hotwords_webview_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/hotwords_toolbar" android:layout_below="@id/hotwords_address_layout">
+        <FrameLayout android:layout_gravity="bottom" android:id="@id/hotwords_popup_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <base.sogou.mobile.hotwordsbase.mini.titlebar.ui.SogouProcessBar android:id="@id/title_progress" android:visibility="gone" android:clickable="false" android:layout_width="fill_parent" android:layout_height="4.0dip" android:layout_marginTop="-2.0dip" android:maxHeight="4.0dip" android:minHeight="4.0dip" android:layout_below="@id/hotwords_address_layout" custom:process_pro="@drawable/hotwords_processbar" />
+</RelativeLayout>

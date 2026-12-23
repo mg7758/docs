@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#cc000000" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/quick_type_close_icon" android:padding="5.0dip" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="20.0dip" android:src="@drawable/quick_type_success_close_icon" android:layout_alignParentRight="true" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:id="@id/quick_type_success_icon" android:layout_width="180.0dip" android:layout_height="120.0dip" android:src="@drawable/quick_type_success_icon" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/quick_type_success_text" android:layout_width="fill_parent" android:layout_height="21.0dip" android:layout_marginTop="10.0dip" android:text="“智能回复”开启成功" android:layout_below="@id/quick_type_success_icon" android:layout_centerHorizontal="true" />
+        <TextView android:textColor="#80ffffff" android:gravity="center" android:id="@id/quick_type_app_name" android:layout_width="fill_parent" android:layout_height="18.0dip" android:layout_marginTop="3.0dip" android:text="请在QQ、TIM、支付宝等App中使用" android:layout_below="@id/quick_type_success_text" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/quick_type_confirm_icon" android:focusable="true" android:layout_width="74.0dip" android:layout_height="30.0dip" android:layout_marginTop="10.0dip" android:src="@drawable/selector_quick_type_success" android:layout_below="@id/quick_type_app_name" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</RelativeLayout>

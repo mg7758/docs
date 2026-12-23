@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:background="@color/wallpaper_preview_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/platform_app_manager_title_ly" android:background="@drawable/platform_app_title_bg" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_alignParentTop="true">
+        <TextView android:textAppearance="?android:textAppearanceLarge" android:gravity="center" android:paddingLeft="0.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/wallpaper_preview" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/wallpaper_button_ly" android:background="@color/wallpaper_setting_page_bg" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <Button android:textSize="18.0sp" android:textColor="#ff5f6267" android:id="@id/wallpaper_cancel" android:background="@drawable/button_white" android:layout_width="0.0dip" android:layout_height="42.0dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="8.0dip" android:text="@string/cancel" android:layout_weight="1.0" style="?android:borderlessButtonStyle" />
+        <Button android:textSize="18.0sp" android:textColor="@color/white" android:id="@id/wallpaper_ok" android:background="@drawable/button_orange" android:layout_width="0.0dip" android:layout_height="42.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="20.0dip" android:text="@string/cu_use" android:layout_weight="1.0" style="?android:borderlessButtonStyle" />
+    </LinearLayout>
+    <TextView android:id="@id/wallpaper_preview_separate_line" android:background="@color/wallpaper_line" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_above="@id/wallpaper_button_ly" />
+    <ScrollView android:layout_width="wrap_content" android:layout_height="fill_parent" android:fillViewport="true" android:layout_above="@id/wallpaper_preview_separate_line" android:layout_below="@id/platform_app_manager_title_ly">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/wallpaper_img_preview_container" android:layout_width="fill_parent" android:layout_height="226.0dip" android:minHeight="226.0dip">
+                <TextView android:textSize="12.0sp" android:textColor="#ff61aaf2" android:gravity="center" android:id="@id/wallpaper_setDefault" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_marginRight="20.0dip" android:text="@string/wallpaper_set_default" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:layout_centerVertical="true" />
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="16.0dip" android:layout_above="@id/wallpaper_setDefault">
+                    <LinearLayout android:id="@id/wallpaper_image_preview_ly" android:background="@drawable/shaddow" android:paddingLeft="1.0dip" android:paddingTop="1.0dip" android:paddingRight="1.0dip" android:paddingBottom="3.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                        <LinearLayout android:layout_gravity="center" android:id="@id/wallpaper_img_bg" android:layout_width="220.0dip" android:layout_height="160.0dip">
+                            <ImageView android:layout_gravity="center" android:id="@id/wallpaper_image_preview" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </RelativeLayout>
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:orientation="horizontal" android:id="@id/wallpaper_setting_tab" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+                    <TextView android:textSize="16.0sp" android:textColor="@drawable/wallpaper_setting_tab_color_selector" android:gravity="center" android:id="@id/wallpaper_key_style_bt" android:background="@drawable/wallpaper_key_tab_selector" android:layout_width="0.0dip" android:layout_height="40.0dip" android:text="@string/wallpaper_key_setting_text" android:layout_weight="1.0" />
+                    <TextView android:textSize="16.0sp" android:textColor="@drawable/wallpaper_setting_tab_color_selector" android:gravity="center" android:id="@id/wallpaper_key_background_bt" android:background="@drawable/wallpaper_bg_tab_selector" android:layout_width="0.0dip" android:layout_height="40.0dip" android:text="@string/wallpaper_bg_setting_text" android:layout_weight="1.0" />
+                </LinearLayout>
+                <RelativeLayout android:id="@id/wallpaper_setting_page" android:background="@color/wallpaper_setting_page_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/wallpaper_setting_tab" />
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

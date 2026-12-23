@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base.sogou.mobile.hotwordsbase.basefunction.mini.HotwordsMiniToolbar android:orientation="horizontal" android:background="@drawable/hotwords_toolbar_bkg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/hotwords_go_back" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_back_selector" android:layout_weight="1.0" android:contentDescription="@null" />
+    <ImageView android:id="@id/hotwords_forward" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_forward_selector" android:layout_weight="1.0" android:contentDescription="@null" />
+    <ImageView android:id="@id/hotwords_mini_home" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_home_selector" android:layout_weight="1.0" android:contentDescription="@null" />
+    <RelativeLayout android:id="@id/hotwords_mini_upgrade_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_centerInParent="true">
+        <ImageView android:id="@id/hotwords_mini_upgrade" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_upgrade_selector" android:layout_centerInParent="true" android:contentDescription="@null" />
+        <ImageView android:id="@id/hotwords_mini_upgrade_red_dot" android:background="@drawable/hotwords_toolbar_upgrade_sign" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginRight="20.0dip" android:scaleType="center" android:layout_alignTop="@id/hotwords_mini_upgrade" android:layout_alignRight="@id/hotwords_mini_upgrade" />
+    </RelativeLayout>
+    <ImageView android:id="@id/hotwords_open_sogou_browser" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_sogou_browser_selector" android:layout_weight="1.0" android:contentDescription="@null" />
+    <ImageView android:id="@id/hotwords_menu" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_toolbar_menu_selector" android:layout_weight="1.0" android:contentDescription="@null" />
+</base.sogou.mobile.hotwordsbase.basefunction.mini.HotwordsMiniToolbar>

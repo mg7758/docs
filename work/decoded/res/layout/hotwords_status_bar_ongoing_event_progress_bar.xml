@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/hotwords_download_notification_height">
+        <RelativeLayout android:layout_width="@dimen/hotwords_download_notification_width" android:layout_height="fill_parent">
+            <ImageView android:id="@id/appIcon" android:layout_width="@dimen/hotwords_download_notification_height" android:layout_height="@dimen/hotwords_download_notification_height" android:src="@drawable/hotwords_push" android:scaleType="center" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginRight="@dimen/hotwords_download_notification_marginhor">
+            <ProgressBar android:id="@id/progress_bar" android:layout_width="fill_parent" android:layout_height="@dimen/hotwords_download_progressbar_height" android:progressDrawable="@drawable/hotwords_download_notification_progress_style" android:layout_centerVertical="true" style="?android:progressBarStyleHorizontal" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="2.0dip" android:layout_above="@id/progress_bar">
+                <TextView android:textAppearance="@android:style/TextAppearance.StatusBar.EventContent.Title" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            </LinearLayout>
+            <TextView android:textAppearance="@android:style/TextAppearance.StatusBar.EventContent" android:id="@id/hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:singleLine="true" android:layout_below="@id/progress_bar" android:layout_alignParentLeft="true" />
+            <TextView android:textAppearance="@android:style/TextAppearance.StatusBar.EventContent" android:id="@id/progress_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:singleLine="true" android:layout_below="@id/progress_bar" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <ImageView android:layout_width="fill_parent" android:layout_height="wrap_content" android:src="@android:drawable/divider_horizontal_bright" />
+</LinearLayout>

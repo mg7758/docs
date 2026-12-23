@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/white" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/web_view_divie_line" android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="0.30000007dip" android:layout_alignParentTop="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_platform_userscore_web_head" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_below="@id/web_view_divie_line">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_platform_view_back" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="19.0dip" android:src="@drawable/home_back" android:scaleType="centerInside" />
+        <TextView android:textSize="18.0dip" android:textColor="@color/black" android:layout_gravity="center" android:id="@id/tv_platform_view_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" />
+        <View android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="0.5" />
+        <TextView android:textSize="16.0dip" android:textColor="#ffff6026" android:layout_gravity="center" android:id="@id/tv_platform_view_report" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="14.0dip" android:text="@string/platform_user_score_report_title" />
+        <View android:layout_gravity="center" android:background="#ffdedede" android:layout_width="0.30000007dip" android:layout_height="30.699982dip" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/rl_platform_userscore_web_webview" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/ll_platform_userscore_web_head" />
+    <ProgressBar android:id="@id/platform_userscore_web_progress" android:layout_width="fill_parent" android:layout_height="1.0dip" android:progressDrawable="@drawable/flx_mini_program_web_progress_bar" android:layout_below="@id/ll_platform_userscore_web_head" style="?android:progressBarStyleHorizontal" />
+    <include android:id="@id/platform_userscore_web_loading" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/ll_platform_userscore_web_head" android:layout_alignBottom="@id/rl_platform_userscore_web_webview" layout="@layout/flx_mini_program_loading_layout" />
+    <View android:id="@id/view_fading_layer" android:background="@drawable/score_webview_shadow" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.6dip" android:layout_below="@id/ll_platform_userscore_web_head" />
+</RelativeLayout>

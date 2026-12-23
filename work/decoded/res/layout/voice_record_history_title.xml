@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/voice_history_title_layout" android:layout_width="fill_parent" android:layout_height="31.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/voice_switch_tip_left_decorate" android:layout_width="18.699982dip" android:layout_height="1.0dip" />
+    <TextView android:textSize="10.0dip" android:textColor="@color/ime_function_divider_line" android:gravity="center" android:id="@id/voice_switch_history_title_tip" android:layout_width="109.0dip" android:layout_height="fill_parent" android:text="@string/voice_switch_history_item_tip" android:maxLines="1" />
+    <View android:id="@id/voice_switch_tip_right_decorate" android:layout_width="18.699982dip" android:layout_height="1.0dip" />
+</LinearLayout>

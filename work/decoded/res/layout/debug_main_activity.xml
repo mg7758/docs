@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentTop="true" android:isScrollContainer="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/debug_info_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="3.0dip">
+            <TextView android:gravity="center" android:id="@id/debug_textview_info" android:background="@drawable/button_item_bg" android:layout_width="fill_parent" android:layout_height="60.0dip" android:text="查看信息" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/debug_crash_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="3.0dip">
+            <TextView android:gravity="center" android:id="@id/debug_textview_crash" android:background="@drawable/button_item_bg" android:layout_width="fill_parent" android:layout_height="60.0dip" android:text="查看异常" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/debug_net_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="3.0dip">
+            <TextView android:gravity="center" android:id="@id/debug_textview_network" android:background="@drawable/button_item_bg" android:layout_width="fill_parent" android:layout_height="60.0dip" android:text="网络检查" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/debug_block_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="3.0dip">
+            <TextView android:gravity="center" android:id="@id/debug_textview_block" android:background="@drawable/button_item_bg" android:layout_width="fill_parent" android:layout_height="60.0dip" android:text="性能监控" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/debug_memory_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="3.0dip">
+            <TextView android:gravity="center" android:id="@id/debug_textview_memory" android:background="@drawable/button_item_bg" android:layout_width="fill_parent" android:layout_height="60.0dip" android:text="内存检查" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/debug_object_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="3.0dip">
+            <TextView android:gravity="center" android:id="@id/debug_textview_object" android:background="@drawable/button_item_bg" android:layout_width="fill_parent" android:layout_height="60.0dip" android:text="查看成员" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/debug_log_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="3.0dip">
+            <TextView android:gravity="center" android:id="@id/debug_textview_log" android:background="@drawable/button_item_bg" android:layout_width="fill_parent" android:layout_height="60.0dip" android:text="运行日志" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/debug_consult_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="3.0dip">
+            <TextView android:gravity="center" android:id="@id/debug_textview_consult" android:background="@drawable/button_item_bg" android:layout_width="fill_parent" android:layout_height="60.0dip" android:text="网络联调" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/debug_upload_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="3.0dip">
+            <TextView android:gravity="center" android:id="@id/debug_textview_upload" android:background="@drawable/button_item_bg" android:layout_width="fill_parent" android:layout_height="60.0dip" android:text="文件管理" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/debug_thread_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="3.0dip">
+            <TextView android:gravity="center" android:id="@id/debug_thread_upload" android:background="@drawable/button_item_bg" android:layout_width="fill_parent" android:layout_height="60.0dip" android:text="当前线程信息" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/debug_switch_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="3.0dip">
+            <TextView android:gravity="center" android:id="@id/debug_textview_switch" android:background="@drawable/button_item_bg" android:layout_width="fill_parent" android:layout_height="60.0dip" android:text="调试开关" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/debug_hotfix_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="3.0dip">
+            <TextView android:gravity="center" android:id="@id/debug_hotfix_start" android:background="@drawable/button_item_bg" android:layout_width="fill_parent" android:layout_height="60.0dip" android:text="热修复信息" />
+        </LinearLayout>
+        <TextView android:gravity="center" android:id="@id/network_info" android:background="@drawable/button_item_bg" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="3.0dip" android:text="发送网络请求信息" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/debug_crash_test_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="3.0dip">
+            <TextView android:gravity="center" android:id="@id/debug_crash_test" android:background="@drawable/button_item_bg" android:layout_width="fill_parent" android:layout_height="60.0dip" android:text="SCrash调试" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

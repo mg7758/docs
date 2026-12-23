@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/layout_activity" android:background="#ff68b5f1" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layout_top_bar" android:layout_width="fill_parent" android:layout_height="52.0dip" android:layout_alignParentTop="true" layout="@layout/home_top_bar" />
+    <RelativeLayout android:id="@id/layout_loading_container" android:background="#ffffffff" android:paddingBottom="0.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/layout_top_bar">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/layout_loading" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true">
+            <ProgressBar android:id="@id/download_progress" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginRight="10.0dip" style="@style/sogouime_progressbar" />
+            <TextView android:textSize="16.0sp" android:textColor="#ff949494" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mycenter_loading_text" android:layout_centerHorizontal="true" />
+        </LinearLayout>
+        <include android:id="@id/error_page" android:background="@color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerHorizontal="true" android:layout_centerVertical="true" layout="@layout/sogou_error_page" />
+    </RelativeLayout>
+    <ScrollView android:id="@id/sv_main" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/layout_top_bar">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <RelativeLayout android:background="#ff68b5f1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:id="@id/layout_progress" android:background="#ff197cca" android:padding="2.0dip" android:layout_width="292.0dip" android:layout_height="10.0dip" android:layout_marginTop="108.5dip" android:layout_centerHorizontal="true">
+                    <View android:id="@id/view_progress" android:background="#ff88cbff" android:layout_width="0.0dip" android:layout_height="2.0dip" android:layout_marginTop="0.0dip" />
+                    <View android:background="#ff0d6bb4" android:layout_width="fill_parent" android:layout_height="4.0dip" android:layout_below="@id/view_progress" />
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/layout_desrci" android:background="#00ffffff" android:visibility="invisible" android:layout_width="284.0dip" android:layout_height="100.0dip" android:layout_marginTop="-4.0dip" android:layout_below="@id/layout_progress" android:layout_centerHorizontal="true">
+                    <View android:id="@id/view_triangles" android:layout_width="fill_parent" android:layout_height="9.0dip" android:layout_alignParentBottom="true" />
+                    <View android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="91.0dip" android:layout_above="@id/view_triangles" />
+                    <TextView android:textSize="19.0dip" android:textColor="#ff4ba0e3" android:gravity="center" android:id="@id/tv_descri_1" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="0.0dip" android:layout_marginTop="15.0dip" android:text="@string/mycenter_input_statis_world_rank" android:singleLine="true" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+                    <View android:id="@id/view_descri_devider" android:visibility="invisible" android:layout_width="210.0dip" android:layout_height="2.0dip" android:layout_marginTop="47.0dip" android:layout_centerHorizontal="true" />
+                    <TextView android:textSize="15.0dip" android:textColor="#ff4ba0e3" android:gravity="center" android:id="@id/tv_descri_2" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginTop="55.0dip" android:layout_marginRight="3.0dip" android:maxLines="2" android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+                <View android:id="@id/view_devider_cloud" android:background="@drawable/mycenter_input_statis_devider_cloud" android:layout_width="fill_parent" android:layout_height="28.0dip" android:layout_marginTop="25.0dip" android:layout_below="@id/layout_desrci" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/layout_small_children" android:layout_width="300.0dip" android:layout_height="30.0dip" android:layout_marginTop="80.0dip" android:layout_centerHorizontal="true">
+                    <View android:id="@id/view_small_child_0" android:background="@drawable/mycenter_small_child" android:layout_width="30.0dip" android:layout_height="31.0dip" />
+                    <View android:id="@id/view_small_child_1" android:background="@drawable/mycenter_small_child" android:layout_width="30.0dip" android:layout_height="31.0dip" />
+                    <View android:id="@id/view_small_child_2" android:background="@drawable/mycenter_small_child" android:layout_width="30.0dip" android:layout_height="31.0dip" />
+                    <View android:id="@id/view_small_child_3" android:background="@drawable/mycenter_small_child" android:layout_width="30.0dip" android:layout_height="31.0dip" />
+                    <View android:id="@id/view_small_child_4" android:background="@drawable/mycenter_small_child" android:layout_width="30.0dip" android:layout_height="31.0dip" />
+                    <View android:id="@id/view_small_child_5" android:background="@drawable/mycenter_small_child" android:layout_width="30.0dip" android:layout_height="31.0dip" />
+                    <View android:id="@id/view_small_child_6" android:background="@drawable/mycenter_small_child" android:layout_width="30.0dip" android:layout_height="31.0dip" />
+                    <View android:id="@id/view_small_child_7" android:background="@drawable/mycenter_small_child" android:layout_width="30.0dip" android:layout_height="31.0dip" />
+                    <View android:id="@id/view_small_child_8" android:background="@drawable/mycenter_small_child" android:layout_width="30.0dip" android:layout_height="31.0dip" />
+                    <View android:id="@id/view_small_child_9" android:background="@drawable/mycenter_small_child" android:layout_width="30.0dip" android:layout_height="31.0dip" />
+                </LinearLayout>
+                <View android:id="@id/view_child" android:layout_width="48.0dip" android:layout_height="45.0dip" android:layout_marginLeft="-9.0dip" android:layout_alignLeft="@id/layout_small_children" android:layout_alignBottom="@id/layout_small_children" />
+                <TextView android:textSize="14.0dip" android:textColor="#ff68b5f1" android:gravity="center" android:id="@id/tv_fenzi" android:layout_width="48.0dip" android:layout_height="18.0dip" android:layout_alignRight="@id/view_child" android:layout_alignBottom="@id/view_child" />
+                <TextView android:textSize="16.0dip" android:textColor="#ffffffff" android:id="@id/tv_today_input" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="0.0dip" android:layout_marginTop="15.0dip" android:layout_alignLeft="@id/layout_small_children" android:layout_alignParentTop="true" />
+                <TextView android:textSize="16.0dip" android:textColor="#ffffffff" android:id="@id/tv_total_input" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="0.0dip" android:layout_marginTop="2.0dip" android:layout_below="@id/tv_today_input" android:layout_alignLeft="@id/layout_small_children" />
+            </RelativeLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/container_tags" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="-10.0dip">
+                <RelativeLayout android:id="@id/container_tags_tip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="22.0dip" android:textColor="#fff08911" android:id="@id/tv_tags_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/mycenter_input_statis_tags_text_1" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+                    <TextView android:textSize="20.0dip" android:textColor="#ff6c6c6c" android:id="@id/tv_tags_guess_what" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="@string/mycenter_input_statis_tags_text_2" android:layout_below="@id/tv_tags_title" android:layout_centerHorizontal="true" />
+                    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/layout_money_eat_travel" android:layout_width="fill_parent" android:layout_height="100.0dip" android:layout_marginTop="12.0dip" android:layout_below="@id/tv_tags_guess_what">
+                        <View android:background="@drawable/mycenter_input_statis_money" android:layout_width="100.0dip" android:layout_height="100.0dip" />
+                        <View android:background="@drawable/mycenter_input_statis_eat" android:layout_width="100.0dip" android:layout_height="100.0dip" />
+                        <View android:background="@drawable/mycenter_input_statis_travel" android:layout_width="100.0dip" android:layout_height="100.0dip" />
+                    </LinearLayout>
+                    <Button android:textColor="#ffffffff" android:id="@id/btn_see_my_tags" android:background="@drawable/drawable_medal_others_button" android:layout_width="200.0dip" android:layout_height="36.0dip" android:layout_marginTop="25.0dip" android:text="@string/mycenter_input_statis_tags_text_3" android:layout_below="@id/layout_money_eat_travel" android:layout_centerHorizontal="true" />
+                    <TextView android:textSize="12.0dip" android:textColor="#ff909090" android:id="@id/tv_see_tags_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/mycenter_input_statis_tags_text_4" android:layout_below="@id/btn_see_my_tags" android:layout_centerHorizontal="true" />
+                    <View android:id="@id/view_devider_triangle_1" android:layout_width="fill_parent" android:layout_height="6.0dip" android:layout_marginTop="20.0dip" android:layout_below="@id/tv_see_tags_tip" />
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/container_tags_content" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <com.sohu.inputmethod.account.TagsLayout android:orientation="horizontal" android:id="@id/layout_tags" android:background="#0000ff00" android:layout_width="fill_parent" android:layout_height="327.0dip" android:layout_alignParentTop="true">
+                        <RelativeLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                            <View android:id="@id/view_small_circle_1" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginTop="40.0dip" android:layout_marginRight="3.0dip" android:layout_alignParentRight="true" />
+                            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_tag_circle_1" android:layout_width="80.0dip" android:layout_height="80.0dip" android:layout_marginTop="18.0dip" android:layout_below="@id/view_small_circle_1" android:layout_centerHorizontal="true">
+                                <TextView android:textSize="19.0dip" android:textColor="#ffffffff" android:gravity="center" android:id="@id/tv_tag_1" android:layout_width="50.0dip" android:layout_height="50.0dip" />
+                            </LinearLayout>
+                            <View android:id="@id/view_small_circle_2" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="40.0dip" android:layout_marginTop="170.0dip" />
+                            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_tag_circle_2" android:layout_width="80.0dip" android:layout_height="80.0dip" android:layout_marginTop="18.0dip" android:layout_below="@id/view_small_circle_2" android:layout_centerHorizontal="true">
+                                <TextView android:textSize="19.0dip" android:textColor="#ffffffff" android:gravity="center" android:id="@id/tv_tag_2" android:layout_width="50.0dip" android:layout_height="50.0dip" />
+                            </LinearLayout>
+                        </RelativeLayout>
+                        <RelativeLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                            <View android:id="@id/view_small_circle_3" android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_marginTop="64.0dip" android:layout_marginRight="0.0dip" android:layout_alignParentRight="true" />
+                            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_tag_circle_3" android:layout_width="80.0dip" android:layout_height="80.0dip" android:layout_marginTop="10.0dip" android:layout_centerHorizontal="true">
+                                <TextView android:textSize="19.0dip" android:textColor="#ffffffff" android:gravity="center" android:id="@id/tv_tag_3" android:layout_width="50.0dip" android:layout_height="50.0dip" />
+                            </LinearLayout>
+                            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_tag_circle_4" android:layout_width="80.0dip" android:layout_height="80.0dip" android:layout_marginTop="130.0dip" android:layout_centerHorizontal="true">
+                                <TextView android:textSize="19.0dip" android:textColor="#ffffffff" android:gravity="center" android:id="@id/tv_tag_4" android:layout_width="50.0dip" android:layout_height="50.0dip" />
+                            </LinearLayout>
+                        </RelativeLayout>
+                        <RelativeLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_tag_circle_5" android:layout_width="80.0dip" android:layout_height="80.0dip" android:layout_marginTop="90.0dip" android:layout_centerHorizontal="true">
+                                <TextView android:textSize="19.0dip" android:textColor="#ffffffff" android:gravity="center" android:id="@id/tv_tag_5" android:layout_width="50.0dip" android:layout_height="50.0dip" />
+                            </LinearLayout>
+                            <View android:id="@id/view_small_circle_4" android:layout_width="15.0dip" android:layout_height="15.0dip" android:layout_marginTop="180.0dip" android:layout_marginRight="30.0dip" android:layout_alignParentRight="true" />
+                            <View android:id="@id/view_small_circle_5" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginTop="-8.0dip" android:layout_below="@id/view_small_circle_4" android:layout_alignParentLeft="true" />
+                            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_tag_circle_6" android:layout_width="80.0dip" android:layout_height="80.0dip" android:layout_marginTop="10.0dip" android:layout_below="@id/view_small_circle_5" android:layout_centerHorizontal="true">
+                                <TextView android:textSize="19.0dip" android:textColor="#ffffffff" android:gravity="center" android:id="@id/tv_tag_6" android:layout_width="50.0dip" android:layout_height="50.0dip" />
+                            </LinearLayout>
+                        </RelativeLayout>
+                    </com.sohu.inputmethod.account.TagsLayout>
+                    <RelativeLayout android:gravity="center" android:layout_width="104.0dip" android:layout_height="104.0dip" android:layout_marginTop="-82.0dip" android:layout_below="@id/layout_tags" android:layout_centerHorizontal="true">
+                        <ImageView android:id="@id/view_portrait" android:layout_width="64.0dip" android:layout_height="64.0dip" android:src="@drawable/pc_portrait_default" />
+                    </RelativeLayout>
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/layout_tags">
+                        <RelativeLayout android:gravity="center" android:id="@id/layout_guess_result" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="28.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+                            <TextView android:textSize="16.0dip" android:textColor="#ff000000" android:id="@id/tv_guess_result_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:text="@string/mycenter_input_statis_tags_text_5" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                            <TextView android:textSize="20.0dip" android:textColor="#fff88a47" android:id="@id/tv_guess_result_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/tv_guess_result_1" android:layout_centerVertical="true" />
+                        </RelativeLayout>
+                        <View android:id="@id/view_friends_triangle" android:layout_width="8.0dip" android:layout_height="4.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="100.0dip" android:layout_below="@id/layout_guess_result" android:layout_alignRight="@id/layout_guess_result" />
+                        <View android:id="@id/view_devider_triangle_2" android:layout_width="fill_parent" android:layout_height="6.0dip" android:layout_marginTop="40.0dip" android:layout_below="@id/layout_guess_result" />
+                    </RelativeLayout>
+                </RelativeLayout>
+            </LinearLayout>
+            <RelativeLayout android:id="@id/layout_my_draw_main" android:background="#ffbde9e0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/container_tags">
+                <RelativeLayout android:gravity="center_horizontal" android:id="@id/layout_mydraw_icon_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_alignParentTop="true">
+                    <com.sohu.inputmethod.settings.hotdict.HotdictImageView android:id="@id/view_title_icon" android:layout_width="80.0dip" android:layout_height="80.0dip" android:layout_marginLeft="0.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="3.0dip" android:src="@drawable/pc_my_draw_default" android:layout_alignParentLeft="true" />
+                    <LinearLayout android:orientation="horizontal" android:id="@id/layout_my_draw_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:layout_toRightOf="@id/view_title_icon" android:layout_alignTop="@id/view_title_icon">
+                        <TextView android:textSize="16.0dip" android:textColor="#ff2c2e31" android:id="@id/tv_my_draw_time_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="3.0dip" android:text="@string/pc_my_draw_time_left" />
+                        <TextView android:textSize="16.0dip" android:textColor="#ff2c2e31" android:ellipsize="end" android:id="@id/tv_my_draw_time_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:singleLine="true" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:id="@id/layout_my_draw_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/view_title_icon" android:layout_below="@id/layout_my_draw_time" android:layout_alignLeft="@id/layout_my_draw_time">
+                        <TextView android:textSize="16.0dip" android:textColor="#ff2c2e31" android:id="@id/tv_my_draw_title_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="3.0dip" android:text="@string/pc_my_draw_title_left" />
+                        <TextView android:textSize="28.0dip" android:textColor="#fff38f3e" android:id="@id/tv_my_draw_title_right" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/layout_line_chart" android:background="#ffffffff" android:padding="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="20.0dip" android:layout_below="@id/layout_mydraw_icon_title">
+                    <RelativeLayout android:gravity="center_vertical" android:id="@id/layout_my_draw_statistics_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true">
+                        <TextView android:textSize="12.0dip" android:textColor="#ff171717" android:id="@id/tv_my_draw_statistics" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pc_my_draw_statistics_title" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                        <ImageView android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_marginRight="5.0dip" android:src="@drawable/pc_my_draw_statistics_icon" android:layout_toLeftOf="@id/tv_my_draw_statistics" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                    <com.sohu.inputmethod.account.InputStatisticsView android:id="@id/input_statistics_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/layout_my_draw_statistics_title" />
+                </RelativeLayout>
+                <View android:layout_width="fill_parent" android:layout_height="15.0dip" android:layout_below="@id/layout_line_chart" />
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:id="@id/main" android:background="@drawable/window_bg" android:paddingLeft="25.0dip" android:paddingTop="16.0dip" android:paddingRight="25.0dip" android:paddingBottom="44.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="18.0dip" android:textColor="#ff3291dc" android:gravity="center" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="45.0dip" />
+        <View android:id="@id/split01" android:background="#ff3291dc" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginLeft="9.0dip" android:layout_marginRight="9.0dip" android:layout_below="@id/title" />
+        <RelativeLayout android:id="@id/content" android:layout_width="fill_parent" android:layout_height="120.0dip" android:layout_below="@id/split01">
+            <ImageView android:id="@id/icon" android:layout_width="59.0dip" android:layout_height="59.0dip" android:layout_marginLeft="25.0dip" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="17.0dip" android:textColor="#ff333333" android:id="@id/app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="32.0dip" android:singleLine="true" android:layout_toRightOf="@id/icon" android:layout_alignParentTop="true" />
+            <TextView android:textSize="14.0dip" android:textColor="@android:color/darker_gray" android:id="@id/app_percent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="62.0dip" android:layout_alignLeft="@id/app_name" android:layout_alignParentTop="true" />
+        </RelativeLayout>
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="39.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_below="@id/content">
+            <TextView android:textSize="14.0dip" android:textColor="#ff3291dc" android:gravity="center" android:id="@id/cancel" android:background="@drawable/btn_network_dialog_cancel" android:layout_width="fill_parent" android:layout_height="39.0dip" android:text="@string/network_confirm_dialog_cancel" android:layout_weight="1.0" />
+            <View android:layout_width="10.0dip" android:layout_height="2.0dip" />
+            <TextView android:textSize="14.0dip" android:textColor="#ffffffff" android:gravity="center" android:id="@id/ok" android:background="@drawable/btn_network_dialog_ok" android:layout_width="fill_parent" android:layout_height="39.0dip" android:text="@string/network_confirm_dialog_ok" android:layout_weight="1.0" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

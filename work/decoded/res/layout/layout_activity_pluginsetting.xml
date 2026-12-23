@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="15.0dip" android:textColor="@color/gray_99" android:gravity="center_vertical" android:background="@color/gray_f5" android:paddingLeft="21.0dip" android:layout_width="fill_parent" android:layout_height="35.0dip" android:text="@string/download_setup_set" />
+        <RelativeLayout android:id="@id/firstview" android:layout_width="fill_parent" android:layout_height="60.0dip" style="@style/SettingLayout">
+            <CheckBox android:layout_gravity="center_vertical" android:id="@id/wifi_checkbox" android:layout_width="66.0dip" android:layout_height="28.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/SettingCheckbox" />
+            <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/wifi_check_text" style="@style/SettingText" />
+        </RelativeLayout>
+        <View android:background="#ffe5e5e5" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_marginLeft="21.0dip" />
+        <RelativeLayout android:id="@id/download_number_layout" android:layout_width="fill_parent" android:layout_height="60.0dip" style="@style/SettingLayout">
+            <TextView android:textSize="15.0dip" android:textColor="#ff999999" android:layout_gravity="center_vertical" android:id="@id/download_number_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3个" android:drawableRight="@drawable/ic_right_arrow" android:drawablePadding="9.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/download_check_text" style="@style/SettingText" />
+        </RelativeLayout>
+        <View android:background="#ffe5e5e5" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_marginLeft="21.0dip" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="60.0dip" style="@style/SettingLayout">
+            <CheckBox android:layout_gravity="center_vertical" android:id="@id/delete_apk" android:layout_width="66.0dip" android:layout_height="28.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/SettingCheckbox" />
+            <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/delete_apk_after_setup" style="@style/SettingText" />
+        </RelativeLayout>
+        <TextView android:textSize="15.0dip" android:textColor="@color/gray_99" android:gravity="center_vertical" android:background="@color/gray_f5" android:paddingLeft="21.0dip" android:layout_width="fill_parent" android:layout_height="35.0dip" android:text="@string/notif_set" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="60.0dip" style="@style/SettingLayout">
+            <CheckBox android:layout_gravity="center_vertical" android:id="@id/daily_recommand_checkbox" android:layout_width="66.0dip" android:layout_height="28.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/SettingCheckbox" />
+            <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/settings_daily_recommand" style="@style/SettingText" />
+        </RelativeLayout>
+        <View android:background="#ffe5e5e5" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_marginLeft="21.0dip" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="60.0dip" style="@style/SettingLayout">
+            <CheckBox android:layout_gravity="center_vertical" android:id="@id/update_checkbox" android:layout_width="66.0dip" android:layout_height="28.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/SettingCheckbox" />
+            <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/update_check_text" style="@style/SettingText" />
+        </RelativeLayout>
+        <TextView android:textSize="15.0dip" android:textColor="@color/gray_99" android:gravity="center_vertical" android:background="@color/gray_f5" android:paddingLeft="21.0dip" android:layout_width="fill_parent" android:layout_height="35.0dip" android:text="@string/system_set" />
+        <RelativeLayout android:id="@id/shortcut_layout" android:layout_width="fill_parent" android:layout_height="60.0dip" style="@style/SettingLayout">
+            <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@drawable/ic_right_arrow" android:drawablePadding="9.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/SettingText" />
+            <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/create_shortcut" style="@style/SettingText" />
+            <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/shortcut_new_tag" android:background="@drawable/bg_red_poo" android:layout_width="wrap_content" android:layout_height="12.0dip" android:layout_marginRight="18.0dip" android:minWidth="12.0dip" android:text="NEW" android:includeFontPadding="false" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <View android:background="#ffe5e5e5" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_marginLeft="21.0dip" />
+        <RelativeLayout android:id="@id/feedback" android:layout_width="fill_parent" android:layout_height="60.0dip" style="@style/SettingLayout">
+            <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@drawable/ic_right_arrow" android:drawablePadding="9.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/SettingText" />
+            <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/text_feedback" style="@style/SettingText" />
+        </RelativeLayout>
+        <View android:background="#ffe5e5e5" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_marginLeft="21.0dip" />
+        <RelativeLayout android:id="@id/about_product" android:layout_width="fill_parent" android:layout_height="60.0dip" style="@style/SettingLayout">
+            <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@drawable/ic_right_arrow" android:drawablePadding="9.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/SettingText" />
+            <TextView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/about_product" style="@style/SettingText" />
+        </RelativeLayout>
+    </LinearLayout>
+</ScrollView>

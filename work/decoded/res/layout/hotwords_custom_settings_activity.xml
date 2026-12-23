@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/hotwords_setting_content_background_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@color/hotwords_setting_content_background_color" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/hotwords_settings_title_text_size" android:textColor="@color/hotwords_setting_title_text_color" android:gravity="center" android:id="@id/hotwords_settings_activity_title" android:background="@color/hotwords_setting_title_background_color" android:layout_width="fill_parent" android:layout_height="@dimen/hotwords_settings_title_height" android:minHeight="@dimen/hotwords_settings_title_height" android:text="@string/hotwords_custom_setting_title" />
+        <View style="@style/gray_separator_preference" />
+        <RelativeLayout android:id="@id/hotwords_rl_preference_accept_msg" android:layout_marginTop="10.0dip" style="@style/preference_singleline">
+            <TextView android:text="@string/hotwords_custom_setting_text" style="@style/tv_preference_leftside" />
+            <base.sogou.mobile.hotwordsbase.ui.AndroidSwitch android:id="@id/hotwords_switch_push_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/Switch" />
+        </RelativeLayout>
+    </LinearLayout>
+    <RelativeLayout android:gravity="center_horizontal" android:id="@id/hotwords_copy_right_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="44.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <TextView android:textSize="@dimen/hotwords_settings_copyright_textsize" android:textColor="@color/hotwords_setting_copyright_text_color" android:id="@id/hotwords_copyright" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hotwords_setting_copy_right" />
+        <ImageView android:id="@id/hotwords_copy_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" android:src="@drawable/hotwords_copyright_icon" android:layout_toRightOf="@id/hotwords_copyright" android:layout_centerVertical="true" android:contentDescription="@null" />
+        <TextView android:textSize="@dimen/hotwords_settings_copyright_textsize" android:textColor="@color/hotwords_setting_copyright_text_color" android:id="@id/hotwords_sogou_inc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hotwords_setting_copy_right_sogou_inc" android:layout_toRightOf="@id/hotwords_copy_icon" />
+    </RelativeLayout>
+</RelativeLayout>

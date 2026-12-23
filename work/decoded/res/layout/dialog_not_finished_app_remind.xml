@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/app_dialog_bkg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/btn_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/unfinished_dialog_close" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <TextView android:textSize="18.0sp" android:textColor="#ff111111" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:text="@string/not_finish_app_remind_title" android:layout_centerHorizontal="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/layout_app_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_below="@id/tv_title" android:layout_centerHorizontal="true" />
+    <Button android:textSize="18.0sp" android:textColor="@color/m_color_text_white" android:id="@id/btn_check" android:background="@drawable/dialog_round_btn_blue_selector" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="20.0dip" android:text="@string/check_download" android:layout_below="@id/layout_app_info" />
+</RelativeLayout>

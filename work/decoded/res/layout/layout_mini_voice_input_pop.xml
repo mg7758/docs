@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_container" android:background="#ba000000" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_switch_language" android:background="@color/white" android:layout_width="320.0dip" android:layout_height="422.29688dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/voice_title_linear" android:paddingLeft="16.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/sogou_dialog_title_height">
+            <ImageView android:id="@id/voice_iv_title_logo" android:layout_width="@dimen/sogou_dialog_title_logo_height" android:layout_height="@dimen/sogou_dialog_title_logo_height" android:src="@drawable/setting_popupview_logo" android:scaleType="centerInside" />
+            <TextView android:textSize="@dimen/sogou_dialog_title_font_size" android:textColor="@color/sogou_dialog_title_color" android:id="@id/voice_tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sogou_dialog_title_logo_margin_right" android:text="@string/str_voice_lanuage_choice" android:layout_toRightOf="@id/voice_iv_title_logo" android:layout_centerVertical="true" />
+        </LinearLayout>
+        <View android:id="@id/voice_devider" android:background="@color/sogou_dialog_divideline_color" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_below="@id/layout_title_area" />
+        <ListView android:id="@id/voice_input_list" android:scrollbars="none" android:fadingEdge="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="@null" android:dividerHeight="14.0dip" android:overScrollMode="never" />
+    </LinearLayout>
+</LinearLayout>

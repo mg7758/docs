@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sogou.inputmethod.community.ui.view.AvatarImageView android:id="@id/iv_avatar_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/card_detail_padding" android:layout_toLeftOf="@id/tv_avatar_header_tag" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <ImageView android:gravity="center" android:id="@id/tv_avatar_header_tag" android:layout_width="36.0dip" android:layout_height="34.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

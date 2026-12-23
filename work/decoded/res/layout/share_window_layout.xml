@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:src="@drawable/share_close" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+    <com.sogou.inputmethod.lib_share.SogouIMEShareView android:id="@id/community_share_view" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="126.69998dip" android:layout_alignParentBottom="true" />
+    <View android:id="@id/outside_view" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/community_share_view" />
+</RelativeLayout>

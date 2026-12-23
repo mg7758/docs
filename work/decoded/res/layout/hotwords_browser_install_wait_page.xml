@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/hotwords_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="left" android:id="@id/hotwords_mini_splash_logo_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="51.0dip" android:src="@drawable/hotwords_mini_splash_logo" android:scaleType="centerCrop" />
+    <ImageView android:id="@id/hotwords_mini_splash_font_id" android:paddingTop="70.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/hotwords_mini_splash_font" android:scaleType="centerCrop" android:layout_below="@id/hotwords_mini_splash_logo_id" android:layout_centerHorizontal="true" />
+    <RelativeLayout android:id="@id/hotwords_copy_right_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="30.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <ImageView android:id="@id/hotwords_copy_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" android:src="@drawable/hotwords_copyright_icon" android:layout_centerVertical="true" android:contentDescription="@null" />
+        <TextView android:textSize="@dimen/hotwords_settings_copyright_textsize" android:textColor="#ffc7c7c7" android:id="@id/hotwords_sogou_inc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hotwords_setting_copy_right_sogou_inc" android:layout_toRightOf="@id/hotwords_copy_icon" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <CheckBox android:textColor="@color/dialog_checkbox_text_dark" android:id="@id/checkbox_can_not_download" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/report_content_can_not_download" />
+                <CheckBox android:textColor="@color/dialog_checkbox_text_dark" android:id="@id/checkbox_poor_quality" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/report_content_poor_quality" />
+                <CheckBox android:textColor="@color/dialog_checkbox_text_dark" android:id="@id/checkbox_malicious" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/report_content_malicious" />
+                <CheckBox android:textColor="@color/dialog_checkbox_text_dark" android:id="@id/checkbox_old_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/report_content_old_version" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <CheckBox android:textColor="@color/dialog_checkbox_text_dark" android:id="@id/checkbox_install_failed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/report_content_install_failed" />
+                <CheckBox android:textColor="@color/dialog_checkbox_text_dark" android:id="@id/checkbox_sex_or_violence" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/report_content_sex_or_violence" />
+                <CheckBox android:textColor="@color/dialog_checkbox_text_dark" android:id="@id/checkbox_virus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/report_content_virus" />
+                <CheckBox android:textColor="@color/dialog_checkbox_text_dark" android:id="@id/checkbox_piracy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/report_content_piracy" />
+            </LinearLayout>
+        </LinearLayout>
+        <EditText android:id="@id/other_reason" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/report_other_reason" android:maxLength="300" android:inputType="textMultiLine" />
+        <EditText android:id="@id/contact" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/report_contact" android:maxLength="100" android:inputType="textEmailAddress" android:imeOptions="actionDone" />
+    </LinearLayout>
+</ScrollView>

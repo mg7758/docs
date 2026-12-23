@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/shape_loading_small_bg" android:paddingLeft="16.0dip" android:paddingTop="12.0dip" android:paddingRight="16.0dip" android:paddingBottom="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:layout_gravity="center" android:id="@id/common_pb" android:visibility="visible" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="8.0dip" style="@style/common_small_progressbar" />
+    <TextView android:textSize="18.0dip" android:textColor="@color/white" android:id="@id/tv_loading_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="抽取中" android:lineSpacingExtra="0.0sp" />
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_all" android:background="@drawable/tgl_update_dialog_bg" android:paddingTop="30.0dip" android:layout_width="296.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.0dip" android:textColor="#ff4f4f4f" android:ellipsize="end" android:gravity="center" android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="24.0dip" android:lines="1" />
+    <TextView android:textSize="14.0dip" android:textColor="#ff4f4f4f" android:gravity="center" android:id="@id/tv_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="109.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+        <TextView android:textSize="16.0dip" android:textColor="#ff4f4f4f" android:ellipsize="end" android:gravity="center" android:id="@id/tv_cancel" android:background="@drawable/tgl_update_dialog_no_btn" android:layout_width="124.0dip" android:layout_height="48.0dip" android:layout_marginTop="29.0dip" android:lines="1" />
+        <TextView android:textSize="16.0dip" android:textColor="#ff4f4f4f" android:ellipsize="end" android:gravity="center" android:layout_gravity="right" android:id="@id/tv_ok" android:background="@drawable/tgl_update_dialog_yes_btn" android:layout_width="124.0dip" android:layout_height="48.0dip" android:layout_marginTop="29.0dip" android:lines="1" />
+    </FrameLayout>
+</LinearLayout>

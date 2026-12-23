@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/platform_app_download_main_container" android:background="@color/app_bg_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/platform_app_manager_title_ly" android:background="@drawable/platform_app_title_bg" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_alignParentTop="true">
+        <LinearLayout android:gravity="center" android:layout_gravity="left" android:id="@id/platform_app_manager_title_back_bt_ly" android:background="@drawable/platform_app_title_icon_bg" android:focusable="true" android:clickable="true" android:descendantFocusability="blocksDescendants" android:layout_width="61.0dip" android:layout_height="fill_parent" android:layout_weight="0.0">
+            <ImageView android:id="@id/platform_app_manager_title_back_bt" android:focusable="false" android:clickable="false" android:layout_width="15.0dip" android:layout_height="23.0dip" android:src="@drawable/qr_back" android:scaleType="centerInside" />
+        </LinearLayout>
+        <TextView android:background="@drawable/platform_app_title_divider" android:layout_width="1.0dip" android:layout_height="fill_parent" />
+        <TextView android:textAppearance="?android:textAppearanceLarge" android:gravity="center" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/platform_app_manager_first_page" android:layout_weight="1.0" />
+        <RelativeLayout android:gravity="center" android:layout_gravity="right" android:id="@id/platform_app_manager_button_ly" android:layout_width="80.0dip" android:layout_height="fill_parent" android:layout_weight="0.0">
+            <Button android:textSize="14.0sp" android:textColor="@color/QR_input_button_color" android:id="@id/platform_app_manager_button" android:background="@drawable/btn_black" android:layout_width="64.0dip" android:layout_height="36.0dip" android:text="@string/platform_app_manager_button" />
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/platform_app_download_content_ly" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/platform_app_manager_title_ly" />
+    <TextView android:background="@drawable/platform_app_title_bg_shadow" android:layout_width="fill_parent" android:layout_height="3.0dip" android:layout_alignTop="@id/platform_app_download_content_ly" />
+</RelativeLayout>

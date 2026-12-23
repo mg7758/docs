@@ -1,0 +1,184 @@
+.class public Lcom/huawei/updatesdk/service/otaupdate/d$a;
+.super Ljava/lang/Object;
+.source "SogouSource"
+
+# interfaces
+.implements Lcom/huawei/updatesdk/sdk/service/storekit/bean/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/huawei/updatesdk/service/otaupdate/d;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0xa
+    name = "a"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/huawei/updatesdk/service/otaupdate/d$1;)V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/huawei/updatesdk/service/otaupdate/d$a;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/huawei/updatesdk/sdk/service/storekit/bean/RequestBean;Lcom/huawei/updatesdk/sdk/service/storekit/bean/ResponseBean;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public b(Lcom/huawei/updatesdk/sdk/service/storekit/bean/RequestBean;Lcom/huawei/updatesdk/sdk/service/storekit/bean/ResponseBean;)V
+    .locals 2
+
+    const/16 p1, 0x1839
+
+    invoke-static {p1}, Lcom/tencent/matrix/trace/core/MethodBeat;->i(I)V
+
+    instance-of v0, p2, Lcom/huawei/updatesdk/service/appmgr/bean/UpgradeResponse;
+
+    if-eqz v0, :cond_6
+
+    move-object v0, p2
+
+    check-cast v0, Lcom/huawei/updatesdk/service/appmgr/bean/UpgradeResponse;
+
+    invoke-virtual {p2}, Lcom/huawei/updatesdk/sdk/service/storekit/bean/ResponseBean;->getResponseCode()I
+
+    move-result v1
+
+    if-nez v1, :cond_5
+
+    invoke-virtual {p2}, Lcom/huawei/updatesdk/sdk/service/storekit/bean/ResponseBean;->getRtnCode_()I
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_1
+
+    :cond_0
+    iget-object v1, v0, Lcom/huawei/updatesdk/service/appmgr/bean/UpgradeResponse;->list_:Ljava/util/List;
+
+    if-eqz v1, :cond_1
+
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    :cond_1
+    iget-object v1, v0, Lcom/huawei/updatesdk/service/appmgr/bean/UpgradeResponse;->notRcmList_:Ljava/util/List;
+
+    if-eqz v1, :cond_3
+
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    iget-object p2, v0, Lcom/huawei/updatesdk/service/appmgr/bean/UpgradeResponse;->list_:Ljava/util/List;
+
+    invoke-static {p2}, Lcom/huawei/updatesdk/service/otaupdate/d;->a(Ljava/util/List;)Lcom/huawei/updatesdk/service/appmgr/bean/ApkUpgradeInfo;
+
+    move-result-object p2
+
+    invoke-static {}, Lcom/huawei/updatesdk/service/otaupdate/d;->b()Lcom/huawei/updatesdk/service/otaupdate/a;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_7
+
+    invoke-static {}, Lcom/huawei/updatesdk/service/otaupdate/d;->b()Lcom/huawei/updatesdk/service/otaupdate/a;
+
+    move-result-object v0
+
+    invoke-interface {v0, p2}, Lcom/huawei/updatesdk/service/otaupdate/a;->a(Lcom/huawei/updatesdk/service/appmgr/bean/ApkUpgradeInfo;)V
+
+    goto :goto_2
+
+    :cond_3
+    :goto_0
+    invoke-static {}, Lcom/huawei/updatesdk/service/otaupdate/d;->b()Lcom/huawei/updatesdk/service/otaupdate/a;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_4
+
+    invoke-static {}, Lcom/huawei/updatesdk/service/otaupdate/d;->b()Lcom/huawei/updatesdk/service/otaupdate/a;
+
+    move-result-object v0
+
+    invoke-virtual {p2}, Lcom/huawei/updatesdk/sdk/service/storekit/bean/ResponseBean;->getResponseCode()I
+
+    move-result p2
+
+    invoke-interface {v0, p2}, Lcom/huawei/updatesdk/service/otaupdate/a;->a(I)V
+
+    :cond_4
+    invoke-static {p1}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-void
+
+    :cond_5
+    :goto_1
+    invoke-static {}, Lcom/huawei/updatesdk/service/otaupdate/d;->b()Lcom/huawei/updatesdk/service/otaupdate/a;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_7
+
+    invoke-static {}, Lcom/huawei/updatesdk/service/otaupdate/d;->b()Lcom/huawei/updatesdk/service/otaupdate/a;
+
+    move-result-object v0
+
+    invoke-virtual {p2}, Lcom/huawei/updatesdk/sdk/service/storekit/bean/ResponseBean;->getResponseCode()I
+
+    move-result p2
+
+    invoke-interface {v0, p2}, Lcom/huawei/updatesdk/service/otaupdate/a;->b(I)V
+
+    goto :goto_2
+
+    :cond_6
+    invoke-static {}, Lcom/huawei/updatesdk/service/otaupdate/d;->b()Lcom/huawei/updatesdk/service/otaupdate/a;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_7
+
+    invoke-static {}, Lcom/huawei/updatesdk/service/otaupdate/d;->b()Lcom/huawei/updatesdk/service/otaupdate/a;
+
+    move-result-object v0
+
+    invoke-virtual {p2}, Lcom/huawei/updatesdk/sdk/service/storekit/bean/ResponseBean;->getResponseCode()I
+
+    move-result p2
+
+    invoke-interface {v0, p2}, Lcom/huawei/updatesdk/service/otaupdate/a;->a(I)V
+
+    :cond_7
+    :goto_2
+    invoke-static {p1}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-void
+.end method

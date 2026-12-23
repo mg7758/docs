@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/hotwords_user_center_toast_bg" android:layout_width="@dimen/user_center_dog_toast_width" android:layout_height="@dimen/user_center_dog_toast_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/toast_img_dog" android:background="@drawable/hotwords_user_center_toast_anim" android:layout_width="@dimen/user_center_toast_dog_img_width" android:layout_height="@dimen/user_center_toast_dog_img_height" android:layout_marginTop="10.0dip" />
+    <TextView android:textSize="@dimen/user_center_toast_text_size" android:textColor="@color/white" android:gravity="center_horizontal" android:id="@id/toast_text" android:layout_width="120.0dip" android:layout_height="36.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="14.0dip" android:text="@string/user_center_toast_text" />
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/hotwords_titlebar_from_usercenter_layout" android:layout_width="fill_parent" android:layout_height="@dimen/hotwords_hongren_titlebar_height" android:layout_alignParentTop="true" layout="@layout/hotwords_titlebar_from_usercenter" />
+    <include android:id="@id/hotwords_hongren_titlebar_layout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/hotwords_hongren_titlebar_height" android:layout_alignParentTop="true" layout="@layout/hotwords_hongren_titlebar" />
+    <include android:id="@id/hotwords_toolbar_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/hotwords_basefunction_toolbar" />
+    <base.sogou.mobile.hotwordsbase.ui.WebViewContainer android:id="@id/hotwords_webview_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/hotwords_toolbar_layout" android:layout_below="@id/hotwords_titlebar_from_usercenter_layout">
+        <base.sogou.mobile.hotwordsbase.ui.SogouProgressBar android:id="@id/hotwords_progress_bar" android:background="#ffffffff" android:visibility="gone" android:clickable="false" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_below="@id/hotwords_titlebar_from_usercenter_layout" style="?android:progressBarStyleHorizontal" />
+        <include android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/hotwords_toolbar_layout" android:layout_below="@id/hotwords_progress_bar" layout="@layout/hotwords_loading_state" />
+        <FrameLayout android:layout_gravity="bottom" android:id="@id/hotwords_popup_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </base.sogou.mobile.hotwordsbase.ui.WebViewContainer>
+    <base.sogou.mobile.hotwordsbase.ui.TitlebarMenuView android:orientation="vertical" android:id="@id/ll_menu_items" android:background="@drawable/hotwords_user_center_popup_bg" android:visibility="gone" android:layout_width="@dimen/hotwords_user_center_menu_items_width" android:layout_height="wrap_content" android:layout_marginRight="@dimen/hotwords_user_center_menu_items_margin_right" android:layout_below="@id/hotwords_titlebar_from_usercenter_layout" android:layout_alignParentRight="true" android:elevation="@dimen/user_center_title_menu_list_elevation" />
+</RelativeLayout>

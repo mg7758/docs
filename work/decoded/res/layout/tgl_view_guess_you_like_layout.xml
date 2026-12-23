@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_title" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="#ff222222" android:gravity="center_vertical" android:id="@id/tv_sort" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/tgl_page_left_right_padding" android:layout_marginRight="70.0dip" android:text="猜你喜欢" android:singleLine="true" android:drawableLeft="@drawable/tgl_guess_you_like" android:drawablePadding="10.0dip" />
+    <com.sdk.doutu.widget.ModelSwitchView android:layout_gravity="right" android:id="@id/switch_model" android:paddingTop="4.0dip" android:paddingBottom="4.0dip" android:layout_width="124.0dip" android:layout_height="fill_parent" android:layout_marginRight="@dimen/tgl_page_left_right_padding" />
+    <View android:layout_gravity="bottom" android:id="@id/view_bottom" android:background="@color/edit_gray_color" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+</FrameLayout>

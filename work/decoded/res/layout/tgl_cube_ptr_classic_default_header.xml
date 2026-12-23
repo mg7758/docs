@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="40.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ptr_classic_header_rotate_view_header_text" android:layout_width="wrap_content" android:layout_height="32.0dip" android:layout_centerInParent="true">
+        <TextView android:textSize="12.0dip" android:textColor="#ff666666" android:id="@id/ptr_classic_header_rotate_view_header_title" android:layout_width="wrap_content" android:layout_height="16.0dip" />
+        <TextView android:textSize="10.0dip" android:textColor="#ff999999" android:id="@id/ptr_classic_header_rotate_view_header_last_update" android:layout_width="wrap_content" android:layout_height="14.0dip" android:layout_marginTop="2.0dip" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="10.0dip" android:layout_toLeftOf="@id/ptr_classic_header_rotate_view_header_text" android:layout_centerVertical="true">
+        <ImageView android:id="@id/ptr_classic_header_rotate_view" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/tgl_ptr_rotate_arrow" />
+        <ProgressBar android:id="@id/ptr_classic_header_rotate_view_progressbar" android:layout_width="20.0dip" android:layout_height="20.0dip" />
+    </FrameLayout>
+</RelativeLayout>

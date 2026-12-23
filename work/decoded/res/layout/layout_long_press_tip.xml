@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0dip" android:textColor="#ff515151" android:gravity="center" android:id="@id/tv_tip" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="30.0dip" android:text="@string/long_press_more_operation" />
+    <View android:id="@id/top_divider_line" android:background="@color/top_separate_line_color" android:layout_width="fill_parent" android:layout_height="0.30000007dip" />
+    <View android:id="@id/bottom_divider_line" android:background="@color/top_separate_line_color" android:layout_width="fill_parent" android:layout_height="0.30000007dip" android:layout_marginTop="30.0dip" />
+    <View android:id="@id/view_shadow" android:background="@drawable/bg_long_press_tip" android:layout_width="fill_parent" android:layout_height="10.0dip" android:layout_marginTop="30.0dip" />
+</FrameLayout>

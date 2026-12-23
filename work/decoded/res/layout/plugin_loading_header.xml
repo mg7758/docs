@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="@dimen/tgl_header_height">
+        <ImageButton android:id="@id/plugin_load_image_button_back" android:background="@drawable/plugin_load_tgl_sogou_expression_item_shade" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="2.0dip" android:src="@drawable/plugin_load_tgl_header_view_back_nor" />
+        <TextView android:textAppearance="?android:textAppearanceLarge" android:textSize="18.0sp" android:textColor="#7f060018" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tgl_header_view_back" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="68.0dip" android:text="@string/tgl_head_name" android:singleLine="true" android:layout_toRightOf="@id/plugin_load_image_button_back" />
+        <ImageButton android:id="@id/plugin_load_ib_favorite" android:background="@drawable/plugin_load_tgl_sogou_expression_item_shade" android:visibility="visible" android:layout_width="52.0dip" android:layout_height="fill_parent" android:src="@drawable/plugin_load_tgl_favourite_icon" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+        <ImageButton android:id="@id/plugin_load_ib_history" android:background="@drawable/plugin_load_tgl_sogou_expression_item_shade" android:visibility="visible" android:layout_width="52.0dip" android:layout_height="fill_parent" android:src="@drawable/plugin_load_tgl_history_icon" android:layout_toLeftOf="@id/plugin_load_ib_favorite" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <View android:id="@id/view_line" android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="2.0px" />
+</LinearLayout>

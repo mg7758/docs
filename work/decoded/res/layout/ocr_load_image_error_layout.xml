@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="200.0dip" android:layout_height="41.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="200.0dip" android:layout_height="41.0dip">
+        <LinearLayout android:orientation="horizontal" android:layout_width="200.0dip" android:layout_height="41.0dip">
+            <ImageView android:background="@drawable/ocr_tip_bg_left" android:layout_width="20.0dip" android:layout_height="41.0dip" />
+            <ImageView android:background="@drawable/ocr_tip_bg_center" android:layout_width="160.0dip" android:layout_height="41.0dip" />
+            <ImageView android:background="@drawable/ocr_tip_bg_right" android:layout_width="20.0dip" android:layout_height="41.0dip" />
+        </LinearLayout>
+        <TextView android:textSize="16.0dip" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/msg_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ocr_load_image_error" />
+    </FrameLayout>
+</RelativeLayout>

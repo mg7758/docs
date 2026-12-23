@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/toast_english_prediction_background" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="34.0dip">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/toast_img" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="5.0dip" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/color_white" android:layout_gravity="center_vertical" android:id="@id/toast_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:layout_marginBottom="0.6dip" />
+    </LinearLayout>
+</FrameLayout>

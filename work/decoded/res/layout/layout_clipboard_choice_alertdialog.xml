@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/clipboard_alert_bg" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dip" android:textColor="@color/shortcutphrases_manage_item_text" android:gravity="center_vertical" android:id="@id/tv_delete_words" android:background="@drawable/selector_clipboard_popup_item" android:paddingLeft="14.0dip" android:paddingRight="14.0dip" android:layout_width="fill_parent" android:layout_height="46.0dip" android:text="@string/clipboard_delete_word" />
+    <View android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/shortcutphrases_manage_item_text" android:gravity="center_vertical" android:id="@id/tv_alert_move_shortcut" android:background="@drawable/selector_clipboard_popup_item" android:paddingLeft="14.0dip" android:paddingRight="14.0dip" android:layout_width="fill_parent" android:layout_height="46.0dip" android:text="@string/clipboard_move_shortcut" />
+    <View android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/shortcutphrases_manage_item_text" android:gravity="center_vertical" android:id="@id/tv_split_word" android:background="@drawable/selector_clipboard_popup_item" android:paddingLeft="14.0dip" android:paddingRight="14.0dip" android:layout_width="fill_parent" android:layout_height="46.0dip" android:text="@string/str_split_words" />
+</LinearLayout>

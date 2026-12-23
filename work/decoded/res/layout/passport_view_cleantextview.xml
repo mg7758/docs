@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:textSize="15.0sp" android:textColor="@color/passport_color_view_cleantextview_text" android:ellipsize="end" android:id="@id/passport_view_cleantextview_et" android:background="#00ffffff" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/passport_view_cleantextview_iv" android:paddingLeft="15.0dip" android:paddingTop="5.0dip" android:paddingRight="15.0dip" android:paddingBottom="5.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/passport_btn_clear" android:layout_alignParentRight="true" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/passport_view_show_psw" android:paddingLeft="15.0dip" android:paddingTop="5.0dip" android:paddingRight="15.0dip" android:paddingBottom="5.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/passport_icon_psw_hide" android:layout_alignParentRight="true" />
+</RelativeLayout>

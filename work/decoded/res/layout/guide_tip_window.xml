@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/guide_tip_bg" android:paddingLeft="0.5dip" android:paddingTop="0.5dip" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_parent" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="13.0dip" android:textColor="@color/contact_tv_import_before" android:id="@id/tv_click_import_before" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="0.5dip" android:text="@string/contact_tip_name" android:includeFontPadding="false" />
+        <TextView android:textSize="13.0dip" android:textColor="@color/contact_tv_import" android:id="@id/tv_click_contact" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.299988dip" android:layout_marginTop="0.5dip" android:text="@string/contact_click_import" android:includeFontPadding="false" />
+        <ImageView android:id="@id/iv_close" android:padding="@dimen/guide_tips_close_padding" android:layout_width="@dimen/guide_tips_close_size" android:layout_height="@dimen/guide_tips_close_size" android:layout_marginLeft="11.699982dip" android:layout_marginRight="11.0dip" android:src="@drawable/guide_tips_close" />
+    </LinearLayout>
+</LinearLayout>

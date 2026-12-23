@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/item_key_sound_0" android:layout_width="fill_parent" android:layout_height="42.0dip" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="13.0dip" android:textColor="@color/black" android:gravity="center" android:id="@id/sound_name" android:background="@drawable/key_sound_item_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:maxLines="1" android:layout_centerInParent="true" />
+    <com.sohu.inputmethod.skinmaker.CircleProgressView android:id="@id/sound_progress" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/sound_state" android:visibility="gone" android:layout_width="17.299988dip" android:layout_height="17.299988dip" android:src="@drawable/music_keyboard_selected" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+</RelativeLayout>

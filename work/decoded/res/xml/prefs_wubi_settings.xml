@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_wubi_input" android:key="@string/pref_wubi_input"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBoxPreference android:title="@string/title_wubi_input_show_code" android:key="@string/pref_wubi_show_code_enabled" android:defaultValue="true" />
+    <CheckBoxPreference android:title="@string/title_wubi_input_hybird_input" android:key="@string/pref_wubi_hybird_input_enabled" android:defaultValue="true" />
+</PreferenceScreen>

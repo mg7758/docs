@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_container" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sogou.toptennews.videoplayer.CustomVideoView android:id="@id/video_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include android:id="@id/rl_volume" layout="@layout/volume_hint_layout" />
+    <include android:id="@id/rl_light" layout="@layout/light_hint_layout" />
+    <include android:id="@id/rl_progress" layout="@layout/progress_hint_layout" />
+    <ImageView android:id="@id/img_thumb" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/default_news_pic" android:scaleType="centerCrop" android:cropToPadding="true" />
+    <ProgressBar android:id="@id/media_controller_loading" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_centerInParent="true" style="@style/video_loading_progressbar" />
+    <RelativeLayout android:id="@id/rl_video_controller_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:id="@id/rl_video_controller" android:background="@drawable/video_controller_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:background="@color/black_10" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <RelativeLayout android:id="@id/rl_title_bar" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="52.0dip">
+                <ImageView android:id="@id/media_controller_back" android:background="@drawable/drawable_home_back" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/topic_back_white" android:scaleType="center" />
+                <TextView android:textSize="17.0dip" android:textColor="@color/white" android:ellipsize="marquee" android:gravity="center_vertical" android:id="@id/media_controller_video_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="4.0dip" android:text="video_title" android:singleLine="true" android:layout_toRightOf="@id/media_controller_back" />
+                <ImageView android:id="@id/media_controller_more" android:background="@drawable/drawable_home_back" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/topic_share_white" android:scaleType="center" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <ImageView android:id="@id/media_controller_play" android:clickable="true" android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@drawable/video_play_icon" android:layout_centerInParent="true" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/white" android:id="@id/tv_media_controller_replay" android:paddingTop="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/video_replay" android:layout_below="@id/media_controller_play" android:layout_centerHorizontal="true" />
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_alignParentBottom="true">
+                <TextView android:textSize="12.0dip" android:textColor="@color/white" android:gravity="center" android:id="@id/media_controller_cur_time" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_marginRight="11.0dip" android:text="00:00" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                <RelativeLayout android:id="@id/rl_full_screen" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true">
+                    <ImageView android:id="@id/media_controller_full_screen" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="20.0dip" android:src="@drawable/video_play_to_full_screen" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="12.0dip" android:textColor="@color/white" android:id="@id/media_controller_time_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="00:00" android:layout_toLeftOf="@id/rl_full_screen" android:layout_centerVertical="true" />
+                <SeekBar android:id="@id/media_controller_seek_bar" android:paddingTop="2.0dip" android:paddingBottom="2.0dip" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="2.0dip" android:max="1000" android:minHeight="2.0dip" android:thumb="@drawable/video_progress_thumb_normal" android:thumbOffset="0.0dip" android:layout_toLeftOf="@id/media_controller_time_total" android:layout_toRightOf="@id/media_controller_cur_time" android:layout_centerVertical="true" style="@style/video_player_progressbar" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <ProgressBar android:id="@id/pb_video_player_progress" android:layout_width="fill_parent" android:layout_height="2.0dip" android:max="100" android:progress="0" android:secondaryProgress="0" android:layout_alignParentBottom="true" style="@style/video_player_progressbar" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_title_bar_back" android:background="@color/transparent" android:layout_width="52.0dip" android:layout_height="52.0dip">
+        <ImageView android:id="@id/media_controller_back_vertical" android:background="@drawable/drawable_home_back" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/topic_back_white" android:scaleType="center" android:layout_alignParentLeft="true" />
+    </RelativeLayout>
+</RelativeLayout>

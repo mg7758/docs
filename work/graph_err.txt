@@ -1,0 +1,3 @@
+classes 20654
+roots 398
+reachable 18724 unreachable 1930

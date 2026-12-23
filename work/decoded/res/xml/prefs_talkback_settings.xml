@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/talkback_setting_title" android:key="@string/talkback_setting_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/title_keyboard_feedback" android:key="@string/pref_keyboardSettings_feedback_screen">
+        <com.sohu.inputmethod.settings.ui.VolumeBarPreference android:title="@string/title_sound" android:key="@string/pref_sound_value_keyboard_feedback" android:defaultValue="15" app:causeKBDCreate="false" app:leftLabel="@string/txt_leftlabel_none" app:maxValue="50" app:rightLabel="@string/txt_rightlabel_voice" />
+        <com.sohu.inputmethod.settings.ui.VolumeBarPreference android:title="@string/title_vibrate" android:key="@string/pref_vibrate_value_keyboard_feedback" android:defaultValue="5" app:causeKBDCreate="false" app:leftLabel="@string/txt_leftlabel_none" app:maxValue="50" app:rightLabel="@string/txt_rightlabel_vibrate" />
+    </PreferenceCategory>
+    <CheckBoxPreference android:title="@string/talkabck_keyboard" android:key="@string/pref_use_talkback_keyboard_switch" android:summary="@string/talkback_keyboard_summary" android:defaultValue="true" />
+    <PreferenceScreen android:title="@string/talkback_keyboard_description">
+        <intent android:targetPackage="com.sohu.inputmethod.sogou" android:action="android.intent.action.MAIN" android:targetClass="com.sohu.inputmethod.settings.TalkbackDescriptionActivity" />
+    </PreferenceScreen>
+</PreferenceScreen>

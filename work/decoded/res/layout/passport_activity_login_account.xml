@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.sogou.passportsdk.view.MultiTypeEditText android:id="@id/passport_activity_login_ed_account" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="13.0dip" app:passportTextHint="@string/passport_string_account" app:passportType="text" />
+        <com.sogou.passportsdk.view.MultiTypeEditText android:id="@id/passport_activity_login_ed_psw" android:layout_width="fill_parent" android:layout_height="wrap_content" app:passportMaxLength="16" app:passportStateMode="alwaysVisible" app:passportTextHint="@string/passport_string_psw" app:passportType="psw" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="17.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="#ff444444" android:id="@id/passport_activity_login_forget_bt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/passport_string_forget_psw" />
+            <TextView android:textSize="14.0sp" android:textColor="#ff444444" android:id="@id/passport_activity_login_sms_login_bt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/passport_string_sms_login" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <Button android:textSize="16.0sp" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/passport_activity_login_login_bt" android:background="@drawable/passport_btn_select" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="50.0dip" android:text="@string/passport_string_title_login" />
+        <Button android:textSize="16.0sp" android:textColor="#ff333333" android:layout_gravity="center_horizontal" android:id="@id/passport_activity_login_register_bt" android:background="@drawable/passport_activity_account_login_register_btn" android:layout_width="270.0dip" android:layout_height="43.0dip" android:layout_marginTop="25.0dip" android:text="@string/passport_string_fast_register" />
+    </LinearLayout>
+</LinearLayout>

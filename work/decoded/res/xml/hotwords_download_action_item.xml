@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<action_array
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:ActionItemAttr="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/download_action_clearall" ActionItemAttr:contentType="text" ActionItemAttr:content_text="@string/hotwords_clear" ActionItemAttr:location="show_as_action" />
+    <item android:id="@id/download_action_del" ActionItemAttr:contentType="icon" ActionItemAttr:content_icon="@drawable/hotwords_del_selector" ActionItemAttr:location="show_as_action" />
+    <item android:id="@id/download_action_rename" ActionItemAttr:contentType="text" ActionItemAttr:content_text="@string/hotwords_download_remane" ActionItemAttr:location="show_as_overflow" />
+    <item android:id="@id/download_action_info" ActionItemAttr:contentType="text" ActionItemAttr:content_text="@string/hotwords_download_file_info" ActionItemAttr:location="show_as_overflow" />
+    <item android:id="@id/download_action_redownload" ActionItemAttr:contentType="text" ActionItemAttr:content_text="@string/hotwords_download_redownload" ActionItemAttr:location="show_as_overflow" />
+    <item android:id="@id/download_action_movetobookshelf" ActionItemAttr:contentType="text" ActionItemAttr:content_text="@string/hotwords_download_movetobookshelf" ActionItemAttr:location="show_as_overflow" />
+</action_array>

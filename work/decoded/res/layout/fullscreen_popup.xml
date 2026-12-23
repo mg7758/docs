@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:orientation="vertical" android:id="@id/pop_background" android:background="@android:color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="center" android:id="@id/movie_showing" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextureView android:id="@id/movie_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ProgressBar android:id="@id/movie_loading" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" android:indeterminateDrawable="@drawable/flx_loading_image" android:layout_centerInParent="true" />
+            <RelativeLayout android:id="@id/movie_volume" android:background="#80ffffff" android:padding="10.0dip" android:visibility="gone" android:layout_width="150.0dip" android:layout_height="100.0dip" android:layout_centerInParent="true">
+                <ImageView android:background="@drawable/video_volume" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+                <ProgressBar android:id="@id/volume_progress" android:layout_width="fill_parent" android:layout_height="20.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="?android:progressBarStyleHorizontal" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/movie_bright" android:background="#80ffffff" android:padding="10.0dip" android:visibility="gone" android:layout_width="150.0dip" android:layout_height="100.0dip" android:layout_centerInParent="true">
+                <ImageView android:background="@drawable/video_light" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+                <ProgressBar android:id="@id/bright_progress" android:layout_width="fill_parent" android:layout_height="20.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="?android:progressBarStyleHorizontal" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/pop_operation_top" android:padding="10.0dip" android:paddingBottom="0.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_alignParentTop="true">
+        <ImageView android:id="@id/fullscreen_back_btn" android:background="@drawable/browser_back" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/movie_title" android:layout_width="wrap_content" android:layout_height="40.0dip" android:maxWidth="200.0dip" android:maxLines="1" android:layout_toRightOf="@id/fullscreen_back_btn" />
+        <TextView android:textColor="@color/white" android:gravity="center" android:id="@id/fullscreen_share_btn" android:layout_width="60.0dip" android:layout_height="40.0dip" android:text="分享" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/pop_operation_bottom" android:padding="10.0dip" android:paddingTop="0.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_alignParentBottom="true">
+        <ImageView android:id="@id/fullscreen_play_btn" android:background="@drawable/apk_download_left_selected" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/movie_progress" android:layout_width="50.0dip" android:layout_height="40.0dip" android:layout_toRightOf="@id/fullscreen_play_btn" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/movie_total" android:layout_width="50.0dip" android:layout_height="40.0dip" android:layout_alignParentRight="true" />
+        <SeekBar android:id="@id/movie_seekBar" android:layout_width="fill_parent" android:layout_height="40.0dip" android:progressDrawable="@drawable/fullscreen_popup_seekbar" android:thumb="@drawable/fullscreen_popup_seekbar_thumb" android:layout_toLeftOf="@id/movie_total" android:layout_toRightOf="@id/movie_progress" />
+    </RelativeLayout>
+</RelativeLayout>

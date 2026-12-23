@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/fl_all" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="162.0dip" android:layout_marginTop="@dimen/tgl_top_bar_item_height">
+                <TextView android:textSize="14.0dip" android:textColor="#ff323232" android:layout_gravity="center_vertical" android:id="@id/tv_collected_exp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="42.0dip" android:text="收藏的表情" android:drawableTop="@drawable/exp_boom_collected_exp" android:drawablePadding="10.0dip" />
+                <TextView android:textSize="14.0dip" android:textColor="#ff323232" android:layout_gravity="center" android:id="@id/tv_collected_exp_pac" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="收藏的表情包" android:drawableTop="@drawable/exp_boom_collected_exp_pac" android:drawablePadding="10.0dip" />
+                <TextView android:textSize="14.0dip" android:textColor="#ff323232" android:layout_gravity="center|right" android:id="@id/tv_my_work" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="42.0dip" android:text="我的作品" android:drawableTop="@drawable/exp_boom_my_work" android:drawablePadding="10.0dip" />
+            </FrameLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="208.0dip">
+                <View android:background="@color/tgl_new_title_bar_bg_color" android:layout_width="fill_parent" android:layout_height="6.0dip" />
+                <TextView android:textSize="14.0dip" android:textColor="#ff323232" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:layout_marginTop="29.0dip" android:text="连发小贴士：" android:drawableLeft="@drawable/tgl_yellow_tip" android:drawablePadding="6.0dip" />
+                <TextView android:textSize="14.0dip" android:textColor="#7f323232" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="27.0dip" android:text="1.快速连发入口" />
+                <com.sdk.doutu.bitmap.view.GifView android:layout_gravity="center_horizontal" android:id="@id/gifview0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="18.0dip" android:layout_marginRight="15.0dip" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+                <com.sdk.doutu.bitmap.view.GifView android:layout_gravity="center_horizontal" android:id="@id/gifview1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="15.0dip" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+                <TextView android:textSize="14.0dip" android:textColor="#7f323232" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="24.0dip" android:text="2.选择单个表情连发" />
+                <com.sdk.doutu.bitmap.view.GifView android:layout_gravity="center_horizontal" android:id="@id/gifview2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="18.0dip" android:layout_marginRight="15.0dip" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+                <TextView android:textSize="14.0dip" android:textColor="#7f323232" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="24.0dip" android:text="3.选择多个表情连发" />
+                <com.sdk.doutu.bitmap.view.GifView android:layout_gravity="center_horizontal" android:id="@id/gifview3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="18.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="16.0dip" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+                <com.sdk.doutu.bitmap.view.GifView android:id="@id/gv_adv" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+            </LinearLayout>
+        </FrameLayout>
+    </ScrollView>
+    <include android:id="@id/rl_top" layout="@layout/tgl_view_title_bar" />
+</FrameLayout>

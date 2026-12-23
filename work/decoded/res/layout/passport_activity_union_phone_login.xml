@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center_horizontal" android:background="@drawable/passport_union_phone_logo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="31.0dip" />
+        <View android:background="#fff2f2f2" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginLeft="50.0dip" android:layout_marginTop="31.0dip" android:layout_marginRight="50.0dip" />
+        <TextView android:textSize="12.0sp" android:textColor="#ff999999" android:id="@id/passport_union_phone_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dip" android:layout_marginTop="32.0dip" />
+        <RelativeLayout android:background="@drawable/shap_layout_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="50.0dip" android:layout_marginTop="11.0dip" android:layout_marginRight="50.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@android:color/black" android:id="@id/passport_union_phone_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:text="@string/passport_string_v2_device_phone_num" android:layout_centerVertical="true" />
+            <View android:id="@id/passport_union_phone_divide_line" android:background="#ffc6c6c6" android:layout_width="1.0dip" android:layout_height="30.0dip" android:layout_marginLeft="15.0dip" android:layout_toRightOf="@id/passport_union_phone_tv" android:layout_centerVertical="true" />
+            <TextView android:textSize="13.0sp" android:textColor="@android:color/black" android:gravity="center_vertical" android:id="@id/passport_activity_union_phone_text_phone" android:paddingLeft="16.0dip" android:paddingRight="15.0dip" android:layout_width="wrap_content" android:layout_height="44.0dip" android:drawablePadding="10.0dip" android:layout_toRightOf="@id/passport_union_phone_divide_line" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:textColor="#ffffffff" android:id="@id/passport_activity_union_phone_login_button" android:background="@drawable/passport_union_phone_login_btn_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="58.0dip" android:layout_marginTop="30.0dip" android:layout_marginRight="58.0dip" android:text="@string/passport_string_phone_login_direct" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <TextView android:textColor="@android:color/black" android:id="@id/passport_activity_login_policy1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <TextView android:textColor="@android:color/black" android:id="@id/passport_activity_login_policy2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/passport_activity_login_policy1" android:layout_centerHorizontal="true" />
+    <WebView android:id="@id/passport_activity_webview" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

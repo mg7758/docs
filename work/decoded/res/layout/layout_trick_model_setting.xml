@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sohu.inputmethod.clipboard.explode.ExactlyRelativeLayout android:orientation="vertical" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/ly_trick_setting_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ListView android:id="@id/lv_trick_setting" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="#ffdedede" android:dividerHeight="1.0px" />
+    </LinearLayout>
+    <View android:id="@id/clipboard_topline" android:background="@drawable/platform_shadow_up" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_alignParentTop="true" />
+</com.sohu.inputmethod.clipboard.explode.ExactlyRelativeLayout>

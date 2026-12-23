@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:background="@color/hotwords_web_popup_darken_background" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/hotwords_list_popup_layout" android:background="@color/hotwords_transparent" android:layout_width="@dimen/hotwords_web_image_popup_window_width" android:layout_height="@dimen/hotwords_web_image_popup_window_height">
+        <RelativeLayout android:id="@id/hotwords_list_popup_title_layout" android:layout_width="wrap_content" android:layout_height="fill_parent">
+            <ImageView android:id="@id/hotwords_list_image_popup_button" android:clickable="true" android:layout_width="@dimen/hotwords_web_image_popup_window_width" android:layout_height="@dimen/hotwords_web_image_popup_window_height" android:src="@drawable/hotwords_image_popup_default" android:scaleType="fitXY" android:layout_centerInParent="true" android:contentDescription="@null" />
+            <ImageView android:id="@id/hotwords_list_popup_close_btn" android:focusable="true" android:layout_width="31.0dip" android:layout_height="31.0dip" android:src="@drawable/hotwords_image_popup_close_button" android:layout_alignParentRight="true" android:contentDescription="@null" />
+            <Button android:textSize="21.0sp" android:textColor="@color/hotwords_white" android:id="@id/hotwords_start_download_button" android:background="@drawable/hotwords_popup_image_bg_radius" android:layout_width="fill_parent" android:layout_height="47.0dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="39.0dip" android:text="立即下载" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</LinearLayout>

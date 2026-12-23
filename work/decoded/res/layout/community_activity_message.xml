@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <ImageView android:id="@id/iv_back" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/icon_titlebar_back" />
+        <com.sogou.common_components.ui.TabLayout android:id="@id/message_tablayout_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" android:overScrollMode="never" app:tabGravity="fill" app:tabIndicatorColor="@color/my_tab_indicator_color" app:tabIndicatorHeight="2.0dip" app:tabIndicatorLineOffset="18.0dip" app:tabMaxWidth="70.0dip" app:tabMinWidth="48.0dip" app:tabMode="scrollable" app:tabPaddingEnd="12.0dip" app:tabPaddingStart="12.0dip" app:tabSelectedTextColor="@color/my_tab_text_indicator_color" app:tabTextAppearance="@style/community_message_tab_item" app:tabTextColor="@color/my_tab_text_color" />
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+            <TextView android:textSize="11.0dip" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_replied_count" android:background="@drawable/community_red_spot_bg" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="15.0dip" android:layout_marginLeft="7.0dip" android:layout_marginTop="10.0dip" android:minWidth="15.0dip" android:text="99+" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+            <TextView android:textSize="11.0dip" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_liked_count" android:background="@drawable/community_red_spot_bg" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="15.0dip" android:layout_marginLeft="151.0dip" android:layout_marginTop="10.0dip" android:minWidth="15.0dip" android:text="99+" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <View android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <android.support.v4.view.ViewPager android:id="@id/message_vp" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

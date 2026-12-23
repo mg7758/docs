@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/input_assist_layout" android:background="@drawable/hotwords_input_assist_bg" android:layout_width="fill_parent" android:layout_height="@dimen/hotwords_input_assist_view_height">
+        <Button android:textColor="@color/hotwords_input_assist_font" android:id="@id/one" android:background="@drawable/hotwords_input_assist_button_selector" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/hotwords_input_assist_button_one" android:layout_weight="1.0" />
+        <include layout="@layout/hotwords_input_assist_divider_layout" />
+        <Button android:textColor="@color/hotwords_input_assist_font" android:id="@id/two" android:background="@drawable/hotwords_input_assist_button_selector" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/hotwords_input_assist_button_two" android:layout_weight="1.0" />
+        <include layout="@layout/hotwords_input_assist_divider_layout" />
+        <Button android:textColor="@color/hotwords_input_assist_font" android:id="@id/three" android:background="@drawable/hotwords_input_assist_button_selector" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/hotwords_input_assist_button_three" android:layout_weight="1.0" />
+        <include layout="@layout/hotwords_input_assist_divider_layout" />
+        <Button android:textColor="@color/hotwords_input_assist_font" android:id="@id/four" android:background="@drawable/hotwords_input_assist_button_selector" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/hotwords_input_assist_button_four" android:layout_weight="1.0" />
+        <include layout="@layout/hotwords_input_assist_divider_layout" />
+        <Button android:textColor="@color/hotwords_input_assist_font" android:id="@id/fine" android:background="@drawable/hotwords_input_assist_button_selector" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/hotwords_input_assist_button_five" android:layout_weight="1.0" />
+    </LinearLayout>
+</RelativeLayout>

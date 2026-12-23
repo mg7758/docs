@@ -1,0 +1,105 @@
+.class public LYR;
+.super Ljava/lang/Object;
+.source "SogouSource"
+
+# interfaces
+.implements Lpna;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/sogou/expressionplugin/expression/ExpressionBottomTab;->tK()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# static fields
+.field public static changeQuickRedirect:Lcom/meituan/robust/ChangeQuickRedirect;
+
+
+# instance fields
+.field public final synthetic this$0:Lcom/sogou/expressionplugin/expression/ExpressionBottomTab;
+
+
+# direct methods
+.method public constructor <init>(Lcom/sogou/expressionplugin/expression/ExpressionBottomTab;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, LYR;->this$0:Lcom/sogou/expressionplugin/expression/ExpressionBottomTab;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Landroid/graphics/drawable/Drawable;)V
+    .locals 9
+
+    const/16 v0, 0x5bd7
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->i(I)V
+
+    const/4 v1, 0x1
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    const/4 v3, 0x0
+
+    aput-object p1, v2, v3
+
+    sget-object v4, LYR;->changeQuickRedirect:Lcom/meituan/robust/ChangeQuickRedirect;
+
+    new-array v7, v1, [Ljava/lang/Class;
+
+    const-class v1, Landroid/graphics/drawable/Drawable;
+
+    aput-object v1, v7, v3
+
+    sget-object v8, Ljava/lang/Void;->TYPE:Ljava/lang/Class;
+
+    const/4 v5, 0x0
+
+    const/16 v6, 0x2233
+
+    move-object v3, p0
+
+    invoke-static/range {v2 .. v8}, Lcom/meituan/robust/PatchProxy;->proxy([Ljava/lang/Object;Ljava/lang/Object;Lcom/meituan/robust/ChangeQuickRedirect;ZI[Ljava/lang/Class;Ljava/lang/Class;)Lcom/meituan/robust/PatchProxyResult;
+
+    move-result-object v1
+
+    iget-boolean v1, v1, Lcom/meituan/robust/PatchProxyResult;->isSupported:Z
+
+    if-eqz v1, :cond_0
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-void
+
+    .line 1
+    :cond_0
+    iget-object v1, p0, LYR;->this$0:Lcom/sogou/expressionplugin/expression/ExpressionBottomTab;
+
+    invoke-static {v1}, Lcom/sogou/expressionplugin/expression/ExpressionBottomTab;->f(Lcom/sogou/expressionplugin/expression/ExpressionBottomTab;)LTZ;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/sogou/expressionplugin/expression/tab/ExpressionTabEdgeImageView;
+
+    invoke-static {p1}, Lmea;->checkDarkMode(Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p1
+
+    invoke-virtual {v1, p1}, Landroid/support/v7/widget/AppCompatImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    .line 2
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-void
+.end method

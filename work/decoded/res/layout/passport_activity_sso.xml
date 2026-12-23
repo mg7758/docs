@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#ffeaeaea" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="#ff636363" android:gravity="center" android:id="@id/passport_activity_sso_check_info_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:text="@string/passport_string_content_sso_check_info" android:layout_centerHorizontal="true" />
+    <HorizontalScrollView android:id="@id/passport_activity_sso_dynastic" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:layout_below="@id/passport_activity_sso_check_info_tip">
+        <LinearLayout android:orientation="horizontal" android:id="@id/passport_activity_sso_dynastic_user" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </HorizontalScrollView>
+    <TextView android:textSize="13.0sp" android:textColor="#ffd5d5d5" android:gravity="center" android:id="@id/passport_activity_sso_other_login_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/passport_string_content_sso_other_login" android:layout_below="@id/passport_activity_sso_dynastic" android:layout_centerHorizontal="true" />
+    <LinearLayout android:id="@id/passport_activity_sso_login_ll1" android:layout_width="fill_parent" android:layout_height="30.0dip" android:layout_marginTop="10.0dip" android:layout_below="@id/passport_activity_sso_other_login_tip">
+        <FrameLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="15.0sp" android:textColor="#ff636363" android:gravity="center" android:layout_gravity="center" android:id="@id/passport_activity_sso_login_ll1_sogou" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/passport_login_type_sogou" android:drawableLeft="@drawable/passport_activity_sso_btn_sogou" android:drawablePadding="3.0dip" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="15.0sp" android:textColor="#ff636363" android:gravity="center" android:layout_gravity="center" android:id="@id/passport_activity_sso_login_ll1_wx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/passport_login_type_weixin" android:drawableLeft="@drawable/passport_activity_login_btn_wx" android:drawablePadding="3.0dip" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="15.0sp" android:textColor="#ff636363" android:gravity="center" android:layout_gravity="center" android:id="@id/passport_activity_sso_login_ll1_qq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/passport_login_type_QQ" android:drawableLeft="@drawable/passport_activity_login_btn_qq" android:drawablePadding="3.0dip" />
+        </FrameLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@id/passport_activity_sso_login_ll2" android:layout_width="fill_parent" android:layout_height="30.0dip" android:layout_marginTop="10.0dip" android:layout_below="@id/passport_activity_sso_login_ll1">
+        <FrameLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="15.0sp" android:textColor="#ff636363" android:gravity="center" android:layout_gravity="center" android:id="@id/passport_activity_sso_login_ll2_sina" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/passport_login_type_weibo" android:drawableLeft="@drawable/passport_activity_login_btn_sina" android:drawablePadding="3.0dip" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <FrameLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/passport_activity_sso_bottom" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_alignParentBottom="true">
+        <TextView android:textSize="15.0sp" android:textColor="#ff636363" android:gravity="center|right" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/passport_string_content_sso_bottom_tip" android:layout_weight="1.0" />
+        <TextView android:textSize="15.0sp" android:textColor="#ff6ea7e7" android:gravity="center|left" android:id="@id/passport_activity_sso_regist" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/passport_string_content_sso_bottom_regist" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View android:background="#ffd5d5d5" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_above="@id/passport_activity_sso_bottom" />
+</RelativeLayout>

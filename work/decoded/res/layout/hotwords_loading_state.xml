@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base.sogou.mobile.hotwordsbase.basefunction.HotwordsBaseFunctionLoadingState android:id="@id/web_loading" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent" android:indeterminate="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/loading_page_running_dog" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/hotwords_sogou_loading_page" />
+</base.sogou.mobile.hotwordsbase.basefunction.HotwordsBaseFunctionLoadingState>

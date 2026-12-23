@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/hotwords_mini_flash_bg" android:layout_width="fill_parent" android:layout_height="63.0dip" android:minHeight="63.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textColor="#ff307eef" android:ellipsize="end" android:id="@id/hotwords_issue_mini_tip_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="65.0dip" android:maxLines="1" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/hotwords_mini_flash_move_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="-65.0dip" android:src="@drawable/hotwords_mini_flash_move_bg" android:scaleType="fitXY" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/hotwords_issue_mini_tip_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:src="@drawable/hotwords_mini_flash_icon_logo" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/hotwords_mini_flash_move_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="-60.0dip" android:src="@drawable/hotwords_mini_flash_move_icon" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+</RelativeLayout>

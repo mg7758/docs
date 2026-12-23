@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/title_bar_layout" android:background="@color/title_bg" android:layout_width="fill_parent" android:layout_height="53.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sogou.androidtool.view.pressedeffect.PEImageView android:id="@id/left_button" android:clickable="true" android:layout_width="53.0dip" android:layout_height="fill_parent" android:src="@drawable/actionbar_logo" android:scaleType="centerInside" android:layout_alignParentLeft="true" android:onClick="onLeftButtonClicked" android:contentDescription="@null" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/rightlay" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true">
+        <RelativeLayout android:id="@id/right_view" android:visibility="gone" android:clickable="true" android:layout_width="48.0dip" android:layout_height="fill_parent">
+            <com.sogou.androidtool.view.pressedeffect.PEImageView android:id="@id/right_icon" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_title_download" android:layout_centerInParent="true" android:onClick="onRightViewClicked" />
+            <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/download_count" android:background="@drawable/bg_red_poo" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="12.0dip" android:layout_marginTop="7.0dip" android:layout_marginRight="7.0dip" android:minWidth="12.0dip" android:includeFontPadding="false" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <com.sogou.androidtool.view.pressedeffect.PEImageView android:id="@id/search_view" android:visibility="gone" android:clickable="true" android:layout_width="48.0dip" android:layout_height="fill_parent" android:src="@drawable/icon_search" android:onClick="onSearchClicked" />
+    </LinearLayout>
+    <TextView android:textSize="18.0sp" android:textColor="#ff333333" android:ellipsize="end" android:id="@id/title_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:singleLine="true" android:maxLength="20" android:layout_toLeftOf="@id/rightlay" android:layout_toRightOf="@id/left_button" android:layout_centerVertical="true" />
+    <View android:id="@id/title_divider" android:background="@color/gray_e8" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_alignParentBottom="true" />
+</RelativeLayout>

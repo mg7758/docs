@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="#ff515151" android:gravity="center" android:id="@id/tv_main_tip" android:layout_width="187.0dip" android:layout_height="21.0dip" android:layout_marginTop="53.69998dip" android:text="松开手指，清空翻译" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/iv_tip_image" android:layout_width="29.0dip" android:layout_height="49.0dip" android:layout_marginTop="14.0dip" android:src="@drawable/space_voice_down" android:scaleType="centerCrop" android:cropToPadding="true" android:layout_below="@id/tv_main_tip" android:layout_centerHorizontal="true" />
+</merge>

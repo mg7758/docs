@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/newslist_item_divider_no_h_margin" />
+    <TextView android:textSize="12.0dip" android:textColor="#ffa2a2a2" android:gravity="center" android:background="#fff8f8f8" android:layout_width="fill_parent" android:layout_height="26.0dip" android:text="@string/list_item_hotword_sep" />
+    <include layout="@layout/newslist_item_divider_no_h_margin" />
+</LinearLayout>

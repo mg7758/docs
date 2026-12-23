@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sogou.inputmethod.score.bag.BagRecyclerView android:id="@id/rv_box" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/bt_box_bottom" />
+    <Button android:textSize="14.0dip" android:textColor="#ffff6026" android:gravity="center" android:id="@id/bt_box_bottom" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="51.799988dip" android:text="更多福利" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <View android:background="@drawable/score_box_line" android:layout_width="fill_parent" android:layout_height="13.899994dip" android:layout_above="@id/bt_box_bottom" />
+</RelativeLayout>

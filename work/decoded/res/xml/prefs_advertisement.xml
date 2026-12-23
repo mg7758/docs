@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_advertisement_manage" android:key="@string/pref_advertisement"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBoxPreference android:title="@string/title_cands_op_switch" android:key="@string/pref_candiate_toolbar_op_switch" android:summary="@string/summary_cands_op_switch" android:defaultValue="true" />
+</PreferenceScreen>

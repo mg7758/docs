@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingTop="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/caution_guide_item_circle_orange" android:layout_alignParentLeft="true" />
+    <Button android:textSize="14.0dip" android:textColor="@color/m_color_text_white" android:id="@id/btn_fix" android:background="@drawable/caution_guide_item_btn_blue_fill" android:layout_width="76.0dip" android:layout_height="32.0dip" android:layout_marginRight="30.0dip" android:text="@string/guide_item_btn_fix" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <TextView android:textSize="17.0dip" android:textColor="@color/gray_33" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_toRightOf="@id/iv_icon" />
+    <ImageView android:id="@id/iv_caution" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginLeft="3.0dip" android:layout_marginTop="-2.0dip" android:src="@drawable/icon_caution_guide" android:layout_toRightOf="@id/tv_title" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/gray_99" android:id="@id/tv_subhead" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:layout_marginBottom="15.0dip" android:layout_toLeftOf="@id/btn_fix" android:layout_toRightOf="@id/iv_icon" android:layout_below="@id/tv_title" android:lineSpacingExtra="3.0dip" />
+</RelativeLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/theme_item_layout" android:background="@color/white" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/mytab_welfare_preview" android:layout_width="125.0dip" android:layout_height="73.0dip" android:src="@drawable/mytab_gift_default" android:scaleType="fitCenter" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/mytab_welfare_preview">
+        <TextView android:textSize="12.0dip" android:textColor="@color/welfare_item_label_text_color" android:id="@id/mytab_welfare_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="图书盲盒" android:includeFontPadding="false" android:maxLength="10" android:importantForAccessibility="no" />
+        <TextView android:textSize="10.0dip" android:textColor="@color/welfare_item_message_text_color" android:id="@id/mytab_welfare_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="输入法打字赚图书哦" android:includeFontPadding="false" android:maxLength="10" android:layout_below="@id/mytab_welfare_label" android:importantForAccessibility="no" />
+    </RelativeLayout>
+</RelativeLayout>

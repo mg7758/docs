@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/hotwords_contextmenu_bg" android:layout_width="wrap_content" android:layout_height="54.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/context_paste_go" android:text="@string/hotwords_contextmenu_paste_go" style="@style/contextmenu_text_style" />
+    <View style="@style/contextmenu_divider_style" />
+    <TextView android:id="@id/context_copy" android:text="@string/hotwords_contextmenu_copy" style="@style/contextmenu_text_style" />
+    <View style="@style/contextmenu_divider_style" />
+    <TextView android:id="@id/context_clip" android:text="@string/hotwords_contextmenu_clip" style="@style/contextmenu_text_style" />
+    <View style="@style/contextmenu_divider_style" />
+    <TextView android:id="@id/context_choose" android:text="@string/hotwords_contextmenu_choose" style="@style/contextmenu_text_style" />
+    <View style="@style/contextmenu_divider_style" />
+    <TextView android:id="@id/context_choose_all" android:text="@string/hotwords_contextmenu_choose_all" style="@style/contextmenu_text_style" />
+    <View style="@style/contextmenu_divider_style" />
+    <TextView android:id="@id/context_paste" android:text="@string/hotwords_contextmenu_paste" style="@style/contextmenu_text_style" />
+</LinearLayout>

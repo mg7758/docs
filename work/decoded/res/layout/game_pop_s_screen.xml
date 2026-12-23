@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="#d82b2b2b" android:paddingTop="14.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/ly_close_game_keyboard" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="27.0dip" layout="@layout/game_platform_item" />
+    <include android:id="@id/ly_sound_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" layout="@layout/game_platform_item" />
+    <include android:id="@id/ly_traditional_item" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" layout="@layout/game_platform_item" />
+</LinearLayout>

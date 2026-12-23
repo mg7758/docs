@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/skin_light_news_list_item_bg" android:paddingTop="12.0dip" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/news_list_item_padding_left" android:layout_marginRight="@dimen/news_list_item_padding_right" android:layout_marginBottom="@dimen/news_list_item_padding_bottom">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="@dimen/newslist_pic_height">
+            <com.sogou.toptennews.ui.RatioRelativeLayout android:layout_gravity="top" android:id="@id/picLayout" android:layout_width="@dimen/newslist_pic_width" android:layout_height="@dimen/newslist_pic_height" android:layout_alignParentRight="true">
+                <com.sogou.toptennews.ui.SkinSimpleDraweeView android:id="@id/img0" android:background="@drawable/default_news_pic" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:cropToPadding="true" />
+                <TextView android:textSize="10.0dip" android:textColor="#ffffffff" android:gravity="center" android:id="@id/pic_count" android:background="@drawable/beauty_list_item_count_shape" android:layout_width="41.0dip" android:layout_height="20.0dip" android:layout_marginRight="4.0dip" android:layout_marginBottom="4.0dip" android:text="5张" android:layout_alignBottom="@id/img0" android:layout_alignParentRight="true" />
+            </com.sogou.toptennews.ui.RatioRelativeLayout>
+            <FrameLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:layout_toLeftOf="@id/picLayout">
+                <com.sogou.toptennews.ui.StateTextView android:ellipsize="end" android:id="@id/news_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="新闻标题" android:maxLines="2" android:includeFontPadding="false" style="@style/newslist_item_title" />
+            </FrameLayout>
+            <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="0.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentBottom="true" layout="@layout/newslist_item_extra_info_bar_one_small" />
+        </RelativeLayout>
+        <include android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/news_list_advertise_button_margin_top" layout="@layout/newslist_item_extra_info_bar_one_small_for_ad" />
+    </LinearLayout>
+    <include layout="@layout/newslist_item_divider" />
+</LinearLayout>

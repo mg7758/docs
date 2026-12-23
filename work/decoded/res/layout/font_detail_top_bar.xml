@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="52.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/top_bar_divider" android:background="@color/home_divider_line_0" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_alignParentBottom="true" />
+    <RelativeLayout android:id="@id/font_back" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_above="@id/top_bar_divider">
+        <ImageView android:id="@id/font_back_img" android:background="@drawable/drawable_home_back" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/home_back" android:scaleType="center" android:layout_alignParentLeft="true" android:onClick="onClickBack" />
+        <TextView android:textSize="@dimen/home_font_size_0" android:textColor="@color/home_font_color_0" android:ellipsize="end" android:gravity="center|left" android:id="@id/font_title" android:paddingLeft="2.0dip" android:paddingRight="10.0dip" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/font_detail_title" android:singleLine="true" android:layout_toRightOf="@id/font_back_img" />
+    </RelativeLayout>
+    <ImageView android:id="@id/font_share" android:background="@drawable/drawable_home_back" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/home_share" android:scaleType="center" android:layout_above="@id/top_bar_divider" android:layout_alignParentRight="true" />
+</RelativeLayout>

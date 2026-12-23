@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout android:tag="layout/item_pager_my_music_keyboard_0" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/rl_icon" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintDimensionRatio="H,1:1" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.sohu.inputmethod.sogou.music.view.RingView android:id="@id/ring_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="12.0dip" app:ballRadius="3.0dip" app:ringColor="#ffffa32e" />
+        <com.sohu.inputmethod.sogou.music.view.MusicRoundedImageView android:id="@id/icon" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="15.0dip" android:src="@color/music_keyboard_place_holder" android:scaleType="fitXY" />
+        <ImageView android:id="@id/select" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/music_keyboard_selected" android:layout_alignRight="@id/icon" android:layout_alignBottom="@id/icon" />
+        <com.sohu.inputmethod.sogou.music.view.MusicView android:id="@id/music_view" android:layout_width="14.0dip" android:layout_height="12.0dip" android:layout_centerInParent="true" app:color="#96ffffff" />
+        <ImageView android:id="@id/key_vibrate" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dip" android:layout_marginBottom="10.0dip" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:ellipsize="end" android:layout_gravity="center_horizontal" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dip" android:maxLines="2" app:layout_constraintLeft_toLeftOf="@id/rl_icon" app:layout_constraintRight_toRightOf="@id/rl_icon" app:layout_constraintTop_toBottomOf="@id/rl_icon" />
+</android.support.constraint.ConstraintLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:id="@id/normal1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="normal1" android:onClick="onClick" />
+    <Button android:id="@id/explorer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="explorer" android:onClick="onClick" />
+    <Button android:id="@id/showProcessNotification" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="showProcessNotification" android:onClick="onClick" />
+    <Button android:id="@id/deleteIntent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="deleteIntent" android:onClick="onClick" />
+    <Button android:id="@id/largeIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="largeIcon" android:onClick="onClick" />
+    <Button android:id="@id/intent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="intent" android:onClick="onClick" />
+    <Button android:id="@id/vibrateValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="vibrateValue" android:onClick="onClick" />
+    <Button android:id="@id/tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="tag" android:onClick="onClick" />
+    <Button android:id="@id/big_pendding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="big_pendding" android:onClick="onClick" />
+    <Button android:id="@id/big_pendding_delete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="big_pendding_delete" android:onClick="onClick" />
+    <Button android:id="@id/clear" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="clear" android:onClick="onClick" />
+    <Button android:id="@id/clear_tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="clear_tag" android:onClick="onClick" />
+    <Button android:id="@id/coustomNor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="coustomNor" android:onClick="onClick" />
+    <Button android:id="@id/bigNor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="bigNor" android:onClick="onClick" />
+    <Button android:id="@id/apk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="apk" android:onClick="onClick" />
+    <Button android:id="@id/h5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="h5" android:onClick="onClick" />
+</LinearLayout>

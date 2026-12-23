@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_width="1.0px" android:layout_height="0.0dip" android:layout_weight="24.0" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/passport_color_common_black" android:layout_gravity="center_horizontal" android:id="@id/passport_activity_v2_sms_phone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="中国+86" />
+    <com.sogou.passportsdk.view.VerifySmsEdit android:textColor="@color/passport_color_common_black" android:id="@id/passport_login_v2_sms_verifyEditText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="50.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="50.0dip" android:inputType="number" app:defaultLineColor="@color/passport_color_gray2" app:inputCount="5" app:lineFocusColor="@color/passport_v2_color_main_txt" app:mTextSize="32.0sp" />
+    <View android:layout_width="1.0px" android:layout_height="0.0dip" android:layout_weight="76.0" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="44.0dip">
+        <TextView android:enabled="false" android:textSize="16.0sp" android:textColor="@color/passport_activity_v2_btn_color" android:gravity="center" android:id="@id/passport_login_v2_sms_retry" android:background="@drawable/passport_activity_v2_btn_selector" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginLeft="58.0dip" android:layout_marginRight="58.0dip" android:text="重新获取(59s)" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <com.sogou.passportsdk.view.LoadingView android:id="@id/passport_login_v2_sms_loadingView" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <View android:layout_width="1.0px" android:layout_height="40.0dip" />
+</LinearLayout>

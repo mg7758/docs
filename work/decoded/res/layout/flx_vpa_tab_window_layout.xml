@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/flx_vpa_mini_card_container" android:layout_width="fill_parent" android:layout_height="72.0dip" />
+        <RelativeLayout android:id="@id/flx_vpa_tab_container" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/flx_vpa_tab_background_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <HorizontalScrollView android:id="@id/flx_vpa_tab_scroll" android:scrollbars="none" android:fadingEdge="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/one_key_doutu_layout" android:overScrollMode="never">
+                <LinearLayout android:orientation="horizontal" android:id="@id/vpa_tab_linearlayout" android:layout_width="wrap_content" android:layout_height="40.0dip" />
+            </HorizontalScrollView>
+            <RelativeLayout android:id="@id/one_key_doutu_layout" android:background="@drawable/flx_vpa_one_key_doutu_normal" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="22.0dip" android:layout_marginRight="15.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+                <TextView android:textSize="10.0dip" android:textColor="#ffff713d" android:gravity="center" android:id="@id/one_key_doutu_switch_text" android:background="@drawable/flx_vpa_one_key_doutu_text_background" android:layout_width="34.0dip" android:layout_height="22.0dip" android:text="斗图" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <RelativeLayout android:id="@id/sending_alert_layer" android:background="#ffffffff" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="112.0dip">
+        <TextView android:textSize="15.0dip" android:textColor="#ff000000" android:gravity="center" android:id="@id/alert_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.5dip" android:text="将自动向对方发送多条内容" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:id="@id/alert_btn_layout" android:layout_width="230.0dip" android:layout_height="wrap_content" android:layout_marginTop="51.5dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+            <ImageView android:id="@id/alert_cancel_btn" android:layout_width="115.0dip" android:layout_height="40.0dip" android:src="@drawable/vpa_mini_tab_sending_layer_cancel_btn" android:layout_alignParentLeft="true" />
+            <ImageView android:id="@id/alert_confirm_btn" android:layout_width="115.0dip" android:layout_height="40.0dip" android:src="@drawable/vpa_mini_tab_sending_layer_confirm_btn" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <ImageView android:id="@id/fanlingxi_vpa_tab_close_icon" android:background="@drawable/vpa_mini_tab_close_btn_selector" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+    <View android:id="@id/tab_screen_disabled_view" android:background="#00000000" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

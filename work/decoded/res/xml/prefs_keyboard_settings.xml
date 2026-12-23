@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_keyboard" android:key="@string/pref_keyboardSettings_screen" android:summary="@string/sum_keyboard"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/title_keyboard_feedback" android:key="@string/pref_keyboardSettings_feedback_screen">
+        <com.sohu.inputmethod.settings.ui.VolumeBarPreference android:title="@string/title_sound" android:key="@string/pref_sound_value_keyboard_feedback" android:defaultValue="15" app:causeKBDCreate="false" app:leftLabel="@string/txt_leftlabel_none" app:maxValue="50" app:rightLabel="@string/txt_rightlabel_voice" />
+        <com.sohu.inputmethod.settings.ui.VolumeBarPreference android:title="@string/title_vibrate" android:key="@string/pref_vibrate_value_keyboard_feedback" android:defaultValue="5" app:causeKBDCreate="false" app:leftLabel="@string/txt_leftlabel_none" app:maxValue="50" app:rightLabel="@string/txt_rightlabel_vibrate" />
+        <CheckBoxPreference android:title="@string/title_vibrate" android:key="@string/pref_keyboardfeedback_linear_motor_vibration_switch" android:defaultValue="true" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+        <ListPreference android:entries="@array/show_popup_preview_list" android:title="@string/title_show_popup_preview_set" android:key="@string/pref_show_popup_preview_set" android:defaultValue="@string/val_show_popup_preview" android:entryValues="@array/show_popup_preview_list_value" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/title_keyboard_mode_set">
+        <com.sohu.inputmethod.settings.ui.VolumeBarPreference android:title="@string/title_font_size" android:key="@string/pref_new_word_text_size" android:defaultValue="4" app:causeKBDCreate="true" app:leftLabel="@string/txt_leftlabel_font_size" app:maxValue="8" app:rightLabel="@string/txt_rightlabel_font_size" />
+        <PreferenceScreen android:title="@string/title_import_mode" android:key="@string/pref_import_mode" android:summary="@string/sum_import_mode" />
+        <CheckBoxPreference android:title="@string/title_keyboard_raw_mode" android:key="@string/pref_keyboard_raw_mode" android:summaryOn="@string/sum_on" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="@string/title_phone_keyboard_apostrophe" android:key="@string/pref_phone_keyboard_apostrophe" android:summary="@string/sum_phone_keyboard_apostrophe" />
+        <CheckBoxPreference android:title="@string/title_auto_suggest" android:key="@string/pref_auto_suggest" android:summaryOn="@string/sum_on_auto_suggest" android:summaryOff="@string/sum_off" />
+        <CheckBoxPreference android:title="@string/title_en_qwerty_digit_mode" android:key="@string/pref_en_qwerty_digit_mode" android:summaryOn="@string/sum_on_en_qwerty_digit_mode" android:summaryOff="@string/sum_off" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/title_hkb_candidate_page_turn">
+        <PreferenceScreen android:title="@string/title_hkb_candidate_page_turn_set" android:key="@string/pref_hkb_page_turn_mode" android:summary="@string/sum_hkb_candidate_page_turn_default" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/title_clipboard_setting" android:key="@string/pref_clipboard_settings">
+        <CheckBoxPreference android:title="@string/title_clipboard_to_canidate" android:key="@string/pref_clipboard_to_canidate" android:summaryOn="@string/sum_clipboard_to_canidate_default" android:summaryOff="@string/sum_off" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/title_smscode_setting" android:key="@string/pref_smscode_settings">
+        <CheckBoxPreference android:title="@string/title_smscode_to_canidate" android:key="@string/pref_smscode_to_canidate" android:summaryOn="@string/sum_smscode_to_canidate_default" android:summaryOff="@string/sum_off" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/title_fullscreen_setting" android:key="@string/pref_show_fullscreen_mode_netswitch">
+        <com.sohu.inputmethod.settings.ui.TwoPicCheckBoxPreference />
+    </PreferenceCategory>
+</PreferenceScreen>

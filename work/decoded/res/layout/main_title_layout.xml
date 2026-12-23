@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/title_bg" android:layout_width="fill_parent" android:layout_height="53.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/right_view" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true">
+        <com.sogou.androidtool.view.pressedeffect.PEImageView android:id="@id/guide_icon" android:visibility="gone" android:clickable="true" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_marginRight="7.0dip" android:src="@drawable/icon_caution_guide" android:layout_centerVertical="true" android:onClick="onGuideClicked" android:contentDescription="@null" />
+        <com.sogou.androidtool.view.pressedeffect.PEImageView android:id="@id/right_icon" android:clickable="true" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_marginRight="7.0dip" android:src="@drawable/icon_main_download" android:layout_toRightOf="@id/guide_icon" android:layout_centerVertical="true" android:onClick="onRightViewClicked" android:contentDescription="@null" />
+        <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/download_count" android:background="@drawable/bg_red_poo" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="12.0dip" android:minWidth="12.0dip" android:includeFontPadding="false" android:layout_alignTop="@id/right_icon" android:layout_alignRight="@id/right_icon" />
+        <com.sogou.androidtool.view.pressedeffect.PEImageView android:id="@id/settingBtn" android:clickable="true" android:layout_width="34.0dip" android:layout_height="34.0dip" android:layout_marginRight="7.0dip" android:src="@drawable/icon_main_setting" android:layout_toRightOf="@id/right_icon" android:layout_centerVertical="true" android:onClick="onSettingClicked" android:contentDescription="@null" />
+    </RelativeLayout>
+    <RelativeLayout android:background="@drawable/bg_rectangle_gray" android:layout_width="fill_parent" android:layout_height="34.0dip" android:layout_marginLeft="15.0dip" android:layout_marginRight="10.0dip" android:layout_toLeftOf="@id/right_view" android:layout_centerVertical="true">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/search_view" android:paddingLeft="3.0dip" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:onClick="onSearchViewClicked">
+            <ImageView android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/icon_titlebar_search" android:contentDescription="@null" />
+            <TextSwitcher android:textSize="15.0dip" android:textColor="#ffd7d7d7" android:id="@id/search_prompt" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:hint="@string/search_hint" android:singleLine="true" android:maxLength="20" android:inAnimation="@anim/in_from_down" android:outAnimation="@anim/out_to_up" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

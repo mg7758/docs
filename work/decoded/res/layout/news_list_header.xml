@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="bottom" android:orientation="vertical" android:background="#fff8f8f8" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/xlistview_header_content" android:layout_width="fill_parent" android:layout_height="@dimen/newslist_refresh_height">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/xlistview_header_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <TextView android:textSize="14.0dip" android:textColor="#ff5f6267" android:id="@id/xlistview_header_hint_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/news_refresh_down" />
+        </LinearLayout>
+        <ImageView android:id="@id/xlistview_header_arrow" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="-35.0dip" android:src="@drawable/news_refresh_arrow_down" android:layout_alignLeft="@id/xlistview_header_text" android:layout_centerVertical="true" />
+        <ProgressBar android:id="@id/xlistview_header_progressbar" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="-40.0dip" android:layout_alignLeft="@id/xlistview_header_text" android:layout_centerVertical="true" style="@style/newslist_progressbar" />
+    </RelativeLayout>
+    <include layout="@layout/newslist_item_divider_no_h_margin" />
+</LinearLayout>

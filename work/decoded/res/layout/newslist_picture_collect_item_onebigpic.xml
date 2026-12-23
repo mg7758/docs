@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/skin_light_news_list_item_bg" android:paddingTop="12.0dip" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/news_list_item_padding_left" android:layout_marginRight="@dimen/news_list_item_padding_right" android:layout_marginBottom="@dimen/news_list_item_padding_bottom">
+        <com.sogou.toptennews.ui.StateTextView android:ellipsize="end" android:id="@id/news_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/news_list_item_title_pic_padding_bottom" android:maxLines="2" android:includeFontPadding="false" style="@style/newslist_item_title" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.sogou.toptennews.ui.SkinSimpleDraweeView android:id="@id/img0" android:background="@drawable/default_news_pic" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" android:cropToPadding="true" app:aspectRatio="1.7826" />
+            <TextView android:textSize="10.0dip" android:textColor="@color/white" android:gravity="center" android:id="@id/txt_pic_collect_count" android:background="@drawable/beauty_list_item_count_shape" android:layout_width="41.0dip" android:layout_height="20.0dip" android:layout_marginRight="4.0dip" android:layout_marginBottom="4.0dip" android:layout_alignBottom="@id/img0" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="0.0dip" android:layout_marginTop="@dimen/news_list_item_title_pic_padding_bottom" android:layout_marginRight="0.0dip" layout="@layout/newslist_item_extra_info_bar" />
+        <include android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="0.0dip" android:layout_marginTop="@dimen/news_list_advertise_button_margin_top" android:layout_marginRight="0.0dip" layout="@layout/newslist_item_extra_info_bar_for_ad" />
+    </LinearLayout>
+    <include layout="@layout/newslist_item_divider" />
+</LinearLayout>

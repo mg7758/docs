@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:layout_gravity="center" android:id="@id/error_content" android:background="@drawable/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/error_image" android:layout_width="90.0dip" android:layout_height="90.0dip" android:src="@drawable/sogou_error_img_blank" android:scaleType="centerCrop" android:layout_centerHorizontal="true" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/error_two_button_ly" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/error_image">
+        <TextView android:textSize="14.0dip" android:textColor="#ffb0b0b0" android:gravity="center" android:id="@id/error_btn_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        <TextView android:textSize="14.0dip" android:textColor="#fffc6e3b" android:gravity="center" android:id="@id/error_btn_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:includeFontPadding="false" />
+    </LinearLayout>
+    <TextView android:textSize="14.0dip" android:textColor="#ff5f6267" android:gravity="center" android:id="@id/error_btn_bottom" android:background="@drawable/button_white" android:visibility="gone" android:layout_width="78.0dip" android:layout_height="32.0dip" android:layout_marginTop="20.0dip" android:text="去收藏" android:layout_below="@id/error_two_button_ly" android:layout_centerHorizontal="true" />
+</RelativeLayout>

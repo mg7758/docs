@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_data_sync"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBoxPreference android:title="@string/title_sync_dict" android:key="@string/pref_pc_auto_sync_dict" android:defaultValue="true" />
+    <CheckBoxPreference android:title="@string/title_setting_sync_data" android:key="@string/pref_setting_sync_data" android:defaultValue="true" />
+    <CheckBoxPreference android:title="@string/title_sync_skin" android:key="@string/pref_sync_skin_enable" android:defaultValue="true" />
+    <CheckBoxPreference android:title="@string/title_sync_expression" android:key="@string/pref_sync_expression_enable" android:defaultValue="true" />
+    <CheckBoxPreference android:title="@string/title_shortcut_phrases_sync" android:key="@string/pref_shortcut_phrases_sync_enable" />
+    <CheckBoxPreference android:title="@string/title_custom_setting_sync_data" android:key="@string/pref_custom_setting_sync_data" android:defaultValue="true" />
+</PreferenceScreen>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/expression_item_layout" android:background="@color/white" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="70.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_dict_item" android:background="@drawable/gamekeyboard_keyboard_item_bg" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="70.0dip">
+        <RelativeLayout android:id="@id/cell_download_btn_ly" android:layout_width="56.0dip" android:layout_height="28.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <ProgressBar android:id="@id/cell_downloading_progress_bar" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:indeterminateOnly="false" android:progressDrawable="@drawable/expression_download_progress_bar" style="?android:progressBarStyleHorizontal" />
+            <TextView android:textSize="@dimen/home_font_size_3" android:textColor="@color/home_tab_select" android:gravity="center" android:id="@id/cell_download_btn" android:background="@drawable/exp_download_btn" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/cu_download" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/cell_description_layout" android:layout_width="fill_parent" android:layout_height="70.0dip" android:layout_marginRight="26.0dip" android:layout_toLeftOf="@id/cell_download_btn_ly">
+            <TextView android:textSize="@dimen/home_font_size_1" android:textColor="@color/home_font_color_0" android:ellipsize="end" android:id="@id/cell_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:singleLine="true" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+            <LinearLayout android:gravity="bottom|center|right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="15.0dip" android:layout_below="@id/cell_name" android:layout_alignParentBottom="true">
+                <TextView android:textSize="13.0dip" android:textColor="@color/white_gray" android:ellipsize="end" android:id="@id/cell_decription" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="17.0dip" android:singleLine="true" android:layout_weight="1.0" />
+                <TextView android:textSize="13.0dip" android:textColor="@color/white_gray" android:id="@id/cell_count_decription" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            </LinearLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+    <View android:id="@id/cell_list_item_divider" android:background="@color/home_divider_line_0" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentBottom="true" />
+</RelativeLayout>

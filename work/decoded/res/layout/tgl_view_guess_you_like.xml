@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_title" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/view_line" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="12.0dip" />
+    <include android:id="@id/fl_guess" android:layout_width="fill_parent" android:layout_height="@dimen/exp_title_height_32" layout="@layout/tgl_view_guess_you_like_layout" />
+</LinearLayout>

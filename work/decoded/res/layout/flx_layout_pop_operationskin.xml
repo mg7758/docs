@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/ly_operation_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="100.0dip" android:layout_centerInParent="true">
+        <CheckBox android:textSize="14.0sp" android:id="@id/cb_no_more" android:background="@null" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="11.0dip" android:button="@null" android:text="@string/str_no_more_show" android:drawableLeft="@drawable/selector_checkbox_no_more_show" android:drawablePadding="6.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <TextView android:layout_gravity="center" android:id="@id/bt_operation_ok" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="11.0dip" android:layout_above="@id/cb_no_more" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/iv_close_operation_skin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/mcd_cooper_close" android:layout_above="@id/ly_operation_content" android:layout_alignRight="@id/ly_operation_content" />
+</RelativeLayout>

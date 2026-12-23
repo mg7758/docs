@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <base.sogou.mobile.hotwordsbase.ui.WebViewContainer android:id="@id/flx_mini_program_webview_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ProgressBar android:id="@id/hotwords_mini_program_web_progress" android:layout_width="fill_parent" android:layout_height="1.0dip" android:progressDrawable="@drawable/hotwords_mini_program_web_progress_bar" style="?android:progressBarStyleHorizontal" />
+</RelativeLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:paddingRight="?android:scrollbarSize" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="90.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="6.0dip">
+        <TextView android:textAppearance="@style/Setting.TextAppearance.Large" android:ellipsize="marquee" android:id="@android:id/title" android:fadingEdge="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@android:string/cancel" android:singleLine="true" android:layout_alignParentLeft="true" />
+        <TextView android:textAppearance="@style/Setting.TextAppearance.Large" android:ellipsize="marquee" android:fadingEdge="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:singleLine="true" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <RelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="6.0dip">
+        <TextView android:textAppearance="@style/Setting.TextAppearance.Small" android:ellipsize="marquee" android:gravity="center" android:id="@id/label_left" android:fadingEdge="horizontal" android:layout_width="20.0dip" android:layout_height="wrap_content" android:text="@android:string/cancel" android:singleLine="true" android:layout_alignParentLeft="true" />
+        <TextView android:textAppearance="@style/Setting.TextAppearance.Small" android:ellipsize="marquee" android:gravity="center" android:id="@id/label_right" android:fadingEdge="horizontal" android:layout_width="20.0dip" android:layout_height="wrap_content" android:text="@android:string/cancel" android:singleLine="true" android:layout_alignParentRight="true" />
+        <SeekBar android:id="@id/seekbar" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:secondaryProgress="0" android:layout_toLeftOf="@id/label_right" android:layout_toRightOf="@id/label_left" />
+    </RelativeLayout>
+</LinearLayout>

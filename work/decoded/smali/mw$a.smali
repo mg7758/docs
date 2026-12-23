@@ -1,0 +1,38 @@
+.class public Lmw$a;
+.super Ljava/lang/Object;
+.source "SogouSource"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lmw;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x8
+    name = "GifDecoderFactory"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lat$a;Lct;Ljava/nio/ByteBuffer;I)Lat;
+    .locals 1
+
+    .line 1
+    new-instance v0, Let;
+
+    invoke-direct {v0, p1, p2, p3, p4}, Let;-><init>(Lat$a;Lct;Ljava/nio/ByteBuffer;I)V
+
+    return-object v0
+.end method

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/layout_top_bar" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="52.0dip" android:layout_alignParentTop="true">
+        <RelativeLayout android:id="@id/iv_back" android:layout_width="wrap_content" android:layout_height="fill_parent">
+            <ImageView android:id="@id/iv_back_img" android:background="@drawable/drawable_home_back" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/home_back" android:scaleType="center" android:layout_alignParentLeft="true" />
+            <TextView android:textSize="@dimen/home_font_size_0" android:textColor="@color/home_font_color_0" android:ellipsize="end" android:gravity="center|left" android:id="@id/tv_title" android:paddingLeft="2.0dip" android:paddingRight="10.0dip" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:singleLine="true" android:layout_toRightOf="@id/iv_back_img" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/home_font_size_1" android:textColor="@color/home_font_color_1" android:gravity="center" android:id="@id/tv_right" android:background="@drawable/drawable_home_back" android:focusable="false" android:clickable="false" android:layout_width="54.0dip" android:layout_height="fill_parent" android:singleLine="true" android:layout_alignParentRight="true" />
+        <View android:id="@id/top_bar_divider" android:background="@color/home_divider_line_0" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <include android:id="@id/layout_tabs" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/layout_top_bar" layout="@layout/home_three_tab_exp" />
+</RelativeLayout>

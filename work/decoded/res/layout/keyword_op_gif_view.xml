@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root_view" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sogou.gif.BaseGifImageView android:id="@id/gif_img" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" />
+    <com.sogou.common_components.ui.lottie.CommonLottieView android:id="@id/lottie_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:id="@id/close_btn" android:background="@drawable/keyword_gif_close_btn" android:layout_width="110.0dip" android:layout_height="110.0dip" android:layout_alignParentRight="true" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/seventy_percent_white_transparent" android:id="@id/ad_tip_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="18.0dip" android:text="@string/keyword_ad_tip_text" android:includeFontPadding="false" android:layout_alignParentLeft="true" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ad_operate_view_ly" android:background="@drawable/keyword_op_btn_bg" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="6.0dip" android:layout_alignParentRight="true">
+        <RelativeLayout android:id="@id/ad_click_view_ly" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:clickable="true" android:layout_width="wrap_content" android:layout_height="40.0dip">
+            <TextView android:textSize="13.0dip" android:textColor="@color/white" android:id="@id/count_down_view" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_centerVertical="true" />
+            <TextView android:textSize="13.0dip" android:textColor="@color/white" android:id="@id/click_tip_view" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_toRightOf="@id/count_down_view" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <View android:id="@id/divide_line" android:background="@color/white" android:layout_width="1.0px" android:layout_height="16.0dip" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/click_close_view" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="34.0dip" android:layout_height="40.0dip" android:src="@drawable/keyword_op_ad_close" android:scaleType="centerInside" />
+    </LinearLayout>
+</RelativeLayout>

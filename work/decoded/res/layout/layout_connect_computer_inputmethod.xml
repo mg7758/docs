@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/layout_connect_pc_root" android:background="@color/app_bg_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center|left" android:orientation="horizontal" android:id="@id/title_bar_layout" android:background="@color/app_bg_white" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:id="@id/linear_back_img" android:background="@drawable/drawable_home_back" android:layout_width="53.0dip" android:layout_height="fill_parent">
+            <ImageView android:layout_gravity="center" android:id="@id/iv_back_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/home_back" />
+        </LinearLayout>
+        <TextView android:textSize="18.0dip" android:textColor="@color/connect_pc_title_color" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_title_connect" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dip" android:text="@string/str_connect_pc" />
+    </LinearLayout>
+    <View android:id="@id/title_bar_devider" android:background="@color/sogou_dialog_divideline_color" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <RelativeLayout android:id="@id/connect_pc_content" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/title_bar_layout">
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/scan_connect_layout" android:background="@drawable/scan_connect_backgroud_shape" android:layout_width="fill_parent" android:layout_height="182.0dip">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_scan_center" android:background="@drawable/scan_center_bg" android:layout_width="80.0dip" android:layout_height="80.0dip" android:layout_marginTop="30.0dip" android:src="@drawable/connect_pc_scan_center" android:scaleType="center" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_scan_tip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:text="@string/str_connect_pc_tip" android:maxLines="1" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_scan_where_tip" android:background="@drawable/where_is_scan" android:visibility="visible" android:layout_width="91.0dip" android:layout_height="22.0dip" android:layout_marginTop="30.0dip" android:text="@string/str_where_is_code" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/layout_guide_or_choice" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/scan_connect_layout">
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/linear_cross_platform_guide" android:visibility="visible" android:layout_width="294.0dip" android:layout_height="326.0dip">
+                <TextView android:textSize="16.0dip" android:textColor="@color/connect_pc_title_color" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_cross_platform_guide_detail1" android:layout_width="294.0dip" android:layout_height="22.0dip" android:text="@string/str_guilde_detail1" android:maxLines="1" />
+                <TextView android:textSize="16.0dip" android:textColor="@color/connect_pc_title_color" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_cross_platform_guide_detail2" android:layout_width="294.0dip" android:layout_height="22.0dip" android:text="@string/str_guilde_detail2" android:maxLines="1" />
+                <ImageView android:layout_gravity="center" android:id="@id/iv_cross_platform_guide" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25.0dip" android:src="@drawable/cross_platform_guide" />
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/layout_choice_detail" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:orientation="horizontal" android:id="@id/linear_can_connect" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="16.0dip">
+                    <TextView android:textSize="14.0dip" android:textColor="@color/can_connect_pc_mark_color" android:gravity="center_vertical" android:layout_gravity="center|left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_which_can_connect" android:maxLines="1" />
+                    <ProgressBar android:layout_gravity="center" android:id="@id/progress_bar_load" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_alignParentRight="true" />
+                </LinearLayout>
+                <View android:id="@id/voice_devider" android:background="@color/sogou_dialog_divideline_color" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_below="@id/layout_title_area" />
+                <ListView android:layout_gravity="center" android:id="@id/pc_choice_listview" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@color/transparent" android:divider="@color/transparent" android:dividerHeight="0.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <include android:id="@id/error_page" android:background="@color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/title_bar_layout" android:layout_centerHorizontal="true" android:layout_centerVertical="true" layout="@layout/sogou_error_page" />
+    <RelativeLayout android:gravity="center" android:id="@id/loading_page" android:background="@color/white" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/title_bar_layout">
+        <include android:id="@id/loading_page_running_dog" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/sogou_loading_page" />
+    </RelativeLayout>
+</RelativeLayout>

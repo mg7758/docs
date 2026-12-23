@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="#ff000000" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sohu.inputmethod.flx.feedflow.view.PictureCollectionImageView android:id="@id/flx_feed_big_imageview" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:gravity="center" android:id="@id/flx_feed_pic_collection_download_arrow" android:background="@drawable/flx_feed_big_image_download_select" android:visibility="visible" android:clickable="true" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="10.0dip" android:layout_alignParentRight="true" android:layout_alignParentBottom="true">
+        <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/flx_feed_pic_collection_download" />
+    </LinearLayout>
+    <include android:id="@id/flx_feed_flow_loading_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/flx_feed_view_front_bar" layout="@layout/flx_feed_sogou_loading_layout" />
+</RelativeLayout>

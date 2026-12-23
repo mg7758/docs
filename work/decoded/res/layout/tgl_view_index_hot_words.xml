@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:paddingLeft="@dimen/tgl_page_left_right_padding" android:paddingRight="@dimen/tgl_page_left_right_padding" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/commen_black_text_color_50" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:text="热门搜索" android:drawableLeft="@drawable/tgl_hot_word" android:drawablePadding="5.0dip" />
+    <TextView android:textSize="12.0dip" android:textColor="#ff383838" android:gravity="bottom|center|right" android:layout_gravity="right" android:id="@id/tv_change_word" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="22.0dip" android:text="换一换" android:drawableLeft="@drawable/index_change_icon" android:drawablePadding="2.0dip" />
+    <com.sdk.doutu.widget.IndexSearchWordGroupView android:id="@id/search_word_view" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="48.0dip" />
+</FrameLayout>

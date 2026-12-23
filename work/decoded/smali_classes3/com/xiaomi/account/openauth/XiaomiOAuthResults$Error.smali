@@ -1,0 +1,129 @@
+.class public Lcom/xiaomi/account/openauth/XiaomiOAuthResults$Error;
+.super Ljava/lang/Object;
+.source "SogouSource"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/xiaomi/account/openauth/XiaomiOAuthResults;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "Error"
+.end annotation
+
+
+# instance fields
+.field public final errorCode:I
+
+.field public final errorMessage:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(ILjava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    iput p1, p0, Lcom/xiaomi/account/openauth/XiaomiOAuthResults$Error;->errorCode:I
+
+    .line 3
+    iput-object p2, p0, Lcom/xiaomi/account/openauth/XiaomiOAuthResults$Error;->errorMessage:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public static synthetic access$300(Landroid/os/Bundle;)Lcom/xiaomi/account/openauth/XiaomiOAuthResults$Error;
+    .locals 1
+
+    const v0, 0x10a50
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->i(I)V
+
+    .line 1
+    invoke-static {p0}, Lcom/xiaomi/account/openauth/XiaomiOAuthResults$Error;->parseBundle(Landroid/os/Bundle;)Lcom/xiaomi/account/openauth/XiaomiOAuthResults$Error;
+
+    move-result-object p0
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-object p0
+.end method
+
+.method public static parseBundle(Landroid/os/Bundle;)Lcom/xiaomi/account/openauth/XiaomiOAuthResults$Error;
+    .locals 4
+
+    const v0, 0x10a4f
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->i(I)V
+
+    const-string v1, "extra_error_code"
+
+    const-string v2, "error"
+
+    .line 1
+    invoke-static {p0, v1, v2}, Lcom/xiaomi/account/openauth/XiaomiOAuthResults;->access$200(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;)I
+
+    move-result v1
+
+    const-string v2, "extra_error_description"
+
+    const-string v3, "error_description"
+
+    .line 2
+    invoke-static {p0, v2, v3}, Lcom/xiaomi/account/openauth/XiaomiOAuthResults;->access$000(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 3
+    new-instance v2, Lcom/xiaomi/account/openauth/XiaomiOAuthResults$Error;
+
+    invoke-direct {v2, v1, p0}, Lcom/xiaomi/account/openauth/XiaomiOAuthResults$Error;-><init>(ILjava/lang/String;)V
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-object v2
+.end method
+
+
+# virtual methods
+.method public toString()Ljava/lang/String;
+    .locals 3
+
+    const v0, 0x10a4e
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->i(I)V
+
+    .line 1
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "errorCode="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v2, p0, Lcom/xiaomi/account/openauth/XiaomiOAuthResults$Error;->errorCode:I
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, ",errorMessage="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v2, p0, Lcom/xiaomi/account/openauth/XiaomiOAuthResults$Error;->errorMessage:Ljava/lang/String;
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 2
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-object v1
+.end method

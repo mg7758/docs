@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/layout_music_keyboard_manage_0" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/delete_top" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="45.0dip">
+        <TextView android:textSize="18.0sp" android:textColor="#ff515151" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="@string/music_keyboard_manage" android:layout_centerVertical="true" />
+        <TextView android:textColor="#ffff6b3d" android:id="@id/finish" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="13.0dip" android:text="@string/music_delete_finish" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/normal_top" android:layout_width="fill_parent" android:layout_height="45.0dip">
+        <TextView android:textSize="18.0sp" android:textColor="#ff515151" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="@string/music_keyboard_manage" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/go_back" android:padding="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/back" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:alpha="0.65" />
+        <View android:id="@id/divider" android:background="#ffcccccc" android:layout_width="1.0px" android:layout_height="fill_parent" android:layout_marginLeft="3.0dip" android:layout_marginTop="7.0dip" android:layout_marginRight="3.0dip" android:layout_marginBottom="7.0dip" android:layout_toLeftOf="@id/go_back" />
+        <ImageView android:id="@id/trash" android:padding="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/music_trash_selector" android:layout_toLeftOf="@id/divider" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <View android:background="@drawable/platform_shadow_up" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_below="@id/title" />
+    <android.support.v7.widget.RecyclerView android:id="@id/recv" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <RelativeLayout android:id="@id/delete_bottom" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="50.0dip">
+        <ImageView android:id="@id/img_select_all" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/music_selection_selector" android:layout_centerVertical="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/music_select_all_text_color_selector" android:id="@id/tv_select_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="@string/music_select_all" android:includeFontPadding="false" android:layout_toRightOf="@id/img_select_all" android:layout_centerVertical="true" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/music_delete_btn_text_color_selector" android:gravity="center" android:id="@id/delete" android:background="@drawable/bg_btn_music_delete" android:layout_width="64.0dip" android:layout_height="28.0dip" android:layout_marginRight="13.0dip" android:text="@string/delete" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</LinearLayout>

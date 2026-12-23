@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/share_view_container" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_share_view" android:background="@color/share_view_bg" android:layout_width="fill_parent" android:layout_height="215.0dip" android:layout_alignParentBottom="true" />
+    <View android:id="@id/outside_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/rl_share_view" />
+</RelativeLayout>

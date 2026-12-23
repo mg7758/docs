@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="horizontal" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="65.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@color/app_bg_white" android:paddingTop="9.0dip" android:paddingBottom="8.0dip" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="65.0dip"
+      xmlns:android="http://schemas.android.com/apk/res/android">
+        <ImageView android:id="@id/dld_app_icon" android:background="@drawable/recommend_app_default_icon" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginLeft="13.0dip" android:layout_marginRight="38.0dip" android:scaleType="centerInside" />
+        <RelativeLayout android:gravity="center" android:id="@id/button_layout_dld" android:focusable="false" android:layout_width="72.0dip" android:layout_height="32.0dip" android:layout_marginLeft="14.0dip" android:layout_marginRight="12.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <com.sohu.inputmethod.platform.PlatformAppListItemButton android:textSize="13.0sp" android:textColor="#ff5f6267" android:gravity="center" android:id="@id/app_operation" android:background="@drawable/button_white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/platform_app_need_install" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/platform_app_description_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toLeftOf="@id/button_layout_dld" android:layout_toRightOf="@id/dld_app_icon">
+            <TextView android:textSize="16.0sp" android:textColor="#ff292929" android:ellipsize="end" android:id="@id/dld_app_name" android:layout_width="fill_parent" android:layout_height="22.0dip" android:text="@string/sum_on" android:singleLine="true" android:layout_alignParentTop="true" />
+            <TextView android:textSize="12.0sp" android:textColor="#ff5e5e5e" android:ellipsize="end" android:id="@id/dld_app_decription" android:layout_width="fill_parent" android:layout_height="19.0dip" android:text="@string/sum_on" android:singleLine="true" android:layout_below="@id/dld_app_name" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <TextView android:id="@id/app_recommend_list_item_bg" android:background="@drawable/recommend_app_list_item_bg_selector" android:layout_width="fill_parent" android:layout_height="65.0dip" />
+</FrameLayout>

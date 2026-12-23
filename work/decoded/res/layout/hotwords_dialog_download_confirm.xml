@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/hotwords_dialog_margin_left_content" android:paddingTop="@dimen/hotwords_dialog_padding_top" android:paddingRight="@dimen/hotwords_dialog_margin_left_content" android:paddingBottom="@dimen/hotwords_dialog_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/hotwords_dialog_content_height">
+        <TextView android:text="@string/hotwords_download_file_name" style="@style/DialogContentText" />
+        <EditText android:id="@id/file_name" style="@style/DialogEditText" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/hotwords_dialog_content_height">
+        <TextView android:text="@string/hotwords_download_file_size" style="@style/DialogContentText" />
+        <TextView android:id="@id/file_size" android:focusable="true" android:layout_marginLeft="17.0dip" style="@style/DialogContentText" />
+    </LinearLayout>
+</LinearLayout>

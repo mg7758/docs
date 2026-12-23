@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/ic_related_news_divide_bar_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/newslist_item_divider_no_h_margin" />
+    <LinearLayout android:gravity="center" android:layout_width="wrap_content" android:layout_height="40.0dip">
+        <TextView android:textSize="14.0dip" android:textColor="#ff999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/list_item_update_pos_text" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/tab_indicator_color" android:id="@id/tv_refresh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="@string/list_item_update_pos_refresh" />
+    </LinearLayout>
+    <include layout="@layout/newslist_item_divider_no_h_margin" />
+</LinearLayout>

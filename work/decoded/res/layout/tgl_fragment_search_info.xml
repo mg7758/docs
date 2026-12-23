@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sdk.doutu.design.CoordinatorLayout android:id="@id/cdl_all" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sdk.doutu.design.AppBarLayout android:id="@id/appbar" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.sdk.doutu.design.CollapsingToolbarLayout android:id="@id/collapsingToolbar" android:layout_width="fill_parent" android:layout_height="fill_parent" app:tgl_layout_scrollFlags="enterAlways|scroll">
+            <com.sdk.doutu.view.SearchTipsGroupView android:id="@id/stg_history_word" android:paddingLeft="@dimen/tgl_page_left_right_padding" android:paddingRight="0.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </com.sdk.doutu.design.CollapsingToolbarLayout>
+        <FrameLayout android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="59.0dip">
+            <View android:id="@id/view_fenge" android:background="#fff2f1f1" android:layout_width="fill_parent" android:layout_height="4.0dip" />
+            <FrameLayout android:id="@id/ll_class" android:paddingLeft="@dimen/tgl_page_left_right_padding" android:paddingTop="12.0dip" android:paddingRight="@dimen/tgl_page_left_right_padding" android:layout_width="fill_parent" android:layout_height="55.0dip" android:layout_marginTop="4.0dip">
+                <TextView android:textSize="15.0dip" android:textColor="@color/search_info_hot_class_text_color_selector" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/tv_class_0" android:layout_width="fill_parent" android:layout_height="30.0dip" android:text="" android:lines="1" android:drawableBottom="@drawable/search_info_hot_class_bottom_icon" /> s <TextView android:textSize="15.0dip" android:textColor="@color/search_info_hot_class_text_color_selector" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/tv_class_1" android:layout_width="fill_parent" android:layout_height="30.0dip" android:text="" android:lines="1" android:drawableBottom="@drawable/search_info_hot_class_bottom_icon" />
+                <TextView android:textSize="15.0dip" android:textColor="@color/search_info_hot_class_text_color_selector" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/tv_class_2" android:layout_width="fill_parent" android:layout_height="30.0dip" android:text="" android:lines="1" android:drawableBottom="@drawable/search_info_hot_class_bottom_icon" />
+                <TextView android:textSize="15.0dip" android:textColor="@color/search_info_hot_class_text_color_selector" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/tv_class_3" android:layout_width="fill_parent" android:layout_height="30.0dip" android:text="" android:lines="1" android:drawableBottom="@drawable/search_info_hot_class_bottom_icon" />
+            </FrameLayout>
+        </FrameLayout>
+    </com.sdk.doutu.design.AppBarLayout>
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/tgl_appbar_scrolling_view_behavior">
+        <android.support.v7.widget.RecyclerView android:id="@id/rv_search_hot" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</com.sdk.doutu.design.CoordinatorLayout>

@@ -1,0 +1,59 @@
+.class public Lcom/sdk/doutu/ui/b/a/g$5;
+.super Ljava/lang/Object;
+.source "SogouSource"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/sdk/doutu/ui/b/a/g;->j()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/sdk/doutu/ui/b/a/g;
+
+
+# direct methods
+.method public constructor <init>(Lcom/sdk/doutu/ui/b/a/g;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/sdk/doutu/ui/b/a/g$5;->a:Lcom/sdk/doutu/ui/b/a/g;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 4
+
+    const/16 v0, 0x2b8a
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->i(I)V
+
+    iget-object v1, p0, Lcom/sdk/doutu/ui/b/a/g$5;->a:Lcom/sdk/doutu/ui/b/a/g;
+
+    iget-object v2, v1, Lcom/sdk/doutu/ui/b/a/a;->b:Landroid/content/Context;
+
+    sget v3, Lcom/sdk/doutu/view/NoContentHolderView;->a:I
+
+    invoke-static {v2, v3}, Lcom/sdk/doutu/view/NoContentHolderView;->a(Landroid/content/Context;I)Lcom/sdk/doutu/view/NoContentHolderView;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Lcom/sdk/doutu/ui/b/a/g;->a(Lcom/sdk/doutu/view/NoContentHolderView;)V
+
+    invoke-static {v0}, Lcom/tencent/matrix/trace/core/MethodBeat;->o(I)V
+
+    return-void
+.end method

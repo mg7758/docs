@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="cloudinput_popup_list">
+        <item>僅wifi下使用</item>
+        <item>在任何網絡條件下使用</item>
+        <item>關閉</item>
+    </string-array>
+    <string-array name="edit_cmd_list">
+        <item>複製</item>
+        <item>貼上</item>
+        <item>剪下</item>
+        <item>全部複製</item>
+        <item>清除</item>
+        <item>全部剪下</item>
+        <item>返回</item>
+        <item>選取字詞</item>
+    </string-array>
+    <string-array name="filter_category">
+        <item>拼音</item>
+        <item>筆劃</item>
+        <item>英文</item>
+        <item>123</item>
+    </string-array>
+    <string-array name="gesture_name">
+        <item>空格</item>
+        <item>回車</item>
+        <item>插入分隔符號</item>
+        <item>刪除</item>
+        <item>清空</item>
+        <item>編輯</item>
+        <item>插入句號</item>
+        <item>插入逗號</item>
+        <item>打開符號表</item>
+        <item>上翻頁</item>
+        <item>下翻頁</item>
+        <item>展開內容</item>
+        <item>收起內容</item>
+        <item>跳轉到設置介面</item>
+        <item>切換鍵盤</item>
+        <item>彈出符號表、編輯、設置選擇</item>
+    </string-array>
+    <string-array name="gesture_options">
+        <item>符號表</item>
+        <item>編輯</item>
+        <item>設置</item>
+    </string-array>
+    <string-array name="gesture_stroke_color">
+        <item>默認色</item>
+        <item>巴扎黑</item>
+        <item>石榴紅</item>
+        <item>活力柳丁</item>
+        <item>日光黃</item>
+        <item>西瓜綠</item>
+        <item>天空藍</item>
+        <item>深海藍</item>
+        <item>茄皮紫</item>
+        <item>珍珠白</item>
+        <item>鴿子灰</item>
+    </string-array>
+    <string-array name="ime_type_list">
+        <item>中文拼音</item>
+        <item>中文筆劃</item>
+        <item>智能手寫</item>
+    </string-array>
+    <string-array name="latin_case_mode">
+        <item>預設</item>
+        <item>ab</item>
+        <item>Ab</item>
+        <item>AB</item>
+    </string-array>
+    <string-array name="person_name_mode_keyword">
+        <item>姓</item>
+        <item>聯絡人</item>
+        <item>收件人</item>
+        <item>收信人</item>
+        <item>人名</item>
+        <item>發件人</item>
+        <item>接收者</item>
+    </string-array>
+    <string-array name="show_popup_preview_list">
+        <item>僅打開全鍵盤輸入區按鍵提示</item>
+        <item>打開所有輸入提示</item>
+        <item>關閉所有按鍵提示</item>
+    </string-array>
+    <string-array name="single_filter_button_texts">
+        <item>全部</item>
+        <item>/</item>
+        <item>單字</item>
+    </string-array>
+    <string-array name="symbol_categories">
+        <item>1.常用</item>
+        <item>2.英文</item>
+        <item>3.中文</item>
+        <item>4.網路</item>
+        <item>5.電郵</item>
+        <item>6.數學</item>
+        <item>7.特殊</item>
+        <item>8.序號</item>
+        <item>9.日文</item>
+        <item>10.部首</item>
+        <item>11.俄語</item>
+        <item>12.注音</item>
+        <item>13.拼音</item>
+        <item>14.希臘</item>
+        <item>15.拉丁</item>
+    </string-array>
+</resources>

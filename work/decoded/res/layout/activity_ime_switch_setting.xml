@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/ime_switch_setting_top_bar" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="52.0dip" android:layout_alignParentTop="true">
+        <View android:id="@id/ime_switch_setting_top_divider" android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_alignParentBottom="true" />
+        <RelativeLayout android:id="@id/iv_back" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_above="@id/ime_switch_setting_top_divider">
+            <ImageView android:id="@id/iv_back_img" android:background="@drawable/drawable_home_back" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/home_back" android:scaleType="center" android:layout_alignParentLeft="true" android:onClick="onClickBack" />
+            <TextView android:textSize="@dimen/home_font_size_0" android:textColor="@color/home_font_color_0" android:gravity="center|left" android:id="@id/tv_title" android:paddingLeft="2.0dip" android:paddingRight="10.0dip" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/ime_switch_setting_title" android:layout_toRightOf="@id/iv_back_img" />
+        </RelativeLayout>
+        <TextView android:textSize="16.0dip" android:textColor="#ffffffff" android:gravity="center" android:id="@id/iv_confirm_btn" android:background="@drawable/button_orange" android:layout_width="56.0dip" android:layout_height="30.0dip" android:layout_marginRight="10.0dip" android:text="@string/btn_save" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/theme_preview_button_ly" android:layout_below="@id/ime_switch_setting_top_bar">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/ime_switch_setting_pinyin9_layout" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="58.0dip" android:layout_alignParentTop="true">
+                <TextView android:textSize="16.0dip" android:textColor="#ff5f6267" android:layout_width="100.0dip" android:layout_height="wrap_content" android:text="@string/ime_switch_text_pinyin9" android:layout_alignParentLeft="true" />
+                <ImageView android:id="@id/ime_switch_setting_pinyin9_checkbox" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/home_checkbox_icon_unchecked" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:id="@id/ime_switch_setting_divider_pinyin9" android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_below="@id/ime_switch_setting_pinyin9_layout" />
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/ime_switch_setting_pinyin26_layout" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="58.0dip" android:layout_below="@id/ime_switch_setting_divider_pinyin9">
+                <TextView android:textSize="16.0dip" android:textColor="#ff5f6267" android:layout_width="100.0dip" android:layout_height="wrap_content" android:text="@string/ime_switch_text_pinyin26" android:layout_alignParentLeft="true" />
+                <ImageView android:id="@id/ime_switch_setting_pinyin26_checkbox" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/home_checkbox_icon_unchecked" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:id="@id/ime_switch_setting_divider_pinyin26" android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/ime_switch_setting_hw_layout" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="58.0dip">
+                <TextView android:textSize="16.0dip" android:textColor="#ff5f6267" android:layout_width="100.0dip" android:layout_height="wrap_content" android:text="@string/ime_switch_text_hw" android:layout_alignParentLeft="true" />
+                <ImageView android:id="@id/ime_switch_setting_hw_checkbox" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/home_checkbox_icon_unchecked" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:id="@id/ime_switch_setting_divider_hw" android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/ime_switch_setting_bihua_layout" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="58.0dip">
+                <TextView android:textSize="16.0dip" android:textColor="#ff5f6267" android:layout_width="100.0dip" android:layout_height="wrap_content" android:text="@string/ime_switch_text_bihua" android:layout_alignParentLeft="true" />
+                <ImageView android:id="@id/ime_switch_setting_bihua_checkbox" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/home_checkbox_icon_unchecked" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:id="@id/ime_switch_setting_divider_bihua" android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/ime_switch_setting_wubi_layout" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="58.0dip">
+                <TextView android:textSize="16.0dip" android:textColor="#ff5f6267" android:layout_width="100.0dip" android:layout_height="wrap_content" android:text="@string/ime_switch_text_wubi" android:layout_alignParentLeft="true" />
+                <ImageView android:id="@id/ime_switch_setting_wubi_checkbox" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/home_checkbox_icon_unchecked" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:id="@id/ime_switch_setting_divider_wubi" android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/ime_switch_setting_photograph_layout" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="58.0dip">
+                <TextView android:textSize="16.0dip" android:textColor="#ff5f6267" android:layout_width="100.0dip" android:layout_height="wrap_content" android:text="@string/ime_switch_text_photograph" android:layout_alignParentLeft="true" />
+                <ImageView android:id="@id/ime_switch_setting_photograph_checkbox" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/home_checkbox_icon_checked_d" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:id="@id/ime_switch_setting_divider_mini_voice" android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/ime_switch_setting_bignine_layout" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="58.0dip">
+                <TextView android:textSize="16.0dip" android:textColor="#ff5f6267" android:layout_width="100.0dip" android:layout_height="wrap_content" android:text="@string/ime_switch_text_bignine" android:layout_alignParentLeft="true" />
+                <ImageView android:id="@id/ime_switch_setting_bignine_checkbox" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/home_checkbox_icon_unchecked" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:id="@id/ime_switch_setting_divider_bignine" android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/ime_switch_setting_english26_layout" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="58.0dip" android:layout_below="@id/ime_switch_setting_divider_pinyin26">
+                <TextView android:textSize="16.0dip" android:textColor="#ff5f6267" android:layout_width="100.0dip" android:layout_height="wrap_content" android:text="@string/ime_switch_text_english26" android:layout_alignParentLeft="true" />
+                <ImageView android:id="@id/ime_switch_setting_english26_checkbox" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/home_checkbox_icon_checked_d" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:id="@id/ime_switch_setting_divider_english26" android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/ime_switch_setting_english9_layout" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="58.0dip" android:layout_below="@id/ime_switch_setting_divider_english26">
+                <TextView android:textSize="16.0dip" android:textColor="#ff5f6267" android:layout_width="100.0dip" android:layout_height="wrap_content" android:text="@string/ime_switch_text_english9" android:layout_alignParentLeft="true" />
+                <ImageView android:id="@id/ime_switch_setting_english9_checkbox" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/home_checkbox_icon_unchecked" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:id="@id/ime_switch_setting_divider_english9" android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/ime_switch_setting_cross_platform_layout" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="58.0dip">
+                <TextView android:textSize="16.0dip" android:textColor="#ff5f6267" android:layout_width="100.0dip" android:layout_height="wrap_content" android:text="@string/ime_switch_text_cross_platform" android:layout_alignParentLeft="true" />
+                <ImageView android:id="@id/ime_switch_setting_cross_platform_checkbox" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/home_checkbox_icon_unchecked" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/multi_language_container" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </ScrollView>
+    <FrameLayout android:orientation="vertical" android:id="@id/theme_preview_button_ly" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="62.0dip" android:layout_alignParentBottom="true">
+        <View android:background="@drawable/app_home_bottom_shaddow" android:layout_width="fill_parent" android:layout_height="2.0dip" />
+        <Button android:textSize="18.0dip" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/add_more_language_btn" android:background="@drawable/button_orange" android:layout_width="fill_parent" android:layout_height="42.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:text="@string/str_language_add_more" style="?android:borderlessButtonStyle" />
+    </FrameLayout>
+</RelativeLayout>

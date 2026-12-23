@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/fanlingxi_mini_program_icon_selector" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/fanlingxi_mini_program_iconimg" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginTop="8.0dip" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/fanlingxi_mini_program_iconedit" android:visibility="visible" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginLeft="25.0dip" android:src="@drawable/flx_mini_program_close" android:layout_alignLeft="@id/fanlingxi_mini_program_iconimg" />
+    <TextView android:textSize="13.0sp" android:textColor="#ff8f8f8f" android:ellipsize="end" android:id="@id/fanlingxi_mini_program_icontext" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:lines="1" android:includeFontPadding="false" android:layout_below="@id/fanlingxi_mini_program_iconimg" android:layout_centerHorizontal="true" />
+</RelativeLayout>

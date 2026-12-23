@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/author_item_layout" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/list_item_content" android:layout_width="fill_parent" android:layout_height="70.0dip" android:layout_marginLeft="7.0dip">
+        <RelativeLayout android:id="@id/author_icon_ly" android:layout_width="66.0dip" android:layout_height="70.0dip">
+            <ImageView android:id="@id/author_icon" android:background="@drawable/transparent" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/warning" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+            <ImageView android:id="@id/author_new_mark" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="2.0dip" android:src="@drawable/mycenter_author_new_tip" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/go_layout" android:layout_width="52.0dip" android:layout_height="70.0dip" android:layout_alignParentRight="true">
+            <ImageView android:id="@id/go_image" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/home_arrow_right" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/author_description_layout" android:layout_width="fill_parent" android:layout_height="70.0dip" android:layout_toLeftOf="@id/go_layout" android:layout_toRightOf="@id/author_icon_ly">
+            <TextView android:textSize="16.0dip" android:textColor="@color/home_font_color_0" android:id="@id/author_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sum_on" android:singleLine="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <View android:background="@color/my_symbol_manage_item_bg_p" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_below="@id/list_item_content" />
+</RelativeLayout>

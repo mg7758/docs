@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <EditText android:id="@id/et_code" android:layout_width="200.0dip" android:layout_height="wrap_content" android:text="1" android:inputType="text" />
+    <Button android:id="@id/phone_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="电话" android:onClick="onClick" />
+    <Button android:id="@id/sms_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="短信" android:onClick="onClick" />
+    <Button android:id="@id/storage_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="存储" android:onClick="onClick" />
+    <Button android:id="@id/sensor_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="传感器" android:onClick="onClick" />
+    <Button android:id="@id/micro_phone_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="麦克风" android:onClick="onClick" />
+    <Button android:id="@id/location_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="位置" android:onClick="onClick" />
+    <Button android:id="@id/contacts_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="联系人" android:onClick="onClick" />
+    <Button android:id="@id/camear_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="相机" android:onClick="onClick" />
+    <Button android:id="@id/calendar_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="日历" android:onClick="onClick" />
+</LinearLayout>

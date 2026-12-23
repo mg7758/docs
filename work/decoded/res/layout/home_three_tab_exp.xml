@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:selectline="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/layout_tab" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_alignParentTop="true">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:focusable="true" android:clickable="true" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/home_font_size_1" android:textColor="@color/home_font_color_1" android:gravity="center" android:id="@id/tv_tab_left" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="tab left" android:singleLine="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:focusable="true" android:clickable="true" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/home_font_size_1" android:textColor="@color/home_font_color_1" android:gravity="center" android:id="@id/tv_tab_middle" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="tab middle" android:singleLine="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:focusable="true" android:clickable="true" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/home_font_size_1" android:textColor="@color/home_font_color_1" android:gravity="center" android:id="@id/tv_tab_right" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="tab right" android:singleLine="true" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.sogou.expressionplugin.ui.SogouTabSelectLine android:id="@id/tab_line" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_below="@id/layout_tab" selectline:fg_color="@color/home_tab_select" />
+    <android.support.v4.view.ViewPager android:id="@id/container_tabviews_three_tab" android:background="@color/app_bg_white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="0.0dip" android:layout_below="@id/tab_line" android:overScrollMode="never" />
+</RelativeLayout>

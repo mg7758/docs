@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="37.0dip">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/flx_feed_search_background_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_marginTop="1.0dip" android:layout_marginRight="48.0dip">
+            <ImageView android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="6.0dip" android:src="@drawable/flx_feed_dialog_search_sogou" />
+            <TextView android:textSize="14.0sp" android:textColorHint="#ffaeaeae" android:gravity="center|left" android:id="@id/flx_feed_search_editText" android:padding="0.0dip" android:layout_width="fill_parent" android:layout_height="20.0dip" android:hint="搜索或输入网址" />
+        </LinearLayout>
+        <TextView android:textSize="16.0sp" android:textColor="#ff666666" android:gravity="center" android:background="@color/transparent" android:padding="0.0dip" android:layout_width="40.0dip" android:layout_height="32.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="4.0dip" android:text="取消" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <View android:background="#2e000000" android:layout_width="fill_parent" android:layout_height="0.70000005dip" android:layout_marginTop="50.0dip" />
+</RelativeLayout>

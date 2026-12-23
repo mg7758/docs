@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_msg_notify" android:key="@string/pref_message_notify_key"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBoxPreference android:title="@string/title_recommend_notify" android:key="@string/pref_message_notify" android:summaryOn="@string/sum_boutique_app_subtitle_tip" android:summaryOff="@string/sum_boutique_app_subtitle_tip" />
+    <CheckBoxPreference android:title="@string/title_browser_tip" android:key="@string/pref_statusbar_browser_tip" android:summaryOn="@string/sum_browser_subtitle_tip" android:summaryOff="@string/sum_browser_subtitle_tip" />
+    <CheckBoxPreference android:title="@string/title_new_hotdict_tip" android:key="@string/pref_statusbar_new_hotdict_tip" android:summaryOn="@string/sum_hotdict_subtitle_tip" android:summaryOff="@string/sum_hotdict_subtitle_tip" />
+    <CheckBoxPreference android:title="@string/theme_op_notify_title" android:key="@string/pref_theme_cand_op_enable" android:summaryOn="@string/theme_op_notify_description" android:summaryOff="@string/theme_op_notify_description" />
+    <CheckBoxPreference android:title="@string/notification_quick_entrance" android:key="@string/pref_notification_app_setting_enable" android:defaultValue="true" android:summaryOn="@string/notification_quick_entrance_summary" android:summaryOff="@string/notification_quick_entrance_summary" />
+</PreferenceScreen>

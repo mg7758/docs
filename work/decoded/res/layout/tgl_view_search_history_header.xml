@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/tgl_search_history_header_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="#802e2e2e" android:gravity="center" android:id="@id/tv_search_result_choose" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/tgl_search_history" android:drawableLeft="@drawable/search_history_icon" android:drawablePadding="4.0dip" />
+    <TextView android:textSize="12.0dip" android:textColor="#ff969696" android:gravity="center" android:layout_gravity="right" android:id="@id/tv_clear_search_history" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="16.0dip" android:text="@string/tgl_clear_search_history" />
+</FrameLayout>

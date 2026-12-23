@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="62.0dip" android:layout_height="30.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/multi_state" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="1.0dip">
+        <Button android:textSize="14.0dip" android:textColor="@color/m_color_text_blue" android:id="@id/multi_state_btn" android:background="@drawable/btn_multi_blue_selector" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="安装" />
+        <FrameLayout android:id="@id/multi_state_frame" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ProgressBar android:id="@id/multi_state_progress_bar" android:layout_width="fill_parent" android:layout_height="fill_parent" android:indeterminate="false" android:progressDrawable="@drawable/btn_multi_progress_bold" style="@android:style/Widget.ProgressBar.Horizontal" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/m_color_text_blue" android:gravity="center" android:id="@id/text_multi_progress" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/warn_img" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_wenti" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffffffff" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.sogou.passportsdk.view.MultiTypeEditText android:id="@id/passport_activity_union_sms_ed_phone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="13.0dip" app:passportTextHint="@string/passport_string_phone" app:passportType="phone" />
+    <include layout="@layout/passport_view_edit_check_code" />
+    <View android:id="@id/passport_activity_union_sms_line" android:background="#ffe4e4e4" android:layout_width="fill_parent" android:layout_height="@dimen/x1" />
+    <Button android:textSize="16.0sp" android:textColor="#ffffffff" android:layout_gravity="center_horizontal" android:id="@id/passport_activity_union_sms_login_btn" android:background="@drawable/passport_btn_select" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="50.0dip" android:text="@string/passport_string_v2_login" />
+</LinearLayout>

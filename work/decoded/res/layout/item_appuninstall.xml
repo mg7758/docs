@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/title_bg" android:paddingBottom="10.0dip" android:clickable="false" android:descendantFocusability="afterDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:textSize="14.0dip" android:textColor="#ff2596ff" android:id="@id/app_status_button" android:background="@drawable/btn_multi_blue_selector" android:layout_width="59.0dip" android:layout_height="27.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="17.0dip" android:text="@string/m_text_uninstall" android:layout_alignParentRight="true" />
+    <ImageView android:id="@id/ic_app" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginLeft="17.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip" />
+    <TextView android:textSize="15.0dip" android:textColor="#ff333333" android:ellipsize="end" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_marginRight="7.0dip" android:singleLine="true" android:layout_toLeftOf="@id/app_status_button" android:layout_toRightOf="@id/ic_app" />
+    <TableLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="40.0dip" android:stretchColumns="0" android:shrinkColumns="0" android:layout_toLeftOf="@id/app_status_button" android:layout_toRightOf="@id/ic_app" android:layout_below="@id/title" android:layout_alignRight="@id/title">
+        <TableRow>
+            <TextView android:textSize="12.0dip" android:textColor="#ff999999" android:ellipsize="end" android:id="@id/version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:singleLine="true" />
+            <TextView android:textSize="12.0dip" android:textColor="#ff999999" android:ellipsize="end" android:gravity="center" android:id="@id/size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:layout_marginTop="5.0dip" android:singleLine="true" android:layout_toRightOf="@id/version" />
+        </TableRow>
+    </TableLayout>
+</RelativeLayout>

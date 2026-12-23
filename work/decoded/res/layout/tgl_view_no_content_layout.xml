@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_no_all" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/error_page_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/tv_des" android:paddingTop="29.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="260.0dip" android:text="@string/tgl_no_network_connected_toast" android:singleLine="true" android:layout_centerHorizontal="true" android:lineSpacingExtra="3.0dip" />
+    <ImageView android:id="@id/iv_holder" android:background="@drawable/tgl_no_network_connected_hold_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="0.0dip" android:layout_centerHorizontal="true" />
+</RelativeLayout>

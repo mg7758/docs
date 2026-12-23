@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sohu.inputmethod.flx.view.util.FlxRelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/fanlingxi_error_info_container" android:background="@drawable/flx_card_bg" android:clickable="false" android:layout_width="304.0dip" android:layout_height="204.0dip" android:layout_marginTop="15.0dip" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+        <RelativeLayout android:id="@id/fanlingxi_loading_container" android:layout_width="wrap_content" android:layout_height="25.0dip" android:layout_centerInParent="true">
+            <ProgressBar android:id="@id/fanlingxi_loading_progressbar" android:layout_width="25.0dip" android:layout_height="25.0dip" android:indeterminateDrawable="@drawable/flx_loading_image" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" style="?android:progressBarStyle" />
+            <TextView android:textSize="14.0dip" android:textColor="#ff8f8f8f" android:ellipsize="end" android:gravity="center|top" android:id="@id/fanlingxi_error_line_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:singleLine="true" android:layout_toRightOf="@id/fanlingxi_loading_progressbar" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/fanlingxi_error_image_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+            <ImageView android:id="@id/fanlingxi_error_image" android:layout_width="110.0dip" android:layout_height="110.0dip" android:scaleType="fitXY" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="14.0dip" android:textColor="#ff8f8f8f" android:ellipsize="end" android:gravity="center|top" android:id="@id/fanlingxi_error_line_1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_below="@id/fanlingxi_error_image" />
+            <TextView android:textSize="12.0sp" android:textColor="#ffaeaeae" android:gravity="center" android:id="@id/fanlingxi_error_refresh" android:background="@drawable/sogou_error_refresh_bg" android:layout_width="62.0dip" android:layout_height="23.0dip" android:layout_marginTop="11.0dip" android:text="@string/error_refresh" android:layout_below="@id/fanlingxi_error_line_1" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="14.0dip" android:textColor="#ff8f8f8f" android:ellipsize="end" android:gravity="center|top" android:id="@id/fanlingxi_error_line_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_below="@id/fanlingxi_error_line_1" />
+        </RelativeLayout>
+    </RelativeLayout>
+</com.sohu.inputmethod.flx.view.util.FlxRelativeLayout>

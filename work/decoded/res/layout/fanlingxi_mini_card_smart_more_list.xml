@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sohu.inputmethod.flx.view.util.FlxVerticalRelativeLayout android:gravity="center" android:layout_width="fill_parent" android:layout_height="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/fanlingxi_mini_card_smartmore_container" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="18.0sp" android:textColor="#ff8f8f8f" android:gravity="center" android:id="@id/fanlingxi_mini_card_smartmore_text" android:background="@android:color/transparent" android:layout_width="175.0dip" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</com.sohu.inputmethod.flx.view.util.FlxVerticalRelativeLayout>

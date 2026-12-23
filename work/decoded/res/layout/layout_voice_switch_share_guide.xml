@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/share_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/voice_switch_share_close" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <RelativeLayout android:id="@id/relative_share_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <RelativeLayout android:id="@id/relative_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+            <TextView android:textSize="13.0sp" android:textColor="@color/white" android:id="@id/tv_send" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="分享解锁" android:layout_centerHorizontal="true" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/share_guide_line" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/relative_share_guide" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="18.599976dip" android:layout_below="@id/relative_text">
+            <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+            <ImageView android:id="@id/share_qq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/voiceswitch_share_qq" android:scaleType="centerCrop" />
+            <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+            <ImageView android:id="@id/share_qzopne" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/voiceswitch_share_qzone" android:scaleType="centerCrop" />
+            <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+            <ImageView android:id="@id/share_weixin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/voiceswitch_share_weixin" android:scaleType="centerCrop" />
+            <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+            <ImageView android:id="@id/share_pengyouquan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/voiceswitch_share_pyq" android:scaleType="centerCrop" />
+            <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

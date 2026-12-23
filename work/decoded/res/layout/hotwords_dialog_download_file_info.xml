@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/hotwords_dialog_margin_left_content" android:paddingTop="@dimen/hotwords_dialog_padding_top" android:paddingRight="@dimen/hotwords_dialog_margin_left_content" android:paddingBottom="@dimen/hotwords_dialog_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/hotwords_dialog_content_height">
+        <TextView android:text="@string/hotwords_dialog_download_file_name" style="@style/DialogContentText" />
+        <TextView android:ellipsize="end" android:id="@id/hotwords_dialog_info_name" android:layout_width="fill_parent" android:layout_marginLeft="@dimen/hotwords_dialog_edittext_margin_left" android:lines="2" style="@style/DialogContentText" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:paddingTop="@dimen/hotwords_dialog_infor_size_padding_top" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/hotwords_dialog_content_height">
+        <TextView android:text="@string/hotwords_dialog_download_file_size" style="@style/DialogContentText" />
+        <TextView android:id="@id/hotwords_dialog_info_size" android:layout_width="fill_parent" android:layout_marginLeft="@dimen/hotwords_dialog_edittext_margin_left" style="@style/DialogContentText" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:paddingTop="@dimen/hotwords_dialog_infor_location_padding_top" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/hotwords_dialog_content_height">
+        <TextView android:text="@string/hotwords_dialog_download_location" style="@style/DialogContentText" />
+        <TextView android:ellipsize="end" android:id="@id/hotwords_dialog_info_location" android:layout_width="fill_parent" android:layout_marginLeft="@dimen/hotwords_dialog_edittext_margin_left" android:lines="2" style="@style/DialogContentText" />
+    </LinearLayout>
+</LinearLayout>

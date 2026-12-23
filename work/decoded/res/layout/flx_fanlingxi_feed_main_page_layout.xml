@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/flx_feed_move_imageview" android:background="@drawable/flx_feed_layout_move_bar_background" android:layout_width="fill_parent" android:layout_height="21.0dip" />
+    <RelativeLayout android:id="@id/flx_dialog_bar" android:background="@drawable/flx_feed_tab_background" android:layout_width="fill_parent" android:layout_height="38.0dip" android:layout_below="@id/flx_feed_move_imageview">
+        <com.sohu.inputmethod.flx.widget.TabLayout android:id="@id/flx_feed_main_page_tablayout" android:background="#00ffffff" android:layout_width="fill_parent" android:layout_height="38.0dip" android:layout_marginRight="80.0dip" app:flx_tabContentStart="14.0dip" app:flx_tabIndicatorColor="@color/sogou_dialog_tab_indicator_color" app:flx_tabIndicatorHeight="2.0dip" app:flx_tabMinWidth="52.0dip" app:flx_tabMode="flx_scrollable" app:flx_tabPaddingEnd="10.0dip" app:flx_tabPaddingStart="10.0dip" app:flx_tabSelectedTextColor="@color/sogou_dialog_tab_indicator_color" app:flx_tabTextColor="@color/sogou_dialog_tab_text_color" />
+        <View android:background="@drawable/flx_feed_main_close_background" android:visibility="gone" android:layout_width="56.69998dip" android:layout_height="26.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/flx_feed_main_page_history_button" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginRight="46.0dip" android:src="@drawable/flx_feed_mine_page_icon" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/flx_feed_main_page_close_button" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/flx_feed_main_page_close" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <android.support.v4.view.ViewPager android:id="@id/flx_feed_main_viewpager" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/flx_dialog_bar" />
+    <com.sohu.inputmethod.flx.feedflow.view.FeedLoadingLayout android:id="@id/flx_feed_flow_loading_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

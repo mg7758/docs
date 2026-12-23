@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/item_music_manager_0" android:background="@drawable/drawable_home_back" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="70.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/ll_icon" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/deleted_icon" android:layout_width="20.0dip" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:src="@drawable/music_selection_selector" android:scaleType="fitXY" />
+        <com.sohu.inputmethod.sogou.music.view.MusicRoundedImageView android:layout_gravity="center" android:id="@id/icon" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginLeft="16.0dip" android:src="@color/music_keyboard_place_holder" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_toRightOf="@id/ll_icon">
+        <TextView android:textSize="16.0sp" android:textColor="#ff222222" android:ellipsize="end" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="100.0dip" android:maxWidth="200.0dip" android:singleLine="true" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff999999" android:ellipsize="end" android:id="@id/extra" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:layout_marginRight="100.0dip" android:singleLine="true" />
+    </LinearLayout>
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="17.0dip" android:src="@drawable/home_arrow_right" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <View android:background="#ffdedede" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentBottom="true" />
+</RelativeLayout>

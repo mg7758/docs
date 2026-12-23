@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base.sogou.mobile.hotwordsbase.mini.ui.actionbar.ActionBarContainer android:layout_width="fill_parent" android:layout_height="@dimen/hotwords_action_bar_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <base.sogou.mobile.hotwordsbase.mini.ui.actionbar.ActionBarView android:id="@id/actionbar_view" android:background="@color/hotwords_transparent" android:layout_width="fill_parent" android:layout_height="@dimen/hotwords_action_bar_height" />
+    <base.sogou.mobile.hotwordsbase.mini.ui.actionbar.ActionBarContextView android:id="@id/actionbar_context_view" android:background="@color/hotwords_transparent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/hotwords_action_bar_height" />
+</base.sogou.mobile.hotwordsbase.mini.ui.actionbar.ActionBarContainer>

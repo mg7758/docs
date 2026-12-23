@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/main_layout" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layout_top_bar" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="52.0dip" android:layout_alignParentTop="true" layout="@layout/home_top_bar" />
+    <RelativeLayout android:id="@id/cell_repo_list_ly" android:background="@color/white" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/layout_top_bar">
+        <ListView android:scrollbarThumbVertical="@drawable/scroll_bar" android:scrollbarStyle="outsideOverlay" android:id="@id/cell_list" android:focusable="true" android:fadingEdge="none" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="@color/transparent" android:divider="@color/transparent" android:dividerHeight="0.0px" android:overScrollMode="never" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:id="@id/network_error_page" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/layout_top_bar" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+        <TextView android:textSize="18.0sp" android:textColor="#ffaeaeae" android:gravity="center" android:id="@id/error_tip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/error_msg_no_network" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/error_button_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_below="@id/error_tip">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/error_button_refresh_ly" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="48.0dip">
+                <ImageView android:id="@id/error_button_refresh_image" android:background="@drawable/refresh_image_bg" android:layout_width="19.0dip" android:layout_height="19.0dip" android:layout_marginRight="10.0dip" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textSize="18.0sp" android:textColor="@color/error_tip_normal" android:id="@id/error_button_refresh_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/error_refresh" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/error_button_setting_ly" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@id/error_button_setting_image" android:background="@drawable/setting_image_bg" android:layout_width="19.0dip" android:layout_height="19.0dip" android:layout_marginRight="10.0dip" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textSize="18.0sp" android:textColor="@color/error_tip_normal" android:id="@id/error_button_setting_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/error_set_network" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:id="@id/loading_page" android:background="@color/white" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/layout_top_bar">
+        <include android:id="@id/loading_page_running_dog" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" layout="@layout/sogou_loading_page" />
+    </RelativeLayout>
+</RelativeLayout>

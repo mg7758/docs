@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#fff6f6f6" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.sogou.expressionplugin.ui.AutoScrollViewPager android:id="@id/banner" android:layout_width="fill_parent" android:layout_height="120.0dip" />
+        <com.sogou.expressionplugin.ui.DotsView android:layout_gravity="bottom|center|right" android:id="@id/banner_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="14.0dip" android:layout_marginBottom="5.0dip" app:dotMargin="6.0dip" app:dotRadius="3.0dip" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/hot_single_group" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:id="@id/hot_single_title" layout="@layout/view_key_value" />
+        <com.sogou.expressionplugin.ui.NonScrollableRecyclerView android:id="@id/hot_single_recycler_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:overScrollMode="never" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/new_group" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+        <include android:id="@id/new_title" layout="@layout/view_key_value" />
+        <LinearLayout android:orientation="vertical" android:id="@id/new_items" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/rank_group" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+        <include android:id="@id/rank_title" layout="@layout/view_key_value" />
+        <LinearLayout android:orientation="vertical" android:id="@id/rank_items" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff666666" android:gravity="center_vertical" android:id="@id/content_title" android:background="#ffffffff" android:paddingLeft="16.0dip" android:layout_width="fill_parent" android:layout_height="42.0dip" android:layout_marginTop="8.0dip" android:text="@string/hot_album" />
+</LinearLayout>
