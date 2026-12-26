@@ -1,0 +1,13 @@
+# dsh-dazi bundle layer.
+#
+# One Host row: registers the `dazi` provider (models appear in the model
+# picker), mounts the settings-page API under /api/dsh-dazi, and starts the
+# daily check-in + balance ticker. All user settings live in the plugin's own
+# state file and on its settings page, so this row's `config` stays empty.
+#
+# `name` must be the package specifier exactly as installed in the profile's
+# node_modules — the loader imports it as a module.
+- insert:
+    - id: dazi-provider
+      name: "dsh-dazi"
+      config: {}

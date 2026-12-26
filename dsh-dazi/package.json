@@ -1,0 +1,64 @@
+{
+  "name": "dsh-dazi",
+  "version": "0.1.0",
+  "description": "百度搭子 DuMate 独立 provider 插件：Cookie 直连搭子网关，模型进模型选择器，设置页管多账号、余额、每日签到、模型开关与失败冷却。Standalone Baidu DuMate provider for DeepSeek Harness.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    },
+    "compatibility": {
+      "dsh": ">=0.1.7-rc.1 <0.3.0-0"
+    }
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check client.js && node --check src/adapter.js && node --check src/api.js && node --check src/balance.js && node --check src/checkin.js && node --check src/constants.js && node --check src/cookie.js && node --check src/fence.js && node --check src/http.js && node --check src/pool.js && node --check src/routes.js && node --check src/store.js && node --check src/token.js && node --check src/util.js && node --check src/wire.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dumate",
+    "dazi",
+    "baidu",
+    "百度搭子",
+    "搭子",
+    "百度",
+    "provider",
+    "adapter",
+    "checkin",
+    "签到"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}
