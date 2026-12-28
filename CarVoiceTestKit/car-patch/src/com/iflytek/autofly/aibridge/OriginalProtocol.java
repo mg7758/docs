@@ -17,15 +17,21 @@ public final class OriginalProtocol {
 
     public static String execute(Context context, String text) throws Exception {
         SrService srService = SrService.getInstance(context);
-        if (srService == null || srService.getSrSession() == null) {
+        if (srService == null) {
+            throw new Exception("原车 SR 服务不可用");
+        }
+        Object session = srService.getClass().getMethod("getSrSession").invoke(srService);
+        if (session == null) {
             throw new Exception("原车 SR 会话不可用");
         }
         BusinessProcessor processor = BusinessProcessor.getInstance();
         int prepared = srService.prepare(new Intent(), processor);
         AiBridge.note("Original protocol prepare ret=" + prepared + " text=" + text);
-        String raw = srService.getSrSession().b(text, "charset=utf-8");
+        String raw = (String) session.getClass().getMethod("b", String.class, String.class)
+                .invoke(session, text, "charset=utf-8");
         if (raw == null || raw.trim().length() == 0) {
-            raw = srService.getSrSession().c(text, "charset=utf-8");
+            raw = (String) session.getClass().getMethod("c", String.class, String.class)
+                    .invoke(session, text, "charset=utf-8");
         }
         if (raw == null || raw.trim().length() == 0) {
             throw new Exception("原车 mspSearch/localNli 未返回结果");
