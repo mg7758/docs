@@ -86,6 +86,11 @@ public final class MainActivity extends Activity {
         bindActions();
         registerSpiritReceiver();
         createClients();
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
         connectServices();
     }
 
