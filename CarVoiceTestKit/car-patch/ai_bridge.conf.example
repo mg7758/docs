@@ -1,0 +1,9 @@
+enabled=1
+scope=all
+url=https://open.bigmodel.cn/api/paas/v4/chat/completions
+key=请替换为你的大模型APIKey
+model=glm-4-flash
+tts=1
+phone_test_enabled=1
+phone_port=48765
+phone_token=autofly-test
