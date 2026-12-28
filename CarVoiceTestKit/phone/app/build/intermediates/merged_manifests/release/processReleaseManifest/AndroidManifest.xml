@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.autofly.phonetester"
-    android:versionCode="4"
-    android:versionName="2.2-local" >
+    android:versionCode="5"
+    android:versionName="2.3-ai-voice" >
 
     <uses-sdk
         android:minSdkVersion="23"

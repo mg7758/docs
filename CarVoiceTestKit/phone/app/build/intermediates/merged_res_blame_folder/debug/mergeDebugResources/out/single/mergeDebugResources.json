@@ -1,34 +1,38 @@
 [
     {
-        "merged": "com.autofly.phonetester.app-debug-4:/drawable_bg_input.xml.flat",
-        "source": "com.autofly.phonetester.app-main-6:/drawable/bg_input.xml"
+        "merged": "/root/.gradle/daemon/8.14.9/com.autofly.phonetester.app-debug-4:/drawable_bg_button_secondary.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.9/com.autofly.phonetester.app-main-6:/drawable/bg_button_secondary.xml"
     },
     {
-        "merged": "com.autofly.phonetester.app-debug-4:/drawable_bg_button_primary.xml.flat",
-        "source": "com.autofly.phonetester.app-main-6:/drawable/bg_button_primary.xml"
+        "merged": "/root/.gradle/daemon/8.14.9/com.autofly.phonetester.app-debug-4:/drawable_bg_button_primary.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.9/com.autofly.phonetester.app-main-6:/drawable/bg_button_primary.xml"
     },
     {
-        "merged": "com.autofly.phonetester.app-debug-4:/drawable_bg_chip.xml.flat",
-        "source": "com.autofly.phonetester.app-main-6:/drawable/bg_chip.xml"
+        "merged": "/root/.gradle/daemon/8.14.9/com.autofly.phonetester.app-debug-4:/layout_history_item.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.9/com.autofly.phonetester.app-main-6:/layout/history_item.xml"
     },
     {
-        "merged": "com.autofly.phonetester.app-debug-4:/drawable_bg_button_secondary.xml.flat",
-        "source": "com.autofly.phonetester.app-main-6:/drawable/bg_button_secondary.xml"
+        "merged": "/root/.gradle/daemon/8.14.9/com.autofly.phonetester.app-debug-4:/drawable_ic_launcher.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.9/com.autofly.phonetester.app-main-6:/drawable/ic_launcher.xml"
     },
     {
         "merged": "com.autofly.phonetester.app-debug-4:/layout_activity_main.xml.flat",
         "source": "com.autofly.phonetester.app-main-6:/layout/activity_main.xml"
     },
     {
-        "merged": "com.autofly.phonetester.app-debug-4:/drawable_ic_launcher.xml.flat",
-        "source": "com.autofly.phonetester.app-main-6:/drawable/ic_launcher.xml"
+        "merged": "/root/.gradle/daemon/8.14.9/com.autofly.phonetester.app-debug-4:/drawable_bg_input.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.9/com.autofly.phonetester.app-main-6:/drawable/bg_input.xml"
     },
     {
-        "merged": "com.autofly.phonetester.app-debug-4:/layout_history_item.xml.flat",
-        "source": "com.autofly.phonetester.app-main-6:/layout/history_item.xml"
+        "merged": "/root/.gradle/daemon/8.14.9/com.autofly.phonetester.app-debug-4:/drawable_bg_chip.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.9/com.autofly.phonetester.app-main-6:/drawable/bg_chip.xml"
     },
     {
-        "merged": "com.autofly.phonetester.app-debug-4:/drawable_bg_card.xml.flat",
-        "source": "com.autofly.phonetester.app-main-6:/drawable/bg_card.xml"
+        "merged": "/root/.gradle/daemon/8.14.9/com.autofly.phonetester.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.9/com.autofly.phonetester.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.9/com.autofly.phonetester.app-debug-4:/drawable_bg_card.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.9/com.autofly.phonetester.app-main-6:/drawable/bg_card.xml"
     }
 ]

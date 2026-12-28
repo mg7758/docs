@@ -20,6 +20,7 @@ public final class PhoneTestService extends Service {
     public static final int MSG_PING = 1;
     public static final int MSG_COMMAND = 2;
     public static final int MSG_SPEAK = 3;
+    public static final int MSG_VOICE = 9;
     public static final int MSG_ACCEPTED = 100;
     public static final int MSG_RESPONSE = 101;
     public static final int MSG_ERROR = 102;
@@ -72,6 +73,9 @@ public final class PhoneTestService extends Service {
             case MSG_SPEAK:
                 handleSpeak(request);
                 return;
+            case MSG_VOICE:
+                handleVoice(request);
+                return;
             default:
                 respond(request, MSG_ERROR, error("speech", "不支持的本机请求类型"));
         }
@@ -81,7 +85,10 @@ public final class PhoneTestService extends Service {
         Bundle result = base("speech", "pong");
         Properties properties = AiBridge.conf(getApplicationContext());
         result.putBoolean("configured", isConfigured(properties));
-        result.putString("version", "S301-local-binder-2.0");
+        result.putString("version", "S301-local-binder-3.0-ai-voice");
+        result.putString("voice", AiNeuralTts.getVoice(getApplicationContext(), properties));
+        result.putString("voiceLabel", AiNeuralTts.getVoiceLabel(AiNeuralTts.getVoice(getApplicationContext(), properties)));
+        result.putString("voiceError", safe(AiNeuralTts.getLastError()));
         result.putString("diag", safe(AiBridge.diag()));
         result.putString("abis", join(Build.SUPPORTED_ABIS));
         respond(request, MSG_RESPONSE, result);
@@ -179,6 +186,18 @@ public final class PhoneTestService extends Service {
                 }
             }
         });
+    }
+
+    private void handleVoice(Message request) {
+        String voice = request.getData().getString("voice", "tongtong");
+        AiNeuralTts.setVoice(getApplicationContext(), voice);
+        String selected = AiNeuralTts.getVoice(getApplicationContext(), null);
+        Bundle result = base("speech", "voice");
+        result.putString("voice", selected);
+        result.putString("voiceLabel", AiNeuralTts.getVoiceLabel(selected));
+        result.putString("message", "off".equals(selected)
+                ? "已切换为原车发音人" : "已启用 AI 发音人：" + AiNeuralTts.getVoiceLabel(selected));
+        respond(request, MSG_RESPONSE, result);
     }
 
     private boolean isConfigured(Properties properties) {

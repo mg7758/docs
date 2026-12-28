@@ -6,6 +6,7 @@ drawable bg_card
 drawable bg_chip
 drawable bg_input
 drawable ic_launcher
+id aiVoiceButton
 id clearButton
 id commandInput
 id connectButton

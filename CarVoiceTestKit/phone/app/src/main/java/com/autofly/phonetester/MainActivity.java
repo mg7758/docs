@@ -2,6 +2,7 @@ package com.autofly.phonetester;
 
 import android.Manifest;
 import android.app.Activity;
+import android.app.AlertDialog;
 import android.content.ActivityNotFoundException;
 import android.content.BroadcastReceiver;
 import android.content.ComponentName;
@@ -37,6 +38,8 @@ public final class MainActivity extends Activity {
     private static final String SPEECH_SERVICE = "com.iflytek.autofly.aibridge.PhoneTestService";
     private static final String SPIRIT_PACKAGE = "com.incall.apps.spirit";
     private static final String SPIRIT_SERVICE = "com.incall.apps.netchangan.app.SpiritTestService";
+    private static final String[] VOICE_IDS = {"tongtong", "xiaochen", "chuichui", "jam", "kazi", "douji", "luodo", "off"};
+    private static final String[] VOICE_NAMES = {"彤彤（默认）", "小陈", "锤锤", "jam", "kazi", "douji", "luodo", "关闭 AI，使用原车 TTS"};
 
     private final SimpleDateFormat timeFormat = new SimpleDateFormat("HH:mm:ss", Locale.CHINA);
 
@@ -52,6 +55,7 @@ public final class MainActivity extends Activity {
     private ScrollView rootScroll;
     private Button sendButton;
     private Button voiceButton;
+    private Button aiVoiceButton;
     private SpeechRecognizer speechRecognizer;
     private boolean requestRunning;
     private boolean listening;
@@ -108,6 +112,7 @@ public final class MainActivity extends Activity {
         rootScroll = findViewById(R.id.rootScroll);
         sendButton = findViewById(R.id.sendButton);
         voiceButton = findViewById(R.id.voiceButton);
+        aiVoiceButton = findViewById(R.id.aiVoiceButton);
     }
 
     private void bindActions() {
@@ -115,6 +120,7 @@ public final class MainActivity extends Activity {
         findViewById(R.id.open301Button).setOnClickListener(view -> open301());
         sendButton.setOnClickListener(view -> sendCommand());
         voiceButton.setOnClickListener(view -> toggleVoiceInput());
+        aiVoiceButton.setOnClickListener(view -> showVoicePicker());
         findViewById(R.id.clearButton).setOnClickListener(view -> {
             historyList.removeAllViews();
             emptyHistory.setVisibility(View.VISIBLE);
@@ -202,11 +208,19 @@ public final class MainActivity extends Activity {
             return;
         }
         if ("pong".equals(type)) {
+            updateAiVoice(data.getString("voice", "tongtong"), data.getString("voiceLabel", "彤彤"));
             boolean configured = data.getBoolean("configured", false);
             setStatus(configured ? "301 已连接，配置正常" : "301 已连接，ai_bridge.conf 尚未启用",
                     configured ? "#059669" : "#D97706");
             addHistory("301", "本机连接成功。" + (configured ? "配置正常，可以发送指令。"
                     : "对话前需配置 enabled=1 和有效 key。"));
+            return;
+        }
+        if ("voice".equals(type)) {
+            updateAiVoice(data.getString("voice", "tongtong"), data.getString("voiceLabel", "彤彤"));
+            String message = value(data.getString("message"));
+            addHistory("AI 发音人", message);
+            setStatus(message, "#7C3AED");
             return;
         }
         if ("answer".equals(type)) {
@@ -245,6 +259,35 @@ public final class MainActivity extends Activity {
         boolean ok = data.getBoolean("ok", false);
         addHistory("环境", message);
         setStatus(message, ok ? "#059669" : "#DC2626");
+    }
+
+    private void showVoicePicker() {
+        new AlertDialog.Builder(this)
+                .setTitle("选择 301 AI 发音人")
+                .setItems(VOICE_NAMES, (dialog, which) -> {
+                    if (!speechClient.isConnected()) {
+                        showInputError("301 尚未连接，请连接后再切换发音人");
+                        speechClient.connect();
+                        return;
+                    }
+                    Bundle data = new Bundle();
+                    data.putString("voice", VOICE_IDS[which]);
+                    try {
+                        speechClient.send(9, data);
+                        setStatus("正在切换 AI 发音人…", "#7C3AED");
+                    } catch (Exception error) {
+                        showInputError("发音人切换失败：" + error.getMessage());
+                    }
+                })
+                .show();
+    }
+
+    private void updateAiVoice(String voice, String label) {
+        if ("off".equals(voice)) {
+            aiVoiceButton.setText("发音人：原车 TTS（点击启用 AI）");
+        } else {
+            aiVoiceButton.setText("AI 发音人：" + value(label) + "（点击更换）");
+        }
     }
 
     private void sendCommand() {

@@ -258,6 +258,26 @@
                         android:textSize="13sp" />
                 </LinearLayout>
             </HorizontalScrollView>
+
+            <Button
+                android:id="@+id/aiVoiceButton"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_button_secondary"
+                android:text="AI 发音人：彤彤（点击更换）"
+                android:textAllCaps="false"
+                android:textColor="#7C3AED"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="GLM-TTS 复用现有智谱 Key，合成失败自动回退原车 TTS"
+                android:textColor="#64748B"
+                android:textSize="12sp" />
         </LinearLayout>
 
         <LinearLayout
