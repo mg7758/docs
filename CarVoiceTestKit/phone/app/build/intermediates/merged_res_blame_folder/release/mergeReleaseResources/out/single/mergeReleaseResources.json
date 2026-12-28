@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.autofly.phonetester.app-release-4:/layout_activity_main.xml.flat",
+        "source": "com.autofly.phonetester.app-main-5:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.autofly.phonetester.app-release-4:/drawable_bg_chip.xml.flat",
+        "source": "com.autofly.phonetester.app-main-5:/drawable/bg_chip.xml"
+    },
+    {
+        "merged": "com.autofly.phonetester.app-release-4:/layout_history_item.xml.flat",
+        "source": "com.autofly.phonetester.app-main-5:/layout/history_item.xml"
+    },
+    {
+        "merged": "com.autofly.phonetester.app-release-4:/drawable_bg_button_primary.xml.flat",
+        "source": "com.autofly.phonetester.app-main-5:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "com.autofly.phonetester.app-release-4:/drawable_bg_button_secondary.xml.flat",
+        "source": "com.autofly.phonetester.app-main-5:/drawable/bg_button_secondary.xml"
+    },
+    {
+        "merged": "com.autofly.phonetester.app-release-4:/drawable_ic_launcher.xml.flat",
+        "source": "com.autofly.phonetester.app-main-5:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.autofly.phonetester.app-release-4:/drawable_bg_input.xml.flat",
+        "source": "com.autofly.phonetester.app-main-5:/drawable/bg_input.xml"
+    },
+    {
+        "merged": "com.autofly.phonetester.app-release-4:/drawable_bg_card.xml.flat",
+        "source": "com.autofly.phonetester.app-main-5:/drawable/bg_card.xml"
+    }
+]

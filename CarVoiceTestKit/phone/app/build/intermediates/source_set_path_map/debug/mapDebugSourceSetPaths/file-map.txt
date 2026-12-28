@@ -1,0 +1,7 @@
+com.autofly.phonetester.app-pngs-0 /workspace/CarVoiceTestKit/phone/app/build/generated/res/pngs/debug
+com.autofly.phonetester.app-resValues-1 /workspace/CarVoiceTestKit/phone/app/build/generated/res/resValues/debug
+com.autofly.phonetester.app-packageDebugResources-2 /workspace/CarVoiceTestKit/phone/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.autofly.phonetester.app-packageDebugResources-3 /workspace/CarVoiceTestKit/phone/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.autofly.phonetester.app-debug-4 /workspace/CarVoiceTestKit/phone/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.autofly.phonetester.app-debug-5 /workspace/CarVoiceTestKit/phone/app/src/debug/res
+com.autofly.phonetester.app-main-6 /workspace/CarVoiceTestKit/phone/app/src/main/res

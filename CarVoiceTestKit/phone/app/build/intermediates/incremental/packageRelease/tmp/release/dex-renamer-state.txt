@@ -1,0 +1,4 @@
+#Mon Dec 28 14:08:26 CST 2026
+base.0=/workspace/CarVoiceTestKit/phone/app/build/intermediates/dex/release/mergeDexRelease/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

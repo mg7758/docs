@@ -1,64 +1,112 @@
 package com.autofly.phonetester;
 
-import org.json.JSONObject;
-
-import java.io.BufferedReader;
-import java.io.InputStreamReader;
-import java.io.OutputStreamWriter;
-import java.net.InetSocketAddress;
-import java.net.Socket;
-import java.util.UUID;
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.Intent;
+import android.content.ServiceConnection;
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.IBinder;
+import android.os.Looper;
+import android.os.Message;
+import android.os.Messenger;
+import android.os.RemoteException;
 
 final class CarBridgeClient {
     interface Listener {
-        void onAccepted();
-        void onResponse(JSONObject response);
+        void onState(boolean connected, String detail);
+        void onMessage(int what, Bundle data);
     }
 
-    private CarBridgeClient() {
+    private final Context context;
+    private final ComponentName component;
+    private final Listener listener;
+    private final Messenger replyMessenger = new Messenger(new ReplyHandler(this));
+    private Messenger service;
+    private boolean binding;
+    private boolean connected;
+
+    CarBridgeClient(Context context, String packageName, String className, Listener listener) {
+        this.context = context.getApplicationContext();
+        this.component = new ComponentName(packageName, className);
+        this.listener = listener;
     }
 
-    static void request(String host, int port, String token, String type, String text,
-                        Listener listener) throws Exception {
-        Socket socket = new Socket();
+    private static final class ReplyHandler extends Handler {
+        private final CarBridgeClient client;
+
+        ReplyHandler(CarBridgeClient client) {
+            super(Looper.getMainLooper());
+            this.client = client;
+        }
+
+        @Override
+        public void handleMessage(Message message) {
+            client.listener.onMessage(message.what, message.getData());
+        }
+    }
+
+    private final ServiceConnection connection = new ServiceConnection() {
+        @Override
+        public void onServiceConnected(ComponentName name, IBinder binder) {
+            service = new Messenger(binder);
+            connected = true;
+            listener.onState(true, "本机 Binder 已连接");
+        }
+
+        @Override
+        public void onServiceDisconnected(ComponentName name) {
+            service = null;
+            binding = false;
+            connected = false;
+            listener.onState(false, "服务已断开，请重新连接");
+        }
+    };
+
+    boolean connect() {
+        if (connected || binding) {
+            return true;
+        }
+        Intent intent = new Intent();
+        intent.setComponent(component);
         try {
-            socket.connect(new InetSocketAddress(host, port), 5000);
-            socket.setSoTimeout(90000);
-            JSONObject request = new JSONObject();
-            request.put("id", UUID.randomUUID().toString());
-            request.put("type", type);
-            request.put("token", token);
-            if (text != null) {
-                request.put("text", text);
+            binding = context.bindService(intent, connection, Context.BIND_AUTO_CREATE);
+            if (!binding) {
+                listener.onState(false, "未安装对应测试包或服务不可用");
             }
+            return binding;
+        } catch (Throwable error) {
+            binding = false;
+            listener.onState(false, "连接失败：" + error.getMessage());
+            return false;
+        }
+    }
 
-            OutputStreamWriter writer = new OutputStreamWriter(socket.getOutputStream(), "UTF-8");
-            writer.write(request.toString());
-            writer.write('\n');
-            writer.flush();
+    void send(int what, Bundle data) throws RemoteException {
+        if (!connected || service == null) {
+            throw new IllegalStateException("本机服务尚未连接");
+        }
+        Message message = Message.obtain(null, what);
+        if (data != null) {
+            message.setData(data);
+        }
+        message.replyTo = replyMessenger;
+        service.send(message);
+    }
 
-            BufferedReader reader = new BufferedReader(
-                    new InputStreamReader(socket.getInputStream(), "UTF-8"));
-            int responseCount = 0;
-            String line;
-            while ((line = reader.readLine()) != null) {
-                if (line.length() > 65536 || ++responseCount > 8) {
-                    throw new IllegalStateException("车机返回了异常数据");
-                }
-                JSONObject response = new JSONObject(line);
-                if ("accepted".equals(response.optString("status"))) {
-                    listener.onAccepted();
-                    continue;
-                }
-                listener.onResponse(response);
-                return;
-            }
-            throw new IllegalStateException("车机提前断开了连接");
-        } finally {
+    boolean isConnected() {
+        return connected;
+    }
+
+    void disconnect() {
+        connected = false;
+        service = null;
+        if (binding) {
             try {
-                socket.close();
-            } catch (Exception ignored) {
+                context.unbindService(connection);
+            } catch (Throwable ignored) {
             }
+            binding = false;
         }
     }
 }
