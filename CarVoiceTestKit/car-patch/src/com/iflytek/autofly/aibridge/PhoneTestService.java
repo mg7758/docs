@@ -117,6 +117,14 @@ public final class PhoneTestService extends Service {
                         return;
                     }
                     AiBridge.note("Local phone command: " + text);
+                    if (!isOilQuery(text) && (text.contains("天气") || AiBridge.passToCar(text, properties))) {
+                        String service = OriginalProtocol.execute(getApplicationContext(), text);
+                        Bundle result = base("speech", "native");
+                        result.putString("service", service);
+                        result.putString("message", "已交给 301 原车协议处理：" + service);
+                        respond(asyncRequest, MSG_RESPONSE, result);
+                        return;
+                    }
                     String prompt = text;
                     String facts = AiBridge.liveFacts(getApplicationContext(), properties, text);
                     if (facts != null && facts.length() > 0) {
@@ -135,6 +143,8 @@ public final class PhoneTestService extends Service {
                     result.putBoolean("ok", !answerFailed && spoken);
                     result.putString("answer", answer);
                     result.putBoolean("spoken", spoken);
+                    result.putString("ttsEngine", AiNeuralTts.getLastChannel());
+                    result.putString("voiceError", safe(AiNeuralTts.getLastError()));
                     result.putString("diag", safe(AiBridge.diag()));
                     if (answerFailed) {
                         result.putBoolean("ok", false);
@@ -175,6 +185,8 @@ public final class PhoneTestService extends Service {
                     Bundle result = base("spirit", "spoken");
                     result.putBoolean("ok", spoken);
                     result.putBoolean("spoken", spoken);
+                    result.putString("ttsEngine", AiNeuralTts.getLastChannel());
+                    result.putString("voiceError", safe(AiNeuralTts.getLastError()));
                     result.putString("text", text);
                     if (!spoken) {
                         result.putString("error", "小精灵文本已到达 301，但所有播报通道均失败");
@@ -198,6 +210,12 @@ public final class PhoneTestService extends Service {
         result.putString("message", "off".equals(selected)
                 ? "已切换为原车发音人" : "已启用 AI 发音人：" + AiNeuralTts.getVoiceLabel(selected));
         respond(request, MSG_RESPONSE, result);
+    }
+
+    private static boolean isOilQuery(String text) {
+        return text.contains("油价") || text.contains("汽油") || text.contains("柴油")
+                || text.contains("加油") || text.contains("92") || text.contains("95")
+                || text.contains("油钱");
     }
 
     private boolean isConfigured(Properties properties) {

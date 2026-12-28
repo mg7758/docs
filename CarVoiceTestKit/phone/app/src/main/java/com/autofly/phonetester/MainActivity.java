@@ -223,6 +223,14 @@ public final class MainActivity extends Activity {
             setStatus(message, "#7C3AED");
             return;
         }
+        if ("native".equals(type)) {
+            requestRunning = false;
+            sendButton.setEnabled(true);
+            String message = value(data.getString("message"));
+            addHistory("原车协议", message);
+            setStatus(message, "#2563EB");
+            return;
+        }
         if ("answer".equals(type)) {
             requestRunning = false;
             sendButton.setEnabled(true);
@@ -231,6 +239,7 @@ public final class MainActivity extends Activity {
             if (!answer.isEmpty()) {
                 addHistory("301", answer);
             }
+            showVoiceDiagnostic(data);
             if (!error.isEmpty()) {
                 addHistory("301 异常", error);
             }
@@ -257,8 +266,19 @@ public final class MainActivity extends Activity {
             return;
         }
         boolean ok = data.getBoolean("ok", false);
+        showVoiceDiagnostic(data);
         addHistory("环境", message);
         setStatus(message, ok ? "#059669" : "#DC2626");
+    }
+
+    private void showVoiceDiagnostic(Bundle data) {
+        String engine = value(data.getString("ttsEngine"));
+        String error = value(data.getString("voiceError"));
+        if (!error.isEmpty()) {
+            addHistory("AI TTS 回退", engine + "\n" + error);
+        } else if ("GLM-TTS".equals(engine)) {
+            addHistory("发音通道", "GLM-TTS");
+        }
     }
 
     private void showVoicePicker() {
