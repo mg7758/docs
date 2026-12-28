@@ -1,0 +1,13 @@
+enabled=1
+debug=1
+filelog=1
+logfile=ai_bridge.log
+scope=all
+url=https://open.bigmodel.cn/api/paas/v4/chat/completions
+key=请填写智谱_API_Key
+model=glm-4-flash
+tts=1
+ai_voice=tongtong
+autolocate=1
+city=wuhan
+province=湖北
