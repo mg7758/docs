@@ -10,8 +10,8 @@ android {
         applicationId 'com.autofly.phonetester'
         minSdk 23
         targetSdk 35
-        versionCode 3
-        versionName '2.1-local'
+        versionCode 4
+        versionName '2.2-local'
     }
 
     buildTypes {

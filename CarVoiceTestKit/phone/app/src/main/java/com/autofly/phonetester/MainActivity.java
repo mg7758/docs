@@ -63,7 +63,10 @@ public final class MainActivity extends Activity {
             String text = value(intent.getStringExtra("text"));
             String detail = value(intent.getStringExtra("detail"));
             boolean ok = intent.getBooleanExtra("ok", false);
-            if ("tts".equals(type)) {
+            if ("rule".equals(type)) {
+                addHistory("CAN 规则", detail + (text.isEmpty() ? "" : "\n" + text));
+                setStatus(detail, "#7C3AED");
+            } else if ("tts".equals(type)) {
                 addHistory("小精灵", text);
                 setStatus("小精灵已发出播报请求", "#7C3AED");
             } else if ("spoken".equals(type)) {

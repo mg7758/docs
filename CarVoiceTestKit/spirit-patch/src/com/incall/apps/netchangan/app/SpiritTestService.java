@@ -35,7 +35,23 @@ public final class SpiritTestService extends Service {
         super.onCreate();
         VoiceManager.getInstance().init(getApplicationContext());
         SourceManager.getInstance().init(getApplicationContext());
-        com.incall.apps.netchangan.source.SourceManager.getInstance().startSource();
+        com.incall.apps.netchangan.source.SourceManager.getInstance();
+        com.incall.apps.netchangan.source.car.CanVoiceSource canSource =
+                com.incall.apps.netchangan.source.car.CanVoiceSource.getInstance();
+        canSource.addNewDataListener(new com.incall.apps.netchangan.source.OnDataChangedListener<com.incall.apps.netchangan.bean.EventBean>() {
+            @Override
+            public void onNewData(com.incall.apps.netchangan.source.BaseVoiceSource<com.incall.apps.netchangan.bean.EventBean> source,
+                                  com.incall.apps.netchangan.bean.EventBean data) {
+                notifyRuleHit(data);
+            }
+
+            @Override
+            public void onVersionFinish() { }
+
+            @Override
+            public void updateCarData(com.incall.apps.netchangan.bean.EventBean data) { }
+        });
+        canSource.startSource();
         messenger = new Messenger(new IncomingHandler(this));
     }
 
@@ -118,6 +134,20 @@ public final class SpiritTestService extends Service {
         }
     }
 
+    private void notifyRuleHit(com.incall.apps.netchangan.bean.EventBean data) {
+        if (data == null) {
+            return;
+        }
+        String text = data.getShowInfoBean() == null ? "" : data.getShowInfoBean().getPlayText();
+        Intent event = new Intent("com.autofly.phonetester.SPIRIT_EVENT");
+        event.setPackage("com.autofly.phonetester");
+        event.putExtra("type", "rule");
+        event.putExtra("text", text == null ? "" : text);
+        event.putExtra("detail", "CAN 规则命中：" + data.getEventName());
+        event.putExtra("ok", true);
+        sendBroadcast(event);
+    }
+
     private boolean isScenario(String scenario) {
         return "left_front_door".equals(scenario)
                 || "right_front_door".equals(scenario)
@@ -198,8 +228,9 @@ public final class SpiritTestService extends Service {
         }
         int bitOffset = (trueStart % 8) - 1;
         int fieldMask = length == 32 ? -1 : (1 << length) - 1;
-        int mask = fieldMask << bitOffset;
-        combined = (combined & ~mask) | ((value & fieldMask) << bitOffset);
+        int shift = ((arrEnd - arrStart) * 8) - bitOffset - length;
+        int mask = fieldMask << shift;
+        combined = (combined & ~mask) | ((value & fieldMask) << shift);
         for (int i = arrEnd - 1; i >= arrStart; i--) {
             frame[i + 3] = (byte) (combined & 0xff);
             combined >>>= 8;
