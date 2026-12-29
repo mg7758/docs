@@ -1,4 +1,5 @@
 /workspace/daily-checkin/build/classes/com/dailycheckin/app/R$style.class
+/workspace/daily-checkin/build/classes/com/dailycheckin/app/Baked.class
 /workspace/daily-checkin/build/classes/com/dailycheckin/app/R$mipmap.class
 /workspace/daily-checkin/build/classes/com/dailycheckin/app/Scheduler.class
 /workspace/daily-checkin/build/classes/com/dailycheckin/app/AlarmReceiver$1.class

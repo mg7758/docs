@@ -37,6 +37,25 @@ public final class Prefs {
         sp(c).edit().putString(id + "_refresh", v == null ? "" : v.trim()).apply();
     }
 
+    /** 预置账号：未手动填写时使用内置账号。 */
+    public static String getEmail(Context c, String id) {
+        SharedPreferences p = sp(c);
+        return p.contains(id + "_email") ? p.getString(id + "_email", "") : Baked.EMAIL;
+    }
+
+    public static void setEmail(Context c, String id, String v) {
+        sp(c).edit().putString(id + "_email", v == null ? "" : v.trim()).apply();
+    }
+
+    public static String getPassword(Context c, String id) {
+        SharedPreferences p = sp(c);
+        return p.contains(id + "_password") ? p.getString(id + "_password", "") : Baked.PASSWORD;
+    }
+
+    public static void setPassword(Context c, String id, String v) {
+        sp(c).edit().putString(id + "_password", v == null ? "" : v.trim()).apply();
+    }
+
     public static boolean isEnabled(Context c, String id) {
         return sp(c).getBoolean(id + "_enabled", true);
     }

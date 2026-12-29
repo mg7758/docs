@@ -32,8 +32,8 @@ echo "==> aapt2 link"
   --java "$OUT/gen" \
   --min-sdk-version 24 \
   --target-sdk-version 34 \
-  --version-code 2 \
-  --version-name 1.1
+  --version-code 3 \
+  --version-name 1.2
 
 echo "==> javac"
 find "$SRC/java" "$OUT/gen" -name '*.java' > "$OUT/sources.txt"

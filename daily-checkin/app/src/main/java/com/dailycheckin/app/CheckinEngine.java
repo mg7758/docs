@@ -95,12 +95,23 @@ public final class CheckinEngine {
         r.siteName = s.name;
         String token = Prefs.getToken(ctx, s.id);
         String refresh = Prefs.getRefresh(ctx, s.id);
-        if (token.isEmpty() && refresh.isEmpty()) {
+        String email = Prefs.getEmail(ctx, s.id);
+        String password = Prefs.getPassword(ctx, s.id);
+        boolean hasAccount = !email.isEmpty() && !password.isEmpty();
+        if (token.isEmpty() && refresh.isEmpty() && !hasAccount) {
             r.skipped = true;
-            r.message = "未配置 Token";
+            r.message = "未配置账号或 Token";
             return r;
         }
         try {
+            if (token.isEmpty()) {
+                token = login(ctx, s, email, password);
+                if (token == null) {
+                    r.message = "自动登录失败，请检查账号密码";
+                    return r;
+                }
+            }
+
             Http h = post(s.base + s.path, token, s.body, s, true);
 
             if (h.code == 401 && !refresh.isEmpty()) {
@@ -109,14 +120,22 @@ public final class CheckinEngine {
                     token = renewed[0];
                     Prefs.setToken(ctx, s.id, token);
                     if (!renewed[1].isEmpty()) {
-                        Prefs.setRefresh(ctx, s.id, renewed[1]);
+                        refresh = renewed[1];
+                        Prefs.setRefresh(ctx, s.id, refresh);
                     }
                     h = post(s.base + s.path, token, s.body, s, true);
                 }
             }
 
+            if (h.code == 401 && hasAccount) {
+                token = login(ctx, s, email, password);
+                if (token != null) {
+                    h = post(s.base + s.path, token, s.body, s, true);
+                }
+            }
+
             if (h.code == 401) {
-                r.message = "登录已失效，请重新复制 Token（HTTP 401）";
+                r.message = "登录已失效，且自动登录失败，请检查账号密码";
                 return r;
             }
             if (h.code == 0) {
@@ -132,12 +151,23 @@ public final class CheckinEngine {
 
             int code = body != null ? body.optInt("code", -1) : -1;
             String msg = body != null ? body.optString("message", "") : "";
-            r.ok = h.code >= 200 && h.code < 300 && (code == 0 || code == -1);
+            String reason = body != null ? body.optString("reason", "") : "";
             String lower = msg.toLowerCase(java.util.Locale.ROOT);
-            if (!r.ok && (msg.contains("已签到") || lower.contains("already check")
-                    || lower.contains("already sign"))) {
+
+            if ("CHECKIN_ALREADY_DONE".equals(reason) || h.code == 409
+                    || msg.contains("已签到") || msg.contains("已经签到")
+                    || lower.contains("already check") || lower.contains("already sign")) {
                 r.ok = true;
+                r.message = "今天已经签到，无需重复执行";
+                return r;
             }
+
+            if (h.code == 403 && lower.contains("requirement")) {
+                r.message = "账号未满足签到条件（需邀请或充值后才可签到）：" + msg;
+                return r;
+            }
+
+            r.ok = h.code >= 200 && h.code < 300 && (code == 0 || code == -1);
 
             StringBuilder sb = new StringBuilder();
             if (code != -1) {
@@ -185,6 +215,41 @@ public final class CheckinEngine {
                 return null;
             }
             return new String[]{at, d.optString("refresh_token", "")};
+        } catch (Exception e) {
+            return null;
+        }
+    }
+
+    /** 用邮箱密码登录并保存 token，成功返回 access_token。 */
+    private static String login(Context ctx, Site s, String email, String password) {
+        if (email.isEmpty() || password.isEmpty()) {
+            return null;
+        }
+        try {
+            String payload = "{\"email\":" + JSONObject.quote(email)
+                    + ",\"password\":" + JSONObject.quote(password) + "}";
+            Http h = post(s.base + "/api/v1/auth/login", null, payload, s, false);
+            if (h.code < 200 || h.code >= 300) {
+                return null;
+            }
+            JSONObject o = new JSONObject(h.body);
+            if (o.optInt("code", -1) != 0) {
+                return null;
+            }
+            JSONObject d = o.optJSONObject("data");
+            if (d == null) {
+                return null;
+            }
+            String at = d.optString("access_token", "");
+            if (at.isEmpty()) {
+                return null;
+            }
+            String rt = d.optString("refresh_token", "");
+            Prefs.setToken(ctx, s.id, at);
+            if (!rt.isEmpty()) {
+                Prefs.setRefresh(ctx, s.id, rt);
+            }
+            return at;
         } catch (Exception e) {
             return null;
         }

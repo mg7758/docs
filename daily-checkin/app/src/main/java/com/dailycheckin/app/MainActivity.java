@@ -46,6 +46,7 @@ public class MainActivity extends Activity {
     private final ExecutorService pool = Executors.newSingleThreadExecutor();
 
     private EditText etArcaToken, etArcaRefresh, etFuliToken, etFuliRefresh, etHour, etMinute;
+    private EditText etArcaEmail, etArcaPwd, etFuliEmail, etFuliPwd;
     private Switch swArca, swFuli, swMaster;
     private TextView tvArcaStatus, tvFuliStatus, tvNextRun, tvLog;
     private TextView btnRunAll;
@@ -79,6 +80,10 @@ public class MainActivity extends Activity {
     // ---------------- 数据 ----------------
 
     private void loadValues() {
+        etArcaEmail.setText(Prefs.getEmail(this, "arca"));
+        etArcaPwd.setText(Prefs.getPassword(this, "arca"));
+        etFuliEmail.setText(Prefs.getEmail(this, "fuli"));
+        etFuliPwd.setText(Prefs.getPassword(this, "fuli"));
         etArcaToken.setText(Prefs.getToken(this, "arca"));
         etArcaRefresh.setText(Prefs.getRefresh(this, "arca"));
         etFuliToken.setText(Prefs.getToken(this, "fuli"));
@@ -101,10 +106,18 @@ public class MainActivity extends Activity {
     }
 
     private void saveConfig(boolean toast) {
-        Prefs.setToken(this, "arca", clean(etArcaToken.getText().toString()));
-        Prefs.setRefresh(this, "arca", clean(etArcaRefresh.getText().toString()));
-        Prefs.setToken(this, "fuli", clean(etFuliToken.getText().toString()));
-        Prefs.setRefresh(this, "fuli", clean(etFuliRefresh.getText().toString()));
+        Prefs.setEmail(this, "arca", etArcaEmail.getText().toString().trim());
+        Prefs.setPassword(this, "arca", etArcaPwd.getText().toString().trim());
+        Prefs.setEmail(this, "fuli", etFuliEmail.getText().toString().trim());
+        Prefs.setPassword(this, "fuli", etFuliPwd.getText().toString().trim());
+        String arcaToken = clean(etArcaToken.getText().toString());
+        String arcaRefresh = clean(etArcaRefresh.getText().toString());
+        String fuliToken = clean(etFuliToken.getText().toString());
+        String fuliRefresh = clean(etFuliRefresh.getText().toString());
+        if (!arcaToken.isEmpty()) Prefs.setToken(this, "arca", arcaToken);
+        if (!arcaRefresh.isEmpty()) Prefs.setRefresh(this, "arca", arcaRefresh);
+        if (!fuliToken.isEmpty()) Prefs.setToken(this, "fuli", fuliToken);
+        if (!fuliRefresh.isEmpty()) Prefs.setRefresh(this, "fuli", fuliRefresh);
         Prefs.setEnabled(this, "arca", swArca.isChecked());
         Prefs.setEnabled(this, "fuli", swFuli.isChecked());
         Prefs.setMasterEnabled(this, swMaster.isChecked());
@@ -140,7 +153,8 @@ public class MainActivity extends Activity {
             return;
         }
         if (Prefs.getToken(this, "arca").isEmpty() && Prefs.getToken(this, "fuli").isEmpty()
-                && Prefs.getRefresh(this, "arca").isEmpty() && Prefs.getRefresh(this, "fuli").isEmpty()) {
+                && Prefs.getRefresh(this, "arca").isEmpty() && Prefs.getRefresh(this, "fuli").isEmpty()
+                && Prefs.getEmail(this, "arca").isEmpty() && Prefs.getEmail(this, "fuli").isEmpty()) {
             return;
         }
         tvLog.setText("今天还没签到，正在补签…");
@@ -219,6 +233,12 @@ public class MainActivity extends Activity {
     }
 
     private void refreshStatus() {
+        if (etArcaToken.getText().toString().trim().isEmpty()) {
+            etArcaToken.setText(Prefs.getToken(this, "arca"));
+        }
+        if (etFuliToken.getText().toString().trim().isEmpty()) {
+            etFuliToken.setText(Prefs.getToken(this, "fuli"));
+        }
         String a = Prefs.lastResult(this, "arca");
         String f = Prefs.lastResult(this, "fuli");
         tvArcaStatus.setText(a.isEmpty() ? "尚未执行" : a);
@@ -257,8 +277,7 @@ public class MainActivity extends Activity {
         sub.setPadding(0, dp(4), 0, dp(10));
         root.addView(sub);
 
-        TextView guide = text("获取 Token：登录网站后按 F12 → Console，输入 localStorage.getItem('auth_token') 回车，"
-                + "复制引号里的内容；refresh_token 用同样方式获取（可选，用于自动续期）。", 11, 0xFF6B7280, false);
+        TextView guide = text("已内置账号，打开直接点“立即签到”即可。Token 过期会自动用账号密码重新登录，无需手动粘贴。", 11, 0xFF6B7280, false);
         guide.setLineSpacing(dp(3), 1f);
         guide.setBackground(roundBg(ACCENT_BG, 12, 0, 0));
         guide.setPadding(dp(12), dp(10), dp(12), dp(10));
@@ -399,8 +418,30 @@ public class MainActivity extends Activity {
         head.addView(sw);
         card.addView(head);
 
-        card.addView(fieldLabel("auth_token（必填，浏览器 localStorage 里的 auth_token）"));
-        EditText token = tokenField("粘贴 auth_token");
+        card.addView(fieldLabel("账号（邮箱）"));
+        EditText email = tokenField("邮箱");
+        email.setTypeface(Typeface.DEFAULT);
+        email.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_EMAIL_ADDRESS);
+        if ("arca".equals(site.id)) {
+            etArcaEmail = email;
+        } else {
+            etFuliEmail = email;
+        }
+        card.addView(email);
+
+        card.addView(fieldLabel("密码（Token 失效时会自动用它重新登录）"));
+        EditText pwd = tokenField("密码");
+        pwd.setTypeface(Typeface.DEFAULT);
+        pwd.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
+        if ("arca".equals(site.id)) {
+            etArcaPwd = pwd;
+        } else {
+            etFuliPwd = pwd;
+        }
+        card.addView(pwd);
+
+        card.addView(fieldLabel("auth_token（可选，留空则用上面的账号自动登录）"));
+        EditText token = tokenField("留空即可，自动登录后自动填充");
         if ("arca".equals(site.id)) {
             etArcaToken = token;
         } else {
@@ -408,8 +449,8 @@ public class MainActivity extends Activity {
         }
         card.addView(token);
 
-        card.addView(fieldLabel("refresh_token（建议填写，用于自动续期）"));
-        EditText refresh = tokenField("粘贴 refresh_token");
+        card.addView(fieldLabel("refresh_token（可选，自动保存，用于续期）"));
+        EditText refresh = tokenField("留空即可");
         if ("arca".equals(site.id)) {
             etArcaRefresh = refresh;
         } else {

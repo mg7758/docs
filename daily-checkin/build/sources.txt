@@ -2,6 +2,7 @@
 /workspace/daily-checkin/app/src/main/java/com/dailycheckin/app/BootReceiver.java
 /workspace/daily-checkin/app/src/main/java/com/dailycheckin/app/MainActivity.java
 /workspace/daily-checkin/app/src/main/java/com/dailycheckin/app/Notifier.java
+/workspace/daily-checkin/app/src/main/java/com/dailycheckin/app/Baked.java
 /workspace/daily-checkin/app/src/main/java/com/dailycheckin/app/Prefs.java
 /workspace/daily-checkin/app/src/main/java/com/dailycheckin/app/CheckinEngine.java
 /workspace/daily-checkin/app/src/main/java/com/dailycheckin/app/AlarmReceiver.java
