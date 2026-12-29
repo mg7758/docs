@@ -1,4 +1,4 @@
-# 原车语音 dex 改造说明（v7 · 2026-12-29）
+# 原车语音 dex 改造说明（v8 · 2026-12-29）
 
 > 本文件随 dex 一起交付，用于记录“改了哪些类、哪些方法、为什么改、怎么验证”。
 > 下次接手时先读这里，再动 dex，不要从零重做。
@@ -8,12 +8,12 @@
 | 项 | 值 |
 |---|---|
 | 文件名 | `classes.dex` |
-| 大小 | 2,027,212 字节 |
+| 大小 | 2,031,552 字节 |
 | DEX 版本 | 035（单 dex） |
-| MD5 | `fb27ecfad105e7a65ee0782c6d6bbc2b` |
+| MD5 | `d03fe74ee665a0cdcb222610e0d906ff` |
 | 基线 | 车辆实测可用的 v5 dex（2,026,832 字节，`oil-dex v5`） |
-| 类数量 | 1919（与基线完全一致，只增字段/方法，不增类） |
-| 方法数 | 15382（基线 15379，+3：`muteTone`、`isToneMuted`、`switchToResultState`） |
+| 类数量 | 1920（基线 1919，+1：`AppLauncher`） |
+| 方法数 | 15399（基线 15379，+20：静音/状态切换 3 个 + AppLauncher 17 个） |
 | 字段数 | 8403（基线 8402，+1：`oilMuteUntil`） |
 | 构建方式 | **apktool 2.12.1 反编译/回编 + build-tools 34**（严禁用 baksmali/smali 2.5.2 全量重编，见第 6 节） |
 
@@ -121,3 +121,38 @@ tone suppressed                       ← v6 提示音被压住
 验证要点：说“烤鸭怎么制作”→ 日志应出现
 `question without car skill -> web` → `speech state -> resultHandle (web)` → `tone suppressed` → `speak started`，
 且**没有** `error state code=10007`，播报不再被打断，界面不转圈。
+
+## 9. v8 变更：语音打开任意已安装应用
+
+新增类 `com.iflytek.autofly.oil.AppLauncher`（不依赖原车类，只用 Android framework），在
+`OilQuery.onFinalResult()` 最前面调用 `AppLauncher.tryOpen(text)`，返回 true 就吞掉原车派发。
+
+### 配置文件（用户可自己改）
+路径：**`/sdcard/carvoice_apps.txt`**（不存在时首次使用会自动生成模板）
+
+格式（`#` 开头为注释，一行一条，`=` 左边可以写多个触发词用逗号分隔）：
+```
+re管理器,re,re文件管理器=com.speedsoftware.rootexplorer
+长安广播,长安汽车radio=com.changan.radio
+高德地图=com.autonavi.amapauto
+QQ音乐=com.tencent.qqmusic
+```
+包名查询：`adb shell pm list packages | grep 关键字`。
+改完保存即可，下次说话就生效（不缓存、每次现读）。
+
+### 匹配顺序
+1. 配置文件：触发词**完全相同** → 2. 配置文件：触发词被包含（≥2 字）→ 3. 内置默认表（re管理器 / 长安广播）→
+4. 系统里已安装应用的**应用名**（label）相同 → 5. 应用名互相包含 → 6. 包名相同 / 包名末段相同。
+
+### 触发规则
+- 句子里必须出现 `打开/启动/运行/进入/开启/开一下/帮我开/给我开`；
+- 目标词去掉“软件、应用、程序、APP、一下、吧…”等尾巴；
+- 命中车控词（空调、车窗、天窗、座椅、蓝牙、wifi、热点、音量、导航、电话、收音机、大灯、雨刮…）时**不接管**，交还原车；
+- 真正启动成功才吞掉原车；找不到/启动失败会返回 false，仍由原车回“不支持此功能”（不会静默失败）。
+- 启动方式：`getLaunchIntentForPackage`，为空时退回 `ACTION_MAIN + CATEGORY_LAUNCHER + setPackage`，均带 `FLAG_ACTIVITY_NEW_TASK`。
+
+### 已知限制
+- 中文应用名完全靠 label 匹配，若车机上应用名与你说法差异大（例如“长安汽车radio”实际 label 是“Radio”），请直接写进配置文件按别名打开；
+- 内置的 `com.changan.radio` 是推测包名，实际操作请以 `pm list packages` 查到的真实包名写入配置文件；
+- 本次 `AppLauncher` 未写日志（避免与 `OilQuery.L` 的日志文件句柄耦合），排障靠“原车是否仍回不支持此功能”判断；
+  若后续要日志，可在 `tryOpen()` 各返回点加 `OilQuery.L("app: ...")`（同包可直接调用）。
