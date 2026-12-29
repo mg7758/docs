@@ -1,4 +1,4 @@
-# 原车语音 dex 改造说明（v8 · 2026-12-29）
+# 原车语音 dex 改造说明（v9 · 2026-12-29）
 
 > 本文件随 dex 一起交付，用于记录“改了哪些类、哪些方法、为什么改、怎么验证”。
 > 下次接手时先读这里，再动 dex，不要从零重做。
@@ -8,9 +8,9 @@
 | 项 | 值 |
 |---|---|
 | 文件名 | `classes.dex` |
-| 大小 | 2,031,552 字节 |
+| 大小 | 2,031,592 字节 |
 | DEX 版本 | 035（单 dex） |
-| MD5 | `d03fe74ee665a0cdcb222610e0d906ff` |
+| MD5 | `c7ebe3d5608e495a6e66245263463340` |
 | 基线 | 车辆实测可用的 v5 dex（2,026,832 字节，`oil-dex v5`） |
 | 类数量 | 1920（基线 1919，+1：`AppLauncher`） |
 | 方法数 | 15399（基线 15379，+20：静音/状态切换 3 个 + AppLauncher 17 个） |
@@ -156,3 +156,26 @@ QQ音乐=com.tencent.qqmusic
 - 内置的 `com.changan.radio` 是推测包名，实际操作请以 `pm list packages` 查到的真实包名写入配置文件；
 - 本次 `AppLauncher` 未写日志（避免与 `OilQuery.L` 的日志文件句柄耦合），排障靠“原车是否仍回不支持此功能”判断；
   若后续要日志，可在 `tryOpen()` 各返回点加 `OilQuery.L("app: ...")`（同包可直接调用）。
+
+## 10. v9 变更：打开应用后仍转圈 / 仍弹 sorry
+
+现象：应用已经打开了，语音界面还在转圈搜索，随后弹 `sorry，没有听懂您说了什么`，打断体验。
+
+日志证据（v8）：
+```
+16:18:35 final result: 打开文件管理器。
+16:18:45 error state code=10007
+16:18:45 no-result error without fresh question (age=57518)
+```
+两个问题：
+1. `AppLauncher.tryOpen()` 成功后只是 `return true` 吞掉派发，**没有切语音状态**：状态机仍停在识别态 → 转圈、麦克风继续采集 → 产生 `10007`；
+2. `onErrorState()` 的问句有效期只有 **20 秒**，而原车对“打开xx”往往十几秒后才报错，于是 `age=57518` 直接放行 → 播 sorry。
+
+改动（全部在 smali 层，未改 AppLauncher）：
+- `onFinalResult()` 的打开成功分支：`sput answeredQuestion = 当前句子` → `muteTone()` → `switchToResultState()` → 日志 `app opened`，再 `return true`。
+  这样该句后续的 `10007` 会走“already answered”分支被吞掉，不再弹 sorry。
+- `onErrorState()` 的有效期常量 `const-wide/16 0x4e20`（20s）→ `const-wide/32 0x1d4c0`（120s），覆盖原车“打开xx”报错的延迟。
+- VERSION → `oil-dex v9`。
+
+验证：说“打开re管理器”→ 应用打开，界面停止转圈、**不弹 sorry**，日志出现 `app opened`。
+若仍弹 sorry，请把 `error state code=` 与 `age=` 那两行发我（说明还有更晚的报错路径，需要继续放宽或换拦截点）。
