@@ -1,0 +1,103 @@
+# 原车语音 dex 改造说明（v6 · 2026-12-29）
+
+> 本文件随 dex 一起交付，用于记录“改了哪些类、哪些方法、为什么改、怎么验证”。
+> 下次接手时先读这里，再动 dex，不要从零重做。
+
+## 0. 交付物信息
+
+| 项 | 值 |
+|---|---|
+| 文件名 | `classes.dex` |
+| 大小 | 2,027,048 字节 |
+| DEX 版本 | 035（单 dex） |
+| MD5 | `00d886f408f52649a5c75fdca66604c2` |
+| 基线 | 车辆实测可用的 v5 dex（2,026,832 字节，`oil-dex v5`） |
+| 类数量 | 1919（与基线完全一致，只增字段/方法，不增类） |
+| 方法数 | 15381（基线 15379，+2：`muteTone`、`isToneMuted`） |
+| 字段数 | 8403（基线 8402，+1：`oilMuteUntil`） |
+| 构建方式 | **apktool 2.12.1 反编译/回编 + build-tools 34**（严禁用 baksmali/smali 2.5.2 全量重编，见第 6 节） |
+
+替换方式：把原车 `com.iflytek.cutefly.speechclient` 安装包里的 `classes.dex` 换成此文件，重新签名安装。
+
+## 1. 设计原则
+
+- **只改原车语音 dex**，不打包 APK、不引入任何第三方库、不读配置文件、不依赖智谱/GLM/本地 TTS 引擎。
+- 所有新增逻辑都在 `com.iflytek.autofly.oil.OilQuery` 这一个类里（v2 起新增，v3~v6 只在其上迭代）。
+- 对原车的介入全部是“识别结果 / 播报 / 错误态 / 提示音”四个咽喉点的**前置拦截**，命中就接管，不命中就 `return` 回原流程，行为与原车一致。
+- 所有接管代码都在 `try/catch(Throwable)` 内（`isToneMuted`/`muteTone` 除外，它们只读写一个静态 long，不可能抛异常）。
+
+## 2. 注入点清单（v6 全量）
+
+| # | 类·方法 | 调用 | 作用 |
+|---|---|---|---|
+| 1 | `BusinessProcessor$3.handleMessage`（what=5 分支） | `OilQuery.onFinalResult(String)` | 最终识别文本入口。命中“油价”→ 走油价流程并吞掉后续派发；是问句且非导航/车控 → 直接联网回答并吞掉派发（**不再打开地图搜附近**） |
+| 2 | `BusinessProcessor$3.handleMessage`（what=4 分支） | `OilQuery.onSpeechError(int)` | 记录识别错误码到文件日志 |
+| 3 | `SpeechResultHandleState.onResult` | `OilQuery.onStateResult(String)` | 兜底拦截点（识别结果进结果态时） |
+| 4 | `SpeechErrorState.enterErrorState(Message)` | `OilQuery.onErrorState(Object)` | 原车判定“没结果/听不懂”时接管，改为联网回答；返回 true 时直接 return，跳��原车“没听清”提示 |
+| 5 | `nv.a(SystemTip,SpeechTtsListener,J)` | `OilQuery.onSpeakTip(SystemTip)` | 播报前检查：短句且含“没听清/不知道…”类措辞 → 吞掉原播报，改联网回答 |
+| 6 | `nv.b(SystemTip,SpeechTtsListener,J)` | 同上 | 立即播报版本，同上 |
+| 7 | `SpeechActivity.onCreate` | `OilQuery.boot()` | 打印 `boot: oil-dex vN ...`，用于确认新 dex 已生效 |
+| 8 | `nw.a(I)` / `nw.b(I)` / `nw.c(I)` | `OilQuery.isToneMuted()` | **v6 新增**。我方接管后 25 秒内，原车提示音（等待音/没结果音）直接 return，不再和我们的人声叠在一起 |
+
+> `nv` 是全 dex 唯一创建 `TtsHandlerListener` 的类，所有 TTS 都经 `nv.a`/`nv.b`；`nw` 是提示音播放器（`c(I)`=提示音、`a(I)`=等待音、`b(I)`=另一提示音）。
+
+## 3. OilQuery 关键方法（改逻辑时看这里）
+
+| 方法 | 作用 |
+|---|---|
+| `onFinalResult(String)` | 总入口：先 `handle()` 判油价，再 `shouldWebAnswer()` 判问句联网，否则交还原车；非问句再挂 5 秒兜底 |
+| `handle(String)` | 油价判定（`isOilQuery`），命中后切状态、显示“正在查询油价”、起线程 `work()` |
+| `work(String)` | 线程体：`locate()` 定位 → `queryCity`/`queryProvince` 抓 `xiaoxiongyouhao.com` → 失败则 `search()` 网络兜底 → `showAndSpeak()` 显示+播报 |
+| `locate(String)` | 地点优先级：问句里的地名（`headBefore`+`provinceOf`）> 平台定位 `PlatformClientHelper.onGetLocation()` 的经纬度 > 离线城市表 `CITY_DB`（292 城，就近匹配）> IP 定位 > 默认北京 |
+| `shouldWebAnswer(String)` | `isQuestionLike()` 且不含 `KEEP_LOCAL_WORDS`（导航/车控/天气/音乐/电话…）→ 联网 |
+| `startWeb(String)` | 联网问答：置 `webRunning`、调用 `muteTone()`（v6）、显示“正在联网查询”、起线程 `webAnswer()` |
+| `webAnswer(String)` | `search()` 取答案 → `showAndSpeak()`，结束后清 `webRunning` |
+| `search(String)` | 先百度（解析 `<!--s-text-->` 正文，跳过“大全/概览”列表标题），备用 Bing；**不用搜狗 https**（车机 OpenSSL 握手失败） |
+| `onErrorState(Object)` | 原车错误态接管；`isNoResultError(int)` 排除没说话/网络/服务忙等错误码 |
+| `onSpeakTip(SystemTip)` | 播报短语接管，限 40 字以内（防止劫持笑话等长答案） |
+| `scheduleFallback(String)` | 问句 5 秒内原车没播报任何内容 → 联网兜底 |
+| `muteTone()` / `isToneMuted()` | **v6 新增**。`elapsedRealtime()+25000` 写入 `oilMuteUntil`；`nw` 三入口据此静音 |
+| `L(String)` / `writeLine()` | 文件日志，写 `/sdcard/oil_query.log`（失败依次退到其它路径，首行打印实际路径） |
+
+常量：`CITY_DB`（城市坐标表）、`PROVINCES`（省市名表）、`KEEP_LOCAL_WORDS`（交还原车的词）、`NO_RESULT_WORDS`（“答不上来”措辞）、`NOT_NO_RESULT`（不算“没结果”的错误码）。
+
+## 4. 行为规则
+
+1. **油价**：`查油价` → 定位（问句带地名则用地名）→ 抓油价网 → 车窗显示 + 原车 TTS 播报 → 播完 `SpeechTts_Exit` 自动关窗。
+2. **问句**：`什么/怎么/为什么/哪里/多少/吗…` 且不含导航与车控词 → 联网回答，**不打开地图**。
+3. **交还原车**：含 `导航/带我去/怎么走/回家/回公司/附近/加油站/天气/空调/电话/音乐/新闻…` 一律原车处理。
+4. **原车答不上来**：错误态（非网络/非没说话）或短句“没听清”→ 改为联网回答。
+5. **提示音**：我方接管后 25 秒内静音（v6）。
+
+## 5. 日志与验证
+
+日志文件：`/sdcard/oil_query.log`（也打印 logcat，TAG=`OilQuery`）。
+
+关键行：
+```
+boot: oil-dex v6 ...                  ← 新 dex 已生效
+final result: <识别文本>
+matched oil query: ...                ← 命中油价
+question without car skill -> web: ... ← 问句联网（不会开地图）
+keep local (hit 导航): ...            ← 交还原车
+error state code=...                  ← 原车判定的错误码
+car geo lng=.. lat=.. / geo city=惠州  ← 定位来源
+explicit place city=深圳              ← 使用问句里的地名
+city price 惠州市 7.77/8.26/7.46      ← 抓到价格
+web answer: ...                       ← 网络答案
+tone suppressed                       ← v6 提示音被压住
+```
+验证：说“查油价”“深圳油价”“烧鹅怎么制作”“导航去惠州南站”“今天天气怎么样”，对照上面日志行与车机表现。
+
+## 6. 踩坑记录（重要）
+
+- **闪退事故**：v5 之后曾用 `baksmali/smali 2.5.2` 全量反编译再回编，产物装车闪退。原因认定为该链路对本 dex（多注解/复杂类）重建不忠实。**必须用 apktool 2.12.1 + build-tools 34** 走“容器 apk → 反编译 → 改 smali → 回编 → 取 classes.dex”。
+- 只取回编产物里的 `classes.dex`，manifest/resources 用不到，不影响原车。
+- 容器 apk 做法：`aapt2 link` 生成最小 manifest apk，再把待改的 `classes.dex` 用 zip 塞进 apk 根目录。
+- 注入 smali 时的寄存器：新代码放在 `.prologue` 之后、`monitor-enter` 之前；确认 `p0` 对应寄存器不被 `move-result` 覆盖，必要时加 `.locals`。
+- 城市表是离线表（292 个地级市），不要把定位依赖 IP——车机蜂窝网出口常在别的省，会把惠州判成苏州。
+- 联网搜索不要用搜狗 https（老 OpenSSL 握手失败）；Bing 的 http 会 301 到 https 且不可跟随，只作备用。
+
+## 7. 回滚
+
+把原车备份的 `classes.dex` 换回去重新签名安装即可；本改造不写任何持久化配置（除日志文件），卸载/覆盖无残留。
