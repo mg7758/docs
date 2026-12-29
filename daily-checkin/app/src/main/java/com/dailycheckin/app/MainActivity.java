@@ -241,7 +241,7 @@ public class MainActivity extends Activity {
 
     // ---------------- UI ----------------
 
-    private LinearLayout buildUi() {
+    private View buildUi() {
         ScrollView scroll = new ScrollView(this);
         scroll.setFillViewport(true);
         scroll.setBackgroundColor(0xFFF3F4F6);
@@ -368,7 +368,7 @@ public class MainActivity extends Activity {
         logCard.addView(tvLog);
         root.addView(logCard);
 
-        return root;
+        return scroll;
     }
 
     private LinearLayout siteCard(CheckinEngine.Site site) {
