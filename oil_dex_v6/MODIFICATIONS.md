@@ -1,4 +1,4 @@
-# 原车语音 dex 改造说明（v6 · 2026-12-29）
+# 原车语音 dex 改造说明（v7 · 2026-12-29）
 
 > 本文件随 dex 一起交付，用于记录“改了哪些类、哪些方法、为什么改、怎么验证”。
 > 下次接手时先读这里，再动 dex，不要从零重做。
@@ -8,12 +8,12 @@
 | 项 | 值 |
 |---|---|
 | 文件名 | `classes.dex` |
-| 大小 | 2,027,048 字节 |
+| 大小 | 2,027,212 字节 |
 | DEX 版本 | 035（单 dex） |
-| MD5 | `00d886f408f52649a5c75fdca66604c2` |
+| MD5 | `fb27ecfad105e7a65ee0782c6d6bbc2b` |
 | 基线 | 车辆实测可用的 v5 dex（2,026,832 字节，`oil-dex v5`） |
 | 类数量 | 1919（与基线完全一致，只增字段/方法，不增类） |
-| 方法数 | 15381（基线 15379，+2：`muteTone`、`isToneMuted`） |
+| 方法数 | 15382（基线 15379，+3：`muteTone`、`isToneMuted`、`switchToResultState`） |
 | 字段数 | 8403（基线 8402，+1：`oilMuteUntil`） |
 | 构建方式 | **apktool 2.12.1 反编译/回编 + build-tools 34**（严禁用 baksmali/smali 2.5.2 全量重编，见第 6 节） |
 
@@ -101,3 +101,23 @@ tone suppressed                       ← v6 提示音被压住
 ## 7. 回滚
 
 把原车备份的 `classes.dex` 换回去重新签名安装即可；本改造不写任何持久化配置（除日志文件），卸载/覆盖无残留。
+
+## 8. v7 变更（针对“联网播报时还有背景音/搜索圈/被 sorry 打断”）
+
+现象：联网回答时底下仍有搜索圈、有提示音，像两路并行；播报没说完就弹出 `sorry，没有听懂您说了什么`，把播报打断。
+
+根因（两条）：
+1. **联网路径没有切换语音状态**。油价路径在 `handle()` 里做过
+   `BusinessProcessor.getInstance().setCurrentSpeechState(getSpeechResultHandleState())`（日志 `speech state -> resultHandle`），所以油价播报正常；
+   而 `startWeb()` 只显示 tip 就直接播报，状态机仍停在“识别/等待”态 → 界面转圈、麦克风还在采集 → 把我们播报的人声当成用户输入 → 产生 `error state code=10007`。
+2. **“已答过”分支把原车放行了**。`onErrorState()` / `onSpeakTip()` 里 `q.equals(answeredQuestion)` 时原本 `return false`（交还原车），于是原车播 `sorry…` 并抢占 TTS，打断我们的答案。
+
+改动：
+- 新增 `OilQuery.switchToResultState()`：`BusinessProcessor` 取 `getSpeechResultHandleState()` 并 `setCurrentSpeechState(...)`，整体 try/catch 吞异常，日志 `speech state -> resultHandle (web)`。
+- `startWeb()` 里在 `muteTone()` 之后调用 `switchToResultState()`（联网路径从此与油价路径一致：停圈、停麦、进入结果态）。
+- `onErrorState()` 与 `onSpeakTip()` 的 `already answered` 分支：`return false` 改为 `return true`（同一句话已答过，原车的“没听懂”一律吞掉，不再插话）。
+- VERSION 改为 `oil-dex v7 (2026-12-29)`，日志首行/`boot:` 行可直接确认版本。
+
+验证要点：说“烤鸭怎么制作”→ 日志应出现
+`question without car skill -> web` → `speech state -> resultHandle (web)` → `tone suppressed` → `speak started`，
+且**没有** `error state code=10007`，播报不再被打断，界面不转圈。
