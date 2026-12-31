@@ -1,0 +1,10 @@
+# 语音打开应用映射（每行一条，改完保存即可，无需重启）
+# 格式：语音词1,语音词2=包名
+# 包名可用 adb shell pm list packages 查看
+
+文件管理器,re,re文件管理器=com.speedsoftware.rootexplorer
+长安广播,长安汽车radio=com.edog.car
+
+# 下面按需补充，例如：
+高德地图=com.autonavi.amapauto
+# QQ音乐=com.tencent.qqmusic
