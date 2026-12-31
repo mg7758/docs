@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/regist_finish_title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Vspp_regist_title" />
+    <TextView android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="68.0px" android:text="@string/vspp_regist_finish_desc" style="@style/Vspp_item" />
+    <Button android:id="@id/vspp_finish_confirm_btn" android:background="@drawable/vspp_confirm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="112.0px" />
+</LinearLayout>

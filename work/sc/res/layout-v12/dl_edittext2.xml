@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+        <Button android:textSize="35.0px" android:textColor="@color/white" android:id="@id/dl_cancel" android:background="@drawable/btn_dialog" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dialog_cancel" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/dialog_text_bg" android:layout_width="550.0px" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip">
+            <EditText android:textSize="35.0px" android:textColor="@color/white" android:id="@id/dl_text2" android:background="@null" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:maxLines="1" android:singleLine="true" android:layout_weight="1.0" android:imeOptions="actionGo" android:textCursorDrawable="@drawable/edit_indicator" />
+            <Button android:id="@id/dl_clear" android:background="@drawable/dialog_delete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0px" />
+        </LinearLayout>
+        <Button android:textSize="35.0px" android:textColor="@color/white" android:id="@id/dl_ok" android:background="@drawable/btn_dialog" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dialog_ok" />
+    </LinearLayout>
+</RelativeLayout>

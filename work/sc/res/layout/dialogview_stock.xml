@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="25.0px" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="right" android:tag="skin:dialog_right:background" android:background="@drawable/dialog_right_night" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="80.0px">
+        <TextView android:id="@id/dialog_activity_text_question" android:tag="skin:DialogAsk:style" android:paddingLeft="22.0px" android:paddingTop="12.0px" android:paddingRight="35.0px" android:paddingBottom="12.0px" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="科大讯飞的股票" style="@style/DialogAsk_night" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0px">
+        <RelativeLayout android:gravity="center_vertical" android:layout_gravity="left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0px">
+            <LinearLayout android:gravity="center_vertical" android:id="@id/dialog_result" android:tag="skin:dialog_left:background" android:background="@drawable/dialog_left_night" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/WordDialogAnswer" />
+            <LinearLayout android:gravity="right|center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="50.0px" android:layout_below="@id/dialog_result" android:layout_alignRight="@id/dialog_result">
+                <TextView android:id="@id/stock_data_from" android:tag="skin:DataFrom:style" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="25.0px" android:text="数据由xx提供" style="@style/DataFrom_night" />
+                <TextView android:tag="skin:DataFrom:style" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/stock_refresh_time" style="@style/DataFrom_night" />
+                <TextView android:id="@id/stock_data_time" android:tag="skin:DataFrom:style" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:text="2016-4-19 12:00" style="@style/DataFrom_night" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

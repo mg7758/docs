@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#ff000000</color>
+    <color name="color_breath_lamp">#ff00b7ee</color>
+    <color name="common_color">#ffc8c8c8</color>
+    <color name="contactview_call_count">#fffefefe</color>
+    <color name="contactview_call_name">#fffefefe</color>
+    <color name="contactview_call_number">#ff7a7a8f</color>
+    <color name="contactview_call_title">#ff7a7a8d</color>
+    <color name="divider_color_day">#ffffffff</color>
+    <color name="divider_color_night">#ff62656c</color>
+    <color name="gradient_color_blue">#ff52acff</color>
+    <color name="gradient_color_tip">#ff55f5ff</color>
+    <color name="gradient_color_yellow_bottom">#ffffb39a</color>
+    <color name="gradient_color_yellow_top">#fffee875</color>
+    <color name="gradient_price_bottom">#ff14bfff</color>
+    <color name="gradient_price_top">#ff2e6a94</color>
+    <color name="ivwprompt">#ff7a7a8f</color>
+    <color name="mapview_poi_address">#ff7a7a88</color>
+    <color name="menu_bgcolor_day">#00000000</color>
+    <color name="menu_bgcolor_night">#7f000000</color>
+    <color name="menu_color_blue">#ff52acff</color>
+    <color name="menu_color_yellow">#fffee875</color>
+    <color name="red">#ffff0000</color>
+    <color name="speech_micbelow_rawtextview_color">#ffa9a9b7</color>
+    <color name="stock_down_bottom">#ff11c105</color>
+    <color name="stock_down_top">#ff9ffd34</color>
+    <color name="stock_rise_bottom">#ffd50202</color>
+    <color name="stock_rise_top">#fff01213</color>
+    <color name="ticketview_title">#fffefefe</color>
+    <color name="tipview_normolerror_text">#ff0770dd</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#ffffffff</color>
+</resources>

@@ -1,0 +1,17 @@
+version: 2.12.1
+apkFileName: a885f34a-121f-49cb-826d-b1ab5cb9422d_SpeechClient_NLP_S301.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 11
+packageInfo:
+  forcedPackageId: 127
+versionInfo:
+  versionCode: 16
+  versionName: 3.0.1023.1025
+doNotCompress:
+- arsc
+- jet
+- mp4
+- png

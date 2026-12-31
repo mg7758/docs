@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/contact_bg_call" android:background="@drawable/contact_d_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="240.0px">
+        <TextView android:textStyle="bold" android:gravity="center" android:id="@id/contact_top_name_call" android:layout_width="216.0px" android:layout_height="wrap_content" android:text="讯飞" android:singleLine="true" android:layout_weight="4.0" style="@style/WordContactHuge" />
+        <TextView android:gravity="center|bottom" android:id="@id/contact_real_name_call" android:layout_width="216.0px" android:layout_height="wrap_content" android:text="讯飞" android:singleLine="true" android:layout_weight="1.0" style="@style/WordContactMiddle" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="100.0dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="60.0dip">
+        <ImageView android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="2.0px" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/contact_call_item" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <FrameLayout android:layout_width="70.0px" android:layout_height="wrap_content">
+                <TextView android:gravity="left" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1" style="@style/ItemNumber" />
+            </FrameLayout>
+            <TextView android:textStyle="bold" android:gravity="left|center" android:id="@id/contactview_call_number" android:tag="skin:ContactNumberGray:style" android:layout_width="0.0px" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="5.0" style="@style/ContactNameWhite" />
+        </LinearLayout>
+        <ImageView android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="2.0px" />
+    </LinearLayout>
+</LinearLayout>

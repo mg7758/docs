@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/common_bg_day" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/setting_main_container" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:layout_width="180.0px" android:layout_height="fill_parent" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <ScrollView android:id="@id/setting_content_scroll" android:layout_width="1200.0px" android:layout_height="fill_parent">
+                <LinearLayout android:orientation="vertical" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <RelativeLayout android:paddingLeft="68.0px" android:paddingRight="110.0px" android:layout_width="fill_parent" android:layout_height="146.0px">
+                            <TextView android:gravity="center_vertical" android:id="@id/setting_tv_11" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/setting_wakeup" style="@style/SettingTextLeft" />
+                            <TextView android:id="@id/setting_tv_12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="@string/setting_wakeup_desc" android:layout_toRightOf="@id/setting_tv_11" android:layout_alignBaseline="@id/setting_tv_11" android:layout_alignParentTop="true" android:alpha="0.7" style="@style/SettingTextMiddle" />
+                            <com.iflytek.autofly.ui.view.common.SwitchButtonView android:id="@id/setting_iv_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitCenter" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                        </RelativeLayout>
+                        <ImageView android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                        <RelativeLayout android:paddingLeft="68.0px" android:paddingRight="110.0px" android:layout_width="fill_parent" android:layout_height="146.0px">
+                            <TextView android:gravity="center_vertical" android:id="@id/setting_tv_201" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/setting_personal_wakeup" style="@style/SettingTextLeft" />
+                            <TextView android:id="@id/setting_tv_202" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="@string/setting_personal_null" android:layout_toRightOf="@id/setting_tv_201" android:layout_alignBaseline="@id/setting_tv_201" android:layout_alignParentTop="true" android:alpha="0.7" style="@style/SettingTextMiddle" />
+                            <Button android:textSize="34.0px" android:textColor="#ffffffff" android:gravity="center" android:id="@id/edit_personal_btn" android:background="@drawable/btn_personal" android:paddingLeft="15.0px" android:paddingTop="10.0px" android:paddingRight="15.0px" android:paddingBottom="10.0px" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_personal_edit" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                            <Button android:textSize="34.0px" android:textColor="#ffffffff" android:gravity="center" android:id="@id/reset_personal_btn" android:background="@drawable/btn_personal" android:paddingLeft="15.0px" android:paddingTop="10.0px" android:paddingRight="15.0px" android:paddingBottom="10.0px" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="30.0px" android:text="@string/setting_personal_clear" android:layout_toLeftOf="@id/edit_personal_btn" android:layout_centerVertical="true" />
+                        </RelativeLayout>
+                        <ImageView android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                        <RelativeLayout android:id="@id/setting_oneshot_layout" android:paddingLeft="68.0px" android:paddingRight="110.0px" android:layout_width="fill_parent" android:layout_height="146.0px">
+                            <TextView android:gravity="center_vertical" android:id="@id/setting_tv_21" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/setting_wakeup_sr" style="@style/SettingTextLeft" />
+                            <TextView android:id="@id/setting_tv_22" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="@string/setting_wakeup_sr_desc" android:layout_toRightOf="@id/setting_tv_21" android:layout_alignBaseline="@id/setting_tv_21" android:layout_alignParentTop="true" android:alpha="0.7" style="@style/SettingTextMiddle" />
+                            <com.iflytek.autofly.ui.view.common.SwitchButtonView android:id="@id/setting_iv_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                        </RelativeLayout>
+                        <ImageView android:id="@id/setting_oneshot_layout_image" android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                        <RelativeLayout android:paddingLeft="68.0px" android:paddingRight="110.0px" android:layout_width="fill_parent" android:layout_height="146.0px">
+                            <TextView android:gravity="center_vertical" android:id="@id/setting_tv_31" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/setting_wakeorder" style="@style/SettingTextLeft" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="@string/setting_wakeorder_desc" android:layout_toRightOf="@id/setting_tv_31" android:layout_alignBaseline="@id/setting_tv_31" android:layout_alignParentTop="true" android:alpha="0.7" style="@style/SettingTextMiddle" />
+                            <com.iflytek.autofly.ui.view.common.SwitchButtonView android:id="@id/setting_iv_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                        </RelativeLayout>
+                        <ImageView android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                        <RelativeLayout android:paddingLeft="68.0px" android:paddingRight="110.0px" android:layout_width="fill_parent" android:layout_height="146.0px">
+                            <TextView android:gravity="center_vertical" android:id="@id/setting_tv_41" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/setting_multiinteract" style="@style/SettingTextLeft" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="@string/setting_multiinteract_desc" android:layout_toRightOf="@id/setting_tv_41" android:layout_alignBaseline="@id/setting_tv_41" android:layout_alignParentTop="true" android:alpha="0.7" style="@style/SettingTextMiddle" />
+                            <com.iflytek.autofly.ui.view.common.SwitchButtonView android:id="@id/setting_iv_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                        </RelativeLayout>
+                        <ImageView android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                        <RelativeLayout android:paddingLeft="68.0px" android:paddingRight="110.0px" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="146.0px">
+                            <TextView android:gravity="center_vertical" android:id="@id/setting_tv_101" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/setting_vspp" style="@style/SettingTextLeft" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="@string/setting_vspp_desc" android:layout_toRightOf="@id/setting_tv_101" android:layout_alignBaseline="@id/setting_tv_101" android:layout_alignParentTop="true" android:alpha="0.7" style="@style/SettingTextMiddle" />
+                            <com.iflytek.autofly.ui.view.common.SwitchButtonView android:id="@id/setting_iv_101" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                        </RelativeLayout>
+                        <ImageView android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                        <RelativeLayout android:id="@id/setting_container_9" android:paddingLeft="68.0px" android:paddingRight="110.0px" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="146.0px">
+                            <TextView android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/setting_main_keyword" android:layout_alignParentLeft="true" android:layout_centerVertical="true" style="@style/SettingTextLeft" />
+                            <ImageView android:id="@id/setting_keyword_array" android:layout_width="35.0dip" android:layout_height="35.0dip" android:src="@drawable/setting_arrow_right" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                            <com.iflytek.autofly.ui.view.common.SwitchButtonView android:id="@id/setting_keyword_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0px" android:layout_toLeftOf="@id/setting_keyword_array" android:layout_centerVertical="true" />
+                        </RelativeLayout>
+                        <ImageView android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+                        <RelativeLayout android:id="@id/keyword_container" android:paddingLeft="68.0px" android:paddingRight="110.0px" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="146.0px">
+                            <TextView android:gravity="center_vertical" android:id="@id/setting_tv_keyword" android:layout_width="wrap_content" android:layout_height="fill_parent" style="@style/SettingTextLeft" />
+                            <Button android:textSize="29.0px" android:textColor="#ffffffff" android:id="@id/keyword_reset" android:background="@drawable/btn_setting_default_night" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_keyword_reset" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                        </RelativeLayout>
+                        <RelativeLayout android:id="@id/setting_container_5" android:paddingLeft="68.0px" android:paddingRight="110.0px" android:layout_width="fill_parent" android:layout_height="146.0px">
+                            <TextView android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/setting_speaker" android:layout_alignParentLeft="true" android:layout_centerVertical="true" style="@style/SettingTextLeft" />
+                            <ImageView android:id="@id/setting_iv_5" android:layout_width="35.0dip" android:layout_height="35.0dip" android:src="@drawable/setting_arrow_right" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                            <TextView android:gravity="center_vertical" android:id="@id/setting_tv_52" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="20.0px" android:text="佳佳" android:layout_toLeftOf="@id/setting_iv_5" android:layout_centerVertical="true" style="@style/SettingTextValue" />
+                        </RelativeLayout>
+                        <ImageView android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+                        <ListView android:id="@id/setperson_list" android:background="@color/transparent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:listSelector="@color/transparent" android:cacheColorHint="@color/transparent" android:divider="@drawable/help_divider" android:dividerHeight="1.0px" />
+                        <ImageView android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                        <RelativeLayout android:id="@id/setting_container_8" android:paddingLeft="68.0px" android:paddingRight="110.0px" android:layout_width="fill_parent" android:layout_height="146.0px">
+                            <TextView android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/setting_experience" android:layout_alignParentLeft="true" android:layout_centerVertical="true" style="@style/SettingTextLeft" />
+                            <ImageView android:id="@id/setting_iv_8" android:layout_width="35.0dip" android:layout_height="35.0dip" android:src="@drawable/setting_arrow_right" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                            <TextView android:gravity="center_vertical" android:id="@id/setting_tv_82" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="20.0px" android:text="新手" android:layout_toLeftOf="@id/setting_iv_8" android:layout_centerVertical="true" style="@style/SettingTextValue" />
+                        </RelativeLayout>
+                        <ImageView android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+                        <ListView android:id="@id/setexperience_list" android:background="@color/transparent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:listSelector="@color/transparent" android:cacheColorHint="@color/transparent" android:divider="@drawable/help_divider" android:dividerHeight="1.0px" />
+                        <RelativeLayout android:id="@id/setting_container_mv_set" android:paddingLeft="68.0px" android:paddingRight="110.0px" android:layout_width="fill_parent" android:layout_height="146.0px">
+                            <TextView android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="唤醒词高级设置" android:layout_alignParentLeft="true" android:layout_centerVertical="true" style="@style/SettingTextLeft" />
+                            <ImageView android:layout_width="35.0dip" android:layout_height="35.0dip" android:src="@drawable/setting_arrow_right" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                        </RelativeLayout>
+                        <ImageView android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+                    </LinearLayout>
+                    <ImageView android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="146.0px">
+                        <Button android:id="@id/subsetting_btn" android:tag="skin:WordGrayMiddle:style" android:background="#00000000" android:layout_width="50.0dip" android:layout_height="50.0dip" android:text="" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" style="@style/WordGrayMiddle" />
+                        <Button android:textSize="42.0px" android:textColor="#ffffffff" android:id="@id/default_setting_btn" android:background="@drawable/btn_setting_default_night" android:paddingLeft="10.0px" android:paddingRight="10.0px" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_btn_default" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:gravity="center" android:orientation="vertical" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <Button android:textSize="42.0px" android:textColor="#ffffffff" android:background="@drawable/btn_setting_default_night" android:paddingLeft="5.0px" android:paddingRight="5.0px" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="开启声纹注册" android:layout_centerInParent="true" style="style/WordGrayMiddle" />
+                    </RelativeLayout>
+                </LinearLayout>
+            </ScrollView>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_width="480.0px" android:layout_height="fill_parent" android:layout_marginLeft="30.0px" android:layout_marginRight="30.0px">
+            <TextView android:textSize="42.0px" android:textColor="@color/gradient_color_tip" android:gravity="center" android:id="@id/tip_show_text" android:layout_width="400.0px" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="120.0px" />
+</LinearLayout>

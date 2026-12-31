@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/copy_diaog_bg" android:layout_width="150.0px" android:layout_height="150.0px"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:iflytek="http://schemas.android.com/apk/res-auto">
+    <TextView android:textColor="@color/red" android:gravity="center" android:id="@id/msg_id" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

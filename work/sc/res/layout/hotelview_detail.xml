@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="left|bottom" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="90.0px" android:layout_marginLeft="250.0px" android:layout_marginRight="70.0px">
+        <TextView android:id="@id/hotel_detail_from" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0px" android:text="数据由xxx提供" android:alpha="0.4" style="@style/DataFromBlack" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginLeft="250.0px" android:layout_marginRight="70.0px" android:layout_weight="1.0">
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="285.0px">
+            <LinearLayout android:gravity="left" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent">
+                <ImageView android:id="@id/hotel_detail_img" android:layout_width="420.0px" android:layout_height="260.0px" android:scaleType="centerCrop" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0px" android:layout_height="fill_parent" android:layout_marginLeft="36.0px" android:layout_marginBottom="15.0dip" android:layout_weight="1.0">
+                <TextView android:textStyle="bold" android:gravity="center_vertical" android:id="@id/hotel_detail_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" style="@style/ConsumeDetailTitle" />
+                <LinearLayout android:gravity="left|bottom" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="10.0dip" android:layout_weight="1.0" style="@style/WordWhiteLarge">
+                    <com.iflytek.autofly.ui.view.StarBarView android:id="@id/starBarView1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="40.0px" app:starSize="35.0px" app:starEmpty="@drawable/rating_progress_empty" app:starFill="@drawable/rating_progress" />
+                    <TextView android:gravity="center" android:id="@id/hotel_detail_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="￥268" android:alpha="0.4" style="@style/WordWhiteLarge" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="bottom" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+        </LinearLayout>
+        <ImageView android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0px" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0px" android:layout_weight="4.0">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/hotel_telep" android:layout_width="0.0px" android:layout_height="fill_parent" android:layout_weight="2.0">
+                <ImageView android:layout_width="73.0px" android:layout_height="71.0px" android:src="@drawable/detail_telephone" />
+                <TextView android:id="@id/hotel_detail_telepnumber" android:layout_width="0.0px" android:layout_height="wrap_content" android:layout_marginLeft="20.0px" android:layout_marginRight="20.0px" android:layout_weight="2.0" style="@style/ConsumeDetailPhone" />
+            </LinearLayout>
+            <ImageView android:background="@drawable/detail_divider_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" />
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/hotel_navi" android:layout_width="0.0px" android:layout_height="fill_parent" android:layout_marginLeft="40.0px" android:layout_weight="2.0">
+                <ImageView android:layout_width="73.0px" android:layout_height="74.0px" android:src="@drawable/detail_navi" />
+                <LinearLayout android:gravity="left|center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="20.0px" android:layout_marginRight="30.0px" android:layout_weight="1.0">
+                    <TextView android:id="@id/hotel_detail_address" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="安徽省合肥市高新区望江西路" android:maxLines="2" style="@style/ConsumeDetailPhone" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

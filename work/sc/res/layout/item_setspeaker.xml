@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="70.0px" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:gravity="left" android:layout_gravity="center" android:id="@id/item_speaker_count" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/ItemNumber" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="0.0px" android:layout_height="wrap_content" android:layout_weight="10.0">
+        <TextView android:gravity="center_vertical" android:id="@id/item_speaker_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" android:alpha="0.9" style="@style/MapName" />
+        <ImageView android:layout_gravity="right|center" android:id="@id/speaker_select" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="110.0px" android:src="@drawable/setting_tick" />
+    </LinearLayout>
+</LinearLayout>

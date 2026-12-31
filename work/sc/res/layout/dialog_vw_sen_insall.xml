@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:background="@color/black" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dip" android:src="@drawable/bt_vw_sen_back" />
+        <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="唤醒词高级设置" style="@style/SettingTextLeft" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="4.0">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="95.0dip" android:layout_marginTop="20.0dip" android:text="唤醒词灵敏度" style="@style/SettingTextMiddle" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="100.0dip" android:layout_marginTop="80.0dip" android:layout_marginRight="100.0dip">
+            <TextView android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="要大声说" android:layout_weight="1.0" style="@style/SettingTextMiddle" />
+            <TextView android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="较稳定" android:layout_weight="1.0" style="@style/SettingTextMiddle" />
+            <TextView android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="推荐" android:layout_weight="1.0" style="@style/SettingTextMiddle" />
+            <TextView android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="易唤醒" android:layout_weight="1.0" style="@style/SettingTextMiddle" />
+            <TextView android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="非常活跃" android:layout_weight="1.0" style="@style/SettingTextMiddle" />
+        </LinearLayout>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="100.0dip" android:layout_marginTop="25.0dip" android:layout_marginRight="100.0dip">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/line_vw_sen" android:layout_centerInParent="true" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/bt_highest" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@drawable/bt_vw_sen" android:layout_weight="1.0" />
+                <ImageView android:id="@id/bt_high" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@drawable/bt_vw_sen" android:layout_weight="1.0" />
+                <ImageView android:id="@id/bt_noral" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@drawable/bt_vw_sen" android:layout_weight="1.0" />
+                <ImageView android:id="@id/bt_low" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@drawable/bt_vw_sen" android:layout_weight="1.0" />
+                <ImageView android:id="@id/bt_min" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@drawable/bt_vw_sen" android:layout_weight="1.0" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

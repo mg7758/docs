@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="45.0px"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="70.0px">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="5.0">
+            <TextView android:ellipsize="end" android:id="@id/news_detail_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0px" android:text="习近平：十三五规划尊重经济规律" android:singleLine="true" style="@style/NewsDetailTitleNight" />
+            <RelativeLayout android:id="@id/news_detail_source_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/news_detail_title">
+                <TextView android:id="@id/news_detail_source_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0px" android:text="来源：访问服务" android:alpha="0.4" style="@style/NewsDetailSourceNight" />
+                <ImageView android:id="@id/news_detail_anim_play" android:layout_width="45.0dip" android:layout_height="44.0dip" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <ImageView android:id="@id/news_item_divider" android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="5.0px" android:layout_below="@id/news_detail_source_container" />
+            <ScrollView android:id="@id/news_detail_content_scroll" android:paddingTop="34.0px" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/news_item_divider">
+                <TextView android:id="@id/news_detail_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="大会上，科大讯飞董事长刘庆峰回顾了人工智能诞生整整60年来所经历的两次波峰波谷，对当下的人工智能热潮做出了精彩的评论。在发布环节，刘庆峰发布了建设全新语音交互技术基础上的人工智能时代的人机交互界面——AIUI，以及录音宝、录音笔、讯飞听见网、智学网、E 听说等To C产品，并对“讯飞超脑”2.0版本的近期科研成果进行了精彩介绍和现场演示。科大讯飞高级副总裁、研究院院长胡郁，则在大会上详细讲解了人工智能的科技起源、历史沿革与未来展望，以及科大讯飞产品的技术实现路径" android:lineSpacingMultiplier="1.1" android:marqueeRepeatLimit="1" style="@style/NewsDetailContentNight" />
+            </ScrollView>
+        </RelativeLayout>
+    </LinearLayout>
+</FrameLayout>

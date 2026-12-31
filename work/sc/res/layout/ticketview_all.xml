@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="20.0px">
+        <RelativeLayout android:id="@id/pager_all_group" android:layout_width="fill_parent" android:layout_height="78.0px" android:layout_marginLeft="110.0px" android:layout_marginRight="110.0px">
+            <LinearLayout android:gravity="left|center" android:orientation="horizontal" android:paddingTop="5.0px" android:paddingRight="30.0px" android:paddingBottom="5.0px" android:layout_width="fill_parent" android:layout_height="78.0px">
+                <TextView android:id="@id/data_title_source" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" style="@style/TicketTitleWhite" />
+                <View android:background="@color/common_color" android:layout_width="45.0px" android:layout_height="2.0px" android:layout_marginLeft="5.0px" android:layout_marginRight="5.0px" />
+                <TextView android:id="@id/data_title_dst" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" style="@style/TicketTitleWhite" />
+                <TextView android:id="@id/data_title_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="7.0px" android:text="" android:alpha="0.4" style="@style/TicketTitleTime" />
+                <TextView android:gravity="bottom" android:id="@id/data_data_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="7.0px" android:text="" style="@style/TicketTitleTime" />
+            </LinearLayout>
+            <TextView android:gravity="bottom" android:id="@id/data_title_data_from" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginBottom="20.0px" android:text="" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:alpha="0.4" style="@style/TicketTitleTime" />
+        </RelativeLayout>
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginLeft="110.0px" android:layout_marginRight="110.0px" android:layout_weight="1.0">
+            <com.handmark.pulltorefresh.library.PullToRefreshListView android:id="@id/content_list" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@color/transparent" android:cacheColorHint="@color/transparent" android:divider="@drawable/common_divider_day" />
+        </LinearLayout>
+    </LinearLayout>
+    <ProgressBar android:layout_gravity="center" android:id="@id/loading_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/loading_icon" style="@style/progress_wheel" />
+</FrameLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="300.0px"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="bottom" android:orientation="vertical" android:id="@id/regist_wave_group" android:layout_width="fill_parent" android:layout_height="300.0px">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/voice_left" />
+            <ImageView android:id="@id/waveview_regist" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/voice_right" />
+        </LinearLayout>
+        <ImageView android:layout_width="fill_parent" android:layout_height="wrap_content" android:src="@drawable/voice_bottom" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="center" android:id="@id/waveview_regist_result" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/vspp_wakeup" android:scaleType="fitCenter" android:contentDescription="@string/home_app_name" />
+    <TextView android:layout_gravity="center" android:id="@id/exception_text" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Vspp_title" />
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/view_root" android:background="@drawable/common_bg_day" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <SurfaceView android:layout_gravity="center" android:id="@id/surfaceView" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:id="@id/car_image" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/car_bg" />
+</FrameLayout>

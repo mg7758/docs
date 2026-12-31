@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="activity_horizontal_margin">16.0dip</dimen>
+    <dimen name="activity_vertical_margin">16.0dip</dimen>
+    <dimen name="float_mic_height">86.0px</dimen>
+    <dimen name="float_mic_width">104.0px</dimen>
+    <dimen name="header_footer_left_right_padding">24.0dip</dimen>
+    <dimen name="header_footer_top_bottom_padding">12.0dip</dimen>
+    <dimen name="home_titlebar_layout_height">60.0dip</dimen>
+    <dimen name="image_height_weather1">80.0px</dimen>
+    <dimen name="image_height_weather2">94.0px</dimen>
+    <dimen name="image_width_weather1">80.0px</dimen>
+    <dimen name="image_width_weather2">94.0px</dimen>
+    <dimen name="indicator_corner_radius">12.0dip</dimen>
+    <dimen name="indicator_internal_padding">4.0dip</dimen>
+    <dimen name="indicator_right_padding">10.0dip</dimen>
+</resources>

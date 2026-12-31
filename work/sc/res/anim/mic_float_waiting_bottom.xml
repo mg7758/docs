@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="300" android:drawable="@drawable/parsing_bottom_01" />
+    <item android:duration="300" android:drawable="@drawable/parsing_bottom_02" />
+    <item android:duration="300" android:drawable="@drawable/parsing_bottom_03" />
+    <item android:duration="300" android:drawable="@drawable/parsing_bottom_04" />
+    <item android:duration="300" android:drawable="@drawable/parsing_bottom_05" />
+</animation-list>

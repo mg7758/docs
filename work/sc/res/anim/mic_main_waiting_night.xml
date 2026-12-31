@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="100" android:drawable="@drawable/main_waiting_one_night" />
+    <item android:duration="100" android:drawable="@drawable/main_waiting_two_night" />
+    <item android:duration="100" android:drawable="@drawable/main_waiting_three_night" />
+    <item android:duration="100" android:drawable="@drawable/main_waiting_four_night" />
+    <item android:duration="100" android:drawable="@drawable/main_waiting_five_night" />
+    <item android:duration="100" android:drawable="@drawable/main_waiting_six_night" />
+    <item android:duration="100" android:drawable="@drawable/main_waiting_seven_night" />
+    <item android:duration="100" android:drawable="@drawable/main_waiting_eight_night" />
+    <item android:duration="100" android:drawable="@drawable/main_waiting_nine_night" />
+    <item android:duration="100" android:drawable="@drawable/main_waiting_ten_night" />
+    <item android:duration="100" android:drawable="@drawable/main_waiting_eleve_night" />
+    <item android:duration="100" android:drawable="@drawable/main_waiting_twelve_night" />
+    <item android:duration="100" android:drawable="@drawable/main_waiting_threteen_night" />
+    <item android:duration="100" android:drawable="@drawable/main_waiting_fourteen_night" />
+    <item android:duration="100" android:drawable="@drawable/main_waiting_fiveteen_night" />
+    <item android:duration="100" android:drawable="@drawable/main_waiting_sixteen_night" />
+    <item android:duration="100" android:drawable="@drawable/main_waiting_seventeen_night" />
+</animation-list>

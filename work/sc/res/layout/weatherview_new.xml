@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="right|center" android:orientation="vertical" android:layout_width="0.0px" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <TextView android:gravity="center" android:layout_gravity="center" android:id="@id/weather_temp_current" android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_marginLeft="100.0px" android:text="25" android:layout_weight="1.0" style="@style/WeatherTemperatureLarge_night" />
+        <RelativeLayout android:id="@id/weather_temp_two" android:layout_width="250.0px" android:layout_height="wrap_content" android:layout_marginRight="96.0px">
+            <TextView android:id="@id/temp_lowest" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" style="@style/WeatherTemperatureSmall_night" />
+            <TextView android:id="@id/temp_highest" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" style="@style/WeatherTemperatureSmall_night" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0px">
+            <TextView android:id="@id/weather_date" android:tag="skin:WeatherDate:style" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="120.0px" android:text="2015.06.23" style="@style/WeatherDate_day" />
+            <TextView android:id="@id/weather_day" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="(今天)" android:alpha="0.4" style="@style/WeatherDate_small" />
+            <TextView android:id="@id/weather_city" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="60.0px" android:text="合肥" style="@style/WeatherDate_day" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:background="@drawable/weather_line" android:layout_width="1.0px" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0px" android:layout_height="fill_parent" android:layout_marginLeft="56.0px" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="0.0px" android:layout_marginTop="40.0px" android:layout_weight="1.0">
+            <ImageView android:id="@id/image_weather" android:background="@drawable/forecast_sunny" android:layout_width="@dimen/image_width_weather1" android:layout_height="@dimen/image_height_weather1" />
+            <TextView android:gravity="left|bottom" android:id="@id/weather_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0px" android:text="大雨转多云" style="@style/WeatherDesc_day" />
+        </LinearLayout>
+        <LinearLayout android:gravity="bottom" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="0.0px" android:layout_weight="1.0">
+            <TextView android:gravity="left" android:id="@id/weather_wind" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0px" android:text="西北风3-4级" style="@style/WeatherDesc_day" />
+            <TextView android:gravity="left" android:id="@id/weather_air" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0px" android:text="空气质量优" style="@style/WeatherDesc_day" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

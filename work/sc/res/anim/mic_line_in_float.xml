@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="80" android:drawable="@drawable/linein_float_07" />
+    <item android:duration="80" android:drawable="@drawable/linein_float_10" />
+    <item android:duration="80" android:drawable="@drawable/linein_float_13" />
+    <item android:duration="80" android:drawable="@drawable/linein_float_16" />
+    <item android:duration="80" android:drawable="@drawable/linein_float_19" />
+    <item android:duration="80" android:drawable="@drawable/linein_float_22" />
+    <item android:duration="80" android:drawable="@drawable/linein_float_25" />
+    <item android:duration="80" android:drawable="@drawable/linein_float_28" />
+    <item android:duration="80" android:drawable="@drawable/linein_float_31" />
+    <item android:duration="80" android:drawable="@drawable/linein_float_34" />
+    <item android:duration="80" android:drawable="@drawable/linein_float_37" />
+    <item android:duration="80" android:drawable="@drawable/linein_float_40" />
+    <item android:duration="80" android:drawable="@drawable/linein_float_43" />
+    <item android:duration="80" android:drawable="@drawable/linein_float_46" />
+    <item android:duration="80" android:drawable="@drawable/linein_float_52" />
+    <item android:duration="80" android:drawable="@drawable/linein_float_58" />
+</animation-list>
