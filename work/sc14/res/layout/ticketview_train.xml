@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.iflytek.autofly.ui.view.common.PagerView android:layout_gravity="center_vertical" android:id="@id/train_pager" android:layout_width="fill_parent" android:layout_height="wrap_content" app:left_space="180" app:right_space="0" />
+    <Button android:textSize="30.0px" android:textColor="#ffffffff" android:layout_gravity="center|bottom" android:id="@id/loadmore_btn" android:background="@drawable/btn_setting_default_night" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="点击显示全部" />
+</FrameLayout>

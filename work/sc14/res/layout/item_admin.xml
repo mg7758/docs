@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="100.0px"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/vspp_head" />
+    <TextView android:id="@id/vspp_username" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="32.0px" android:text="张亚洲" android:layout_weight="2.0" style="@style/Vspp_item" />
+    <ImageView android:id="@id/vspp_status_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/vspp_off" />
+    <TextView android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0px" android:text="@string/vspp_tip" android:layout_weight="2.0" style="@style/Vspp_item" />
+    <ImageView android:id="@id/vspp_edit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/vspp_setting" />
+    <TextView android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0px" android:text="@string/vspp_edit" android:layout_weight="1.0" style="@style/Vspp_item" />
+</LinearLayout>

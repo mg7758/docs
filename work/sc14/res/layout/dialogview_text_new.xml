@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/dialog_activity_text_question" android:paddingLeft="30.0px" android:paddingRight="30.0px" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="156.0px" android:text="你好" style="@style/DialogAsk_day" />
+    <TextView android:gravity="center_vertical" android:id="@id/dialog_activity_text_answer" android:paddingLeft="70.0px" android:paddingRight="70.0px" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="70.0px" android:text="认识你真开心" style="@style/DialogAnswer_day" />
+</LinearLayout>

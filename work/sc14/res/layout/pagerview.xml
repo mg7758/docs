@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/group_left" android:layout_width="20.0dip" android:layout_height="fill_parent" />
+    <FrameLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/pager_list_container" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="6.0">
+        <RelativeLayout android:id="@id/pager_title_group" android:layout_width="fill_parent" android:layout_height="78.0px" android:layout_marginLeft="70.0px">
+            <LinearLayout android:gravity="left|center" android:orientation="horizontal" android:paddingTop="5.0px" android:paddingRight="30.0px" android:paddingBottom="5.0px" android:layout_width="fill_parent" android:layout_height="78.0px">
+                <TextView android:id="@id/pager_title_source" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="北京" style="@style/TicketTitleWhite" />
+                <View android:background="@color/common_color" android:layout_width="45.0px" android:layout_height="2.0px" android:layout_marginLeft="5.0px" android:layout_marginRight="5.0px" />
+                <TextView android:id="@id/pager_title_dst" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="上海" style="@style/TicketTitleWhite" />
+                <TextView android:id="@id/pager_title_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="7.0px" android:text="2月12日" android:alpha="0.4" style="@style/TicketTitleTime" />
+                <TextView android:id="@id/pager_data_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="7.0px" android:text="共x趟" style="@style/TicketTitleTime" />
+            </LinearLayout>
+            <TextView android:gravity="bottom" android:id="@id/pager_title_data_from" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginBottom="20.0px" android:text="数据由xx提供" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:alpha="0.4" style="@style/TicketTitleTime" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/container_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ListView android:id="@id/pager_listview" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:listSelector="@color/transparent" android:cacheColorHint="@color/transparent" android:divider="@drawable/common_divider_day" />
+        </LinearLayout>
+    </FrameLayout>
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/pager_btn_group" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0px">
+        <ImageView android:layout_gravity="right" android:id="@id/pager_btnprevious" android:padding="10.0dip" android:layout_width="56.0dip" android:layout_height="56.0dip" android:src="@drawable/btn_pager_up_day" />
+        <ImageView android:layout_gravity="center_horizontal" android:background="@drawable/page_size_line" android:layout_width="wrap_content" android:layout_height="80.0px" />
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/pager_pagetext" android:background="@drawable/page_size_bg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:gravity="center_horizontal" android:id="@id/pager_page_up" android:tag="skin:PagerText:style" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1" style="@style/PagerText_night" />
+            <TextView android:gravity="center_horizontal" android:id="@id/pager_page_down" android:tag="skin:PagerText:style" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1" style="@style/PagerText_night" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center_horizontal" android:background="@drawable/page_size_line" android:layout_width="wrap_content" android:layout_height="180.0px" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/pager_btnnext" android:padding="10.0dip" android:layout_width="56.0dip" android:layout_height="56.0dip" android:src="@drawable/btn_pager_down_day" />
+    </LinearLayout>
+</LinearLayout>

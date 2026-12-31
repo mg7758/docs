@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="left" android:layout_gravity="center" android:id="@id/item_count" android:visibility="gone" android:layout_width="100.0px" android:layout_height="wrap_content" android:singleLine="true" style="@style/ItemNumberAll" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="0.6">
+        <TextView android:gravity="left|center" android:id="@id/train_start_time" android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_marginTop="20.0px" android:text="08:10" android:layout_weight="1.0" style="@style/TrainStartTime" />
+        <TextView android:gravity="left|center" android:id="@id/train_end_time" android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_marginBottom="20.0px" android:text="08:10" android:layout_weight="1.0" android:alpha="0.4" style="@style/TrainEndTime" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0px" android:src="@drawable/station_tag" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+                <TextView android:gravity="left|center" android:id="@id/train_start_station" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginTop="20.0px" android:text="合肥" android:singleLine="true" style="@style/TrainStartTime" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+                <TextView android:gravity="left|center" android:id="@id/train_end_station" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginBottom="20.0px" android:text="合肥" android:singleLine="true" android:alpha="0.4" style="@style/TrainEndTime" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="28.0px" android:layout_weight="0.8">
+        <TextView android:gravity="left|center" android:id="@id/train_number" android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_marginTop="20.0px" android:text="G2612" android:singleLine="true" android:layout_weight="1.0" style="@style/TrainStartTime" />
+        <TextView android:gravity="left|center" android:id="@id/train_total_time" android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_marginBottom="20.0px" android:text="4小时15分" android:singleLine="true" android:layout_weight="1.0" android:alpha="0.4" style="@style/TrainEndTime" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/train_price_group" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginRight="20.0px" android:layout_weight="1.0">
+        <TextView android:gravity="right|center" android:id="@id/train_price" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="20.0px" android:text="￥459.5" android:singleLine="true" android:layout_weight="1.0" style="@style/TrainpriceWhite" />
+        <TextView android:gravity="right|center" android:id="@id/train_seat2" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginBottom="20.0px" android:text="二等座" android:layout_weight="1.0" android:alpha="0.4" style="@style/TrainEndTime" />
+    </LinearLayout>
+</LinearLayout>

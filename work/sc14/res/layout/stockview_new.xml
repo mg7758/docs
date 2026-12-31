@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0px">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/stock_refresh_time" android:alpha="0.4" style="@style/StockDataTime" />
+        <TextView android:gravity="right|center" android:id="@id/stock_refresh_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.4" style="@style/StockDataTime" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="80.0px">
+        <TextView android:id="@id/stock_company_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="科大讯飞" style="@style/StockName" />
+        <TextView android:id="@id/stock_code" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="( 002230 )" android:alpha="0.4" style="@style/StockDataTime" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="52.0px">
+        <TextView android:id="@id/stock_point" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="88.888" style="@style/StockRiseLarge" />
+        <RelativeLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="20.0px">
+            <TextView android:id="@id/stock_point_change_percent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-10.08%" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" style="@style/StockRiseSmall" />
+            <TextView android:gravity="bottom" android:id="@id/stock_point_change" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-10.08" android:layout_above="@id/stock_point_change_percent" android:layout_alignParentLeft="true" style="@style/StockRiseSmall" />
+            <TextView android:id="@id/stock_stop" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/stock_stop" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" style="@style/StockStopSmall" />
+        </RelativeLayout>
+    </LinearLayout>
+    <ImageView android:layout_gravity="center_horizontal" android:background="@drawable/common_divider_day" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0px" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0px">
+        <LinearLayout android:gravity="right" android:orientation="vertical" android:layout_width="0.0px" android:layout_height="wrap_content" android:layout_weight="2.0">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/stock_start_price" android:alpha="0.4" style="@style/StockDetail_normal" />
+            <TextView android:id="@id/stock_start_price" android:tag="skin:StockDetail:style" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="80.080" style="@style/StockDetail_night" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingLeft="35.0px" android:layout_width="0.0px" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/stock_end_price" android:alpha="0.4" style="@style/StockDetail_normal" />
+            <TextView android:id="@id/stock_end_price" android:tag="skin:StockDetail:style" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="80.080" style="@style/StockDetail_night" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingRight="35.0px" android:layout_width="0.0px" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/stock_highest_price" android:alpha="0.4" style="@style/StockDetail_normal" />
+            <TextView android:id="@id/stock_highest_price" android:tag="skin:StockDetail:style" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="80.080" style="@style/StockDetail_night" />
+        </LinearLayout>
+        <LinearLayout android:gravity="left" android:orientation="vertical" android:layout_width="0.0px" android:layout_height="wrap_content" android:layout_weight="2.0">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/stock_lowest_price" android:alpha="0.4" style="@style/StockDetail_normal" />
+            <TextView android:id="@id/stock_lowest_price" android:tag="skin:StockDetail:style" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="80.080" style="@style/StockDetail_night" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

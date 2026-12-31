@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/speech_float_bg_day" android:layout_width="wrap_content" android:layout_height="fill_parent" android:baselineAligned="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="right|center" android:layout_width="wrap_content" android:layout_height="fill_parent">
+        <ImageView android:gravity="center_horizontal" android:id="@id/close_btn" android:paddingLeft="30.0px" android:paddingRight="30.0px" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/back_btn_bg" android:scaleType="centerInside" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="right|center" android:visibility="gone" android:layout_width="0.0px" android:layout_height="fill_parent" android:layout_weight="10.0">
+        <TextView android:gravity="right|center" android:layout_gravity="right|center" android:id="@id/speech_micbelow_rawtextview" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" style="@style/WordWhiteMiddle" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/speech_mic_linear" android:layout_width="0.0px" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    <LinearLayout android:gravity="center" android:layout_gravity="left|center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:gravity="center_horizontal" android:id="@id/speech_set_image" android:paddingLeft="30.0px" android:paddingRight="30.0px" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/set_button_selector" android:scaleType="centerInside" />
+    </LinearLayout>
+</LinearLayout>

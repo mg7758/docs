@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/normol_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0px" android:layout_weight="1.0">
+        <ImageView android:gravity="center_horizontal" android:id="@id/subsettingclose_btn" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="40.0dip" android:src="@drawable/back_btn_bg" android:scaleType="centerInside" />
+        <ImageView android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="20.0dip" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" android:src="@drawable/item_divider_vertical" android:scaleType="centerInside" />
+        <TextView android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="20.0dip" android:text="@string/subsetting_title" style="@style/WordWhiteMiddle" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="0.0px" android:layout_marginLeft="40.0dip" android:layout_weight="7.0">
+        <CheckBox android:id="@id/subsetting_timelog" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/subsetting_timelog" style="@style/WordWhiteSmall" />
+        <CheckBox android:id="@id/subsetting_resultlog" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/subsetting_resultlog" style="@style/WordWhiteSmall" />
+        <CheckBox android:id="@id/subsetting_cloundeng" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/subsetting_cloundeng" style="@style/WordWhiteSmall" />
+        <CheckBox android:id="@id/subsetting_localeng" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/subsetting_localeng" style="@style/WordWhiteSmall" />
+        <CheckBox android:id="@id/subsetting_batchtest" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/subsetting_batchtest" style="@style/WordWhiteSmall" />
+        <CheckBox android:id="@id/subsetting_ivwrecordtest" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/subsetting_ivwrecordtest" style="@style/WordWhiteSmall" />
+        <CheckBox android:id="@id/subsetting_screenfloat" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/subsetting_screen" style="@style/WordWhiteSmall" />
+        <CheckBox android:id="@id/subsetting_skinchange" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/subsetting_skinchange" style="@style/WordWhiteSmall" />
+        <CheckBox android:id="@id/subsetting_ivwsr" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/subsetting_ivwsr" style="@style/WordWhiteSmall" />
+    </LinearLayout>
+    <LinearLayout android:gravity="right|center" android:orientation="vertical" android:background="@drawable/ivwtitle_bg" android:layout_width="fill_parent" android:layout_height="0.0px" android:layout_weight="1.0">
+        <TextView android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="40.0dip" android:text="讯飞语音沟通无限" style="style/WordGrayMiddle" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/common_bg_day" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <SurfaceView android:layout_gravity="center" android:id="@id/surfaceView_anim" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:id="@id/speech_bottom_bar" android:layout_width="fill_parent" android:layout_height="100.0px">
+        <ImageView android:id="@id/btn_close" android:paddingLeft="30.0px" android:paddingRight="30.0px" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_close" android:layout_alignParentLeft="true" />
+        <ImageView android:id="@id/btn_setting" android:paddingLeft="30.0px" android:paddingRight="30.0px" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_setting" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center|bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="300.0px">
+        <TextView android:gravity="center" android:layout_gravity="center" android:id="@id/speech_micbelow_rawtextview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="150.0dip" android:layout_marginRight="150.0dip" style="@style/SpeechClient_Text" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/speech_mic_linear" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.iflytek.autofly.ui.view.WaveViewSpeech android:id="@id/dialog_speechview" android:layout_width="fill_parent" android:layout_height="300.0px" />
+    </LinearLayout>
+</FrameLayout>

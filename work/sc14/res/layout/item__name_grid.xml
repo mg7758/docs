@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/contact_bg" android:background="@drawable/contact_d_bg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textStyle="bold" android:gravity="center" android:id="@id/contact_top_name" android:layout_width="216.0px" android:layout_height="wrap_content" android:text="讯飞" android:singleLine="true" android:layout_weight="4.0" style="@style/WordContactHuge" />
+        <TextView android:gravity="center|bottom" android:id="@id/contact_real_name" android:layout_width="216.0px" android:layout_height="wrap_content" android:text="讯飞" android:singleLine="true" android:layout_weight="1.0" style="@style/WordContactMiddle" />
+    </LinearLayout>
+    <TextView android:gravity="center" android:layout_gravity="center" android:id="@id/item_contact_name_number" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0px" style="@style/ItemNumber" />
+</LinearLayout>

@@ -1,0 +1,732 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AnimTitle">
+        <item name="android:textSize">60.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="ConsumeDetailAddress">
+        <item name="android:textSize">25.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="ConsumeDetailContact">
+        <item name="android:textSize">35.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="ConsumeDetailDesc_day">
+        <item name="android:textSize">26.0px</item>
+        <item name="android:textColor">#ff797a75</item>
+    </style>
+    <style name="ConsumeDetailDesc_night">
+        <item name="android:textSize">26.0px</item>
+        <item name="android:textColor">#ffbbbcbd</item>
+    </style>
+    <style name="ConsumeDetailDistance">
+        <item name="android:textSize">25.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="ConsumeDetailPhone">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="ConsumeDetailScoreTag">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="ConsumeDetailScore_day">
+        <item name="android:textSize">47.0px</item>
+        <item name="android:textColor">#fff7f740</item>
+    </style>
+    <style name="ConsumeDetailScore_night">
+        <item name="android:textSize">47.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="ConsumeDetailTitle">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="ConsumeDistance">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="ConsumeSubTitle">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="ConsumeSubTitle_night">
+        <item name="android:textSize">20.0px</item>
+        <item name="android:textColor">#ff797a75</item>
+    </style>
+    <style name="ConsumeTitle">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="ConsumeTitle_night">
+        <item name="android:textSize">27.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="ContactNameWhite">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="ContactNumberGray_day">
+        <item name="android:textSize">32.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="ContactNumberGray_night">
+        <item name="android:textSize">32.0px</item>
+        <item name="android:textColor">#ff999da0</item>
+    </style>
+    <style name="CustomAlertDialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+    </style>
+    <style name="DataFrom">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="DataFromBlack">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="DataFromBlack_night">
+        <item name="android:textSize">23.0px</item>
+        <item name="android:textColor">#ff62666f</item>
+    </style>
+    <style name="DataFrom_night">
+        <item name="android:textSize">22.0px</item>
+        <item name="android:textColor">#ff62666f</item>
+    </style>
+    <style name="DialogAnswer_day">
+        <item name="android:textSize">56.0px</item>
+        <item name="android:textColor">#ff55f5ff</item>
+    </style>
+    <style name="DialogAnswer_night">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="DialogAsk_day">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="DialogAsk_night">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ff1b1b1b</item>
+    </style>
+    <style name="DistanceSmall_day">
+        <item name="android:textSize">22.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="DistanceSmall_night">
+        <item name="android:textSize">22.0px</item>
+        <item name="android:textColor">#ff7a7a88</item>
+    </style>
+    <style name="FlightEnd_day">
+        <item name="android:textSize">21.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="FlightEnd_night">
+        <item name="android:textSize">21.0px</item>
+        <item name="android:textColor">#ff93969c</item>
+    </style>
+    <style name="FlightNumber">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="FlightNumber_night">
+        <item name="android:textSize">25.0px</item>
+        <item name="android:textColor">#ff93969c</item>
+    </style>
+    <style name="FlightPrice">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffdf5244</item>
+    </style>
+    <style name="FlightSeat_day">
+        <item name="android:textSize">19.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="FlightSeat_night">
+        <item name="android:textSize">19.0px</item>
+        <item name="android:textColor">#ff7a7a88</item>
+    </style>
+    <style name="FlightStartWhite">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="FloatClient_Text">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textColor">#ff55f5ff</item>
+    </style>
+    <style name="HelpDetailWhite">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ff55f5ff</item>
+    </style>
+    <style name="HelpTextTitle">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="ItemNumber">
+        <item name="android:textSize">66.0px</item>
+        <item name="android:textColor">#ff55f5ff</item>
+    </style>
+    <style name="ItemNumberAll">
+        <item name="android:textSize">45.0px</item>
+        <item name="android:textColor">#ff55f5ff</item>
+    </style>
+    <style name="ItemNumber_night">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="MapDistanceName">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="MapDistance_day">
+        <item name="android:textSize">20.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="MapDistance_night">
+        <item name="android:textSize">20.0px</item>
+        <item name="android:textColor">#ff7a7a88</item>
+    </style>
+    <style name="MapName">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="MapName_night">
+        <item name="android:textSize">31.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="MapSubName">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="MapSubName_night">
+        <item name="android:textSize">22.0px</item>
+        <item name="android:textColor">#ff7a7a88</item>
+    </style>
+    <style name="NewsDetailContentNight">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+        <item name="android:lineSpacingMultiplier">1.1</item>
+    </style>
+    <style name="NewsDetailSourceNight">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="NewsDetailTitleNight">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="NewsListTitleNight">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="NewsListTitleNumber">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ff4fa2ff</item>
+    </style>
+    <style name="NoTitleDialog" parent="@android:style/Theme.Light.NoTitleBar.Fullscreen">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+    <style name="PagerText_day">
+        <item name="android:textSize">32.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="PagerText_night">
+        <item name="android:textSize">32.0px</item>
+        <item name="android:textColor">#ff999da0</item>
+    </style>
+    <style name="Pm25Item_day">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="Pm25Item_day_small">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="Pm25Item_night">
+        <item name="android:textSize">25.0px</item>
+        <item name="android:textColor">#ffa6a8aa</item>
+    </style>
+    <style name="Pm25Item_value_day">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="Pm25Title_day">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="Pm25Title_day_big">
+        <item name="android:textSize">66.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="Pm25Title_night">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="PriceSmall_day">
+        <item name="android:textSize">22.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+        <item name="android:alpha">0.7</item>
+    </style>
+    <style name="PriceSmall_night">
+        <item name="android:textSize">22.0px</item>
+        <item name="android:textColor">#ffbababa</item>
+    </style>
+    <style name="ProgressBar_Browser_Loading_Progress" parent="@android:style/Widget.ProgressBar.Horizontal">
+        <item name="android:maxHeight">3.0dip</item>
+        <item name="android:indeterminateOnly">false</item>
+        <item name="android:minHeight">3.0dip</item>
+    </style>
+    <style name="ScoreTitle">
+        <item name="android:textSize">22.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="SettingTextLeft">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="SettingTextLeft_night">
+        <item name="android:textSize">27.0px</item>
+        <item name="android:textColor">#ffc9d1e3</item>
+    </style>
+    <style name="SettingTextList">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="SettingTextList_night">
+        <item name="android:textSize">29.0px</item>
+        <item name="android:textColor">#ff798ea1</item>
+    </style>
+    <style name="SettingTextMiddle">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+        <item name="android:alpha">0.7</item>
+    </style>
+    <style name="SettingTextMiddle_night">
+        <item name="android:textSize">23.0px</item>
+        <item name="android:textColor">#ffb9baba</item>
+    </style>
+    <style name="SettingTextRight_day">
+        <item name="android:textSize">25.0px</item>
+        <item name="android:textColor">#ffffb39a</item>
+        <item name="android:alpha">0.9</item>
+    </style>
+    <style name="SettingTextRight_night">
+        <item name="android:textSize">25.0px</item>
+        <item name="android:textColor">#ff52acff</item>
+    </style>
+    <style name="SettingTextValue">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="SlidingMenuTextNight">
+        <item name="android:textSize">33.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="SlidingMenuTextTitle_day">
+        <item name="android:textSize">43.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="SlidingMenuTextTitle_night">
+        <item name="android:textSize">43.0px</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#ff52acff</item>
+    </style>
+    <style name="SpeechClient_Text">
+        <item name="android:textSize">50.0px</item>
+        <item name="android:textColor">#ff55f5ff</item>
+    </style>
+    <style name="SpeechDialog" parent="@android:style/Theme.Holo.DialogWhenLarge">
+        <item name="android:windowBackground">@color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Translucent</item>
+    </style>
+    <style name="StockCode_day">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textColor">#ff69696a</item>
+    </style>
+    <style name="StockCode_night">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textColor">#ff95989d</item>
+    </style>
+    <style name="StockDataTime">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="StockDetail_day">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="StockDetail_night">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="StockDetail_normal">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="StockDropLarge">
+        <item name="android:textSize">90.0px</item>
+        <item name="android:textColor">#ff3cd66f</item>
+    </style>
+    <style name="StockDropLarge_night">
+        <item name="android:textSize">100.0px</item>
+        <item name="android:textColor">#ff37d22f</item>
+    </style>
+    <style name="StockDropSmall">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ff3cd66f</item>
+    </style>
+    <style name="StockDropSmall_night">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ff37d22f</item>
+    </style>
+    <style name="StockName">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="StockName_night">
+        <item name="android:textSize">45.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="StockRiseLarge">
+        <item name="android:textSize">90.0px</item>
+        <item name="android:textColor">#ffdf5244</item>
+    </style>
+    <style name="StockRiseLarge_night">
+        <item name="android:textSize">95.0px</item>
+        <item name="android:textColor">#ffff3b30</item>
+    </style>
+    <style name="StockRiseSmall">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ffdf5244</item>
+    </style>
+    <style name="StockRiseSmall_night">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffff3b30</item>
+    </style>
+    <style name="StockStopLarge_day">
+        <item name="android:textSize">87.0px</item>
+        <item name="android:textColor">#ffd4d4d4</item>
+    </style>
+    <style name="StockStopLarge_night">
+        <item name="android:textSize">87.0px</item>
+        <item name="android:textColor">#ffd8d8d8</item>
+    </style>
+    <style name="StockStopSmall">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ffdf5244</item>
+    </style>
+    <style name="StockStopSmall_night">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffd8d8d8</item>
+    </style>
+    <style name="TicketTitleTime">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="TicketTitleWhite">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="TrainEndStation_day">
+        <item name="android:textSize">28.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="TrainEndStation_night">
+        <item name="android:textSize">28.0px</item>
+        <item name="android:textColor">#ffa6a8aa</item>
+    </style>
+    <style name="TrainEndTag_day">
+        <item name="android:textSize">22.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="TrainEndTag_night">
+        <item name="android:textSize">22.0px</item>
+        <item name="android:textColor">#ffa6a8aa</item>
+    </style>
+    <style name="TrainEndTime">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="TrainEndTime_night">
+        <item name="android:textSize">23.0px</item>
+        <item name="android:textColor">#ffa6a8aa</item>
+    </style>
+    <style name="TrainNumberWhite">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="TrainPriceTag_day">
+        <item name="android:textSize">20.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="TrainPriceTag_night">
+        <item name="android:textSize">20.0px</item>
+        <item name="android:textColor">#ff7a7a88</item>
+    </style>
+    <style name="TrainSeat_day">
+        <item name="android:textSize">20.5px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="TrainSeat_night">
+        <item name="android:textSize">20.5px</item>
+        <item name="android:textColor">#ff95989d</item>
+    </style>
+    <style name="TrainStartStation">
+        <item name="android:textSize">28.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="TrainStartTag">
+        <item name="android:textSize">22.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="TrainStartTime">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="TrainTime_day">
+        <item name="android:textSize">22.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="TrainTime_night">
+        <item name="android:textSize">22.0px</item>
+        <item name="android:textColor">#ffa6a8aa</item>
+    </style>
+    <style name="TrainpriceWhite">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffdf5244</item>
+    </style>
+    <style name="Vspp_item">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="Vspp_regist_title">
+        <item name="android:textSize">56.0px</item>
+        <item name="android:textColor">#ff55f5ff</item>
+    </style>
+    <style name="Vspp_title">
+        <item name="android:textSize">46.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="WeatherDate_day">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="WeatherDate_night">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#fffeffff</item>
+    </style>
+    <style name="WeatherDate_small">
+        <item name="android:textSize">30.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="WeatherDay_day">
+        <item name="android:textSize">27.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+        <item name="android:alpha">0.9</item>
+    </style>
+    <style name="WeatherDay_night">
+        <item name="android:textSize">27.0px</item>
+        <item name="android:textColor">#ff909193</item>
+    </style>
+    <style name="WeatherDesc_day">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="WeatherDesc_night">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#fffeffff</item>
+    </style>
+    <style name="WeatherName_day">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textColor">#fffeffff</item>
+    </style>
+    <style name="WeatherName_night">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textColor">#fffeffff</item>
+    </style>
+    <style name="WeatherTemperatureLarge">
+        <item name="android:textSize">200.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="WeatherTemperatureLarge_night">
+        <item name="android:textSize">200.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="WeatherTemperatureMiddle_day">
+        <item name="android:textSize">100.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="WeatherTemperatureSmall_day">
+        <item name="android:textSize">43.0px</item>
+        <item name="android:textColor">#ffd2ffff</item>
+    </style>
+    <style name="WeatherTemperatureSmall_night">
+        <item name="android:textSize">48.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="WordBlueLarge">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ff2e6a94</item>
+    </style>
+    <style name="WordBlueMiddle">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textColor">#ff2e6a94</item>
+    </style>
+    <style name="WordContactHuge">
+        <item name="android:textSize">100.0px</item>
+        <item name="android:textColor">#ff889aab</item>
+    </style>
+    <style name="WordContactMiddle">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ffc8c8c8</item>
+    </style>
+    <style name="WordDialogAnswer">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ff00bcff</item>
+    </style>
+    <style name="WordDialogQuestion">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ff1b1b1b</item>
+    </style>
+    <style name="WordDivider_day">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="WordDivider_night">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ff7a7a88</item>
+    </style>
+    <style name="WordGrayHuge">
+        <item name="android:textSize">40.0px</item>
+        <item name="android:textColor">#ff7a7a88</item>
+    </style>
+    <style name="WordGrayLarge">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ff7a7a88</item>
+    </style>
+    <style name="WordGrayLargest">
+        <item name="android:textSize">118.0px</item>
+        <item name="android:textColor">#ff7a7a88</item>
+    </style>
+    <style name="WordGrayMiddle">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textColor">#ff999da0</item>
+    </style>
+    <style name="WordGrayMiddle_dark">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textColor">#ff000000</item>
+    </style>
+    <style name="WordGrayPrice">
+        <item name="android:textSize">24.0px</item>
+        <item name="android:textColor">#ffbababa</item>
+    </style>
+    <style name="WordGraySmall">
+        <item name="android:textSize">32.0px</item>
+        <item name="android:textColor">#ff69696a</item>
+    </style>
+    <style name="WordGraySmall_dark">
+        <item name="android:textSize">24.0px</item>
+        <item name="android:textColor">#ff000000</item>
+    </style>
+    <style name="WordGrayTiny">
+        <item name="android:textSize">20.0px</item>
+        <item name="android:textColor">#ff7a7a88</item>
+    </style>
+    <style name="WordGreenLargest">
+        <item name="android:textSize">118.0px</item>
+        <item name="android:textColor">#ff11c105</item>
+    </style>
+    <style name="WordGreenMiddle">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textColor">#ff11c105</item>
+    </style>
+    <style name="WordHelpTitle_day">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="WordHelpTitle_night">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="WordPriceLarge_day">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textColor">#fffc4e33</item>
+    </style>
+    <style name="WordPriceLarge_night">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textColor">#fffc4e33</item>
+    </style>
+    <style name="WordRedLargest">
+        <item name="android:textSize">118.0px</item>
+        <item name="android:textColor">#fff01213</item>
+    </style>
+    <style name="WordRedMiddle">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textColor">#fff01213</item>
+    </style>
+    <style name="WordRedTip">
+        <item name="android:textSize">40.0px</item>
+        <item name="android:textColor">#ffff4646</item>
+    </style>
+    <style name="WordWhiteHuge">
+        <item name="android:textSize">42.0px</item>
+        <item name="android:textColor">#ff4fa2ff</item>
+    </style>
+    <style name="WordWhiteLarge">
+        <item name="android:textSize">36.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="WordWhiteLargest">
+        <item name="android:textSize">118.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="WordWhiteMiddle">
+        <item name="android:textSize">34.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="WordWhiteSmall">
+        <item name="android:textSize">24.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="WordWhiteTiny">
+        <item name="android:textSize">20.0px</item>
+        <item name="android:textColor">#ffffffff</item>
+    </style>
+    <style name="dialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@drawable/common_bg_day</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+    <style name="progress_wheel">
+        <item name="android:maxWidth">114.0dip</item>
+        <item name="android:maxHeight">114.0dip</item>
+        <item name="android:indeterminateDrawable">@drawable/music_loading</item>
+        <item name="android:minWidth">114.0dip</item>
+        <item name="android:minHeight">114.0dip</item>
+    </style>
+    <style name="roomRatingBar" parent="@android:style/Widget.RatingBar">
+        <item name="android:progressDrawable">@drawable/ratingbar_drawable</item>
+    </style>
+    <style name="transcutestyle" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+</resources>

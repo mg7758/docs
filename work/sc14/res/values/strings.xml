@@ -1,0 +1,1911 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about">关于语音助理</string>
+    <string name="about_company">科大讯飞 版权所有</string>
+    <string name="about_version">版本：未知</string>
+    <string name="action_cancel_cute">已经取消啦</string>
+    <string name="action_cancel_lively">已经取消啦</string>
+    <string name="action_cancel_normal">已经取消了</string>
+    <string name="action_cancel_rookie">已经取消了，想要重新使用请按语音键或重新唤醒我</string>
+    <string name="action_cancel_veteran">*#tone#*stop</string>
+    <string name="action_navi_error_cute">导航软件连接异常。。。</string>
+    <string name="action_navi_error_lively">导航软件连接异常</string>
+    <string name="action_navi_error_normal">导航软件连接异常</string>
+    <string name="action_navi_error_rookie">导航软件连接异常</string>
+    <string name="action_navi_error_veteran">导航软件连接异常</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_summary_cute">综合评价%s星</string>
+    <string name="action_summary_lively">综合评价%s星</string>
+    <string name="action_summary_normal">综合评价%s星</string>
+    <string name="action_summary_rookie">综合评价%s星</string>
+    <string name="action_summary_veteran">综合评价%s星</string>
+    <string name="avg_price">人均：</string>
+    <string name="btn_cancel">取 消</string>
+    <string name="btn_confirm">确 定</string>
+    <string name="btn_no">否</string>
+    <string name="btn_yes">是</string>
+    <string name="call_not_supportview">"抱歉！
+系统暂不支持此功能"</string>
+    <string name="call_send_not_support">"抱歉！
+系统暂不支持此功能"</string>
+    <string name="cancel">取消</string>
+    <string name="chat_end_text_cute">。这次先聊到这，下次再见！</string>
+    <string name="chat_end_text_lively">。这次先聊到这么多吧，先撤了，拜拜！</string>
+    <string name="chat_end_text_normal">。这次先聊到这，下次再见！</string>
+    <string name="chat_end_text_rookie">。这次先聊到这，下次再见！</string>
+    <string name="chat_end_text_veteran">。这次先聊到这，下次再见！</string>
+    <string name="cmdcate_consume">消费相关</string>
+    <string name="cmdcate_dialog_off">关闭连续对话</string>
+    <string name="cmdcate_dialog_on">开启连续对话</string>
+    <string name="cmdcate_floatview_off">全屏显示</string>
+    <string name="cmdcate_floatview_on">半屏显示</string>
+    <string name="cmdcate_ivw_name">唤醒词查询</string>
+    <string name="cmdcate_ivw_name_defalut">小安</string>
+    <string name="cmdcate_ivw_name_hello">你好</string>
+    <string name="cmdcate_musiccontrol">曲目控制</string>
+    <string name="cmdcate_musicpause">暂停</string>
+    <string name="cmdcate_musicplay">播放</string>
+    <string name="cmdcate_mvw_keyword">唤醒词</string>
+    <string name="cmdcate_news">新闻相关</string>
+    <string name="cmdcate_normolselect">通用选择</string>
+    <string name="cmdcate_open_setting">语音设置</string>
+    <string name="cmdcate_revert_default">恢复默认设置</string>
+    <string name="cmdcate_self_intro">自我介绍</string>
+    <string name="cmdcate_setting">语音设置</string>
+    <string name="cmdcate_skin_auto">自动模式</string>
+    <string name="cmdcate_skin_daytime">白天模式</string>
+    <string name="cmdcate_skin_night">夜晚模式</string>
+    <string name="cmdcate_speaker_alter">切换发音人</string>
+    <string name="cmdcate_speaker_jiajia">发音人嘉嘉</string>
+    <string name="cmdcate_speaker_laoma">发音人老马</string>
+    <string name="cmdcate_speaker_nannan">发音人楠楠</string>
+    <string name="cmdcate_speaker_xiaofeng">发音人小峰</string>
+    <string name="cmdcate_speaker_xiaojie">发音人小洁</string>
+    <string name="cmdcate_speaker_xiaojing">发音人晓婧</string>
+    <string name="cmdcate_speaker_xiaokun">发音人晓坤</string>
+    <string name="cmdcate_speaker_xiaolin">发音人晓琳</string>
+    <string name="cmdcate_speaker_xiaomei">发音人小美</string>
+    <string name="cmdcate_speaker_xiaomeng">发音人小梦</string>
+    <string name="cmdcate_speaker_xiaoqian">发音人小倩</string>
+    <string name="cmdcate_speaker_xiaoqiang">发音人小强</string>
+    <string name="cmdcate_speaker_xiaorong">发音人晓蓉</string>
+    <string name="cmdcate_speaker_xiaoshi">发音人小师</string>
+    <string name="cmdcate_speaker_xiaoxue">发音人小雪</string>
+    <string name="cmdcate_speaker_xiaoyan">发音人小燕</string>
+    <string name="cmdcate_totalcontrol">总体控制</string>
+    <string name="contact_receiver">姓名:</string>
+    <string name="contact_type_phone">电话</string>
+    <string name="contactview_call_ok_cute">好的，即将呼叫%s</string>
+    <string name="contactview_call_ok_lively">好的，呼叫%s咯！</string>
+    <string name="contactview_call_ok_normal">"好的，
+即将呼叫%s"</string>
+    <string name="contactview_call_ok_rookie">好的，即将呼叫%s</string>
+    <string name="contactview_call_ok_veteran">好的</string>
+    <string name="cruise_tip">是否将巡航速度设置为%1$s千米每小时，请确认或取消？</string>
+    <string name="cruise_yes">巡航速度将设置为%1$s千米每小时</string>
+    <string name="custom_global_mainword">你好%s</string>
+    <string name="custom_mic_init_text">点击或说“%s”</string>
+    <string name="custom_setting_wakeup_desc">说“%s”开启录音</string>
+    <string name="custom_setting_wakeup_sr_desc">允许说“%s”直接使用</string>
+    <string name="data_from">数据由%s提供</string>
+    <string name="default_detail_avgPrice_cute">人均：%s元</string>
+    <string name="default_detail_avgPrice_lively">人均：%s元</string>
+    <string name="default_detail_avgPrice_normal">人均：%s元</string>
+    <string name="default_detail_avgPrice_rookie">人均：%s元</string>
+    <string name="default_detail_avgPrice_veteran">人均：%s元</string>
+    <string name="default_detail_categories_cute">类型：</string>
+    <string name="default_detail_categories_lively">类型：</string>
+    <string name="default_detail_categories_normal">类型：</string>
+    <string name="default_detail_categories_rookie">类型：</string>
+    <string name="default_detail_categories_veteran">类型：</string>
+    <string name="default_detail_regions_cute">区域：</string>
+    <string name="default_detail_regions_lively">区域：</string>
+    <string name="default_detail_regions_normal">区域：</string>
+    <string name="default_detail_regions_rookie">区域：</string>
+    <string name="default_detail_regions_veteran">区域：</string>
+    <string name="default_global_mainword">小安你好</string>
+    <string name="default_hoteldetail_nocall_cute">很抱歉，当前酒店没有号码信息</string>
+    <string name="default_hoteldetail_nocall_lively">"很抱歉，
+当前酒店没有号码信息"</string>
+    <string name="default_hoteldetail_nocall_normal">很抱歉，当前酒店没有号码信息</string>
+    <string name="default_hoteldetail_nocall_rookie">很抱歉，当前酒店没有号码信息</string>
+    <string name="default_hoteldetail_nocall_veteran">很抱歉，当前酒店没有号码信息</string>
+    <string name="default_hoteldetail_nonavi_cute">很抱歉，当前酒店没有位置信息</string>
+    <string name="default_hoteldetail_nonavi_lively">"很抱歉，
+当前酒店没有位置信息"</string>
+    <string name="default_hoteldetail_nonavi_normal">很抱歉，当前酒店没有位置信息</string>
+    <string name="default_hoteldetail_nonavi_rookie">很抱歉，当前酒店没有位置信息</string>
+    <string name="default_hoteldetail_nonavi_veteran">很抱歉，当前酒店没有位置信息</string>
+    <string name="default_hoteldetail_startcall_cute">好的，即将呼叫%s</string>
+    <string name="default_hoteldetail_startcall_lively">好的，现在给%s打电话问问</string>
+    <string name="default_hoteldetail_startcall_normal">好的，即将呼叫%s</string>
+    <string name="default_hoteldetail_startcall_rookie">好的，即将呼叫%s</string>
+    <string name="default_hoteldetail_startcall_veteran">好的，即将呼叫%s</string>
+    <string name="default_hoteldetail_startnavi_cute">好的，即将导航到%s</string>
+    <string name="default_hoteldetail_startnavi_lively">好的，准备去%s咯</string>
+    <string name="default_hoteldetail_startnavi_normal">好的，即将导航到%s</string>
+    <string name="default_hoteldetail_startnavi_rookie">好的，即将导航到%s</string>
+    <string name="default_hoteldetail_startnavi_veteran">好的，即将导航到%s</string>
+    <string name="default_mic_init_text">点击或说“小安你好”</string>
+    <string name="default_restaurantdetail_calltip_cute">您可以拨打电话？</string>
+    <string name="default_restaurantdetail_calltip_lively">您可以拨打电话？</string>
+    <string name="default_restaurantdetail_calltip_normal">您可以拨打电话？</string>
+    <string name="default_restaurantdetail_calltip_rookie">您可以拨打电话？</string>
+    <string name="default_restaurantdetail_calltip_veteran">您可以拨打电话？</string>
+    <string name="default_restaurantdetail_navitip_cute">您可以开始导航？</string>
+    <string name="default_restaurantdetail_navitip_lively">您可以开始导航？</string>
+    <string name="default_restaurantdetail_navitip_normal">您可以开始导航？</string>
+    <string name="default_restaurantdetail_navitip_rookie">您可以开始导航？</string>
+    <string name="default_restaurantdetail_navitip_veteran">您可以开始导航？</string>
+    <string name="default_restaurantdetail_nocall_cute">很抱歉，当前美食没有号码信息</string>
+    <string name="default_restaurantdetail_nocall_lively">哎，这个餐厅连电话号码都不给一个，宝宝不开心</string>
+    <string name="default_restaurantdetail_nocall_normal">很抱歉，当前美食没有号码信息</string>
+    <string name="default_restaurantdetail_nocall_rookie">很抱歉，当前美食没有号码信息</string>
+    <string name="default_restaurantdetail_nocall_veteran">很抱歉，当前美食没有号码信息</string>
+    <string name="default_restaurantdetail_nonavi_cute">很抱歉，当前美食没有位置信息</string>
+    <string name="default_restaurantdetail_nonavi_lively">哎，这个餐厅连位置信息都不告诉我们，宝宝不开心</string>
+    <string name="default_restaurantdetail_nonavi_normal">很抱歉，当前美食没有位置信息</string>
+    <string name="default_restaurantdetail_nonavi_rookie">很抱歉，当前美食没有位置信息</string>
+    <string name="default_restaurantdetail_nonavi_veteran">很抱歉，当前美食没有位置信息</string>
+    <string name="default_restaurantdetail_startcall_cute">好的，即将呼叫%s</string>
+    <string name="default_restaurantdetail_startcall_lively">好的，现在给%s打电话问问</string>
+    <string name="default_restaurantdetail_startcall_normal">好的，即将呼叫%s</string>
+    <string name="default_restaurantdetail_startcall_rookie">好的，即将呼叫%s</string>
+    <string name="default_restaurantdetail_startcall_veteran">好的，即将呼叫%s</string>
+    <string name="default_restaurantdetail_startnavi_cute">好的，即将导航到%s</string>
+    <string name="default_restaurantdetail_startnavi_lively">咱们要去%s吃好吃的咯</string>
+    <string name="default_restaurantdetail_startnavi_normal">好的，导航到%s</string>
+    <string name="default_restaurantdetail_startnavi_rookie">好的，导航到%s</string>
+    <string name="default_restaurantdetail_startnavi_veteran">好的，导航到%s</string>
+    <string name="default_restaurantdetail_tip_cute">您想导航直接去还是打电话问一下？</string>
+    <string name="default_restaurantdetail_tip_lively">您想导航直接去还是打电话问一下呢？</string>
+    <string name="default_restaurantdetail_tip_normal">您想导航直接去还是打电话问一下？</string>
+    <string name="default_restaurantdetail_tip_rookie">您想导航直接去还是打电话问一下？</string>
+    <string name="default_restaurantdetail_tip_veteran">导航还是打电话？</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="dialog_carNumber_cute">该城市目前不限行</string>
+    <string name="dialog_carNumber_lively">该城市目前不限行</string>
+    <string name="dialog_carNumber_normal">该城市目前不限行</string>
+    <string name="dialog_carNumber_rookie">该城市目前不限行</string>
+    <string name="dialog_carNumber_veteran">该城市目前不限行</string>
+    <string name="dialog_chepai_1_cute">%1$s:%2$s;</string>
+    <string name="dialog_chepai_1_lively">%1$s:%2$s;</string>
+    <string name="dialog_chepai_1_normal">%1$s:%2$s;</string>
+    <string name="dialog_chepai_1_rookie">%1$s:%2$s;</string>
+    <string name="dialog_chepai_1_veteran">%1$s:%2$s;</string>
+    <string name="dialog_chepai_2_cute">%1$s的车牌为%2$s</string>
+    <string name="dialog_chepai_2_lively">%1$s的车牌为%2$s</string>
+    <string name="dialog_chepai_2_normal">%1$s的车牌为%2$s</string>
+    <string name="dialog_chepai_2_rookie">%1$s的车牌为%2$s</string>
+    <string name="dialog_chepai_2_veteran">%1$s的车牌为%2$s</string>
+    <string name="dialog_chepai_no_result_cute">未查询到该车牌信息</string>
+    <string name="dialog_chepai_no_result_lively">未查询到该车牌信息</string>
+    <string name="dialog_chepai_no_result_normal">未查询到该车牌信息</string>
+    <string name="dialog_chepai_no_result_rookie">未查询到该车牌信息</string>
+    <string name="dialog_chepai_no_result_veteran">未查询到该车牌信息</string>
+    <string name="dialog_holiday_no_result_cute">未查询到相关假期信息</string>
+    <string name="dialog_holiday_no_result_lively">未查询到相关假期信息</string>
+    <string name="dialog_holiday_no_result_normal">未查询到相关假期信息</string>
+    <string name="dialog_holiday_no_result_rookie">未查询到相关假期信息</string>
+    <string name="dialog_holiday_no_result_veteran">未查询到相关假期信息</string>
+    <string name="dialog_holiday_rawText_cute">今年%1$s放%2$s,共%3$s。</string>
+    <string name="dialog_holiday_rawText_lively">今年%1$s放%2$s,共%3$s。</string>
+    <string name="dialog_holiday_rawText_normal">今年%1$s放%2$s,共%3$s。</string>
+    <string name="dialog_holiday_rawText_rookie">今年%1$s放%2$s,共%3$s。</string>
+    <string name="dialog_holiday_rawText_veteran">今年%1$s放%2$s,共%3$s。</string>
+    <string name="dialog_ok">确认</string>
+    <string name="dialog_translate_no_result_cute">没有找到翻译结果</string>
+    <string name="dialog_translate_no_result_lively">没有找到翻译结果</string>
+    <string name="dialog_translate_no_result_normal">没有找到翻译结果</string>
+    <string name="dialog_translate_no_result_rookie">没有找到翻译结果</string>
+    <string name="dialog_translate_no_result_veteran">没有找到翻译结果</string>
+    <string name="distance">距离：</string>
+    <string name="end_recognition_cute">识别已取消！</string>
+    <string name="end_recognition_lively">识别已取消！</string>
+    <string name="end_recognition_normal">识别已取消！</string>
+    <string name="end_recognition_rookie">识别已取消！</string>
+    <string name="end_recognition_veteran">识别已取消！</string>
+    <string name="enginitfaild_cute">语音功能正在准备中，请稍后再试！</string>
+    <string name="enginitfaild_lively">"语音功能正在准备中呢，
+过一会儿再试试吧"</string>
+    <string name="enginitfaild_normal">"语音功能正在准备中，
+请稍后再试！"</string>
+    <string name="enginitfaild_rookie">"语音功能正在准备中，
+暂时无法使用，
+请稍后再试！"</string>
+    <string name="enginitfaild_veteran">语音功能正在准备中</string>
+    <string name="error_detail_next_cute">抱歉，当前已经是最后一条结果</string>
+    <string name="error_detail_next_lively">抱歉，当前已经是最后一条结果</string>
+    <string name="error_detail_next_normal">抱歉，当前已经是最后一条结果</string>
+    <string name="error_detail_next_rookie">抱歉，当前已经是最后一条结果</string>
+    <string name="error_detail_next_veteran">抱歉，当前已经是最后一条结果</string>
+    <string name="error_detail_onlyone_cute">抱歉，当前只有一条结果</string>
+    <string name="error_detail_onlyone_lively">抱歉，当前只有一条结果</string>
+    <string name="error_detail_onlyone_normal">抱歉，当前只有一条结果</string>
+    <string name="error_detail_onlyone_rookie">抱歉，当前只有一条结果</string>
+    <string name="error_detail_onlyone_veteran">抱歉，当前只有一条结果</string>
+    <string name="error_detail_previous_cute">抱歉，当前已经是第一条结果</string>
+    <string name="error_detail_previous_lively">抱歉，当前已经是第一条结果</string>
+    <string name="error_detail_previous_normal">抱歉，当前已经是第一条结果</string>
+    <string name="error_detail_previous_rookie">抱歉，当前已经是第一条结果</string>
+    <string name="error_detail_previous_veteran">抱歉，当前已经是第一条结果</string>
+    <string name="error_pager_currentpage_cute">当前已经是第%s页</string>
+    <string name="error_pager_currentpage_lively">当前已经是第%s页</string>
+    <string name="error_pager_currentpage_normal">当前已经是第%s页</string>
+    <string name="error_pager_currentpage_rookie">当前已经是第%s页</string>
+    <string name="error_pager_currentpage_veteran">当前已经是第%s页</string>
+    <string name="error_pager_index_cute">抱歉，选择超出范围！当前共有%s个</string>
+    <string name="error_pager_index_lively">"选择超出范围啦！
+当前共有%s个"</string>
+    <string name="error_pager_index_normal">抱歉，选择超出范围！当前共有%s个</string>
+    <string name="error_pager_index_rookie">抱歉，选择超出范围！当前共有%s个</string>
+    <string name="error_pager_index_veteran">抱歉，选择超出范围！当前共有%s个</string>
+    <string name="error_pager_nonextpage_cute">当前已经是最后一页</string>
+    <string name="error_pager_nonextpage_lively">当前已经是最后一页</string>
+    <string name="error_pager_nonextpage_normal">当前已经是最后一页</string>
+    <string name="error_pager_nonextpage_rookie">当前已经是最后一页</string>
+    <string name="error_pager_nonextpage_veteran">当前已经是最后一页</string>
+    <string name="error_pager_noprepage_cute">当前已经是第一页</string>
+    <string name="error_pager_noprepage_lively">当前已经是第一页</string>
+    <string name="error_pager_noprepage_normal">当前已经是第一页</string>
+    <string name="error_pager_noprepage_rookie">当前已经是第一页</string>
+    <string name="error_pager_noprepage_veteran">当前已经是第一页</string>
+    <string name="error_pager_page_cute">抱歉，选择超出范围！当前共有%s页</string>
+    <string name="error_pager_page_lively">"选择超出范围啦！
+当前共有%s页"</string>
+    <string name="error_pager_page_normal">抱歉，选择超出范围！当前共有%s页</string>
+    <string name="error_pager_page_rookie">抱歉，选择超出范围！当前共有%s页</string>
+    <string name="error_pager_page_veteran">抱歉，选择超出范围！当前共有%s页</string>
+    <string name="flight_punctuality">准点率：</string>
+    <string name="flight_str">航班</string>
+    <string name="flight_title">航班</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="help_category_aircontrol">空调控制</string>
+    <string name="help_category_fm">收音机</string>
+    <string name="help_category_global">全局</string>
+    <string name="help_category_info">资讯查询</string>
+    <string name="help_category_music">音乐</string>
+    <string name="help_category_navigtion">导航</string>
+    <string name="help_category_news">新闻</string>
+    <string name="help_category_telephone">电话</string>
+    <string name="help_tip">您可以点击麦克风后说：</string>
+    <string name="home_app_name">语音助理</string>
+    <string name="home_mic_name">语点麦克风</string>
+    <string name="hotel_default_loading_cute">获取酒店数据中。。。</string>
+    <string name="hotel_default_loading_lively">获取酒店数据中</string>
+    <string name="hotel_default_loading_normal">获取酒店数据中</string>
+    <string name="hotel_default_loading_rookie">获取酒店数据中</string>
+    <string name="hotel_default_loading_veteran">获取酒店数据中</string>
+    <string name="hotel_distance_cute">距离：</string>
+    <string name="hotel_distance_lively">距离：</string>
+    <string name="hotel_distance_normal">距离：</string>
+    <string name="hotel_distance_rookie">距离：</string>
+    <string name="hotel_distance_veteran">距离：</string>
+    <string name="hotel_str">酒店</string>
+    <string name="hotel_summary_cute">好评率:</string>
+    <string name="hotel_summary_lively">好评率:</string>
+    <string name="hotel_summary_normal">好评率:</string>
+    <string name="hotel_summary_rookie">好评率:</string>
+    <string name="hotel_summary_veteran">好评率:</string>
+    <string name="ivw_confirm_scene_cute">请说“确定”、“取消”或“纠正”</string>
+    <string name="ivw_confirm_scene_lively">"请说
+  “确定”、“取消”
+或
+“纠正”"</string>
+    <string name="ivw_confirm_scene_normal">"请说
+  “确定”、“取消”
+或
+“纠正”"</string>
+    <string name="ivw_confirm_scene_rookie">"请说
+  “确定”、“取消”
+或
+“纠正”"</string>
+    <string name="ivw_confirm_scene_veteran">"请说
+  “确定”、“取消”
+或
+“纠正”"</string>
+    <string name="ivw_consumeselect_scene_cute">请说“第几个”、“下一页”或“取消”</string>
+    <string name="ivw_consumeselect_scene_lively">"请说
+    “第几个”、
+“下一页”
+或
+“取消”"</string>
+    <string name="ivw_consumeselect_scene_normal">"请说
+    “第几个”、
+“下一页”
+或
+“取消”"</string>
+    <string name="ivw_consumeselect_scene_rookie">"请说
+    “第几个”、
+“下一页”
+或
+“取消”"</string>
+    <string name="ivw_consumeselect_scene_veteran">"请说
+    “第几个”、
+“下一页”
+或
+“取消”"</string>
+    <string name="ivw_itemselect_scene_cute">请说“第几个”或“取消”</string>
+    <string name="ivw_itemselect_scene_lively">"请说
+“第几个”
+或
+“取消”"</string>
+    <string name="ivw_itemselect_scene_normal">"请说
+“第几个”
+或
+“取消”"</string>
+    <string name="ivw_itemselect_scene_rookie">"请说
+“第几个”
+或
+“取消”"</string>
+    <string name="ivw_itemselect_scene_veteran">"请说
+“第几个”
+或
+“取消”"</string>
+    <string name="ivw_navicall_scene_cute">请说“导航”、“电话”或“返回”</string>
+    <string name="ivw_navicall_scene_lively">"请说
+  “导航”、
+“电话”
+或
+“返回”"</string>
+    <string name="ivw_navicall_scene_normal">"请说
+  “导航”、
+“电话”
+或
+“返回”"</string>
+    <string name="ivw_navicall_scene_rookie">"请说
+  “导航”、
+“电话”
+或
+“返回”"</string>
+    <string name="ivw_navicall_scene_veteran">"请说
+  “导航”、
+“电话”
+或
+“返回”"</string>
+    <string name="ivw_nessumeselect_scene_cute">请说“第几条”、“下一页”或“取消”</string>
+    <string name="ivw_nessumeselect_scene_lively">"请说
+   “第几条”、
+“下一页”
+或
+“取消”"</string>
+    <string name="ivw_nessumeselect_scene_normal">"请说
+   “第几条”、
+“下一页”
+或
+“取消”"</string>
+    <string name="ivw_nessumeselect_scene_rookie">"请说
+   “第几条”、
+“下一页”
+或
+“取消”"</string>
+    <string name="ivw_nessumeselect_scene_veteran">"请说
+   “第几条”、
+“下一页”
+或
+“取消”"</string>
+    <string name="ivw_news_detail_scene_cute">请说“暂停”、“播放”、“下一条”或“返回”</string>
+    <string name="ivw_news_detail_scene_lively">"请说
+   “暂停”、
+   “播放”、
+“下一条”
+或
+“返回”"</string>
+    <string name="ivw_news_detail_scene_normal">"请说
+   “暂停”、
+   “播放”、
+“下一条”
+或
+“返回”"</string>
+    <string name="ivw_news_detail_scene_rookie">"请说
+   “暂停”、
+   “播放”、
+“下一条”
+或
+“返回”"</string>
+    <string name="ivw_news_detail_scene_veteran">"请说
+   “暂停”、
+   “播放”、
+“下一条”
+或
+“返回”"</string>
+    <string name="ivw_news_select_scene_cute">请说“第几页”、“第几条”、“暂停”或“取消”</string>
+    <string name="ivw_news_select_scene_lively">"请说
+   “第几页”、
+   “第几条”、
+“暂停”
+或
+“取消”"</string>
+    <string name="ivw_news_select_scene_normal">"请说
+   “第几页”、
+   “第几条”、
+“暂停”
+或
+“取消”"</string>
+    <string name="ivw_news_select_scene_rookie">"请说
+   “第几页”、
+   “第几条”、
+“暂停”
+或
+“取消”"</string>
+    <string name="ivw_news_select_scene_veteran">"请说
+   “第几页”、
+   “第几条”、
+“暂停”
+或
+“取消”"</string>
+    <string name="ivw_telselect_scene_cute">请说“第几个”或“取消”</string>
+    <string name="ivw_telselect_scene_lively">"请说
+“第几个”
+或
+“取消”"</string>
+    <string name="ivw_telselect_scene_normal">"请说
+“第几个”
+或
+“取消”"</string>
+    <string name="ivw_telselect_scene_rookie">"请说
+“第几个”
+或
+“取消”"</string>
+    <string name="ivw_telselect_scene_veteran">"请说
+“第几个”
+或
+“取消”"</string>
+    <string name="lbs_cute">附近的</string>
+    <string name="lbs_lively">附近的</string>
+    <string name="lbs_normal">附近的</string>
+    <string name="lbs_rookie">附近的</string>
+    <string name="lbs_veteran">附近的</string>
+    <string name="listener_category">收听</string>
+    <string name="listener_category_name">我想听</string>
+    <string name="location_city">市</string>
+    <string name="manualhand_bename_cute">您想给我取什么名字？</string>
+    <string name="manualhand_bename_lively">您会给我取什么好听的名字呀？</string>
+    <string name="manualhand_bename_normal">请说出您给我取的新名字？</string>
+    <string name="manualhand_bename_rookie">"您想给我取什么名字，
+请说长度范围在2和5之间的词语"</string>
+    <string name="manualhand_bename_veteran">您想给我取什么名字</string>
+    <string name="manualhand_call_cute">请说联系人姓名</string>
+    <string name="manualhand_call_lively">"亲爱的，
+您想打给谁呀？"</string>
+    <string name="manualhand_call_normal">请说联系人姓名</string>
+    <string name="manualhand_call_rookie">请说联系人姓名</string>
+    <string name="manualhand_call_veteran">您想打给谁？</string>
+    <string name="manualhand_call_who_cute">您想打电话给谁？</string>
+    <string name="manualhand_call_who_lively">您想打电话给谁？</string>
+    <string name="manualhand_call_who_normal">您想打电话给谁？</string>
+    <string name="manualhand_call_who_rookie">您想打电话给谁？</string>
+    <string name="manualhand_call_who_veteran">您想打电话给谁？</string>
+    <string name="manualhand_flight_cute">抱歉，没有查询到相关信息</string>
+    <string name="manualhand_flight_lively">"主人，
+没有查询到相关信息呐"</string>
+    <string name="manualhand_flight_normal">"抱歉，
+没有查询到相关信息"</string>
+    <string name="manualhand_flight_rookie">"抱歉，
+没有查询到相关信息"</string>
+    <string name="manualhand_flight_veteran">抱歉，没有查询到相关信息</string>
+    <string name="manualhand_listner_cute">您想听什么？</string>
+    <string name="manualhand_listner_lively">想听什么呀？</string>
+    <string name="manualhand_listner_normal">请说歌曲名或电台名</string>
+    <string name="manualhand_listner_rookie">"您想听什么，
+请说歌曲名或电台名"</string>
+    <string name="manualhand_listner_veteran">您想听什么</string>
+    <string name="manualhand_map_cute">请说目的地名称</string>
+    <string name="manualhand_map_lively">"主人，
+您要带我去哪呀？"</string>
+    <string name="manualhand_map_normal">请说目的地名称</string>
+    <string name="manualhand_map_rookie">请说目的地名称</string>
+    <string name="manualhand_map_veteran">你想去哪里？</string>
+    <string name="manualhand_stock_cute">查股票，请打开语音后说“某某的股票”</string>
+    <string name="manualhand_stock_lively">您想了解哪家公司的股票信息呢？</string>
+    <string name="manualhand_stock_normal">查股票，请打开语音后说“某某的股票”</string>
+    <string name="manualhand_stock_rookie">查股票，请打开语音后说“某某的股票”</string>
+    <string name="manualhand_stock_veteran">请打开语音后说“某某的股票”</string>
+    <string name="manualhand_train_cute">抱歉，没有查询到相关信息</string>
+    <string name="manualhand_train_lively">"抱主人，
+没有查询到相关信息呐"</string>
+    <string name="manualhand_train_normal">"抱歉，
+没有查询到相关信息"</string>
+    <string name="manualhand_train_rookie">抱歉，没有查询到相关信息</string>
+    <string name="manualhand_train_veteran">抱歉，没有查询到相关信息</string>
+    <string name="map_alongplace_notfind_cute">抱歉，没有找到沿途的%s</string>
+    <string name="map_alongplace_notfind_lively">没有找到沿途的%s啊</string>
+    <string name="map_alongplace_notfind_normal">"抱歉!
+没有找到沿途的
+%s"</string>
+    <string name="map_alongplace_notfind_rookie">抱歉，没有找到沿途的%s</string>
+    <string name="map_alongplace_notfind_veteran">"抱歉!
+没有找到沿途的%s"</string>
+    <string name="map_avoidplace_notfind_cute">抱歉，没有找到规避点%s</string>
+    <string name="map_avoidplace_notfind_lively">没有找到%s这个规避点啊</string>
+    <string name="map_avoidplace_notfind_normal">"抱歉!
+没有找到规避点
+%s"</string>
+    <string name="map_avoidplace_notfind_rookie">抱歉，没有找到规避点%s</string>
+    <string name="map_avoidplace_notfind_veteran">"抱歉!
+没有找到规避点%s"</string>
+    <string name="map_avoidplace_only_title_cute">规避点%s有一个结果，确定还是取消：</string>
+    <string name="map_avoidplace_only_title_lively">"为您找到一个规避点，
+确定还是取消："</string>
+    <string name="map_avoidplace_only_title_normal">"为您找到一个规避点，
+确定还是取消："</string>
+    <string name="map_avoidplace_only_title_rookie">"为您找到一个规避点，
+确定还是取消："</string>
+    <string name="map_avoidplace_only_title_veteran">"为您找到一条结果，
+确定还是取消："</string>
+    <string name="map_avoidplace_title_cute">规避点%1$s有%2$s个结果，您选第几个：</string>
+    <string name="map_avoidplace_title_lively">"为您找到如下规避点，
+请选择："</string>
+    <string name="map_avoidplace_title_normal">"规为您找到如下规避点，
+请选择："</string>
+    <string name="map_avoidplace_title_rookie">"为您找到如下规避点，
+请选择："</string>
+    <string name="map_avoidplace_title_veteran">请选择？</string>
+    <string name="map_endplace_notfind_cute">抱歉，没有找到%s</string>
+    <string name="map_endplace_notfind_lively">"没有找到
+%s
+这个地方啊"</string>
+    <string name="map_endplace_notfind_normal">"抱歉!
+没有找到
+%s"</string>
+    <string name="map_endplace_notfind_rookie">"抱歉，
+没有找到
+%s"</string>
+    <string name="map_endplace_notfind_veteran">"抱歉，
+没有找到
+%s"</string>
+    <string name="map_endplace_only_title_cute">终点%s有一个结果，确定还是取消：</string>
+    <string name="map_endplace_only_title_lively">"为您找到一条结果，
+确定还是取消："</string>
+    <string name="map_endplace_only_title_normal">"为您找到一条结果，
+确定还是取消："</string>
+    <string name="map_endplace_only_title_rookie">"为您找到一条结果，
+确定还是取消："</string>
+    <string name="map_endplace_only_title_veteran">"为您找到一条结果，
+确定还是取消："</string>
+    <string name="map_endplace_title_cute">终点%1$s有%2$s个结果，您选第几个：</string>
+    <string name="map_endplace_title_lively">"为您找到如下结果，
+请选择："</string>
+    <string name="map_endplace_title_normal">"为您找到如下结果，
+请选择："</string>
+    <string name="map_endplace_title_rookie">"为您找到如下结果，
+请选择："</string>
+    <string name="map_endplace_title_veteran">请选择？</string>
+    <string name="map_lbsplace_only_title_cute">%s有一个结果，确定还是取消：</string>
+    <string name="map_lbsplace_only_title_lively">"为您找到一条结果，
+确定还是取消："</string>
+    <string name="map_lbsplace_only_title_normal">"为您找到一条结果，
+确定还是取消："</string>
+    <string name="map_lbsplace_only_title_rookie">"为您找到一条结果，
+确定还是取消："</string>
+    <string name="map_lbsplace_only_title_veteran">"为您找到一条结果，
+确定还是取消："</string>
+    <string name="map_lbsplace_title_cute">为您找到%1$s个%2$s，您选第几个:</string>
+    <string name="map_lbsplace_title_lively">"为您找到如下结果，
+请选择："</string>
+    <string name="map_lbsplace_title_normal">"为您找到如下结果，
+请选择："</string>
+    <string name="map_lbsplace_title_rookie">"为您找到如下结果，
+请选择："</string>
+    <string name="map_lbsplace_title_veteran">请选择？</string>
+    <string name="map_no_speech_timeout_cute">我没听清，你以后直接说导航到某某地~再见</string>
+    <string name="map_no_speech_timeout_lively">没听清呀，下次直接说导航到某某地吧</string>
+    <string name="map_no_speech_timeout_normal">我没听清，你以后直接说导航到某某地~再见</string>
+    <string name="map_no_speech_timeout_rookie">我没听清，你以后直接说导航到某某地~再见</string>
+    <string name="map_no_speech_timeout_veteran">*#tone#*error</string>
+    <string name="map_notsupport_setting_cute">抱歉！导航软件暂不支持地图设置</string>
+    <string name="map_notsupport_setting_lively">"抱歉！
+导航软件暂不支持地图设置"</string>
+    <string name="map_notsupport_setting_normal">"抱歉！
+导航软件暂不支持地图设置"</string>
+    <string name="map_notsupport_setting_rookie">抱歉！导航软件暂不支持地图设置</string>
+    <string name="map_notsupport_setting_veteran">"抱歉！
+导航软件暂不支持地图设置"</string>
+    <string name="map_passplace_only_title_cute">途经点%s有一个结果，确定还是取消：</string>
+    <string name="map_passplace_only_title_lively">"为您找到一个途经点，
+确定还是取消："</string>
+    <string name="map_passplace_only_title_normal">"为您找到一个途经点，
+确定还是取消："</string>
+    <string name="map_passplace_only_title_rookie">"为您找到一个途经点，
+确定还是取消："</string>
+    <string name="map_passplace_only_title_veteran">"为您找到一条结果，
+确定还是取消："</string>
+    <string name="map_passplace_title_cute">途经点%1$s有%2$s个结果，您选第几个：</string>
+    <string name="map_passplace_title_lively">"为您找到如下途经点，
+请选择："</string>
+    <string name="map_passplace_title_normal">"为您找到如下途经点，
+请选择："</string>
+    <string name="map_passplace_title_rookie">"为您找到如下途经点，
+请选择："</string>
+    <string name="map_passplace_title_veteran">请选择？</string>
+    <string name="map_query_text">地图查询</string>
+    <string name="map_retry_select_cute">我没听清？你选第几个呀？</string>
+    <string name="map_retry_select_lively">"什么？
+第几个呀？"</string>
+    <string name="map_retry_select_normal">"我没听清，
+您选第几个？"</string>
+    <string name="map_retry_select_only_cute">我没听清,确定还是取消?</string>
+    <string name="map_retry_select_only_lively">"什么,
+确定还是取消?"</string>
+    <string name="map_retry_select_only_normal">"我没听清,
+确定还是取消?"</string>
+    <string name="map_retry_select_only_rookie">我没听清,您可以说确定取消，或者说纠正来更改目的地</string>
+    <string name="map_retry_select_only_veteran">请选择？</string>
+    <string name="map_retry_select_rookie">"我没听清，
+您可以说第几个来选择，
+说纠正来更改目的地，
+或说取消"</string>
+    <string name="map_retry_select_veteran">请选择？</string>
+    <string name="map_setting_text">地图设置</string>
+    <string name="mapalongnotsupport_cute">对不起，导航软件暂不支持沿途搜索功能</string>
+    <string name="mapalongnotsupport_lively">对不起，导航软件暂不支持沿途搜索功能</string>
+    <string name="mapalongnotsupport_normal">对不起，导航软件暂不支持沿途搜索功能</string>
+    <string name="mapalongnotsupport_rookie">对不起，导航软件暂不支持沿途搜索功能</string>
+    <string name="mapalongnotsupport_veteran">对不起，导航软件暂不支持沿途搜索功能</string>
+    <string name="mapaviodnotsupport_cute">对不起，导航软件暂不支持规避点功能</string>
+    <string name="mapaviodnotsupport_lively">对不起，导航软件暂不支持规避点功能</string>
+    <string name="mapaviodnotsupport_normal">对不起，导航软件暂不支持规避点功能</string>
+    <string name="mapaviodnotsupport_rookie">对不起，导航软件暂不支持规避点功能</string>
+    <string name="mapaviodnotsupport_veteran">对不起，导航软件暂不支持规避点功能</string>
+    <string name="mapfavoritenotsupport_cute">对不起，导航软件暂不支持兴趣点查询功能</string>
+    <string name="mapfavoritenotsupport_lively">对不起，导航软件暂不支持兴趣点查询功能</string>
+    <string name="mapfavoritenotsupport_normal">对不起，导航软件暂不支持兴趣点查询功能</string>
+    <string name="mapfavoritenotsupport_rookie">对不起，导航软件暂不支持兴趣点查询功能</string>
+    <string name="mapfavoritenotsupport_veteran">对不起，导航软件暂不支持兴趣点查询功能</string>
+    <string name="mapgeneralnavinotsupport_cute">对不起，导航软件暂不支持通用点导航功能</string>
+    <string name="mapgeneralnavinotsupport_lively">对不起，导航软件暂不支持通用点导航功能</string>
+    <string name="mapgeneralnavinotsupport_normal">对不起，导航软件暂不支持通用点导航功能</string>
+    <string name="mapgeneralnavinotsupport_rookie">对不起，导航软件暂不支持通用点导航功能</string>
+    <string name="mapgeneralnavinotsupport_veteran">对不起，导航软件暂不支持通用点导航功能</string>
+    <string name="maplocationnotsupport_cute">对不起，导航软件暂不支持定位当前点功能</string>
+    <string name="maplocationnotsupport_lively">对不起，导航软件暂不支持定位当前点功能</string>
+    <string name="maplocationnotsupport_normal">对不起，导航软件暂不支持定位当前点功能</string>
+    <string name="maplocationnotsupport_rookie">对不起，导航软件暂不支持定位当前点功能</string>
+    <string name="maplocationnotsupport_veteran">对不起，导航软件暂不支持定位当前点功能</string>
+    <string name="mapnavinotsupport_cute">对不起，导航软件暂不支持导航功能</string>
+    <string name="mapnavinotsupport_lively">对不起，导航软件暂不支持导航功能</string>
+    <string name="mapnavinotsupport_normal">对不起，导航软件暂不支持导航功能</string>
+    <string name="mapnavinotsupport_rookie">对不起，导航软件暂不支持导航功能</string>
+    <string name="mapnavinotsupport_veteran">对不起，导航软件暂不支持导航功能</string>
+    <string name="mapnearbynotsupport_cute">对不起，导航软件暂不支持周边搜索功能</string>
+    <string name="mapnearbynotsupport_lively">对不起，导航软件暂不支持周边搜索功能</string>
+    <string name="mapnearbynotsupport_normal">对不起，导航软件暂不支持周边搜索功能</string>
+    <string name="mapnearbynotsupport_rookie">对不起，导航软件暂不支持周边搜索功能</string>
+    <string name="mapnearbynotsupport_veteran">对不起，导航软件暂不支持周边搜索功能</string>
+    <string name="mapnotsoftware_cute">对不起，没有检测到导航软件</string>
+    <string name="mapnotsoftware_lively">对不起，没有检测到导航软件</string>
+    <string name="mapnotsoftware_normal">对不起，没有检测到导航软件</string>
+    <string name="mapnotsoftware_rookie">对不起，没有检测到导航软件</string>
+    <string name="mapnotsoftware_veteran">对不起，没有检测到导航软件</string>
+    <string name="mappassnotsupport_cute">对不起，导航软件暂不支持途径点功能</string>
+    <string name="mappassnotsupport_lively">对不起，导航软件暂不支持途经点功能</string>
+    <string name="mappassnotsupport_normal">对不起，导航软件暂不支持途经点功能</string>
+    <string name="mappassnotsupport_rookie">对不起，导航软件暂不支持途经点功能</string>
+    <string name="mappassnotsupport_veteran">对不起，导航软件暂不支持途经点功能</string>
+    <string name="mapsearchnotsupport_cute">对不起，导航软件暂不支持搜索功能</string>
+    <string name="mapsearchnotsupport_lively">对不起，导航软件暂不支持搜索功能</string>
+    <string name="mapsearchnotsupport_normal">对不起，导航软件暂不支持搜索功能</string>
+    <string name="mapsearchnotsupport_rookie">对不起，导航软件暂不支持搜索功能</string>
+    <string name="mapsearchnotsupport_veteran">对不起，导航软件暂不支持搜索功能</string>
+    <string name="mapshare_call_ok_cute">"好的，
+即将分享行程给%s"</string>
+    <string name="mapshare_call_ok_lively">"好的，
+即将分享行程给%s"</string>
+    <string name="mapshare_call_ok_normal">"好的，
+即将分享行程给%s"</string>
+    <string name="mapshare_call_ok_rookie">"好的，
+即将分享行程给%s"</string>
+    <string name="mapshare_call_ok_veteran">"好的，
+即将分享行程给%s"</string>
+    <string name="mapshare_select_call_number_cute">"分享行程给
+%s，
+确定还是取消"</string>
+    <string name="mapshare_select_call_number_lively">"分享行程给
+%s，
+确定还是取消"</string>
+    <string name="mapshare_select_call_number_normal">"分享行程给
+%s，
+确定还是取消"</string>
+    <string name="mapshare_select_call_number_rookie">"分享行程给
+%s，
+确定还是取消"</string>
+    <string name="mapshare_select_call_number_veteran">"分享行程给
+%s，
+确定还是取消"</string>
+    <string name="mapsharenotsuppert_cute">对不起，导航软件暂不支持行程分享功能</string>
+    <string name="mapsharenotsuppert_lively">对不起，导航软件暂不支持行程分享功能</string>
+    <string name="mapsharenotsuppert_normal">对不起，导航软件暂不支持行程分享功能</string>
+    <string name="mapsharenotsuppert_rookie">对不起，导航软件暂不支持行程分享功能</string>
+    <string name="mapsharenotsuppert_veteran">对不起，导航软件暂不支持行程分享功能</string>
+    <string name="mapshowonmapnotsupport_cute">对不起，导航软件暂不支持标记位置功能</string>
+    <string name="mapshowonmapnotsupport_lively">对不起，导航软件暂不支持标记位置功能</string>
+    <string name="mapshowonmapnotsupport_normal">对不起，导航软件暂不支持标记位置功能</string>
+    <string name="mapshowonmapnotsupport_rookie">对不起，导航软件暂不支持标记位置功能</string>
+    <string name="mapshowonmapnotsupport_veteran">对不起，导航软件暂不支持标记位置功能</string>
+    <string name="maptrafficnotsupport_cute">对不起，导航软件暂不支持路况查询功能</string>
+    <string name="maptrafficnotsupport_lively">对不起，导航软件暂不支持路况查询功能</string>
+    <string name="maptrafficnotsupport_normal">对不起，导航软件暂不支持路况查询功能</string>
+    <string name="maptrafficnotsupport_rookie">对不起，导航软件暂不支持路况查询功能</string>
+    <string name="maptrafficnotsupport_veteran">对不起，导航软件暂不支持路况查询功能</string>
+    <string name="menu_help">帮助</string>
+    <string name="menu_setting">设置</string>
+    <string name="menu_sliding_title">汽车语音助理</string>
+    <string name="mic_init_text_nowake_cute">点击开始说话</string>
+    <string name="mic_init_text_nowake_lively">点击开始说话</string>
+    <string name="mic_init_text_nowake_normal">点击开始说话</string>
+    <string name="mic_init_text_nowake_rookie">点击开始说话</string>
+    <string name="mic_init_text_nowake_veteran">点击开始说话</string>
+    <string name="multiinteract_cute">您还可以继续说</string>
+    <string name="multiinteract_lively">您还可以继续说</string>
+    <string name="multiinteract_normal">您还可以继续说</string>
+    <string name="multiinteract_rookie">您还可以继续说</string>
+    <string name="multiinteract_veteran">您还可以继续说</string>
+    <string name="news_no_more_cute">没有更多了。</string>
+    <string name="news_no_more_lively">没有更多了。</string>
+    <string name="news_no_more_normal">没有更多了。</string>
+    <string name="news_no_more_rookie">没有更多了。</string>
+    <string name="news_no_more_veteran">没有更多了。</string>
+    <string name="news_page_num_cute">开始播报第%s页：</string>
+    <string name="news_page_num_lively">开始播报第%s页：</string>
+    <string name="news_page_num_normal">开始播报第%s页：</string>
+    <string name="news_page_num_rookie">开始播报第%s页：</string>
+    <string name="news_page_num_veteran">开始播报第%s页：</string>
+    <string name="news_select_cute">已选择第%s条</string>
+    <string name="news_select_lively">已选择第%s条</string>
+    <string name="news_select_normal">已选择第%s条</string>
+    <string name="news_select_rookie">已选择第%s条</string>
+    <string name="news_select_veteran">已选择第%s条</string>
+    <string name="news_str">新闻</string>
+    <string name="normolerror_btunconnect_cute">蓝牙电话未连接，请连接后重试</string>
+    <string name="normolerror_btunconnect_lively">"亲，
+先把蓝牙电话连接上
+再试试哈"</string>
+    <string name="normolerror_btunconnect_normal">"蓝牙电话未连接，
+请连接后重试"</string>
+    <string name="normolerror_btunconnect_rookie">"蓝牙电话未连接，
+无法使用，
+请在系统设置中连接蓝牙后再试"</string>
+    <string name="normolerror_btunconnect_veteran">蓝牙电话未连接</string>
+    <string name="normolerror_mapunconnect_cute">检测不到导航软件</string>
+    <string name="normolerror_mapunconnect_lively">检测不到导航软件</string>
+    <string name="normolerror_mapunconnect_normal">检测不到导航软件</string>
+    <string name="normolerror_mapunconnect_rookie">检测不到导航软件</string>
+    <string name="normolerror_mapunconnect_veteran">检测不到导航软件</string>
+    <string name="pager_filter_afternoon_cute">已为您列出下午的</string>
+    <string name="pager_filter_afternoon_lively">已为您列出下午的</string>
+    <string name="pager_filter_afternoon_normal">已为您列出下午的</string>
+    <string name="pager_filter_afternoon_rookie">已为您列出下午的</string>
+    <string name="pager_filter_afternoon_veteran">已为您列出下午的</string>
+    <string name="pager_filter_error_afternoon_cute">抱歉，已经是下午的</string>
+    <string name="pager_filter_error_afternoon_lively">抱歉，已经是下午的</string>
+    <string name="pager_filter_error_afternoon_normal">抱歉，已经是下午的</string>
+    <string name="pager_filter_error_afternoon_rookie">抱歉，已经是下午的</string>
+    <string name="pager_filter_error_afternoon_veteran">抱歉，已经是下午的</string>
+    <string name="pager_filter_error_forenoon_cute">抱歉，已经是上午的</string>
+    <string name="pager_filter_error_forenoon_lively">抱歉，已经是上午的</string>
+    <string name="pager_filter_error_forenoon_normal">抱歉，已经是上午的</string>
+    <string name="pager_filter_error_forenoon_rookie">抱歉，已经是上午的</string>
+    <string name="pager_filter_error_forenoon_veteran">抱歉，已经是上午的</string>
+    <string name="pager_filter_forenoon_cute">已为您列出上午的</string>
+    <string name="pager_filter_forenoon_lively">已为您列出上午的</string>
+    <string name="pager_filter_forenoon_normal">已为您列出上午的</string>
+    <string name="pager_filter_forenoon_rookie">已为您列出上午的</string>
+    <string name="pager_filter_forenoon_veteran">已为您列出上午的</string>
+    <string name="pager_filter_train_direct_cute">已为您列出直达的车次</string>
+    <string name="pager_filter_train_direct_lively">已为您列出直达的车次</string>
+    <string name="pager_filter_train_direct_normal">已为您列出直达的车次</string>
+    <string name="pager_filter_train_direct_rookie">已为您列出直达的车次</string>
+    <string name="pager_filter_train_direct_veteran">已为您列出直达的车次</string>
+    <string name="pager_filter_train_dong_cute">已为您列出动车的车次</string>
+    <string name="pager_filter_train_dong_lively">已为您列出动车的车次</string>
+    <string name="pager_filter_train_dong_normal">已为您列出动车的车次</string>
+    <string name="pager_filter_train_dong_rookie">已为您列出动车的车次</string>
+    <string name="pager_filter_train_dong_veteran">已为您列出动车的车次</string>
+    <string name="pager_filter_train_fast_cute">已为您列出特快的车次</string>
+    <string name="pager_filter_train_fast_lively">已为您列出特快的车次</string>
+    <string name="pager_filter_train_fast_normal">已为您列出特快的车次</string>
+    <string name="pager_filter_train_fast_rookie">已为您列出特快的车次</string>
+    <string name="pager_filter_train_fast_veteran">已为您列出特快的车次</string>
+    <string name="pager_filter_train_highspeed_cute">已为您列出高铁的车次</string>
+    <string name="pager_filter_train_highspeed_lively">已为您列出高铁的车次</string>
+    <string name="pager_filter_train_highspeed_normal">已为您列出高铁的车次</string>
+    <string name="pager_filter_train_highspeed_rookie">已为您列出高铁的车次</string>
+    <string name="pager_filter_train_highspeed_veteran">已为您列出高铁的车次</string>
+    <string name="pager_filter_train_normal_cute">已为您列出普快的车次</string>
+    <string name="pager_filter_train_normal_lively">已为您列出普快的车次</string>
+    <string name="pager_filter_train_normal_normal">已为您列出普快的车次</string>
+    <string name="pager_filter_train_normal_rookie">已为您列出普快的车次</string>
+    <string name="pager_filter_train_normal_veteran">已为您列出普快的车次</string>
+    <string name="pager_last_page_tips_cute">已为您切换到最后一页</string>
+    <string name="pager_last_page_tips_lively">已为您切换到最后一页</string>
+    <string name="pager_last_page_tips_normal">已为您切换到最后一页</string>
+    <string name="pager_last_page_tips_rookie">已为您切换到最后一页</string>
+    <string name="pager_last_page_tips_veteran">已为您切换到最后一页</string>
+    <string name="pager_search_best_hotel_cute">评价最好的酒店为%s</string>
+    <string name="pager_search_best_hotel_lively">评价最好的酒店为%s</string>
+    <string name="pager_search_best_hotel_normal">评价最好的酒店为%s</string>
+    <string name="pager_search_best_hotel_rookie">评价最好的酒店为%s</string>
+    <string name="pager_search_best_hotel_veteran">评价最好的酒店为%s</string>
+    <string name="pager_search_best_restaurant_cute">评价最好的为%s</string>
+    <string name="pager_search_best_restaurant_lively">评价最好的为%s</string>
+    <string name="pager_search_best_restaurant_normal">评价最好的为%s</string>
+    <string name="pager_search_best_restaurant_rookie">评价最好的为%s</string>
+    <string name="pager_search_best_restaurant_veteran">评价最好的为%s</string>
+    <string name="pager_search_cheap_hotel_cute">最便宜的酒店为%s</string>
+    <string name="pager_search_cheap_hotel_lively">最便宜的酒店为%s</string>
+    <string name="pager_search_cheap_hotel_normal">最便宜的酒店为%s</string>
+    <string name="pager_search_cheap_hotel_rookie">最便宜的酒店为%s</string>
+    <string name="pager_search_cheap_hotel_veteran">最便宜的酒店为%s</string>
+    <string name="pager_search_cheap_restaurant_cute">最便宜的为%s</string>
+    <string name="pager_search_cheap_restaurant_lively">最便宜的为%s</string>
+    <string name="pager_search_cheap_restaurant_normal">最便宜的为%s</string>
+    <string name="pager_search_cheap_restaurant_rookie">最便宜的为%s</string>
+    <string name="pager_search_cheap_restaurant_veteran">最便宜的为%s</string>
+    <string name="pager_search_earliest_flight_cute">最早的航班为%s</string>
+    <string name="pager_search_earliest_flight_lively">最早的航班为%s</string>
+    <string name="pager_search_earliest_flight_normal">最早的航班为%s</string>
+    <string name="pager_search_earliest_flight_rookie">最早的航班为%s</string>
+    <string name="pager_search_earliest_flight_veteran">最早的航班为%s</string>
+    <string name="pager_search_earliest_train_cute">最早的车次为%s</string>
+    <string name="pager_search_earliest_train_lively">最早的车次为%s</string>
+    <string name="pager_search_earliest_train_normal">最早的车次为%s</string>
+    <string name="pager_search_earliest_train_rookie">最早的车次为%s</string>
+    <string name="pager_search_earliest_train_veteran">最早的车次为%s</string>
+    <string name="pager_search_expensive_hotel_cute">最贵的酒店为%s</string>
+    <string name="pager_search_expensive_hotel_lively">最贵的酒店为%s</string>
+    <string name="pager_search_expensive_hotel_normal">最贵的酒店为%s</string>
+    <string name="pager_search_expensive_hotel_rookie">最贵的酒店为%s</string>
+    <string name="pager_search_expensive_hotel_veteran">最贵的酒店为%s</string>
+    <string name="pager_search_expensive_restaurant_cute">最贵的为%s</string>
+    <string name="pager_search_expensive_restaurant_lively">最贵的为%s</string>
+    <string name="pager_search_expensive_restaurant_normal">最贵的为%s</string>
+    <string name="pager_search_expensive_restaurant_rookie">最贵的为%s</string>
+    <string name="pager_search_expensive_restaurant_veteran">最贵的为%s</string>
+    <string name="pager_search_furthest_hotel_cute">最远的酒店为%s</string>
+    <string name="pager_search_furthest_hotel_lively">最远的酒店为%s</string>
+    <string name="pager_search_furthest_hotel_normal">最远的酒店为%s</string>
+    <string name="pager_search_furthest_hotel_rookie">最远的酒店为%s</string>
+    <string name="pager_search_furthest_hotel_veteran">最远的酒店为%s</string>
+    <string name="pager_search_furthest_map_cute">最远的地点为%s</string>
+    <string name="pager_search_furthest_map_lively">最远的地点为%s</string>
+    <string name="pager_search_furthest_map_normal">最远的地点为%s</string>
+    <string name="pager_search_furthest_map_rookie">最远的地点为%s</string>
+    <string name="pager_search_furthest_map_veteran">最远的地点为%s</string>
+    <string name="pager_search_furthest_restaurant_cute">最远的为%s</string>
+    <string name="pager_search_furthest_restaurant_lively">最远的为%s</string>
+    <string name="pager_search_furthest_restaurant_normal">最远的为%s</string>
+    <string name="pager_search_furthest_restaurant_rookie">最远的为%s</string>
+    <string name="pager_search_furthest_restaurant_veteran">最远的为%s</string>
+    <string name="pager_search_latest_flight_cute">最晚的航班为%s</string>
+    <string name="pager_search_latest_flight_lively">最晚的航班为%s</string>
+    <string name="pager_search_latest_flight_normal">最晚的航班为%s</string>
+    <string name="pager_search_latest_flight_rookie">最晚的航班为%s</string>
+    <string name="pager_search_latest_flight_veteran">最晚的航班为%s</string>
+    <string name="pager_search_latest_train_cute">最晚的车次为%s</string>
+    <string name="pager_search_latest_train_lively">最晚的车次为%s</string>
+    <string name="pager_search_latest_train_normal">最晚的车次为%s</string>
+    <string name="pager_search_latest_train_rookie">最晚的车次为%s</string>
+    <string name="pager_search_latest_train_veteran">最晚的车次为%s</string>
+    <string name="pager_search_nearest_hotel_cute">最近的酒店为%s</string>
+    <string name="pager_search_nearest_hotel_lively">最近的酒店为%s</string>
+    <string name="pager_search_nearest_hotel_normal">最近的酒店为%s</string>
+    <string name="pager_search_nearest_hotel_rookie">最近的酒店为%s</string>
+    <string name="pager_search_nearest_hotel_veteran">最近的酒店为%s</string>
+    <string name="pager_search_nearest_map_cute">最近的地点为%s</string>
+    <string name="pager_search_nearest_map_lively">最近的地点为%s</string>
+    <string name="pager_search_nearest_map_normal">最近的地点为%s</string>
+    <string name="pager_search_nearest_map_rookie">最近的地点为%s</string>
+    <string name="pager_search_nearest_map_veteran">最近的地点为%s</string>
+    <string name="pager_search_nearest_restaurant_cute">最近的为%s</string>
+    <string name="pager_search_nearest_restaurant_lively">最近的为%s</string>
+    <string name="pager_search_nearest_restaurant_normal">最近的为%s</string>
+    <string name="pager_search_nearest_restaurant_rookie">最近的为%s</string>
+    <string name="pager_search_nearest_restaurant_veteran">最近的为%s</string>
+    <string name="pager_select_page_tips_cute">已为您切换到第%s页</string>
+    <string name="pager_select_page_tips_lively">已为您切换到第%s页</string>
+    <string name="pager_select_page_tips_normal">已为您切换到第%s页</string>
+    <string name="pager_select_page_tips_rookie">已为您切换到第%s页</string>
+    <string name="pager_select_page_tips_veteran">已为您切换到第%s页</string>
+    <string name="pager_sort_distance_cute">已为您按距离进行了排序</string>
+    <string name="pager_sort_distance_lively">已为您按距离进行了排序</string>
+    <string name="pager_sort_distance_normal">已为您按距离进行了排序</string>
+    <string name="pager_sort_distance_rookie">已为您按距离进行了排序</string>
+    <string name="pager_sort_distance_veteran">已为您按距离进行了排序</string>
+    <string name="pager_sort_earliest_cute">已为您按最早的进行了排序</string>
+    <string name="pager_sort_earliest_lively">已为您按最早的进行了排序</string>
+    <string name="pager_sort_earliest_normal">已为您按最早的进行了排序</string>
+    <string name="pager_sort_earliest_rookie">已为您按最早的进行了排序</string>
+    <string name="pager_sort_earliest_veteran">已为您按最早的进行了排序</string>
+    <string name="pager_sort_error_distance_cute">当前已经是按距离排序</string>
+    <string name="pager_sort_error_distance_lively">当前已经是按距离排序</string>
+    <string name="pager_sort_error_distance_normal">当前已经是按距离排序</string>
+    <string name="pager_sort_error_distance_rookie">当前已经是按距离排序</string>
+    <string name="pager_sort_error_distance_veteran">当前已经是按距离排序</string>
+    <string name="pager_sort_error_earliest_cute">排序方式已经是按最早的</string>
+    <string name="pager_sort_error_earliest_lively">排序方式已经是按最早的</string>
+    <string name="pager_sort_error_earliest_normal">排序方式已经是按最早的</string>
+    <string name="pager_sort_error_earliest_rookie">排序方式已经是按最早的</string>
+    <string name="pager_sort_error_earliest_veteran">排序方式已经是按最早的</string>
+    <string name="pager_sort_error_price_cute">当前已经是按价格排序</string>
+    <string name="pager_sort_error_price_lively">当前已经是按价格排序</string>
+    <string name="pager_sort_error_price_normal">当前已经是按价格排序</string>
+    <string name="pager_sort_error_price_rookie">当前已经是按价格排序</string>
+    <string name="pager_sort_error_price_veteran">当前已经是按价格排序</string>
+    <string name="pager_sort_error_score_cute">当前已经是按评价排序</string>
+    <string name="pager_sort_error_score_lively">当前已经是按评价排序</string>
+    <string name="pager_sort_error_score_normal">当前已经是按评价排序</string>
+    <string name="pager_sort_error_score_rookie">当前已经是按评价排序</string>
+    <string name="pager_sort_error_score_veteran">当前已经是按评价排序</string>
+    <string name="pager_sort_error_time_cute">当前已经是按时间排序</string>
+    <string name="pager_sort_error_time_lively">当前已经是按时间排序</string>
+    <string name="pager_sort_error_time_normal">当前已经是按时间排序</string>
+    <string name="pager_sort_error_time_rookie">当前已经是按时间排序</string>
+    <string name="pager_sort_error_time_veteran">当前已经是按时间排序</string>
+    <string name="pager_sort_price_cute">已为您按价格进行了排序</string>
+    <string name="pager_sort_price_lively">已为您按价格进行了排序</string>
+    <string name="pager_sort_price_normal">已为您按价格进行了排序</string>
+    <string name="pager_sort_price_rookie">已为您按价格进行了排序</string>
+    <string name="pager_sort_price_veteran">已为您按价格进行了排序</string>
+    <string name="pager_sort_score_cute">已为您按评价进行了排序</string>
+    <string name="pager_sort_score_lively">已为您按评价进行了排序</string>
+    <string name="pager_sort_score_normal">已为您按评价进行了排序</string>
+    <string name="pager_sort_score_rookie">已为您按评价进行了排序</string>
+    <string name="pager_sort_score_veteran">已为您按评价进行了排序</string>
+    <string name="pager_sort_time_cute">已为您按时间进行了排序</string>
+    <string name="pager_sort_time_lively">已为您按时间进行了排序</string>
+    <string name="pager_sort_time_normal">已为您按时间进行了排序</string>
+    <string name="pager_sort_time_rookie">已为您按时间进行了排序</string>
+    <string name="pager_sort_time_veteran">已为您按时间进行了排序</string>
+    <string name="pass_cute">途径点</string>
+    <string name="pass_lively">途经点</string>
+    <string name="pass_normal">途经点</string>
+    <string name="pass_rookie">途经点</string>
+    <string name="pass_veteran">途经点</string>
+    <string name="phone_type_call">寻呼机</string>
+    <string name="phone_type_custom">自定义电话</string>
+    <string name="phone_type_home">住宅</string>
+    <string name="phone_type_home_fax">住宅传真</string>
+    <string name="phone_type_mobile">手机</string>
+    <string name="phone_type_other">其他</string>
+    <string name="phone_type_sim">SIM卡</string>
+    <string name="phone_type_work">工作</string>
+    <string name="phone_type_work_fax">工作传真</string>
+    <string name="platform_connect_error_cute">车机平台未连接，请连接后再试</string>
+    <string name="platform_connect_error_lively">"车机平台未连接，
+请连接后再试"</string>
+    <string name="platform_connect_error_normal">"车机平台未连接，
+请连接后再试"</string>
+    <string name="platform_connect_error_rookie">"车机平台未连接，
+请连接后再试"</string>
+    <string name="platform_connect_error_veteran">"车机平台未连接，
+请连接后再试"</string>
+    <string name="play_music_item_cute">好的，马上为您播放！</string>
+    <string name="play_music_item_lively">好的，马上为您播放！</string>
+    <string name="play_music_item_normal">好的，马上为您播放！</string>
+    <string name="play_music_item_rookie">好的，马上为您播放！</string>
+    <string name="play_music_item_veteran">好的，马上为您播放！</string>
+    <string name="pm25_label">PM2.5 ：</string>
+    <string name="pm25_quality">空气质量：</string>
+    <string name="pm25_str">PM2.5</string>
+    <string name="pm25_title">PM2.5</string>
+    <string name="price">价格：</string>
+    <string name="publishtime">发布时间：</string>
+    <string name="pull_to_refresh_from_bottom_pull_label">@string/pull_to_refresh_pull_label</string>
+    <string name="pull_to_refresh_from_bottom_refreshing_label">@string/pull_to_refresh_refreshing_label</string>
+    <string name="pull_to_refresh_from_bottom_release_label">@string/pull_to_refresh_release_label</string>
+    <string name="pull_to_refresh_pull_label">Pull to refresh…</string>
+    <string name="pull_to_refresh_refreshing_label">Loading…</string>
+    <string name="pull_to_refresh_release_label">Release to refresh…</string>
+    <string name="r_datetime_format">MM月dd日 HH:mm</string>
+    <string name="r_dayAfterTomorrow_text">后天</string>
+    <string name="r_day_before_yesterday_text">前天</string>
+    <string name="r_day_format">MM月dd日</string>
+    <string name="r_day_format2">MM-dd</string>
+    <string name="r_edit_date_week_friday">星期五</string>
+    <string name="r_edit_date_week_monday">星期一</string>
+    <string name="r_edit_date_week_saturday">星期六</string>
+    <string name="r_edit_date_week_sunday">星期日</string>
+    <string name="r_edit_date_week_thursday">星期四</string>
+    <string name="r_edit_date_week_tuesday">星期二</string>
+    <string name="r_edit_date_week_wednesday">星期三</string>
+    <string name="r_parse_default_date">1900/1/1</string>
+    <string name="r_three_days_later_text">大后天</string>
+    <string name="r_time_afternoon">下午</string>
+    <string name="r_time_dawn">凌晨</string>
+    <string name="r_time_format">HH:mm</string>
+    <string name="r_time_morning">上午</string>
+    <string name="r_time_night">晚上</string>
+    <string name="r_time_noon">中午</string>
+    <string name="r_today_text">今天</string>
+    <string name="r_tomorrow_text">明天</string>
+    <string name="r_yesterday_text">昨天</string>
+    <string name="remaining_empty">无</string>
+    <string name="requestaudiofaild_cute">获取系统音频焦点失败，请稍后重试！</string>
+    <string name="requestaudiofaild_lively">"获取系统音频焦点失败，
+请稍后重试！"</string>
+    <string name="requestaudiofaild_normal">"获取系统音频焦点失败，
+请稍后重试！"</string>
+    <string name="requestaudiofaild_rookie">"获取系统音频焦点失败，
+请稍后重试！"</string>
+    <string name="requestaudiofaild_veteran">"获取系统音频焦点失败，
+请稍后重试！"</string>
+    <string name="restaurant_str">餐饮</string>
+    <string name="route_type_avoidtrafficjam">规避拥堵路线</string>
+    <string name="route_type_avoidtrafficlights">规避红灯路线</string>
+    <string name="route_type_cheapest">省钱路线</string>
+    <string name="route_type_fastest">最快路线</string>
+    <string name="route_type_hightspeed">高速优先路线</string>
+    <string name="route_type_nohighspeed">规避高速路线</string>
+    <string name="search_hotel_notfind_cute">没有搜索到相关酒店信息</string>
+    <string name="search_hotel_notfind_lively">旁边可能没有酒店啊</string>
+    <string name="search_hotel_notfind_normal">没有搜索到相关酒店信息</string>
+    <string name="search_hotel_notfind_rookie">没有搜索到相关酒店信息</string>
+    <string name="search_hotel_notfind_veteran">没有搜索到相关酒店信息</string>
+    <string name="search_music_error_cute">抱歉，音乐查询失败，请稍后再试</string>
+    <string name="search_music_error_lively">"抱歉，
+音乐查询失败，
+请稍后再试"</string>
+    <string name="search_music_error_normal">"抱歉!
+  音乐查询失败，
+请稍后再试"</string>
+    <string name="search_music_error_rookie">"抱歉!
+  音乐查询失败，
+请稍后再试"</string>
+    <string name="search_music_error_veteran">"抱歉!
+  音乐查询失败，
+请稍后再试"</string>
+    <string name="search_music_nodata_cute">抱歉，没有查询到相关的音乐信息</string>
+    <string name="search_music_nodata_lively">"抱歉，
+没有查询到相关的音乐信息"</string>
+    <string name="search_music_nodata_normal">"抱歉!
+没有查询到相关的音乐信息"</string>
+    <string name="search_music_nodata_rookie">"抱歉！
+没有查询到相关的音乐信息"</string>
+    <string name="search_music_nodata_veteran">"抱歉！
+没有查询到相关的音乐信息"</string>
+    <string name="search_only_title_cute">为您找到一个结果，确定还是取消：</string>
+    <string name="search_only_title_lively">"为您找到一个结果，
+确定还是取消呀："</string>
+    <string name="search_only_title_normal">"为您找到一个结果，
+确定还是取消："</string>
+    <string name="search_only_title_rookie">"为您找到一个结果，
+确定还是取消："</string>
+    <string name="search_only_title_veteran">"为您找到一条结果，
+确定还是取消："</string>
+    <string name="search_restaurant_notfind_cute">没有搜索到相关餐饮信息</string>
+    <string name="search_restaurant_notfind_lively">旁边可能没有美食啊</string>
+    <string name="search_restaurant_notfind_normal">没有搜索到相关餐饮信息</string>
+    <string name="search_restaurant_notfind_rookie">没有搜索到相关餐饮信息</string>
+    <string name="search_restaurant_notfind_veteran">没有搜索到相关餐饮信息</string>
+    <string name="select_avoidpoi_navi_cute">已选择第%1$s个，您的规避点为:</string>
+    <string name="select_avoidpoi_navi_lively">已选择第%1$s个，您的规避点为:</string>
+    <string name="select_avoidpoi_navi_normal">已选择第%1$s个，您的规避点为:</string>
+    <string name="select_avoidpoi_navi_only_cute">好的，您的规避点为:</string>
+    <string name="select_avoidpoi_navi_only_lively">好的，您的规避点为:</string>
+    <string name="select_avoidpoi_navi_only_normal">好的，您的规避点为:</string>
+    <string name="select_avoidpoi_navi_only_rookie">好的，您的规避点为:</string>
+    <string name="select_avoidpoi_navi_only_veteran">好的，您的规避点为:</string>
+    <string name="select_avoidpoi_navi_rookie">已选择第%1$s个，您的规避点为:</string>
+    <string name="select_avoidpoi_navi_veteran">已选择第%1$s个，您的规避点为:</string>
+    <string name="select_hotel_item_cute">已选择第%s个</string>
+    <string name="select_hotel_item_lively">第%s个是吧</string>
+    <string name="select_hotel_item_normal">已选择第%s个</string>
+    <string name="select_hotel_item_rookie">已选择第%s个</string>
+    <string name="select_hotel_item_veteran">已选择第%s个</string>
+    <string name="select_music_item_cute">已选择第%s个</string>
+    <string name="select_music_item_lively">已选择第%s个</string>
+    <string name="select_music_item_normal">已选择第%s个</string>
+    <string name="select_music_item_rookie">已选择第%s个</string>
+    <string name="select_music_item_veteran">已选择第%s个</string>
+    <string name="select_pass_cute">途径:</string>
+    <string name="select_pass_lively">途经:</string>
+    <string name="select_pass_normal">途经:</string>
+    <string name="select_pass_rookie">途经:</string>
+    <string name="select_pass_veteran">途经:</string>
+    <string name="select_passpoi_navi_cute">已选择第%1$s个，您的途经点为:</string>
+    <string name="select_passpoi_navi_lively">已选择第%1$s个，您的途经点为:</string>
+    <string name="select_passpoi_navi_normal">已选择第%1$s个，您的途经点为:</string>
+    <string name="select_passpoi_navi_only_cute">好的，您的途经点为:</string>
+    <string name="select_passpoi_navi_only_lively">好的，您的途经点为:</string>
+    <string name="select_passpoi_navi_only_normal">好的，您的途经点为:</string>
+    <string name="select_passpoi_navi_only_rookie">好的，您的途经点为:</string>
+    <string name="select_passpoi_navi_only_veteran">好的，您的途经点为:</string>
+    <string name="select_passpoi_navi_rookie">已选择第%1$s个，您的途经点为:</string>
+    <string name="select_passpoi_navi_veteran">已选择第%1$s个，您的途经点为:</string>
+    <string name="select_poi_location_cute">已选择第%1$s个，即将定位到:</string>
+    <string name="select_poi_location_lively">已选择第%1$s个，即将定位到:</string>
+    <string name="select_poi_location_normal">已选择第%1$s个，即将定位到:</string>
+    <string name="select_poi_location_only_cute">好的，即将定位到:</string>
+    <string name="select_poi_location_only_lively">好的，即将定位到:</string>
+    <string name="select_poi_location_only_normal">好的，即将定位到:</string>
+    <string name="select_poi_location_only_rookie">好的，即将定位到:</string>
+    <string name="select_poi_location_only_veteran">好的，即将定位到:</string>
+    <string name="select_poi_location_rookie">已选择第%1$s个，即将定位到:</string>
+    <string name="select_poi_location_veteran">已选择第%1$s个，即将定位到:</string>
+    <string name="select_poi_navi_cute">已选择第%1$s个，即将导航到%2$s</string>
+    <string name="select_poi_navi_lively">已选择第%1$s个，即将导航到%2$s</string>
+    <string name="select_poi_navi_normal">已选择第%1$s个，即将导航到%2$s</string>
+    <string name="select_poi_navi_only_cute">好的，即将导航到:</string>
+    <string name="select_poi_navi_only_lively">好的，即将导航到:</string>
+    <string name="select_poi_navi_only_normal">好的，即将导航到:</string>
+    <string name="select_poi_navi_only_rookie">好的，导航到:</string>
+    <string name="select_poi_navi_only_veteran">好的:</string>
+    <string name="select_poi_navi_rookie">已选择第%1$s个，即将导航到%2$s</string>
+    <string name="select_poi_navi_veteran">即将导航到%2$s</string>
+    <string name="select_restaurant_item_cute">已选择第%s个</string>
+    <string name="select_restaurant_item_lively">第%s个是吧</string>
+    <string name="select_restaurant_item_normal">已选择第%s个</string>
+    <string name="select_restaurant_item_rookie">已选择第%s个</string>
+    <string name="select_restaurant_item_veteran">已选择第%s个</string>
+    <string name="select_violation_item_cute">好的，您选择的记录编号为:%s</string>
+    <string name="select_violation_item_lively">好的，您选择的记录编号为:%s</string>
+    <string name="select_violation_item_normal">好的，您选择的记录编号为:%s</string>
+    <string name="select_violation_item_rookie">好的，您选择的记录编号为:%s</string>
+    <string name="select_violation_item_veteran">好的，您选择的记录编号为:%s</string>
+    <string name="set_float_cute">已设置为%s。</string>
+    <string name="set_float_lively">已设置为%s。</string>
+    <string name="set_float_normal">已设置为%s。</string>
+    <string name="set_float_rookie">已设置为%s。</string>
+    <string name="set_float_veteran">已设置为%s。</string>
+    <string name="set_globalname_success_cute">我的名字叫“%1$s”,您可以通过说“%2$s”唤醒我</string>
+    <string name="set_globalname_success_lively">好开心，我的鼎鼎大名是“%1$s”,您可以通过说“%2$s”唤醒我</string>
+    <string name="set_globalname_success_normal">我的名字是“%1$s”,您可以通过说“%2$s”唤醒我</string>
+    <string name="set_globalname_success_rookie">我的名字是“%1$s”,您可以通过说“%2$s”唤醒我</string>
+    <string name="set_globalname_success_veteran">我叫“%1$s”,通过说“%2$s”唤醒我</string>
+    <string name="set_name_fail_lively">主人，对不起！我没听清您给我取的新名字，请重试。</string>
+    <string name="set_name_fail_normal">我没听清您给我取的新名字，请重试。</string>
+    <string name="set_name_fail_rookie">我没听清您给我取的新名字，请重试。</string>
+    <string name="set_name_fail_veteran">取名字失败，请重试</string>
+    <string name="set_name_success_cute">我的名字叫%1$s,您可以通过%2$s你好唤醒我,或者通过%3$s直接说命令</string>
+    <string name="set_name_success_lively">好开心，我就是鼎鼎大名的%1$s,您可以通过%2$s你好唤醒我,或者通过%3$s直接说命令</string>
+    <string name="set_name_success_normal">我的名字是%1$s,您可以通过%2$s你好唤醒我,或者通过%3$s直接说命令</string>
+    <string name="set_name_success_rookie">我的名字是%1$s,您可以通过%2$s你好唤醒我,或者通过%3$s直接说命令</string>
+    <string name="set_name_success_veteran">我叫%1$s,通过%2$s你好唤醒我,或者通过%3$s直接说命令</string>
+    <string name="set_speaker_cute">你好，我是%s。</string>
+    <string name="set_speaker_lively">"你好，
+我是%s。"</string>
+    <string name="set_speaker_normal">"你好，
+我是%s。"</string>
+    <string name="set_speaker_rookie">你好，我是%s。</string>
+    <string name="set_speaker_veteran">"你好，
+我是%s。"</string>
+    <string name="setting_btn_default">恢复默认设置</string>
+    <string name="setting_experience">提示语模式</string>
+    <string name="setting_keyword_reset">重置</string>
+    <string name="setting_main_keyword">自定义主唤醒词</string>
+    <string name="setting_mainpage">语音主界面</string>
+    <string name="setting_multiinteract">连续对话</string>
+    <string name="setting_multiinteract_desc">允许用户在语音助理界面持续说话</string>
+    <string name="setting_personal_clear">清除</string>
+    <string name="setting_personal_edit">编辑</string>
+    <string name="setting_personal_null">无</string>
+    <string name="setting_personal_wakeup">自定义唤醒词</string>
+    <string name="setting_skinmode">界面显示模式</string>
+    <string name="setting_speaker">发音人</string>
+    <string name="setting_vspp">声纹识别</string>
+    <string name="setting_vspp_desc">允许开启声纹识别</string>
+    <string name="setting_wakeorder">唤醒命令</string>
+    <string name="setting_wakeorder_desc">允许说“打电话给”直接使用</string>
+    <string name="setting_wakeup">语音唤醒</string>
+    <string name="setting_wakeup_desc">说“小安你好”开启录音</string>
+    <string name="setting_wakeup_sr">唤醒+识别</string>
+    <string name="setting_wakeup_sr_desc">允许说“小安小安”直接使用</string>
+    <string name="sms_receiver_number">号码:</string>
+    <string name="speech_recording_cute">正在倾听…</string>
+    <string name="speech_recording_lively">正在倾听…</string>
+    <string name="speech_recording_normal">正在倾听…</string>
+    <string name="speech_recording_rookie">正在倾听…</string>
+    <string name="speech_recording_veteran">正在倾听…</string>
+    <string name="speech_waiting_cute">正在识别…</string>
+    <string name="speech_waiting_lively">正在识别…</string>
+    <string name="speech_waiting_normal">正在识别…</string>
+    <string name="speech_waiting_rookie">正在识别…</string>
+    <string name="speech_waiting_veteran">正在识别…</string>
+    <string name="speed_view_label">巡航速度</string>
+    <string name="speed_view_unit">千米/小时</string>
+    <string name="sprite_tip_title">你可以试一试说：</string>
+    <string name="sprite_tip_wr">小安你好</string>
+    <string name="start_interaction_cute">小安你好</string>
+    <string name="start_interaction_lively">小安你好</string>
+    <string name="start_interaction_normal">小安你好</string>
+    <string name="start_interaction_rookie">小安你好</string>
+    <string name="start_interaction_veteran">小安你好</string>
+    <string name="stock_close">(未开盘)</string>
+    <string name="stock_end_price">昨收</string>
+    <string name="stock_highest_price">最高</string>
+    <string name="stock_lowest_price">最低</string>
+    <string name="stock_refresh_time">数据时间：</string>
+    <string name="stock_start_price">今开</string>
+    <string name="stock_stop">(停牌)</string>
+    <string name="stock_str">股票</string>
+    <string name="stock_title">股票</string>
+    <string name="subsetting_batchtest">语音助理设置为：开始批量测试</string>
+    <string name="subsetting_cloundeng">语音助理设置为：开启云端引擎</string>
+    <string name="subsetting_floatview">语音助理设置为：半屏悬浮模式</string>
+    <string name="subsetting_ivwrecordtest">语音助理设置为：记录唤醒音频</string>
+    <string name="subsetting_ivwsr">语音助理设置为：唤醒识别模式</string>
+    <string name="subsetting_localeng">语音助理设置为：开启本地引擎</string>
+    <string name="subsetting_resultlog">语音助理设置为：记录后台结果日志</string>
+    <string name="subsetting_screen">语音助理设置为：mic界面，半屏幕样式</string>
+    <string name="subsetting_skinchange">语音助理设置为：白天模式</string>
+    <string name="subsetting_timelog">语音助理设置为：记录后台性能日志</string>
+    <string name="subsetting_title">内部设置（非专业人员请勿设置）</string>
+    <string name="telephone_no_contact_cute">抱歉，没有找到%1$s！</string>
+    <string name="telephone_no_contact_lively">"您的通讯录里
+没有%1$s哦！"</string>
+    <string name="telephone_no_contact_normal">"抱歉，
+没有找到联系人
+%1$s！"</string>
+    <string name="telephone_no_contact_rookie">"抱歉，
+没有找到联系人%1$s！
+请确认联系人姓名是否正确或重新连接蓝牙后重试。"</string>
+    <string name="telephone_no_contact_veteran">没有找到%1$s！</string>
+    <string name="telephone_no_speech_timeout_cute">我没听清，您下次可以说打电话给某某某~再见</string>
+    <string name="telephone_no_speech_timeout_lively">没听清呀，下次直接说打电话给某某某吧</string>
+    <string name="telephone_no_speech_timeout_normal">我没听清，您下次可以说打电话给某某某~再见</string>
+    <string name="telephone_no_speech_timeout_rookie">我没听清，您下次可以说打电话给某某某~再见</string>
+    <string name="telephone_no_speech_timeout_veteran">*#tone#*error</string>
+    <string name="telephone_retry_select_lively">"什么？
+第几个呀？"</string>
+    <string name="telephone_retry_select_normal">"我没听清，
+您选第几个？"</string>
+    <string name="telephone_retry_select_rookie">我没听清，您可以说第几个进行选择，说纠正来更改联系人，或说取消</string>
+    <string name="telephone_retry_select_veteran">您选第几个？</string>
+    <string name="telephone_select_call_cute">找到联系人%s，确定还是取消？</string>
+    <string name="telephone_select_call_lively">"找到联系人
+%s，
+确定还是取消？"</string>
+    <string name="telephone_select_call_normal">"找到联系人
+%s，
+确定还是取消？"</string>
+    <string name="telephone_select_call_number_cute">呼叫%s，确定还是取消？</string>
+    <string name="telephone_select_call_number_lively">"呼叫
+%s，
+确定还是取消呢？"</string>
+    <string name="telephone_select_call_number_normal">"呼叫
+%s，
+确定还是取消？"</string>
+    <string name="telephone_select_call_number_rookie">"呼叫
+%s，
+您可以说确定来拨打他的电话，
+说纠正来更改联系人，
+或说取消退出语音助理"</string>
+    <string name="telephone_select_call_number_veteran">"呼叫
+%s，
+确定还是取消？"</string>
+    <string name="telephone_select_call_rookie">"找到联系人
+%s，
+您可以说确定来拨打他的电话，
+说纠正来更改联系人，
+或说取消退出语音助理"</string>
+    <string name="telephone_select_call_veteran">"找到联系人
+%s，
+确定还是取消？"</string>
+    <string name="telephone_select_index_cute">你选第几个？</string>
+    <string name="telephone_select_index_lively">你选第几个呢？</string>
+    <string name="telephone_select_index_normal">你选第几个？</string>
+    <string name="telephone_select_index_rookie">您可以说第几个进行选择。</string>
+    <string name="telephone_select_index_veteran">你选第几个？</string>
+    <string name="telephone_select_name_cute">找到%1$s个相似的联系人</string>
+    <string name="telephone_select_name_error_cute">抱歉，选择超出范围！当前页面有%s个相似的联系人，您选第几个？</string>
+    <string name="telephone_select_name_error_lively">选择超出范围啦！当前页面有%s个相似的联系人，您选第几个？</string>
+    <string name="telephone_select_name_error_normal">抱歉，选择超出范围！当前页面有%s个相似的联系人，您选第几个？</string>
+    <string name="telephone_select_name_error_rookie">抱歉，选择超出范围！当前页面有%s个相似的联系人，您可以说第几个进行选择。</string>
+    <string name="telephone_select_name_error_veteran">抱歉，选择超出范围！当前页面有%s个相似的联系人，您选第几个？</string>
+    <string name="telephone_select_name_lively">找到%1$s个相似的联系人</string>
+    <string name="telephone_select_name_normal">找到%1$s个相似的联系人</string>
+    <string name="telephone_select_name_rookie">找到%1$s个相似的联系人</string>
+    <string name="telephone_select_name_veteran">找到%1$s个相似的联系人</string>
+    <string name="telephone_select_number_cute">%1$s有%2$s个号码</string>
+    <string name="telephone_select_number_error_cute">抱歉，选择超出范围！当前页面，%1$s有%2$s个号码，您选第几个？</string>
+    <string name="telephone_select_number_error_lively">选择超出范围啦！当前页面，%1$s有%2$s个号码，您选第几个？</string>
+    <string name="telephone_select_number_error_normal">抱歉，选择超出范围！当前页面，%1$s有%2$s个号码，您选第几个？</string>
+    <string name="telephone_select_number_error_rookie">抱歉，选择超出范围！当前页面，%1$s有%2$s个号码，您可以说第几个进行选择。</string>
+    <string name="telephone_select_number_error_veteran">抱歉，选择超出范围！当前页面，%1$s有%2$s个号码，您选第几个？</string>
+    <string name="telephone_select_number_lively">%1$s有%2$s个号码</string>
+    <string name="telephone_select_number_normal">%1$s有%2$s个号码</string>
+    <string name="telephone_select_number_rookie">%1$s有%2$s个号码</string>
+    <string name="telephone_select_number_veteran">%1$s有%2$s个号码</string>
+    <string name="temp_range">%1$s°/%2$s°</string>
+    <string name="ticket_total_flight">共%s趟航班</string>
+    <string name="ticket_total_train">共%s趟火车</string>
+    <string name="tip_auth_failed_cute">"语音助理获取授权
+
+失败（%d），请联系车辆技术支持。"</string>
+    <string name="tip_auth_failed_lively">"啊哦，
+语音助理获取授权失败，
+去联系一下车辆技术支持吧。"</string>
+    <string name="tip_auth_failed_normal">"语音助理获取授权失败（%d），
+请联系车辆技术支持。"</string>
+    <string name="tip_auth_failed_rookie">"语音助理获取授权失败（%d），
+请联系车辆技术支持。"</string>
+    <string name="tip_auth_failed_veteran">"语音助理获取授权失败（%d），
+请联系车辆技术支持。"</string>
+    <string name="tip_bename">您好,我的名字,只能是长度在三和六之间的词语,请再想想吧</string>
+    <string name="tip_beothername">抱歉，请使用其他名字</string>
+    <string name="tip_cancel_recognize_cute">识别已取消！</string>
+    <string name="tip_cancel_recognize_lively">识别已取消！</string>
+    <string name="tip_cancel_recognize_normal">识别已取消！</string>
+    <string name="tip_cancel_recognize_rookie">识别已取消！</string>
+    <string name="tip_cancel_recognize_veteran">识别已取消！</string>
+    <string name="tip_confirm_retry_cute">我没听清，确定还是取消？</string>
+    <string name="tip_confirm_retry_lively">"诶？
+确定还是取消啊？"</string>
+    <string name="tip_confirm_retry_normal">"我没听清，
+确定还是取消？"</string>
+    <string name="tip_confirm_retry_rookie">"我没听清，
+确定还是取消？"</string>
+    <string name="tip_confirm_retry_veteran">确定还是取消？</string>
+    <string name="tip_contact_call_number_cute">已选择第%1$s个，即将呼叫%2$s</string>
+    <string name="tip_contact_call_number_lively">您选择了第%1$s个，即将呼叫%2$s咯</string>
+    <string name="tip_contact_call_number_normal">已选择第%1$s个，即将呼叫%2$s</string>
+    <string name="tip_contact_call_number_rookie">已选择第%1$s个，即将呼叫%2$s</string>
+    <string name="tip_contact_call_number_veteran">"好的，
+即将呼叫%2$s"</string>
+    <string name="tip_file_not_found_error_cute">资源文件异常，请检查后，重试！</string>
+    <string name="tip_file_not_found_error_lively">"资源文件异常，
+请检查后重试！"</string>
+    <string name="tip_file_not_found_error_normal">"资源文件异常，
+请检查后重试！"</string>
+    <string name="tip_file_not_found_error_rookie">"资源文件异常，
+请检查后重试！"</string>
+    <string name="tip_file_not_found_error_veteran">"资源文件异常，
+请检查后重试！"</string>
+    <string name="tip_flight_item_cute">%1$s,%2$s从%3$s出发,%4$s到达%5$s</string>
+    <string name="tip_flight_item_lively">%1$s,%2$s从%3$s出发,%4$s到达%5$s</string>
+    <string name="tip_flight_item_normal">%1$s,%2$s从%3$s出发,%4$s到达%5$s</string>
+    <string name="tip_flight_item_rookie">%1$s,%2$s从%3$s出发,%4$s到达%5$s</string>
+    <string name="tip_flight_item_veteran">%1$s,%2$s从%3$s出发,%4$s到达%5$s</string>
+    <string name="tip_flight_list_cute">为您查询到以下航班信息</string>
+    <string name="tip_flight_list_lively">我查到的航班信息有这些</string>
+    <string name="tip_flight_list_normal">为您查询到以下航班信息</string>
+    <string name="tip_flight_list_rookie">为您查询到以下航班信息，如果需要我为您播报，请说第几个</string>
+    <string name="tip_flight_list_veteran">*#tone#*result</string>
+    <string name="tip_flight_no_data_cute">抱歉，没有查询到相关信息</string>
+    <string name="tip_flight_no_data_lively">"主人，
+没有查询到相关信息呐"</string>
+    <string name="tip_flight_no_data_normal">"抱歉，
+没有查询到相关信息"</string>
+    <string name="tip_flight_no_data_rookie">"抱歉，
+没有查询到相关信息"</string>
+    <string name="tip_flight_no_data_veteran">抱歉，没有查询到相关信息</string>
+    <string name="tip_focus_unsupport_cute">"抱歉！
+系统暂不支持此功能"</string>
+    <string name="tip_focus_unsupport_lively">"抱歉！
+系统暂不支持此功能"</string>
+    <string name="tip_focus_unsupport_normal">"抱歉！
+系统暂不支持此功能"</string>
+    <string name="tip_focus_unsupport_rookie">"抱歉！
+系统暂不支持此功能"</string>
+    <string name="tip_focus_unsupport_veteran">"抱歉！
+系统暂不支持此功能"</string>
+    <string name="tip_help_aircontrol_cute">我可以帮您打开空调、调节温度、改变风向。</string>
+    <string name="tip_help_aircontrol_lively">我可以帮您打开空调、调节温度、改变风向。</string>
+    <string name="tip_help_aircontrol_normal">我可以帮您打开空调、调节温度、改变风向。</string>
+    <string name="tip_help_aircontrol_rookie">我可以帮您打开空调、调节温度、改变风向。</string>
+    <string name="tip_help_aircontrol_veteran">我可以帮您打开空调、调节温度、改变风向。</string>
+    <string name="tip_help_global_cute">我可以帮您打电话、设置导航、找音乐、打开电台，还能查资讯、找美食。</string>
+    <string name="tip_help_global_lively">"我不仅长的美，
+还是多才多艺的呢，
+比如说打电话、
+设置导航、
+找音乐、
+打开电台、
+查资讯、
+找美食
+这些我都会哦"</string>
+    <string name="tip_help_global_normal">我可以帮您打电话、设置导航、找音乐、打开电台，还能查资讯、找美食。</string>
+    <string name="tip_help_global_rookie">我可以帮您打电话、设置导航、找音乐、打开电台，还能查资讯、找美食。可以参考屏幕上的一些说法来告诉我您想做什么。需要了解具体业务帮助，请按语音键后说电话帮助、导航帮助或音乐帮助等等来参考详细信息。</string>
+    <string name="tip_help_global_veteran">我可以帮您打电话、设置导航、找音乐、打开电台，还能查资讯、找美食。</string>
+    <string name="tip_help_info_cute">我可以帮您查天气、股票、航班、火车，还有美食和酒店。</string>
+    <string name="tip_help_info_lively">"我可以帮您查天气、
+股票、航班、火车票，
+还有美食和酒店哦"</string>
+    <string name="tip_help_info_normal">我可以帮您查天气、股票、航班、火车，还有美食和酒店。</string>
+    <string name="tip_help_info_rookie">我可以帮您查天气、股票、航班、列表，还有美食和酒店。</string>
+    <string name="tip_help_info_veteran">我可以帮您查天气、股票、航班、火车，还有美食和酒店。</string>
+    <string name="tip_help_music_cute">听音乐，请按语音键后说：播放歌曲，或者说屏幕上的一个其他指令。</string>
+    <string name="tip_help_music_lively">"想听音乐，
+就按语音键后说：
+播放歌曲，
+或者说屏幕上的
+一个其他指令。"</string>
+    <string name="tip_help_music_normal">听音乐，请按语音键后说：播放歌曲，或者说屏幕上的一个其他指令。</string>
+    <string name="tip_help_music_rookie">听音乐，请按语音键后说：播放歌曲，或者说屏幕上的一个其他指令。</string>
+    <string name="tip_help_music_veteran">听音乐，请按语音键后说：播放歌曲。</string>
+    <string name="tip_help_navi_cute">想导航，请按语音键后说：导航到某某地，或者说屏幕上的一个其他指令。</string>
+    <string name="tip_help_navi_lively">"如果要导航，
+请按语音键后说：
+导航到某某地，
+或者说屏幕上的
+一个其他指令就行了"</string>
+    <string name="tip_help_navi_normal">想导航，请按语音键后说：导航到某某地，或者说屏幕上的一个其他指令。</string>
+    <string name="tip_help_navi_rookie">想导航，请按语音键后说：导航到某某地，或者说屏幕上的一个其他指令。</string>
+    <string name="tip_help_navi_veteran">想导航，请按语音键后说：导航到某某地。</string>
+    <string name="tip_help_news_cute">听新闻，请按语音键说：我想听新闻。</string>
+    <string name="tip_help_news_lively">"听新闻，
+可以请按语音键后说：
+我想听新闻。"</string>
+    <string name="tip_help_news_normal">听新闻，请按语音键说：我想听新闻。</string>
+    <string name="tip_help_news_rookie">听新闻，请按语音键说：我想听新闻。</string>
+    <string name="tip_help_news_veteran">听新闻，请按语音键说：我想听新闻。</string>
+    <string name="tip_help_radio_cute">想听广播，就按语音键后说：打开收音机，或者说屏幕上的一个其他指令。</string>
+    <string name="tip_help_radio_lively">"想听广播，
+试试按语音键后说：
+打开收音机，
+或者说屏幕上的
+一个其他指令。"</string>
+    <string name="tip_help_radio_normal">想听广播，就按语音键后说：打开收音机，或者说屏幕上的一个其他指令。</string>
+    <string name="tip_help_radio_rookie">想听广播，就按语音键后说：打开收音机，或者说屏幕上的一个其他指令。</string>
+    <string name="tip_help_radio_veteran">想听广播，就按语音键后说：打开收音机。</string>
+    <string name="tip_help_telephone_cute">您想打电话，请按语音键后说：打电话给某某某。</string>
+    <string name="tip_help_telephone_lively">"您想打电话的话，
+请按语音键后对我说：
+打电话给某某某。"</string>
+    <string name="tip_help_telephone_normal">您想打电话，请按语音键后说：打电话给某某某。</string>
+    <string name="tip_help_telephone_rookie">您想打电话，请重新唤醒或按语音键后说：打电话给某某某</string>
+    <string name="tip_help_telephone_veteran">您想打电话，请按语音键后说：打电话给某某某。</string>
+    <string name="tip_hotel_multi_select_title_lively">找到%1$s条结果，您选第几个呢？</string>
+    <string name="tip_hotel_multi_select_title_normal">找到%1$s条结果，您选第几个？</string>
+    <string name="tip_hotel_multi_select_title_rookie">找到%1$s条酒店，您可以按距离、按价格或按评价来排序，也可以选择一个来查看详情</string>
+    <string name="tip_hotel_multi_select_title_veteran">您选第几个？</string>
+    <string name="tip_ivw_toast">正在识别中，请稍后重置</string>
+    <string name="tip_mapshare_call_number_cute">已选择第%1$s个，即将分享行程给%2$s</string>
+    <string name="tip_mapshare_call_number_lively">已选择第%1$s个，即将分享行程给%2$s</string>
+    <string name="tip_mapshare_call_number_normal">已选择第%1$s个，即将分享行程给%2$s</string>
+    <string name="tip_mapshare_call_number_rookie">已选择第%1$s个，即将分享行程给%2$s</string>
+    <string name="tip_mapshare_call_number_veteran">已选择第%1$s个，即将分享行程给%2$s</string>
+    <string name="tip_msp_service_error_cute">正在更新识别词典，请稍后再试</string>
+    <string name="tip_msp_service_error_lively">"正在更新识别词典，
+请稍后再试"</string>
+    <string name="tip_msp_service_error_normal">"正在更新识别词典，
+请稍后再试"</string>
+    <string name="tip_msp_service_error_rookie">"正在更新识别词典，
+更新完毕后可以提高离线效果。"</string>
+    <string name="tip_msp_service_error_veteran">"正在更新识别词典，
+请稍后再试"</string>
+    <string name="tip_multi_select_title_cute">找到%1$s条结果，您选第几个？</string>
+    <string name="tip_multi_select_title_lively">"找到%1$s条结果，
+您选第几个呢？"</string>
+    <string name="tip_multi_select_title_normal">找到%1$s条结果，您选第几个？</string>
+    <string name="tip_multi_select_title_rookie">找到%1$s条结果，您选第几个？</string>
+    <string name="tip_multi_select_title_veteran">找到%1$s条结果，您选第几个？</string>
+    <string name="tip_net_error_cute">"网络未连接，
+
+无法查询%s信息！"</string>
+    <string name="tip_net_error_lively">"主人，
+网络未连接，
+无法查询%s信息！
+要不然试试离线语音命令，
+例如：
+电话、导航、音乐"</string>
+    <string name="tip_net_error_normal">"网络未连接，
+无法查询%s信息！
+没有网络，
+依然可以使用：
+电话、导航、音乐、收音机
+等语音命令。"</string>
+    <string name="tip_net_error_rookie">"网络未连接，
+
+无法查询%s信息！，没有网的话，可以打开手机热点来连接哦，或者试试离线语音命令，例如：电话、导航、音乐、收音机"</string>
+    <string name="tip_net_error_veteran">"网络未连接，
+无法查询%s信息！"</string>
+    <string name="tip_network_error_cute">"网络连接异常，
+
+请检查网络设置！"</string>
+    <string name="tip_network_error_lively">"主人，
+网络连接异常，
+请检查网络设置！
+您也可以试试离线语音命令，
+例如：
+电话、导航、音乐"</string>
+    <string name="tip_network_error_normal">"网络连接异常，
+请检查网络设置！
+没有网络，
+依然可以使用：
+电话、导航、音乐
+等语音命令。"</string>
+    <string name="tip_network_error_rookie">"网络异常，
+没有网的话，
+可以打开手机热点来连接。
+或者试试离线语音命令，
+例如：
+电话、导航、音乐。"</string>
+    <string name="tip_network_error_veteran">"网络连接异常，
+请检查网络设置！"</string>
+    <string name="tip_network_exception_cute">"网络状态不佳，
+获取信息超时，
+请稍后再试。"</string>
+    <string name="tip_network_exception_lively">"主人，
+网络不给力呀！
+是不是没有网络信号呀！
+要不然试试离线语音命令，
+例如：
+电话、导航、音乐"</string>
+    <string name="tip_network_exception_normal">"网络状态不佳，
+获取信息超时，
+请稍后再试。"</string>
+    <string name="tip_network_exception_rookie">"网络状态不佳，
+获取信息超时，
+请稍后再试。"</string>
+    <string name="tip_network_exception_veteran">"网络状态不佳，
+获取信息超时，
+请稍后再试。"</string>
+    <string name="tip_network_unavaliable_cute">网络未连接，请检查网络设置</string>
+    <string name="tip_network_unavaliable_lively">"主人，
+网络没有连接喔，
+快去查查网络设置！
+要不然试试离线语音命令，
+例如：
+电话、导航、音乐"</string>
+    <string name="tip_network_unavaliable_normal">"网络未连接，
+请检查网络设置。
+没有网络，
+依然可以使用：
+电话、导航、音乐
+等语音命令。"</string>
+    <string name="tip_network_unavaliable_rookie">网络未连接，请检查网络设置。没有网的话，可以打开手机热点来连接哦，或者试试离线语音命令，例如：电话、导航、音乐、收音机</string>
+    <string name="tip_network_unavaliable_veteran">网络未连接</string>
+    <string name="tip_no_moredata">抱歉，没有查询到相关数据！</string>
+    <string name="tip_no_result_cute">没有识别结果，请稍后重试！</string>
+    <string name="tip_no_result_error_cute">抱歉，我没听清，请按语音键重说！</string>
+    <string name="tip_no_result_error_lively">"抱歉，
+我没听清，
+请按语音键重说！"</string>
+    <string name="tip_no_result_error_normal">"抱歉，
+我没听清，
+请按语音键重说！"</string>
+    <string name="tip_no_result_error_rookie">"抱歉，我没听清，
+想查看更多
+语音命令，
+请按语音键说：帮助！"</string>
+    <string name="tip_no_result_error_veteran">"抱歉，
+我没听清，
+请按语音键重说！"</string>
+    <string name="tip_no_result_lively">"sorry，
+没有听懂您说了什么，
+过一会儿再跟我说吧"</string>
+    <string name="tip_no_result_normal">"没有识别结果，
+请稍后重试！"</string>
+    <string name="tip_no_result_rookie">"没有识别结果，
+想查看更多语音命令，
+请按语音键说：
+帮助！"</string>
+    <string name="tip_no_result_veteran">"没有识别结果，
+请稍后重试！"</string>
+    <string name="tip_no_speech_error_cute">您似乎没有说话，请按语音键重说！</string>
+    <string name="tip_no_speech_error_lively">"没听到您说话，
+再说一遍吧~"</string>
+    <string name="tip_no_speech_error_normal">"您似乎没有说话，
+请按语音键重说！"</string>
+    <string name="tip_no_speech_error_rookie">"您好像没说话，
+想查看更多
+语音命令，
+请按语音键说：
+帮助！"</string>
+    <string name="tip_no_speech_error_veteran">您刚刚说了什么？</string>
+    <string name="tip_no_speech_timeout_cute">我没有听懂您的话，请按语音键重说！</string>
+    <string name="tip_no_speech_timeout_lively">"人家没有听清，
+请按语音键再说一遍吧"</string>
+    <string name="tip_no_speech_timeout_normal">"我没有听懂您的话，
+请按语音键重说！"</string>
+    <string name="tip_no_speech_timeout_rookie">"我没有听懂您的话，
+想查看更多
+语音命令，
+请按语音键说：
+帮助！"</string>
+    <string name="tip_no_speech_timeout_veteran">"我没有听懂您的话，
+请按语音键重说！"</string>
+    <string name="tip_nothandlefoucs_cute">抱歉，没有听懂您的话！</string>
+    <string name="tip_nothandlefoucs_lively">"抱歉，
+没有听懂您的话！"</string>
+    <string name="tip_nothandlefoucs_normal">抱歉，没有听懂您的话！</string>
+    <string name="tip_nothandlefoucs_rookie">抱歉，没有听懂您的话！</string>
+    <string name="tip_nothandlefoucs_veteran">"抱歉，
+没有听懂您的话！"</string>
+    <string name="tip_ok_or_cancel_cute">请说“确定”或“取消”</string>
+    <string name="tip_ok_or_cancel_lively">请说“确定”或“取消”</string>
+    <string name="tip_ok_or_cancel_normal">请说“确定”或“取消”</string>
+    <string name="tip_ok_or_cancel_rookie">请说“确定”或“取消”</string>
+    <string name="tip_ok_or_cancel_veteran">请说“确定”或“取消”</string>
+    <string name="tip_phone_no_connect_cute">蓝牙电话未连接，请连接后重试！</string>
+    <string name="tip_phone_no_connect_lively">"亲，
+先把蓝牙电话连接上
+再试试哈"</string>
+    <string name="tip_phone_no_connect_normal">"蓝牙电话未连接，
+请连接后重试"</string>
+    <string name="tip_phone_no_connect_rookie">"蓝牙电话未连接，
+无法使用，
+请在系统设置中连接蓝牙后再试"</string>
+    <string name="tip_phone_no_connect_veteran">蓝牙电话未连接</string>
+    <string name="tip_pm25_desc_cute">%1$s,今天,PM2.5为%2$s,空气质量%3$s</string>
+    <string name="tip_pm25_desc_lively">%1$s,今天,PM2.5为%2$s,空气质量%3$s</string>
+    <string name="tip_pm25_desc_normal">%1$s,今天,PM2.5为%2$s,空气质量%3$s</string>
+    <string name="tip_pm25_desc_rookie">%1$s,今天,PM2.5为%2$s,空气质量%3$s</string>
+    <string name="tip_pm25_desc_veteran">%1$s,今天,PM2.5为%2$s,空气质量%3$s</string>
+    <string name="tip_pm25_fail_cute">PM2.5查询失败，请稍后重试</string>
+    <string name="tip_pm25_fail_lively">"啊哦，
+查询失败，
+等会儿再试试~"</string>
+    <string name="tip_pm25_fail_normal">"空气质量查询失败，
+请稍后重试"</string>
+    <string name="tip_pm25_fail_rookie">"空气质量查询失败，
+请稍后重试"</string>
+    <string name="tip_pm25_fail_veteran">空气质量查询失败</string>
+    <string name="tip_pm25_no_data_cute">抱歉，暂不支持查询%1$s的空气质量</string>
+    <string name="tip_pm25_no_data_lively">"这个地方的空气质量
+我查不到哦"</string>
+    <string name="tip_pm25_no_data_normal">"抱歉，
+暂不支持查询
+%1$s
+的空气质量"</string>
+    <string name="tip_pm25_no_data_rookie">"抱歉，
+暂不支持查询
+%1$s
+的空气质量"</string>
+    <string name="tip_pm25_no_data_veteran">"抱歉，
+暂不支持查询
+%1$s
+的空气质量"</string>
+    <string name="tip_push_reask_cute">我没有听清，请再说一遍。</string>
+    <string name="tip_push_reask_lively">我没有听清，请再说一遍。</string>
+    <string name="tip_push_reask_normal">我没有听清，请再说一遍。</string>
+    <string name="tip_push_reask_rookie">我没有听清，请再说一遍。</string>
+    <string name="tip_push_reask_veteran">我没有听清，请再说一遍。</string>
+    <string name="tip_restaurant_multi_select_title_lively">找到%1$s条结果，您选第几个呢？</string>
+    <string name="tip_restaurant_multi_select_title_normal">找到%1$s条结果，您选第几个？</string>
+    <string name="tip_restaurant_multi_select_title_rookie">找到%1$s条美食，您可以按距离、按价格或按评价来排序，也可以选择一个来查看详情</string>
+    <string name="tip_restaurant_multi_select_title_veteran">您选第几个？</string>
+    <string name="tip_retry_confirm_cute">我没听清,确定还是取消?</string>
+    <string name="tip_retry_confirm_lively">我没听清,确定还是取消?</string>
+    <string name="tip_retry_confirm_normal">我没听清,确定还是取消?</string>
+    <string name="tip_retry_confirm_rookie">我没听清,确定还是取消?</string>
+    <string name="tip_retry_confirm_veteran">我没听清,确定还是取消?</string>
+    <string name="tip_retry_select_cute">我没听清，您选第几个？</string>
+    <string name="tip_retry_select_lively">"什么？
+第几个呀？"</string>
+    <string name="tip_retry_select_normal">"我没听清，
+您选第几个？"</string>
+    <string name="tip_retry_select_rookie">我没听清，您选第几个？</string>
+    <string name="tip_retry_select_veteran">您选第几个？</string>
+    <string name="tip_select_error_cute">选择超出范围！当前页面有%s个结果，您选第几个？</string>
+    <string name="tip_select_error_lively">"选择超出范围啦！
+当前页面有%s个结果，
+您选第几个？"</string>
+    <string name="tip_select_error_normal">选择超出范围！当前页面有%s个结果，您选第几个？</string>
+    <string name="tip_select_error_rookie">选择超出范围！当前页面有%s个结果，您选第几个？</string>
+    <string name="tip_select_error_veteran">选择超出范围！当前页面有%s个结果，您选第几个？</string>
+    <string name="tip_self_introduct">你好,我是小安,我可以帮您打电话、找音乐或者打开电台</string>
+    <string name="tip_service_busy_cute">服务忙，请稍后再试！</string>
+    <string name="tip_service_busy_lively">"系统服务好像有点忙呢，
+等会再来"</string>
+    <string name="tip_service_busy_normal">"服务忙，
+请稍后再试！"</string>
+    <string name="tip_service_busy_rookie">"服务忙，
+请稍后再试！"</string>
+    <string name="tip_service_busy_veteran">"服务忙，
+请稍后再试！"</string>
+    <string name="tip_speaker_item_cute">你好，我是%1$s</string>
+    <string name="tip_speaker_item_lively">你好，我是%1$s</string>
+    <string name="tip_speaker_item_normal">你好，我是%1$s</string>
+    <string name="tip_speaker_item_rookie">你好，我是%1$s</string>
+    <string name="tip_speaker_item_veteran">你好，我是%1$s</string>
+    <string name="tip_speaker_list_cute">共有%1$s个发音人，您选第几个：</string>
+    <string name="tip_speaker_list_lively">共有%1$s个发音人，您选第几个：</string>
+    <string name="tip_speaker_list_normal">共有%1$s个发音人，您选第几个：</string>
+    <string name="tip_speaker_list_rookie">共有%1$s个发音人，您选第几个：</string>
+    <string name="tip_speaker_list_veteran">共有%1$s个发音人，您选第几个：</string>
+    <string name="tip_start_recording_error_cute">"录音开启
+
+失败，请稍后重试！"</string>
+    <string name="tip_start_recording_error_lively">"啊哦，
+录音启动失败，
+过一会儿再试试吧"</string>
+    <string name="tip_start_recording_error_normal">"录音启动失败，
+请稍后再试！"</string>
+    <string name="tip_start_recording_error_rookie">录音启动失败，请检查其他应用是否使用录音后再试！</string>
+    <string name="tip_start_recording_error_veteran">录音启动失败</string>
+    <string name="tip_stock_close_cute">%1$s,当前的股价是%2$s</string>
+    <string name="tip_stock_close_lively">%1$s,当前的股价是%2$s</string>
+    <string name="tip_stock_close_normal">%1$s,当前的股价是%2$s</string>
+    <string name="tip_stock_close_rookie">%1$s,当前的股价是%2$s</string>
+    <string name="tip_stock_close_veteran">%1$s,当前的股价是%2$s</string>
+    <string name="tip_stock_down_cute">%1$s,当前的股价是%2$s,下跌%3$s,跌幅%4$s</string>
+    <string name="tip_stock_down_lively">%1$s,当前的股价是%2$s,下跌%3$s,跌幅%4$s</string>
+    <string name="tip_stock_down_normal">%1$s,当前的股价是%2$s,下跌%3$s,跌幅%4$s</string>
+    <string name="tip_stock_down_rookie">%1$s,当前的股价是%2$s,下跌%3$s,跌幅%4$s</string>
+    <string name="tip_stock_down_veteran">%1$s,当前的股价是%2$s,下跌%3$s,跌幅%4$s</string>
+    <string name="tip_stock_found_cute">为您查询到%s的股票：</string>
+    <string name="tip_stock_found_lively">为您查询到%s的股票：</string>
+    <string name="tip_stock_found_normal">为您查询到%s的股票：</string>
+    <string name="tip_stock_found_rookie">为您查询到%s的股票：</string>
+    <string name="tip_stock_found_veteran">为您查询到%s的股票：</string>
+    <string name="tip_stock_no_stock_cute">抱歉，没有查询到%s的股票数据</string>
+    <string name="tip_stock_no_stock_lively">"啊哦，
+查询失败，
+等会儿再试试~"</string>
+    <string name="tip_stock_no_stock_normal">抱歉，没有查询到%s的股票数据</string>
+    <string name="tip_stock_no_stock_rookie">抱歉，没有查询到%s的股票数据</string>
+    <string name="tip_stock_no_stock_veteran">抱歉，没有查询到%s的股票数据</string>
+    <string name="tip_stock_rise_cute">%1$s,当前的股价是%2$s,上涨%3$s,涨幅%4$s</string>
+    <string name="tip_stock_rise_lively">%1$s,当前的股价是%2$s,上涨%3$s,涨幅%4$s</string>
+    <string name="tip_stock_rise_normal">%1$s,当前的股价是%2$s,上涨%3$s,涨幅%4$s</string>
+    <string name="tip_stock_rise_rookie">%1$s,当前的股价是%2$s,上涨%3$s,涨幅%4$s</string>
+    <string name="tip_stock_rise_veteran">%1$s,当前的股价是%2$s,上涨%3$s,涨幅%4$s</string>
+    <string name="tip_stock_stop_cute">%1$s已停牌</string>
+    <string name="tip_stock_stop_lively">%1$s已停牌</string>
+    <string name="tip_stock_stop_normal">%1$s已停牌</string>
+    <string name="tip_stock_stop_rookie">%1$s已停牌</string>
+    <string name="tip_stock_stop_veteran">%1$s已停牌</string>
+    <string name="tip_train_item_cute">%1$s次列车，%2$s从%3$s出发，%4$s到达%5$s</string>
+    <string name="tip_train_item_lively">%1$s次列车，%2$s从%3$s出发，%4$s到达%5$s</string>
+    <string name="tip_train_item_normal">%1$s次列车，%2$s从%3$s出发，%4$s到达%5$s</string>
+    <string name="tip_train_item_rookie">%1$s次列车，%2$s从%3$s出发，%4$s到达%5$s</string>
+    <string name="tip_train_item_veteran">%1$s次列车，%2$s从%3$s出发，%4$s到达%5$s</string>
+    <string name="tip_train_list_cute">%1$s到%2$s %3$s共计%4$s班列车，最早一班%5$s从%6$s出发，%7$s到达%8$s</string>
+    <string name="tip_train_list_lively">%1$s到%2$s %3$s共计%4$s班列车，最早一班%5$s从%6$s出发，%7$s到达%8$s</string>
+    <string name="tip_train_list_normal">%1$s到%2$s %3$s共计%4$s班列车，最早一班%5$s从%6$s出发，%7$s到达%8$s</string>
+    <string name="tip_train_list_rookie">%1$s到%2$s %3$s共计%4$s班列车，最早一班%5$s从%6$s出发，%7$s到达%8$s</string>
+    <string name="tip_train_list_veteran">%1$s到%2$s %3$s共计%4$s班列车，最早一班%5$s从%6$s出发，%7$s到达%8$s</string>
+    <string name="tip_train_no_train_cute">抱歉，没有查询到相关信息</string>
+    <string name="tip_train_no_train_lively">"主人，
+没有查询到相关信息呐"</string>
+    <string name="tip_train_no_train_normal">"抱歉，
+没有查询到相关信息"</string>
+    <string name="tip_train_no_train_rookie">抱歉，没有查询到相关信息</string>
+    <string name="tip_train_no_train_veteran">抱歉，没有查询到相关信息</string>
+    <string name="tip_tripshare_offline_cute">网络不可用，请检查网络设置</string>
+    <string name="tip_tripshare_offline_lively">网络不可用，请检查网络设置</string>
+    <string name="tip_tripshare_offline_normal">网络不可用，请检查网络设置</string>
+    <string name="tip_tripshare_offline_rookie">网络不可用，请检查网络设置</string>
+    <string name="tip_tripshare_offline_veteran">网络不可用，请检查网络设置</string>
+    <string name="tip_tripshare_offtrip_cute">抱歉，当前不在行程状态</string>
+    <string name="tip_tripshare_offtrip_lively">抱歉，当前不在行程状态</string>
+    <string name="tip_tripshare_offtrip_normal">抱歉，当前不在行程状态</string>
+    <string name="tip_tripshare_offtrip_rookie">抱歉，当前不在行程状态</string>
+    <string name="tip_tripshare_offtrip_veteran">抱歉，当前不在行程状态</string>
+    <string name="tip_violation_list_cute">为您查询到以下违章记录</string>
+    <string name="tip_violation_list_lively">查到了这些违章记录</string>
+    <string name="tip_violation_list_normal">为您查询到以下违章记录</string>
+    <string name="tip_violation_list_rookie">为您查询到以下违章记录</string>
+    <string name="tip_violation_list_veteran">*#tone#*start</string>
+    <string name="tip_welcome_rookie">你好,我可以帮您打电话、找音乐或者打开电台</string>
+    <string name="title_activity_air_control">AirControlActivity</string>
+    <string name="title_activity_speaker">SpeakerActivity</string>
+    <string name="train_end">终</string>
+    <string name="train_price_type">起</string>
+    <string name="train_start">始</string>
+    <string name="train_str">火车</string>
+    <string name="train_time_hoursandminutes">%1$s小时%2$s分</string>
+    <string name="train_time_minutes">%s分</string>
+    <string name="train_title">火车</string>
+    <string name="ui_tip_confirm">"请说
+“确定”
+或
+“取消”"</string>
+    <string name="ui_tip_fanspeed">风速已调到%s级</string>
+    <string name="ui_tip_fanspeed_down">风速已降低%s级</string>
+    <string name="ui_tip_fanspeed_down_only">风速已降低</string>
+    <string name="ui_tip_fanspeed_up">风速已升高%s级</string>
+    <string name="ui_tip_fanspeed_up_only">风速已升高</string>
+    <string name="ui_tip_temperature">空调温度已调到%s度</string>
+    <string name="ui_tip_temperature_down">空调温度已降低%s度</string>
+    <string name="ui_tip_temperature_down_only">空调温度已降低</string>
+    <string name="ui_tip_temperature_up">空调温度已升高%s度</string>
+    <string name="ui_tip_temperature_up_only">空调温度已升高</string>
+    <string name="ui_tip_temperaturelevel">空调温度已调到%s档</string>
+    <string name="ui_tip_temperaturelevel_down">空调温度已降低%s档</string>
+    <string name="ui_tip_temperaturelevel_down_only">空调温度已降低</string>
+    <string name="ui_tip_temperaturelevel_up">空调温度已升高%s档</string>
+    <string name="ui_tip_temperaturelevel_up_only">空调温度已升高</string>
+    <string name="unable_set_name_cute">抱歉，您不能给我取名字</string>
+    <string name="unable_set_name_lively">抱歉，您不能给我取名字</string>
+    <string name="unable_set_name_normal">抱歉，您不能给我取名字</string>
+    <string name="unable_set_name_rookie">抱歉，您不能给我取名字</string>
+    <string name="unable_set_name_veteran">抱歉，您不能给我取名字</string>
+    <string name="unknown_contact">未知联系人</string>
+    <string name="version_code">1</string>
+    <string name="version_name">3.0.1023.1025</string>
+    <string name="violation_count">罚款金额：</string>
+    <string name="violation_degree">违章扣分：</string>
+    <string name="violation_detail_cute">以下是编号为%s的违章详情</string>
+    <string name="violation_detail_lively">以下是编号为%s的违章详情</string>
+    <string name="violation_detail_normal">以下是编号为%s的违章详情</string>
+    <string name="violation_detail_rookie">以下是编号为%s的违章详情</string>
+    <string name="violation_detail_veteran">以下是编号为%s的违章详情</string>
+    <string name="violation_id">违章编号：</string>
+    <string name="violation_location">违章地点：</string>
+    <string name="violation_noresult_cute">抱歉，没有查询到相应的违章记录</string>
+    <string name="violation_noresult_lively">没有查询到相应的违章记录哟</string>
+    <string name="violation_noresult_normal">抱歉，没有查询到相应的违章记录</string>
+    <string name="violation_noresult_rookie">抱歉，没有查询到相应的违章记录</string>
+    <string name="violation_noresult_veteran">抱歉，没有查询到相应的违章记录</string>
+    <string name="violation_reason">罚款原因：</string>
+    <string name="violation_status">状态：</string>
+    <string name="violation_telephone">联系电话：</string>
+    <string name="violation_time">违章时间：</string>
+    <string name="violation_title">违章查询</string>
+    <string name="voice_interaction_location_international">海外</string>
+    <string name="voice_interaction_location_international2">海外号码</string>
+    <string name="voice_interation_mobile">手机</string>
+    <string name="voice_interation_mobile2">手机号</string>
+    <string name="voice_interation_mobile3">手机号码</string>
+    <string name="voice_interation_spec_number">两</string>
+    <string name="voice_interation_telephone">固话</string>
+    <string name="voice_interation_telephone2">固话号</string>
+    <string name="voice_interation_telephone3">固话号码</string>
+    <string name="voice_interation_telephone_num">固话</string>
+    <string name="voice_interation_telephone_num1">固话1</string>
+    <string name="voice_interation_telephone_num2">固话2</string>
+    <string name="voice_telephone_num0">零</string>
+    <string name="voice_telephone_num1">幺</string>
+    <string name="voice_telephone_num2">二</string>
+    <string name="voice_telephone_num3">三</string>
+    <string name="voice_telephone_num4">四</string>
+    <string name="voice_telephone_num5">五</string>
+    <string name="voice_telephone_num6">六</string>
+    <string name="voice_telephone_num7">七</string>
+    <string name="voice_telephone_num8">八</string>
+    <string name="voice_telephone_num9">九</string>
+    <string name="vspp_confirm">确认</string>
+    <string name="vspp_edit">编辑名称</string>
+    <string name="vspp_regist_desc">"这将帮助我们在您说出“小安你好”时识别出您的声音
+以便快速登录"</string>
+    <string name="vspp_regist_finish_desc">当您说出“小安你好（唤醒词）”时，小安会识别出您的声音</string>
+    <string name="vspp_regist_finish_title">“小安你好”已录入成功</string>
+    <string name="vspp_regist_finish_tts">%s您好，您的声纹已录入成功；当您说出“小安你好”时，小安会识别出您的声音</string>
+    <string name="vspp_regist_first">请对着小安说“小安你好（唤醒词）”</string>
+    <string name="vspp_regist_first_tts">请对着小安说“小安你好”</string>
+    <string name="vspp_regist_illegal">抱歉，没太听清，请重新输入</string>
+    <string name="vspp_regist_next">请再次对着小安说“小安你好（唤醒词）”</string>
+    <string name="vspp_regist_next_2">再说一次“小安你好（唤醒词）”</string>
+    <string name="vspp_regist_next_3">快成功了，请说：“小安你好（唤醒词）”</string>
+    <string name="vspp_regist_next_4">最后一次，请说：“小安你好（唤醒词）”</string>
+    <string name="vspp_regist_next_tts">请再次对着小安说“小安你好”</string>
+    <string name="vspp_regist_next_tts_2">再说一次“小安你好”</string>
+    <string name="vspp_regist_next_tts_3">快成功了，请说：“小安你好”</string>
+    <string name="vspp_regist_next_tts_4">最后一次，请说：“小安你好”</string>
+    <string name="vspp_regist_title">录入%s的声纹</string>
+    <string name="vspp_tip">声纹验证</string>
+    <string name="vspp_user_center">个人中心</string>
+    <string name="vspp_user_speical_tip">%s您好，有什么可以帮您？</string>
+    <string name="weather_beyond_scope">"范围太大了，
+
+您可以按城市查询天气！"</string>
+    <string name="weather_city_unknow">未知城市</string>
+    <string name="weather_desc_cute">%1$s,%2$s,%3$s,%4$s,空气质量%5$s,最高温度%6$s度,最低温度%7$s度</string>
+    <string name="weather_desc_lively">%1$s,%2$s,%3$s,%4$s,空气质量%5$s,最高温度%6$s度,最低温度%7$s度</string>
+    <string name="weather_desc_normal">%1$s,%2$s,%3$s,%4$s,空气质量%5$s,最高温度%6$s度,最低温度%7$s度</string>
+    <string name="weather_desc_rookie">%1$s,%2$s,%3$s,%4$s,空气质量%5$s,最高温度%6$s度,最低温度%7$s度</string>
+    <string name="weather_desc_veteran">%1$s,%2$s,%3$s,%4$s,空气质量%5$s,最高温度%6$s度,最低温度%7$s度</string>
+    <string name="weather_fail_cute">天气查询失败，请稍后再试</string>
+    <string name="weather_fail_lively">啊哦，查询失败，等会儿再试试~</string>
+    <string name="weather_fail_normal">天气查询失败，请稍后再试</string>
+    <string name="weather_fail_rookie">"天气查询失败，
+请稍后再试"</string>
+    <string name="weather_fail_veteran">天气查询失败</string>
+    <string name="weather_last_update">更新</string>
+    <string name="weather_no_weather_cute">抱歉，没有查询到%s的天气信息</string>
+    <string name="weather_no_weather_lively">抱歉，没有查询到%s的天气信息</string>
+    <string name="weather_no_weather_normal">抱歉，没有查询到%s的天气信息</string>
+    <string name="weather_no_weather_rookie">"抱歉，
+没有查询到
+%s
+的天气信息"</string>
+    <string name="weather_no_weather_veteran">抱歉，没有查询到%s的天气信息</string>
+    <string name="weather_outofdate_cute">抱歉，超出查询时间范围</string>
+    <string name="weather_outofdate_lively">说个今天开始未来五天的日期，我就能查到相应的天气了</string>
+    <string name="weather_outofdate_normal">抱歉，超出查询时间范围</string>
+    <string name="weather_outofdate_rookie">"抱歉，
+超出查询时间范围，
+我可以帮您查未来5天的天气"</string>
+    <string name="weather_outofdate_veteran">抱歉，超出查询时间范围</string>
+    <string name="weather_speak_again">再说一遍</string>
+    <string name="weather_str">天气</string>
+    <string name="weather_tip_end">的天气状况</string>
+    <string name="weather_tip_start">正在查询</string>
+    <string name="weather_title">天气</string>
+    <string name="weather_title_text">今天天气怎么样</string>
+    <string name="weather_unkown">没有天气信息</string>
+    <string name="weather_unkown_city_content">您没有开启“我的位置”,无法提供您当前城市的天气信息</string>
+</resources>

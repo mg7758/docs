@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_apps_name">
+        <item>电话</item>
+        <item>导航</item>
+        <item>音乐</item>
+        <item>收音机</item>
+        <item>蓝牙音乐</item>
+        <item>车辆设置</item>
+        <item>服务商城</item>
+    </string-array>
+    <string-array name="add_contact_name">
+        <item>中国联通</item>
+        <item>中国移动</item>
+        <item>中国移动</item>
+    </string-array>
+    <string-array name="add_localcmds_name">
+        <item>增大音量</item>
+        <item>减小音量</item>
+        <item>打移动客服电话</item>
+        <item>切换视图</item>
+        <item>哪里可以做足浴</item>
+        <item>空调吹脸</item>
+        <item>空调吹脸吹脚</item>
+        <item>空调吹脚吹脸</item>
+        <item>打开carlife</item>
+        <item>关闭carlife</item>
+        <item>车内的pm2.5</item>
+        <item>车内pm2.5</item>
+    </string-array>
+    <string-array name="add_music_name">
+        <item>曾经的你</item>
+        <item>走在乡间的小路上</item>
+    </string-array>
+    <string-array name="experience">
+        <item>新手</item>
+        <item>正常</item>
+        <item>熟手</item>
+        <item>活泼可爱</item>
+    </string-array>
+    <string-array name="float_view">
+        <item>全屏显示麦克风</item>
+        <item>局部显示麦克风</item>
+    </string-array>
+    <string-array name="help_list">
+        <item>@string/help_category_global</item>
+        <item>@string/help_category_telephone</item>
+        <item>@string/help_category_navigtion</item>
+        <item>@string/help_category_fm</item>
+        <item>@string/help_category_music</item>
+        <item>@string/help_category_info</item>
+        <item>@string/help_category_aircontrol</item>
+    </string-array>
+    <string-array name="help_list_1">
+        <item>打电话给10086</item>
+        <item>导航到科大讯飞</item>
+        <item>我想听小苹果</item>
+        <item>附近的美食</item>
+        <item>北京今天的天气</item>
+        <item>打开收音机</item>
+    </string-array>
+    <string-array name="help_list_2">
+        <item>打电话</item>
+        <item>打电话给10086</item>
+        <item>打电话给张三</item>
+        <item>拨打张三的号码</item>
+        <item>打电话给中国移动</item>
+        <item>查询张三的号码</item>
+    </string-array>
+    <string-array name="help_list_3">
+        <item>导航到科大讯飞</item>
+        <item>我想去科大讯飞</item>
+        <item>附近的加油站</item>
+        <item>最近的加油站</item>
+    </string-array>
+    <string-array name="help_list_4">
+        <item>打开收音机</item>
+        <item>我想听FM90.8</item>
+        <item>我想听AM531</item>
+        <item>我想听调频96.8</item>
+    </string-array>
+    <string-array name="help_list_5">
+        <item>播放音乐</item>
+        <item>我想听音乐</item>
+        <item>我想听忘情水</item>
+        <item>我想听周杰伦的歌</item>
+    </string-array>
+    <string-array name="help_list_6">
+        <item>今天星期几</item>
+        <item>国庆节放几天假</item>
+        <item>讲一个笑话</item>
+        <item>科大讯飞的股票</item>
+        <item>北京今天的限号</item>
+    </string-array>
+    <string-array name="help_list_7">
+        <item>空调温度升高</item>
+        <item>空调降低 X度</item>
+        <item>空调风量大一点</item>
+        <item>空调内/外循环</item>
+        <item>空调吹脸/脚</item>
+        <item>空调除霜/除雾</item>
+    </string-array>
+    <string-array name="select_index_string">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
+    <string-array name="skin">
+        <item>白天模式</item>
+        <item>夜晚模式</item>
+        <item>白天/夜晚自动切换</item>
+    </string-array>
+    <string-array name="tts_role_name">
+        <item>小梦-温柔灵动</item>
+        <item>小峰-成熟稳重</item>
+        <item>嘉嘉-温柔甜美</item>
+        <item>楠楠-萌男童</item>
+        <item>小倩-东北话</item>
+        <item>晓蓉-四川话</item>
+        <item>小美-广东话</item>
+        <item>小强-湖南话</item>
+        <item>晓坤-河南话</item>
+        <item>晓琳-台湾普通话</item>
+        <item>小雪-普通话</item>
+        <item>小师-普通话</item>
+        <item>小洁-普通话</item>
+        <item>小梦-普通话</item>
+        <item>老马-中年男性</item>
+        <item>小诺-亲和自然</item>
+    </string-array>
+    <string-array name="welcome_tip">
+        <item>请吩咐</item>
+        <item>请说</item>
+        <item>听着呢</item>
+        <item>在呢</item>
+        <item>请讲</item>
+    </string-array>
+    <string-array name="welcome_tip_lively">
+        <item>嗨</item>
+        <item>你好呀</item>
+        <item>有什么可以帮您</item>
+        <item>主人您好</item>
+        <item>亲，我在呢</item>
+        <item>又见面了</item>
+    </string-array>
+    <string-array name="welcome_tip_rookie">
+        <item>"在提示语结束后，
+您可以直接说您想要执行的命令，
+或者说帮助，
+看看如何使用我。"</item>
+        <item>"在提示语结束后，
+您可以说：
+打电话给中国移动"</item>
+        <item>"在提示语结束后，
+您可以说：
+导航到北京天安门广场"</item>
+        <item>"在提示语结束后，
+您可以说：
+我想听刘德华的歌"</item>
+        <item>"在提示语结束后，
+您可以说：
+收听FM90.8"</item>
+        <item>"在提示语结束后，
+您可以说：
+查一下北京的天气"</item>
+        <item>"在提示语结束后，
+您可以说：
+查一下北京的PM2.5"</item>
+        <item>"在提示语结束后，
+您可以说：
+给我讲一个笑话"</item>
+        <item>"在提示语结束后，
+您可以说：
+我想听新闻"</item>
+        <item>"在提示语结束后，
+您可以说：
+下一首歌"</item>
+        <item>"在提示语结束后，
+您可以说：
+我想听歌"</item>
+    </string-array>
+</resources>

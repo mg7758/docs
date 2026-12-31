@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="43.0sp" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="left" android:id="@id/dialog_activity_web_question" android:background="@drawable/dialog_left_night" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="66.0sp" android:layout_marginRight="83.0sp" style="@style/WordDialogQuestion" />
+    <LinearLayout android:background="@drawable/dialog_right_night" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="66.0sp" android:layout_marginTop="43.0sp" android:layout_marginRight="83.0sp" android:layout_below="@id/dialog_activity_web_question" android:layout_alignParentRight="true">
+        <WebView android:id="@id/dialog_activity_web_answer" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</RelativeLayout>

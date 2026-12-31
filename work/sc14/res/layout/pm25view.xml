@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="100.0dip" android:layout_marginRight="100.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="right|center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0px" android:layout_below="@id/dialog_result">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/stock_refresh_time" android:alpha="0.4" style="@style/DataFrom" />
+        <TextView android:id="@id/pm25_data_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2016-4-19 12:00" android:alpha="0.4" style="@style/DataFrom" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="32.0px" android:layout_marginTop="10.0px" android:layout_marginRight="32.0px" android:layout_marginBottom="10.0px">
+        <TextView android:gravity="left" android:id="@id/pm25_city" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="合肥" android:layout_weight="1.0" style="@style/Pm25Title_day_big" />
+        <TextView android:gravity="right" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/pm25_label" android:layout_weight="1.0" android:alpha="0.4" style="@style/Pm25Title_day" />
+        <TextView android:gravity="left" android:id="@id/pm25_city_value" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="33" android:layout_weight="1.0" style="@style/Pm25Title_day_big" />
+        <TextView android:gravity="right" android:id="@id/pm25_city_quality" android:tag="skin:Pm25Title:style" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="良" android:layout_weight="1.0" style="@style/Pm25Title_night" />
+    </LinearLayout>
+    <View android:background="@drawable/help_divider" android:layout_width="fill_parent" android:layout_height="2.0dip" />
+    <ListView android:id="@id/pm25view_listview" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@color/transparent" android:cacheColorHint="@color/transparent" android:divider="@drawable/help_divider" android:dividerHeight="1.0px" />
+</LinearLayout>

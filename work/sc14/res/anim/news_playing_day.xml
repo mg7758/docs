@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="100" android:drawable="@drawable/news_playing_1_day" />
+    <item android:duration="100" android:drawable="@drawable/news_playing_2_day" />
+    <item android:duration="100" android:drawable="@drawable/news_playing_3_day" />
+    <item android:duration="100" android:drawable="@drawable/news_playing_4_day" />
+    <item android:duration="100" android:drawable="@drawable/news_playing_5_day" />
+</animation-list>

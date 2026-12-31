@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="70.0px" android:layout_height="wrap_content">
+        <TextView android:gravity="left" android:layout_gravity="center" android:id="@id/news_list_item_index" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="1" style="@style/ItemNumber" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="0.0px" android:layout_height="wrap_content" android:layout_weight="10.0">
+        <TextView android:ellipsize="end" android:gravity="center_vertical" android:id="@id/news_list_item_title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="你好你好你好" android:lines="2" android:layout_weight="1.0" style="@style/NewsListTitleNight" />
+        <ImageView android:id="@id/news_list_item_playingTag" android:layout_width="45.0dip" android:layout_height="44.0dip" android:layout_marginLeft="70.0px" android:layout_weight="0.0" />
+    </LinearLayout>
+</LinearLayout>

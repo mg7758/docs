@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:gravity="right|center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/violation_id" android:layout_weight="1.0" style="@style/WordWhiteMiddle" />
+        <TextView android:gravity="left|center" android:id="@id/violation_detail_id" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="2.0" style="@style/WordWhiteMiddle" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:gravity="right|center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/violation_time" android:layout_weight="1.0" style="@style/WordWhiteMiddle" />
+        <TextView android:gravity="left|center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.5" style="@style/WordWhiteMiddle" />
+        <TextView android:gravity="right|center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/violation_degree" android:layout_weight="1.0" style="@style/WordWhiteMiddle" />
+        <TextView android:gravity="left|center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.5" style="@style/WordWhiteMiddle" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:gravity="right|center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/violation_count" android:layout_weight="1.0" style="@style/WordWhiteMiddle" />
+        <TextView android:gravity="left|center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.5" style="@style/WordWhiteMiddle" />
+        <TextView android:gravity="right|center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/violation_status" android:layout_weight="1.0" style="@style/WordWhiteMiddle" />
+        <TextView android:gravity="left|center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.5" style="@style/WordWhiteMiddle" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:gravity="right|center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/violation_reason" android:layout_weight="1.0" style="@style/WordWhiteMiddle" />
+        <TextView android:gravity="left|center" android:id="@id/violation_detail_reason" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="2.0" style="@style/WordWhiteMiddle" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:gravity="right|center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/violation_location" android:layout_weight="1.0" style="@style/WordWhiteMiddle" />
+        <TextView android:gravity="left|center" android:id="@id/violation_detail_location" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="2.0" style="@style/WordWhiteMiddle" />
+    </LinearLayout>
+</LinearLayout>

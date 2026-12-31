@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:gravity="left" android:layout_gravity="center" android:id="@id/item_contact_number_count" android:layout_width="70.0px" android:layout_height="wrap_content" style="@style/ItemNumber" />
+    </FrameLayout>
+    <TextView android:gravity="center_vertical" android:id="@id/item_contact_number_name" android:layout_width="0.0px" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="8.0" style="@style/ContactNameWhite" />
+    <TextView android:id="@id/item_contact_number_extra" android:layout_width="0.0px" android:layout_height="wrap_content" android:layout_weight="0.0" style="@style/ContactNumberGray_night" />
+</LinearLayout>
