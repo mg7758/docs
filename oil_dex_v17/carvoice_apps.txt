@@ -1,0 +1,48 @@
+# 车机语音 - 应用/页面/广播/按键/命令 配置（v17）
+# 每行一条，# 开头为注释；= 左边触发词，多个用英文逗号分隔
+# 改完保存即生效（每次现读，不用重启）
+#
+# 命中后的统一流程：显示你刚才说的那句话 -> 执行动作 -> 约 1.2 秒后自动关掉语音窗口
+#
+# 1) 普通打开应用（按包名）
+高德地图,导航软件=com.autonavi.amapauto
+文件管理器,re,re文件管理器=com.speedsoftware.rootexplorer
+长安广播,长安汽车radio=com.edog.car
+#
+# 2) 直达某个页面（包名/类名）
+文件管理器页面=com.speedsoftware.rootexplorer/com.speedsoftware.rootexplorer.RootExplorerAty
+#
+# 3) 直达页面 + 动作（对应车机“动作/类别/显式控件”）
+#    格式：包名|action|类名|category（category 可省）
+蓝牙音乐,打开蓝牙音乐=com.incall.apps.music|com.coagent.intent.action.BTAUDIO|com.incall.apps.music.ui.MainActivity
+#
+# 4) 发送广播（图片里那两条“显式控件”接收器，用于播放控制）
+#    格式：!bc:包名|action|接收器类名|mime
+播放音乐,音乐播放,听音乐=!bc:com.incall.apps.music|com.incall.apps.music.action.play|com.incall.apps.music.broadcast.MusicControlBroadcast|text/plain
+播放广播,广播播放,听广播=!bc:com.incall.apps.radio|com.incall.apps.radio.action.play|com.incall.apps.radio.reciver.RadioWidgetReciver|text/plain
+#
+# 5) 关闭/停止播放（v17 改法：先按媒体停止键 86，再杀进程，声音一定停）
+#    只杀进程有时声音还在（音频可能挂在系统侧），所以这里两条一起做
+关闭音乐,关掉音乐,停止音乐=!sh:input keyevent 86; am force-stop com.incall.apps.music
+关闭广播,关掉广播,关闭收音机,关掉收音机=!sh:input keyevent 86; am force-stop com.incall.apps.radio
+#
+# 5.1) 直接用按键（!key:键码 或 !key:名字）
+#      名字：back/home/play/playpause/pause/stop/next/prev/mute/volup/voldown
+暂停播放,暂停=!key:127
+继续播放=!key:85
+下一首,切下一首=!key:87
+上一首,切上一首=!key:88
+静音=!key:164
+#
+# 6) 执行 shell 命令（先 su -c，失败再 sh -c；多条命令用英文分号串联）
+重启语音=!sh:am force-stop com.iflytek.cutefly.speechclient
+清空日志=!sh:rm -f /sdcard/oil_query.log /sdcard/carvoice_apps.log
+查播放器=!sh:dumpsys media_session | grep -E 'package=|state=' | head -20
+查杀广播进程=!sh:am force-stop com.incall.apps.radio; pidof com.incall.apps.radio; echo done
+#
+# 7) 系统电源（需要 root）
+重启系统,重启车机,重启中控=!reboot
+关机,关闭系统=!shutdown
+#
+# 8) 回桌面
+回桌面,返回桌面=!home

@@ -10,18 +10,18 @@
 
 .field private static final CLOSE:[Ljava/lang/String;
 
+.field private static final CLOSE_DELAY:I = 0x4b0
+
 .field private static final LOG:Ljava/lang/String; = "/sdcard/carvoice_apps.log"
 
 .field private static final OPEN:[Ljava/lang/String;
-
-.field private static final SHELL:[Ljava/lang/String;
 
 
 # direct methods
 .method static constructor <clinit>()V
     .locals 22
 
-    .line 25
+    .line 29
     const-string v0, "\u6253\u5f00"
 
     const-string v1, "\u542f\u52a8"
@@ -46,13 +46,17 @@
 
     const-string v11, "\u5524\u8d77"
 
-    filled-new-array/range {v0 .. v11}, [Ljava/lang/String;
+    const-string v12, "\u64ad\u653e"
+
+    const-string v13, "\u542c\u542c"
+
+    filled-new-array/range {v0 .. v13}, [Ljava/lang/String;
 
     move-result-object v0
 
     sput-object v0, Lcom/iflytek/autofly/oil/AppLauncher;->OPEN:[Ljava/lang/String;
 
-    .line 28
+    .line 32
     const-string v1, "\u5173\u95ed"
 
     const-string v2, "\u5173\u6389"
@@ -75,26 +79,7 @@
 
     sput-object v0, Lcom/iflytek/autofly/oil/AppLauncher;->CLOSE:[Ljava/lang/String;
 
-    .line 31
-    const-string v1, "\u6267\u884c"
-
-    const-string v2, "\u8fd0\u884c\u547d\u4ee4"
-
-    const-string v3, "\u547d\u4ee4"
-
-    const-string v4, "shell"
-
-    const-string v5, "sh"
-
-    const-string v6, "\u8dd1\u4e00\u4e0b"
-
-    filled-new-array/range {v1 .. v6}, [Ljava/lang/String;
-
-    move-result-object v0
-
-    sput-object v0, Lcom/iflytek/autofly/oil/AppLauncher;->SHELL:[Ljava/lang/String;
-
-    .line 34
+    .line 35
     const-string v1, "\u7a7a\u8c03"
 
     const-string v2, "\u8f66\u7a97"
@@ -149,17 +134,17 @@
 .method private constructor <init>()V
     .locals 0
 
-    .line 40
+    .line 41
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 41
+    .line 42
     return-void
 .end method
 
 .method private static L(Ljava/lang/String;)V
     .locals 5
 
-    .line 551
+    .line 773
     :try_start_0
     new-instance v0, Ljava/io/FileOutputStream;
 
@@ -169,7 +154,7 @@
 
     invoke-direct {v0, v1, v2}, Ljava/io/FileOutputStream;-><init>(Ljava/lang/String;Z)V
 
-    .line 552
+    .line 774
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -212,7 +197,7 @@
 
     move-result-object p0
 
-    .line 554
+    .line 776
     const-string v1, "UTF-8"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B
@@ -221,36 +206,109 @@
 
     invoke-virtual {v0, p0}, Ljava/io/FileOutputStream;->write([B)V
 
-    .line 555
+    .line 777
     invoke-virtual {v0}, Ljava/io/FileOutputStream;->close()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 557
+    .line 779
     goto :goto_0
 
-    .line 556
+    .line 778
     :catchall_0
     move-exception p0
 
-    .line 558
+    .line 780
     :goto_0
     return-void
 .end method
 
-.method static synthetic access$000(Ljava/lang/String;)V
+.method static synthetic access$000()Landroid/app/Activity;
+    .locals 1
+
+    .line 21
+    invoke-static {}, Lcom/iflytek/autofly/oil/AppLauncher;->findSpeech()Landroid/app/Activity;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method static synthetic access$100(Ljava/lang/String;)V
     .locals 0
 
-    .line 20
+    .line 21
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
     return-void
 .end method
 
+.method static synthetic access$200(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;
+    .locals 0
+
+    .line 21
+    invoke-static {p0, p1}, Lcom/iflytek/autofly/oil/AppLauncher;->findField(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic access$300(I)V
+    .locals 0
+
+    .line 21
+    invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->closeSpeech(I)V
+
+    return-void
+.end method
+
+.method static synthetic access$400()V
+    .locals 0
+
+    .line 21
+    invoke-static {}, Lcom/iflytek/autofly/oil/AppLauncher;->keyBack()V
+
+    return-void
+.end method
+
+.method static synthetic access$500(Ljava/lang/String;)Ljava/lang/String;
+    .locals 0
+
+    .line 21
+    invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->shellOut(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic access$600(Ljava/lang/String;)Ljava/lang/String;
+    .locals 0
+
+    .line 21
+    invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->oneLine(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic access$700(Ljava/lang/String;)Z
+    .locals 0
+
+    .line 21
+    invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->shell(Ljava/lang/String;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
 .method private static app()Landroid/content/Context;
     .locals 5
 
-    .line 472
+    .line 684
     const/4 v0, 0x0
 
     :try_start_0
@@ -260,7 +318,7 @@
 
     move-result-object v1
 
-    .line 473
+    .line 685
     const-string v2, "currentApplication"
 
     const/4 v3, 0x0
@@ -277,51 +335,51 @@
 
     move-result-object v1
 
-    .line 474
+    .line 686
     check-cast v1, Landroid/content/Context;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     return-object v1
 
-    .line 475
+    .line 687
     :catchall_0
     move-exception v1
 
-    .line 476
+    .line 688
     return-object v0
 .end method
 
 .method private static broadcast(Ljava/lang/String;)Z
     .locals 9
 
-    .line 229
+    .line 266
     invoke-static {}, Lcom/iflytek/autofly/oil/AppLauncher;->app()Landroid/content/Context;
 
     move-result-object v0
 
-    .line 230
+    .line 267
     const/4 v1, 0x0
 
     if-nez v0, :cond_0
 
-    .line 231
+    .line 268
     return v1
 
-    .line 233
+    .line 270
     :cond_0
     nop
 
-    .line 234
+    .line 271
     nop
 
-    .line 235
+    .line 272
     nop
 
-    .line 236
+    .line 273
     nop
 
-    .line 237
+    .line 274
     const/16 v2, 0x7c
 
     invoke-virtual {p0, v2}, Ljava/lang/String;->indexOf(I)I
@@ -334,26 +392,26 @@
 
     if-lez v2, :cond_4
 
-    .line 238
+    .line 275
     const-string v2, "\\|"
 
     invoke-virtual {p0, v2}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object p0
 
-    .line 239
+    .line 276
     aget-object v2, p0, v1
 
     invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 240
+    .line 277
     array-length v5, p0
 
     if-le v5, v3, :cond_1
 
-    .line 241
+    .line 278
     aget-object v5, p0, v3
 
     invoke-virtual {v5}, Ljava/lang/String;->trim()Ljava/lang/String;
@@ -362,11 +420,11 @@
 
     goto :goto_0
 
-    .line 240
+    .line 277
     :cond_1
     move-object v5, v4
 
-    .line 243
+    .line 280
     :goto_0
     array-length v6, p0
 
@@ -374,7 +432,7 @@
 
     if-le v6, v7, :cond_2
 
-    .line 244
+    .line 281
     aget-object v6, p0, v7
 
     invoke-virtual {v6}, Ljava/lang/String;->trim()Ljava/lang/String;
@@ -383,11 +441,11 @@
 
     goto :goto_1
 
-    .line 243
+    .line 280
     :cond_2
     move-object v6, v4
 
-    .line 246
+    .line 283
     :goto_1
     array-length v7, p0
 
@@ -395,7 +453,7 @@
 
     if-le v7, v8, :cond_3
 
-    .line 247
+    .line 284
     aget-object p0, p0, v8
 
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
@@ -410,7 +468,7 @@
 
     goto :goto_2
 
-    .line 246
+    .line 283
     :cond_3
     move-object p0, v2
 
@@ -420,20 +478,20 @@
 
     goto :goto_2
 
-    .line 237
+    .line 274
     :cond_4
     move-object v2, v4
 
     move-object v6, v2
 
-    .line 251
+    .line 288
     :goto_2
     :try_start_0
     new-instance v5, Landroid/content/Intent;
 
     invoke-direct {v5}, Landroid/content/Intent;-><init>()V
 
-    .line 252
+    .line 289
     if-eqz v4, :cond_5
 
     invoke-virtual {v4}, Ljava/lang/String;->length()I
@@ -442,10 +500,10 @@
 
     if-lez v7, :cond_5
 
-    .line 253
+    .line 290
     invoke-virtual {v5, v4}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 255
+    .line 292
     :cond_5
     if-eqz v2, :cond_6
 
@@ -455,10 +513,10 @@
 
     if-lez v7, :cond_6
 
-    .line 256
+    .line 293
     invoke-virtual {v5, v2}, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 257
+    .line 294
     if-eqz v4, :cond_6
 
     invoke-virtual {v4}, Ljava/lang/String;->length()I
@@ -467,10 +525,10 @@
 
     if-lez v2, :cond_6
 
-    .line 258
+    .line 295
     invoke-virtual {v5, v4}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 261
+    .line 298
     :cond_6
     if-eqz v6, :cond_7
 
@@ -480,29 +538,29 @@
 
     if-lez v2, :cond_7
 
-    .line 262
+    .line 299
     invoke-virtual {v5, p0, v6}, Landroid/content/Intent;->setClassName(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
 
     goto :goto_3
 
-    .line 264
+    .line 301
     :cond_7
     invoke-virtual {v5, p0}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 266
+    .line 303
     :goto_3
     invoke-virtual {v0, v5}, Landroid/content/Context;->sendBroadcast(Landroid/content/Intent;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 267
+    .line 304
     return v3
 
-    .line 268
+    .line 305
     :catchall_0
     move-exception p0
 
-    .line 269
+    .line 306
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -523,22 +581,22 @@
 
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 270
+    .line 307
     return v1
 .end method
 
 .method private static clean(Ljava/lang/String;)Ljava/lang/String;
     .locals 2
 
-    .line 452
+    .line 664
     const-string v0, ""
 
     if-nez p0, :cond_0
 
-    .line 453
+    .line 665
     return-object v0
 
-    .line 455
+    .line 667
     :cond_0
     const-string v1, "\u3002"
 
@@ -558,7 +616,7 @@
 
     move-result-object p0
 
-    .line 456
+    .line 668
     const-string v1, "\uff01"
 
     invoke-virtual {p0, v1, v0}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
@@ -577,7 +635,7 @@
 
     move-result-object p0
 
-    .line 457
+    .line 669
     const-string v1, "\u3001"
 
     invoke-virtual {p0, v1, v0}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
@@ -596,7 +654,7 @@
 
     move-result-object p0
 
-    .line 458
+    .line 670
     const-string v1, "\""
 
     invoke-virtual {p0, v1, v0}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
@@ -607,14 +665,280 @@
 
     move-result-object p0
 
-    .line 455
+    .line 667
     return-object p0
+.end method
+
+.method private static closeSpeech(I)V
+    .locals 6
+
+    .line 356
+    invoke-static {}, Lcom/iflytek/autofly/oil/AppLauncher;->findSpeech()Landroid/app/Activity;
+
+    move-result-object v0
+
+    .line 357
+    const-string v1, ")"
+
+    if-nez v0, :cond_1
+
+    .line 358
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "app: closeUi no act (try "
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+
+    .line 359
+    if-nez p0, :cond_0
+
+    .line 360
+    invoke-static {}, Lcom/iflytek/autofly/oil/AppLauncher;->keyBack()V
+
+    .line 362
+    :cond_0
+    return-void
+
+    .line 367
+    :cond_1
+    const/4 v2, 0x1
+
+    :try_start_0
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v3
+
+    const-string v4, "v"
+
+    invoke-static {v3, v4}, Lcom/iflytek/autofly/oil/AppLauncher;->findField(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;
+
+    move-result-object v3
+
+    .line 368
+    if-eqz v3, :cond_2
+
+    .line 369
+    invoke-virtual {v3, v2}, Ljava/lang/reflect/Field;->setAccessible(Z)V
+
+    .line 370
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v5, "app: finish flag v="
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    invoke-virtual {v3, v0}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v5
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v4}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+
+    .line 371
+    const/4 v4, 0x0
+
+    invoke-virtual {v3, v0, v4}, Ljava/lang/reflect/Field;->setBoolean(Ljava/lang/Object;Z)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 375
+    :cond_2
+    goto :goto_0
+
+    .line 373
+    :catchall_0
+    move-exception v3
+
+    .line 374
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v5, "app: reset flag fail "
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v3}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+
+    .line 377
+    :goto_0
+    :try_start_1
+    invoke-virtual {v0}, Landroid/app/Activity;->finish()V
+
+    .line 378
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v4, "app: closed "
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v3
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    const-string v3, " (try "
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    .line 381
+    goto :goto_1
+
+    .line 379
+    :catchall_1
+    move-exception v0
+
+    .line 380
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "app: finish fail "
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+
+    .line 382
+    :goto_1
+    if-ge p0, v2, :cond_3
+
+    .line 384
+    :try_start_2
+    new-instance v0, Landroid/os/Handler;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    new-instance v1, Lcom/iflytek/autofly/oil/AppLauncher$3;
+
+    invoke-direct {v1, p0}, Lcom/iflytek/autofly/oil/AppLauncher$3;-><init>(I)V
+
+    const-wide/16 v2, 0x2bc
+
+    invoke-virtual {v0, v1, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_2
+
+    .line 395
+    goto :goto_2
+
+    .line 393
+    :catchall_2
+    move-exception p0
+
+    .line 394
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "app: retry post fail "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+
+    .line 397
+    :cond_3
+    :goto_2
+    return-void
 .end method
 
 .method private static closeVoiceUi(I)V
     .locals 4
 
-    .line 276
+    .line 345
     :try_start_0
     new-instance v0, Landroid/os/Handler;
 
@@ -624,10 +948,9 @@
 
     invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    .line 277
-    new-instance v1, Lcom/iflytek/autofly/oil/AppLauncher$1;
+    new-instance v1, Lcom/iflytek/autofly/oil/AppLauncher$2;
 
-    invoke-direct {v1}, Lcom/iflytek/autofly/oil/AppLauncher$1;-><init>()V
+    invoke-direct {v1}, Lcom/iflytek/autofly/oil/AppLauncher$2;-><init>()V
 
     int-to-long v2, p0
 
@@ -635,14 +958,14 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 313
+    .line 352
     goto :goto_0
 
-    .line 311
+    .line 350
     :catchall_0
     move-exception p0
 
-    .line 312
+    .line 351
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -663,7 +986,7 @@
 
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 314
+    .line 353
     :goto_0
     return-void
 .end method
@@ -671,8 +994,8 @@
 .method private static defaultCfg()Ljava/lang/String;
     .locals 1
 
-    .line 481
-    const-string v0, "re\u7ba1\u7406\u5668,re,re\u6587\u4ef6\u7ba1\u7406\u5668=com.speedsoftware.rootexplorer\n\u957f\u5b89\u5e7f\u64ad,\u957f\u5b89\u6c7d\u8f66radio,\u5e7f\u64ad=com.changan.radio\n"
+    .line 693
+    const-string v0, "re\u7ba1\u7406\u5668,re,re\u6587\u4ef6\u7ba1\u7406\u5668=com.speedsoftware.rootexplorer\n\u957f\u5b89\u5e7f\u64ad,\u957f\u5b89\u6c7d\u8f66radio,\u5e7f\u64ad=com.edog.car\n"
 
     return-object v0
 .end method
@@ -680,7 +1003,7 @@
 .method private static ensureConfig()V
     .locals 5
 
-    .line 487
+    .line 699
     :try_start_0
     new-instance v0, Ljava/io/File;
 
@@ -688,7 +1011,7 @@
 
     invoke-direct {v0, v1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    .line 488
+    .line 700
     invoke-virtual {v0}, Ljava/io/File;->exists()Z
 
     move-result v1
@@ -705,19 +1028,19 @@
 
     if-lez v1, :cond_0
 
-    .line 489
+    .line 701
     return-void
 
-    .line 491
+    .line 703
     :cond_0
-    const-string v1, "# \u8f66\u673a\u8bed\u97f3 - \u5e94\u7528/\u9875\u9762/\u547d\u4ee4 \u914d\u7f6e\n# \u6bcf\u884c\u4e00\u6761\uff0c# \u5f00\u5934\u4e3a\u6ce8\u91ca\uff1b= \u5de6\u8fb9\u662f\u89e6\u53d1\u8bcd\uff0c\u591a\u4e2a\u7528\u82f1\u6587\u9017\u53f7\u5206\u9694\n#\n# 1) \u666e\u901a\u6253\u5f00\u5e94\u7528\uff08\u6309\u5305\u540d\uff09\n\u9ad8\u5fb7\u5730\u56fe,\u5bfc\u822a\u8f6f\u4ef6=com.autonavi.amapauto\n#\n# 2) \u76f4\u8fbe\u67d0\u4e2a\u9875\u9762\uff08\u5305\u540d/\u7c7b\u540d\uff09\n\u6587\u4ef6\u7ba1\u7406\u5668=com.speedsoftware.rootexplorer/com.speedsoftware.rootexplorer.RootExplorerAty\n#\n# 3) \u76f4\u8fbe\u9875\u9762 + \u52a8\u4f5c + \u7c7b\u522b\uff08\u5bf9\u5e94\u8f66\u673a\u201c\u52a8\u4f5c/\u7c7b\u522b/\u663e\u5f0f\u63a7\u4ef6\u201d\uff09\n#    \u683c\u5f0f\uff1a\u5305\u540d|action|\u7c7b\u540d|category\uff08category \u53ef\u7701\uff09\n\u84dd\u7259\u97f3\u4e50,\u8f66\u673a\u97f3\u4e50=com.incall.apps.music|com.coagent.intent.action.BTAUDIO|com.incall.apps.music.ui.MainActivity\n#\n# 4) \u5173\u95ed\u5e94\u7528\uff08\u9700\u8981 root/shell \u6743\u9650\uff0c\u65e0\u6743\u9650\u65f6\u4f1a\u9000\u5316\u4e3a\u7ed3\u675f\u540e\u53f0\uff09\n\u5173\u95ed\u97f3\u4e50,\u5173\u6389\u97f3\u4e50=!close:com.incall.apps.music\n#\n# 5) \u6267\u884c shell \u547d\u4ee4\uff08root \u4e0b\u7528 su -c \u6267\u884c\uff0c\u5931\u8d25\u518d\u8bd5 sh -c\uff09\n\u91cd\u542f\u8bed\u97f3=!sh:am force-stop com.iflytek.cutefly.speechclient\n\u6e05\u7a7a\u65e5\u5fd7=!sh:rm -f /sdcard/oil_query.log /sdcard/carvoice_apps.log\n#\n# 6) \u53d1\u9001\u5e7f\u64ad\uff08\u8f66\u673a\u81ea\u5e26\u7684\u64ad\u653e/\u5207\u6b4c\u7b49\u9690\u5f0f\u52a8\u4f5c\uff0c\u5bf9\u5e94\u201c\u663e\u5f0f\u63a7\u4ef6\u201d\u91cc\u7684\u63a5\u6536\u5668\uff09\n#    \u683c\u5f0f\uff1a!bc:\u5305\u540d|action|\u63a5\u6536\u5668\u7c7b\u540d|mime\n\u64ad\u653e\u97f3\u4e50,\u97f3\u4e50\u64ad\u653e=!bc:com.incall.apps.music|com.incall.apps.music.action.play|com.incall.apps.music.broadcast.MusicControlBroadcast|text/plain\n\u64ad\u653e\u5e7f\u64ad,\u5e7f\u64ad\u64ad\u653e,\u542c\u5e7f\u64ad=!bc:com.incall.apps.radio|com.incall.apps.radio.action.play|com.incall.apps.radio.receiver.RadioWidgetReceiver|text/plain\n#\n# 7) \u7cfb\u7edf\u7535\u6e90\n\u91cd\u542f\u7cfb\u7edf,\u91cd\u542f\u8f66\u673a=!reboot\n\u5173\u673a=!shutdown\n#\n# 8) \u56de\u684c\u9762\n\u56de\u684c\u9762,\u8fd4\u56de\u684c\u9762=!home\n"
+    const-string v1, "# \u8f66\u673a\u8bed\u97f3 - \u5e94\u7528/\u9875\u9762/\u547d\u4ee4 \u914d\u7f6e\n# \u6bcf\u884c\u4e00\u6761\uff0c# \u5f00\u5934\u4e3a\u6ce8\u91ca\uff1b= \u5de6\u8fb9\u662f\u89e6\u53d1\u8bcd\uff0c\u591a\u4e2a\u7528\u82f1\u6587\u9017\u53f7\u5206\u9694\n#\n# 1) \u666e\u901a\u6253\u5f00\u5e94\u7528\uff08\u6309\u5305\u540d\uff09\n\u9ad8\u5fb7\u5730\u56fe,\u5bfc\u822a\u8f6f\u4ef6=com.autonavi.amapauto\n\u6587\u4ef6\u7ba1\u7406\u5668,re,re\u6587\u4ef6\u7ba1\u7406\u5668=com.speedsoftware.rootexplorer\n\u957f\u5b89\u5e7f\u64ad,\u957f\u5b89\u6c7d\u8f66radio=com.edog.car\n#\n# 2) \u76f4\u8fbe\u67d0\u4e2a\u9875\u9762\uff08\u5305\u540d/\u7c7b\u540d\uff09\n\u6587\u4ef6\u7ba1\u7406\u5668\u9875\u9762=com.speedsoftware.rootexplorer/com.speedsoftware.rootexplorer.RootExplorerAty\n#\n# 3) \u76f4\u8fbe\u9875\u9762 + \u52a8\u4f5c + \u7c7b\u522b\uff08\u5bf9\u5e94\u8f66\u673a\u201c\u52a8\u4f5c/\u7c7b\u522b/\u663e\u5f0f\u63a7\u4ef6\u201d\uff09\n#    \u683c\u5f0f\uff1a\u5305\u540d|action|\u7c7b\u540d|category\uff08category \u53ef\u7701\uff09\n\u84dd\u7259\u97f3\u4e50,\u6253\u5f00\u84dd\u7259\u97f3\u4e50=com.incall.apps.music|com.coagent.intent.action.BTAUDIO|com.incall.apps.music.ui.MainActivity\n#\n# 4) \u53d1\u9001\u5e7f\u64ad\uff08\u64ad\u653e\u7c7b\uff0c\u5bf9\u5e94\u201c\u663e\u5f0f\u63a7\u4ef6\u201d\u91cc\u7684\u63a5\u6536\u5668\uff09\n#    \u683c\u5f0f\uff1a!bc:\u5305\u540d|action|\u63a5\u6536\u5668\u7c7b\u540d|mime\n\u64ad\u653e\u97f3\u4e50,\u97f3\u4e50\u64ad\u653e=!bc:com.incall.apps.music|com.incall.apps.music.action.play|com.incall.apps.music.broadcast.MusicControlBroadcast|text/plain\n\u64ad\u653e\u5e7f\u64ad,\u5e7f\u64ad\u64ad\u653e,\u542c\u5e7f\u64ad=!bc:com.incall.apps.radio|com.incall.apps.radio.action.play|com.incall.apps.radio.reciver.RadioWidgetReciver|text/plain\n#\n# 5) \u5173\u95ed/\u505c\u6b62\u64ad\u653e\n#    !close:\u5305\u540d \u6740\u8fdb\u7a0b\uff1b!key:86 \u53d1\u5a92\u4f53\u505c\u6b62\u952e\uff08\u66f4\u8d34\u8fd1\u201c\u505c\u6389\u58f0\u97f3\u201d\uff09\n#    \u591a\u6761\u547d\u4ee4\u7528\u82f1\u6587\u5206\u53f7\u4e32\u8054\uff0c\u5199\u5728 !sh: \u91cc\u9762\n\u5173\u95ed\u5e7f\u64ad,\u5173\u6389\u5e7f\u64ad,\u5173\u95ed\u6536\u97f3\u673a=!sh:input keyevent 86; am force-stop com.incall.apps.radio\n\u5173\u95ed\u97f3\u4e50,\u5173\u6389\u97f3\u4e50=!sh:input keyevent 86; am force-stop com.incall.apps.music\n\u6682\u505c\u64ad\u653e,\u6682\u505c=!key:127\n\u7ee7\u7eed\u64ad\u653e=!key:85\n\u4e0b\u4e00\u9996=!key:87\n\u4e0a\u4e00\u9996=!key:88\n#\n# 6) \u6267\u884c shell \u547d\u4ee4\uff08root \u4e0b\u7528 su -c \u6267\u884c\uff0c\u5931\u8d25\u518d\u8bd5 sh -c\uff09\n\u91cd\u542f\u8bed\u97f3=!sh:am force-stop com.iflytek.cutefly.speechclient\n\u6e05\u7a7a\u65e5\u5fd7=!sh:rm -f /sdcard/oil_query.log /sdcard/carvoice_apps.log\n\u67e5\u64ad\u653e\u5668=!sh:dumpsys media_session | grep -E \'package|state\' | head -20\n#\n# 7) \u7cfb\u7edf\u7535\u6e90\n\u91cd\u542f\u7cfb\u7edf,\u91cd\u542f\u8f66\u673a=!reboot\n\u5173\u673a=!shutdown\n#\n# 8) \u56de\u684c\u9762\n\u56de\u684c\u9762,\u8fd4\u56de\u684c\u9762=!home\n"
 
-    .line 522
+    .line 744
     new-instance v2, Ljava/io/FileOutputStream;
 
     invoke-direct {v2, v0}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
 
-    .line 523
+    .line 745
     const-string v0, "UTF-8"
 
     invoke-virtual {v1, v0}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B
@@ -726,24 +1049,24 @@
 
     invoke-virtual {v2, v0}, Ljava/io/FileOutputStream;->write([B)V
 
-    .line 524
+    .line 746
     invoke-virtual {v2}, Ljava/io/FileOutputStream;->close()V
 
-    .line 525
+    .line 747
     const-string v0, "app: cfg created"
 
     invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 528
+    .line 750
     goto :goto_0
 
-    .line 526
+    .line 748
     :catchall_0
     move-exception v0
 
-    .line 527
+    .line 749
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -764,7 +1087,7 @@
 
     invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 529
+    .line 751
     :goto_0
     return-void
 .end method
@@ -772,7 +1095,7 @@
 .method private static exec(Ljava/lang/String;Ljava/lang/String;Z)Z
     .locals 6
 
-    .line 74
+    .line 78
     const-string v0, "!close:"
 
     invoke-virtual {p0, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
@@ -783,11 +1106,13 @@
 
     const/4 v2, 0x1
 
-    const/4 v3, 0x0
+    const/16 v3, 0x4b0
+
+    const/4 v4, 0x0
 
     if-eqz v0, :cond_3
 
-    .line 75
+    .line 79
     const/4 p2, 0x7
 
     invoke-virtual {p0, p2}, Ljava/lang/String;->substring(I)Ljava/lang/String;
@@ -798,17 +1123,17 @@
 
     move-result-object p0
 
-    .line 76
+    .line 80
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
     move-result p2
 
     if-nez p2, :cond_0
 
-    .line 77
-    return v3
+    .line 81
+    return v4
 
-    .line 79
+    .line 83
     :cond_0
     sget-object p2, Lcom/iflytek/autofly/oil/AppLauncher;->CLOSE:[Ljava/lang/String;
 
@@ -826,16 +1151,26 @@
 
     if-nez p1, :cond_1
 
-    .line 80
-    return v3
+    .line 84
+    return v4
 
-    .line 82
+    .line 86
     :cond_1
     new-instance p1, Ljava/lang/StringBuilder;
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
 
     const-string p2, "am force-stop "
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    const-string p2, " ; am force-stop --user 0 "
 
     invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -853,12 +1188,12 @@
 
     move-result p1
 
-    .line 83
+    .line 87
     new-instance p2, Ljava/lang/StringBuilder;
 
     invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v0, "app: close "
+    const-string v0, "pidof "
 
     invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -868,11 +1203,54 @@
 
     move-result-object p2
 
-    invoke-virtual {p2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p2
 
-    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    invoke-static {p2}, Lcom/iflytek/autofly/oil/AppLauncher;->shellOut(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-static {p2}, Lcom/iflytek/autofly/oil/AppLauncher;->oneLine(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    .line 88
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v4, "app: close "
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    const-string v1, " pid=["
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p2
+
+    const-string v0, "]"
+
+    invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
@@ -882,36 +1260,156 @@
 
     invoke-static {p2}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 84
+    .line 89
     if-nez p1, :cond_2
 
-    .line 85
+    .line 90
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->killBg(Ljava/lang/String;)V
 
-    .line 87
+    .line 92
     :cond_2
-    const/16 p0, 0x12c
+    invoke-static {v3}, Lcom/iflytek/autofly/oil/AppLauncher;->closeVoiceUi(I)V
 
-    invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->closeVoiceUi(I)V
-
-    .line 88
+    .line 93
     return v2
 
-    .line 90
+    .line 95
     :cond_3
+    const-string v0, "!key:"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_5
+
+    .line 96
+    const/4 p1, 0x5
+
+    invoke-virtual {p0, p1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 97
+    invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->keyCode(Ljava/lang/String;)I
+
+    move-result p1
+
+    .line 98
+    if-gez p1, :cond_4
+
+    .line 99
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string p2, "app: key bad "
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+
+    .line 100
+    return v4
+
+    .line 102
+    :cond_4
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v0, "input keyevent "
+
+    invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p2
+
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-static {p2}, Lcom/iflytek/autofly/oil/AppLauncher;->shell(Ljava/lang/String;)Z
+
+    move-result p2
+
+    .line 103
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "app: key "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    const-string v0, "("
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    const-string p1, ") -> "
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+
+    .line 104
+    invoke-static {v3}, Lcom/iflytek/autofly/oil/AppLauncher;->closeVoiceUi(I)V
+
+    .line 105
+    return v2
+
+    .line 107
+    :cond_5
     const-string v0, "!sh:"
 
     invoke-virtual {p0, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     move-result v0
 
-    const/16 v4, 0x1f4
-
     const/4 v5, 0x4
 
-    if-eqz v0, :cond_5
+    if-eqz v0, :cond_7
 
-    .line 91
+    .line 108
     invoke-virtual {p0, v5}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object p0
@@ -920,23 +1418,23 @@
 
     move-result-object p0
 
-    .line 92
+    .line 109
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
     move-result p1
 
-    if-nez p1, :cond_4
+    if-nez p1, :cond_6
 
-    .line 93
-    return v3
+    .line 110
+    return v4
 
-    .line 95
-    :cond_4
+    .line 112
+    :cond_6
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->shell(Ljava/lang/String;)Z
 
     move-result p1
 
-    .line 96
+    .line 113
     new-instance p2, Ljava/lang/StringBuilder;
 
     invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
@@ -967,23 +1465,23 @@
 
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 97
-    invoke-static {v4}, Lcom/iflytek/autofly/oil/AppLauncher;->closeVoiceUi(I)V
+    .line 114
+    invoke-static {v3}, Lcom/iflytek/autofly/oil/AppLauncher;->closeVoiceUi(I)V
 
-    .line 98
+    .line 115
     return v2
 
-    .line 100
-    :cond_5
+    .line 117
+    :cond_7
     const-string v0, "!bc:"
 
     invoke-virtual {p0, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     move-result v0
 
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_9
 
-    .line 101
+    .line 118
     invoke-virtual {p0, v5}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object p0
@@ -992,12 +1490,12 @@
 
     move-result-object p0
 
-    .line 102
+    .line 119
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->broadcast(Ljava/lang/String;)Z
 
     move-result p1
 
-    .line 103
+    .line 120
     new-instance p2, Ljava/lang/StringBuilder;
 
     invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
@@ -1026,36 +1524,34 @@
 
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 104
-    if-eqz p1, :cond_6
+    .line 121
+    if-eqz p1, :cond_8
 
-    .line 105
-    const/16 p0, 0x2bc
+    .line 122
+    invoke-static {v3}, Lcom/iflytek/autofly/oil/AppLauncher;->closeVoiceUi(I)V
 
-    invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->closeVoiceUi(I)V
-
-    .line 107
-    :cond_6
+    .line 124
+    :cond_8
     return p1
 
-    .line 109
-    :cond_7
+    .line 126
+    :cond_9
     const-string v0, "!reboot"
 
     invoke-virtual {p0, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     move-result v0
 
-    if-eqz v0, :cond_8
+    if-eqz v0, :cond_a
 
-    .line 110
+    .line 127
     const-string p0, "reboot"
 
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->shell(Ljava/lang/String;)Z
 
     move-result p0
 
-    .line 111
+    .line 128
     new-instance p1, Ljava/lang/StringBuilder;
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
@@ -1076,27 +1572,27 @@
 
     invoke-static {p1}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 112
+    .line 129
     return p0
 
-    .line 114
-    :cond_8
+    .line 131
+    :cond_a
     const-string v0, "!shutdown"
 
     invoke-virtual {p0, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     move-result v0
 
-    if-eqz v0, :cond_9
+    if-eqz v0, :cond_b
 
-    .line 115
+    .line 132
     const-string p0, "reboot -p"
 
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->shell(Ljava/lang/String;)Z
 
     move-result p0
 
-    .line 116
+    .line 133
     new-instance p1, Ljava/lang/StringBuilder;
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
@@ -1117,72 +1613,38 @@
 
     invoke-static {p1}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 117
+    .line 134
     return p0
 
-    .line 119
-    :cond_9
+    .line 136
+    :cond_b
     const-string v0, "!home"
 
     invoke-virtual {p0, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     move-result v0
 
-    if-eqz v0, :cond_a
+    if-eqz v0, :cond_c
 
-    .line 120
+    .line 137
     invoke-static {}, Lcom/iflytek/autofly/oil/AppLauncher;->home()V
 
-    .line 121
+    .line 138
     const-string p0, "app: home"
 
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 122
-    invoke-static {v4}, Lcom/iflytek/autofly/oil/AppLauncher;->closeVoiceUi(I)V
+    .line 139
+    invoke-static {v3}, Lcom/iflytek/autofly/oil/AppLauncher;->closeVoiceUi(I)V
 
-    .line 123
+    .line 140
     return v2
 
-    .line 125
-    :cond_a
-    if-eqz p2, :cond_c
-
-    .line 126
-    sget-object p2, Lcom/iflytek/autofly/oil/AppLauncher;->OPEN:[Ljava/lang/String;
-
-    invoke-static {p1, p2}, Lcom/iflytek/autofly/oil/AppLauncher;->hasWord(Ljava/lang/String;[Ljava/lang/String;)Z
-
-    move-result p2
-
-    if-nez p2, :cond_b
-
-    sget-object p2, Lcom/iflytek/autofly/oil/AppLauncher;->CLOSE:[Ljava/lang/String;
-
-    invoke-static {p1, p2}, Lcom/iflytek/autofly/oil/AppLauncher;->hasWord(Ljava/lang/String;[Ljava/lang/String;)Z
-
-    move-result p2
-
-    if-nez p2, :cond_b
-
-    .line 127
-    return v3
-
-    .line 129
-    :cond_b
-    sget-object p2, Lcom/iflytek/autofly/oil/AppLauncher;->CAR:[Ljava/lang/String;
-
-    invoke-static {p1, p2}, Lcom/iflytek/autofly/oil/AppLauncher;->hasWord(Ljava/lang/String;[Ljava/lang/String;)Z
-
-    move-result p2
-
-    if-eqz p2, :cond_d
-
-    .line 130
-    return v3
-
-    .line 132
+    .line 142
     :cond_c
+    if-eqz p2, :cond_e
+
+    .line 143
     sget-object p2, Lcom/iflytek/autofly/oil/AppLauncher;->OPEN:[Ljava/lang/String;
 
     invoke-static {p1, p2}, Lcom/iflytek/autofly/oil/AppLauncher;->hasWord(Ljava/lang/String;[Ljava/lang/String;)Z
@@ -1191,11 +1653,45 @@
 
     if-nez p2, :cond_d
 
-    .line 133
-    return v3
+    sget-object p2, Lcom/iflytek/autofly/oil/AppLauncher;->CLOSE:[Ljava/lang/String;
 
-    .line 135
+    invoke-static {p1, p2}, Lcom/iflytek/autofly/oil/AppLauncher;->hasWord(Ljava/lang/String;[Ljava/lang/String;)Z
+
+    move-result p2
+
+    if-nez p2, :cond_d
+
+    .line 144
+    return v4
+
+    .line 146
     :cond_d
+    sget-object p2, Lcom/iflytek/autofly/oil/AppLauncher;->CAR:[Ljava/lang/String;
+
+    invoke-static {p1, p2}, Lcom/iflytek/autofly/oil/AppLauncher;->hasWord(Ljava/lang/String;[Ljava/lang/String;)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_f
+
+    .line 147
+    return v4
+
+    .line 149
+    :cond_e
+    sget-object p2, Lcom/iflytek/autofly/oil/AppLauncher;->OPEN:[Ljava/lang/String;
+
+    invoke-static {p1, p2}, Lcom/iflytek/autofly/oil/AppLauncher;->hasWord(Ljava/lang/String;[Ljava/lang/String;)Z
+
+    move-result p2
+
+    if-nez p2, :cond_f
+
+    .line 150
+    return v4
+
+    .line 152
+    :cond_f
     invoke-static {p0, p1}, Lcom/iflytek/autofly/oil/AppLauncher;->openOnly(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result p0
@@ -1203,17 +1699,343 @@
     return p0
 .end method
 
+.method private static findField(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Class<",
+            "*>;",
+            "Ljava/lang/String;",
+            ")",
+            "Ljava/lang/reflect/Field;"
+        }
+    .end annotation
+
+    .line 477
+    nop
+
+    :goto_0
+    if-eqz p0, :cond_0
+
+    .line 479
+    :try_start_0
+    invoke-virtual {p0, p1}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+
+    move-result-object p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object p0
+
+    .line 480
+    :catchall_0
+    move-exception v0
+
+    .line 481
+    invoke-virtual {p0}, Ljava/lang/Class;->getSuperclass()Ljava/lang/Class;
+
+    move-result-object p0
+
+    .line 482
+    goto :goto_0
+
+    .line 484
+    :cond_0
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method private static findSpeech()Landroid/app/Activity;
+    .locals 11
+
+    .line 423
+    const/4 v0, 0x0
+
+    :try_start_0
+    const-string v1, "android.app.ActivityThread"
+
+    invoke-static {v1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v1
+
+    .line 424
+    const-string v2, "currentActivityThread"
+
+    const/4 v3, 0x0
+
+    new-array v4, v3, [Ljava/lang/Class;
+
+    invoke-virtual {v1, v2, v4}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v2
+
+    new-array v4, v3, [Ljava/lang/Object;
+
+    invoke-virtual {v2, v0, v4}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    .line 425
+    const-string v4, "mActivities"
+
+    invoke-static {v1, v4}, Lcom/iflytek/autofly/oil/AppLauncher;->findField(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;
+
+    move-result-object v1
+
+    .line 426
+    if-nez v1, :cond_0
+
+    .line 427
+    const-string v1, "app: no mActivities field"
+
+    invoke-static {v1}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+
+    .line 428
+    return-object v0
+
+    .line 430
+    :cond_0
+    const/4 v4, 0x1
+
+    invoke-virtual {v1, v4}, Ljava/lang/reflect/Field;->setAccessible(Z)V
+
+    .line 431
+    invoke-virtual {v1, v2}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/util/Map;
+
+    .line 432
+    if-nez v1, :cond_1
+
+    .line 433
+    const-string v1, "app: no mActivities map"
+
+    invoke-static {v1}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+
+    .line 434
+    return-object v0
+
+    .line 436
+    :cond_1
+    invoke-interface {v1}, Ljava/util/Map;->values()Ljava/util/Collection;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Ljava/util/Collection;->toArray()[Ljava/lang/Object;
+
+    move-result-object v1
+
+    .line 437
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 438
+    nop
+
+    :goto_0
+    array-length v5, v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    const-string v6, " ["
+
+    const-string v7, "app: scan "
+
+    if-ge v3, v5, :cond_5
+
+    .line 439
+    :try_start_1
+    aget-object v5, v1, v3
+
+    .line 440
+    if-nez v5, :cond_2
+
+    .line 441
+    goto :goto_1
+
+    .line 443
+    :cond_2
+    invoke-static {v5}, Lcom/iflytek/autofly/oil/AppLauncher;->recAct(Ljava/lang/Object;)Landroid/app/Activity;
+
+    move-result-object v5
+
+    .line 444
+    if-nez v5, :cond_3
+
+    .line 445
+    goto :goto_1
+
+    .line 447
+    :cond_3
+    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v8
+
+    invoke-virtual {v8}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v8
+
+    .line 448
+    const/16 v9, 0x2e
+
+    invoke-virtual {v8, v9}, Ljava/lang/String;->lastIndexOf(I)I
+
+    move-result v9
+
+    add-int/2addr v9, v4
+
+    invoke-virtual {v8, v9}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-virtual {v2, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v9
+
+    const/16 v10, 0x2c
+
+    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 449
+    const-string v9, "SpeechActivity"
+
+    invoke-virtual {v8, v9}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_4
+
+    .line 450
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v3
+
+    array-length v1, v1
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    const-string v2, "]"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+
+    .line 451
+    return-object v5
+
+    .line 438
+    :cond_4
+    :goto_1
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_0
+
+    .line 454
+    :cond_5
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v3
+
+    array-length v1, v1
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    const-string v2, "] miss"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 455
+    return-object v0
+
+    .line 456
+    :catchall_0
+    move-exception v1
+
+    .line 457
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "app: findSpeech fail "
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+
+    .line 458
+    return-object v0
+.end method
+
 .method private static findValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
     .locals 13
 
-    .line 374
+    .line 586
     const-string v0, "\n"
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object p1
 
-    .line 376
+    .line 588
     const/4 v0, 0x0
 
     move v1, v0
@@ -1229,14 +2051,14 @@
 
     if-ge v1, v2, :cond_5
 
-    .line 377
+    .line 589
     aget-object v2, p1, v1
 
     invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 378
+    .line 590
     invoke-virtual {v2}, Ljava/lang/String;->length()I
 
     move-result v6
@@ -1249,22 +2071,22 @@
 
     if-eqz v5, :cond_0
 
-    .line 379
+    .line 591
     goto :goto_2
 
-    .line 381
+    .line 593
     :cond_0
     invoke-virtual {v2, v4}, Ljava/lang/String;->indexOf(I)I
 
     move-result v4
 
-    .line 382
+    .line 594
     if-gtz v4, :cond_1
 
-    .line 383
+    .line 595
     goto :goto_2
 
-    .line 385
+    .line 597
     :cond_1
     invoke-virtual {v2, v0, v4}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
@@ -1274,7 +2096,7 @@
 
     move-result-object v3
 
-    .line 386
+    .line 598
     add-int/lit8 v4, v4, 0x1
 
     invoke-virtual {v2, v4}, Ljava/lang/String;->substring(I)Ljava/lang/String;
@@ -1285,17 +2107,17 @@
 
     move-result-object v2
 
-    .line 387
+    .line 599
     invoke-virtual {v2}, Ljava/lang/String;->length()I
 
     move-result v4
 
     if-nez v4, :cond_2
 
-    .line 388
+    .line 600
     goto :goto_2
 
-    .line 390
+    .line 602
     :cond_2
     move v4, v0
 
@@ -1304,14 +2126,14 @@
 
     if-ge v4, v5, :cond_4
 
-    .line 391
+    .line 603
     aget-object v5, v3, v4
 
     invoke-static {v5}, Lcom/iflytek/autofly/oil/AppLauncher;->clean(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 
-    .line 392
+    .line 604
     invoke-virtual {v5}, Ljava/lang/String;->length()I
 
     move-result v6
@@ -1324,30 +2146,30 @@
 
     if-eqz v5, :cond_3
 
-    .line 393
+    .line 605
     return-object v2
 
-    .line 390
+    .line 602
     :cond_3
     add-int/lit8 v4, v4, 0x1
 
     goto :goto_1
 
-    .line 376
+    .line 588
     :cond_4
     :goto_2
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
-    .line 397
+    .line 609
     :cond_5
     nop
 
-    .line 398
+    .line 610
     nop
 
-    .line 399
+    .line 611
     const/4 v1, 0x1
 
     const/4 v2, 0x0
@@ -1359,14 +2181,14 @@
 
     if-ge v6, v7, :cond_b
 
-    .line 400
+    .line 612
     aget-object v7, p1, v6
 
     invoke-virtual {v7}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v7
 
-    .line 401
+    .line 613
     invoke-virtual {v7}, Ljava/lang/String;->length()I
 
     move-result v8
@@ -1379,22 +2201,22 @@
 
     if-eqz v8, :cond_6
 
-    .line 402
+    .line 614
     goto :goto_5
 
-    .line 404
+    .line 616
     :cond_6
     invoke-virtual {v7, v4}, Ljava/lang/String;->indexOf(I)I
 
     move-result v8
 
-    .line 405
+    .line 617
     if-gtz v8, :cond_7
 
-    .line 406
+    .line 618
     goto :goto_5
 
-    .line 408
+    .line 620
     :cond_7
     invoke-virtual {v7, v0, v8}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
@@ -1404,7 +2226,7 @@
 
     move-result-object v9
 
-    .line 409
+    .line 621
     add-int/lit8 v8, v8, 0x1
 
     invoke-virtual {v7, v8}, Ljava/lang/String;->substring(I)Ljava/lang/String;
@@ -1415,17 +2237,17 @@
 
     move-result-object v7
 
-    .line 410
+    .line 622
     invoke-virtual {v7}, Ljava/lang/String;->length()I
 
     move-result v8
 
     if-nez v8, :cond_8
 
-    .line 411
+    .line 623
     goto :goto_5
 
-    .line 413
+    .line 625
     :cond_8
     move v8, v0
 
@@ -1434,14 +2256,14 @@
 
     if-ge v8, v10, :cond_a
 
-    .line 414
+    .line 626
     aget-object v10, v9, v8
 
     invoke-static {v10}, Lcom/iflytek/autofly/oil/AppLauncher;->clean(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 415
+    .line 627
     invoke-virtual {v10}, Ljava/lang/String;->length()I
 
     move-result v11
@@ -1462,30 +2284,30 @@
 
     if-le v11, v1, :cond_9
 
-    .line 416
+    .line 628
     nop
 
-    .line 417
+    .line 629
     invoke-virtual {v10}, Ljava/lang/String;->length()I
 
     move-result v1
 
     move-object v2, v7
 
-    .line 413
+    .line 625
     :cond_9
     add-int/lit8 v8, v8, 0x1
 
     goto :goto_4
 
-    .line 399
+    .line 611
     :cond_a
     :goto_5
     add-int/lit8 v6, v6, 0x1
 
     goto :goto_3
 
-    .line 421
+    .line 633
     :cond_b
     return-object v2
 .end method
@@ -1493,7 +2315,7 @@
 .method private static fromInstalled(Ljava/lang/String;)Ljava/lang/String;
     .locals 10
 
-    .line 426
+    .line 638
     const/4 v0, 0x0
 
     :try_start_0
@@ -1501,44 +2323,44 @@
 
     move-result-object v1
 
-    .line 427
+    .line 639
     if-nez v1, :cond_0
 
-    .line 428
+    .line 640
     return-object v0
 
-    .line 430
+    .line 642
     :cond_0
     invoke-virtual {v1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
 
     move-result-object v1
 
-    .line 431
+    .line 643
     new-instance v2, Landroid/content/Intent;
 
     const-string v3, "android.intent.action.MAIN"
 
     invoke-direct {v2, v3}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    .line 432
+    .line 644
     const-string v3, "android.intent.category.LAUNCHER"
 
     invoke-virtual {v2, v3}, Landroid/content/Intent;->addCategory(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 433
+    .line 645
     const/4 v3, 0x0
 
     invoke-virtual {v1, v2, v3}, Landroid/content/pm/PackageManager;->queryIntentActivities(Landroid/content/Intent;I)Ljava/util/List;
 
     move-result-object v2
 
-    .line 434
+    .line 646
     nop
 
-    .line 435
+    .line 647
     nop
 
-    .line 436
+    .line 648
     const/4 v4, 0x1
 
     move-object v5, v0
@@ -1550,14 +2372,14 @@
 
     if-ge v3, v6, :cond_2
 
-    .line 437
+    .line 649
     invoke-interface {v2, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v6
 
     check-cast v6, Landroid/content/pm/ResolveInfo;
 
-    .line 438
+    .line 650
     invoke-virtual {v6, v1}, Landroid/content/pm/ResolveInfo;->loadLabel(Landroid/content/pm/PackageManager;)Ljava/lang/CharSequence;
 
     move-result-object v7
@@ -1570,7 +2392,7 @@
 
     move-result-object v7
 
-    .line 439
+    .line 651
     invoke-virtual {v7}, Ljava/lang/String;->length()I
 
     move-result v8
@@ -1591,33 +2413,33 @@
 
     if-le v8, v4, :cond_1
 
-    .line 440
+    .line 652
     iget-object v4, v6, Landroid/content/pm/ResolveInfo;->activityInfo:Landroid/content/pm/ActivityInfo;
 
     iget-object v5, v4, Landroid/content/pm/ActivityInfo;->packageName:Ljava/lang/String;
 
-    .line 441
+    .line 653
     invoke-virtual {v7}, Ljava/lang/String;->length()I
 
     move-result v4
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 436
+    .line 648
     :cond_1
     add-int/lit8 v3, v3, 0x1
 
     goto :goto_0
 
-    .line 444
+    .line 656
     :cond_2
     return-object v5
 
-    .line 445
+    .line 657
     :catchall_0
     move-exception p0
 
-    .line 446
+    .line 658
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -1638,14 +2460,14 @@
 
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 447
+    .line 659
     return-object v0
 .end method
 
 .method private static hasWord(Ljava/lang/String;[Ljava/lang/String;)Z
     .locals 3
 
-    .line 462
+    .line 674
     const/4 v0, 0x0
 
     move v1, v0
@@ -1655,7 +2477,7 @@
 
     if-ge v1, v2, :cond_1
 
-    .line 463
+    .line 675
     aget-object v2, p1, v1
 
     invoke-virtual {p0, v2}, Ljava/lang/String;->indexOf(Ljava/lang/String;)I
@@ -1664,18 +2486,18 @@
 
     if-ltz v2, :cond_0
 
-    .line 464
+    .line 676
     const/4 p0, 0x1
 
     return p0
 
-    .line 462
+    .line 674
     :cond_0
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
-    .line 467
+    .line 679
     :cond_1
     return v0
 .end method
@@ -1683,42 +2505,42 @@
 .method private static home()V
     .locals 3
 
-    .line 363
+    .line 575
     :try_start_0
     invoke-static {}, Lcom/iflytek/autofly/oil/AppLauncher;->app()Landroid/content/Context;
 
     move-result-object v0
 
-    .line 364
+    .line 576
     new-instance v1, Landroid/content/Intent;
 
     const-string v2, "android.intent.action.MAIN"
 
     invoke-direct {v1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    .line 365
+    .line 577
     const-string v2, "android.intent.category.HOME"
 
     invoke-virtual {v1, v2}, Landroid/content/Intent;->addCategory(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 366
+    .line 578
     const/high16 v2, 0x10000000
 
     invoke-virtual {v1, v2}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 367
+    .line 579
     invoke-virtual {v0, v1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 370
+    .line 582
     goto :goto_0
 
-    .line 368
+    .line 580
     :catchall_0
     move-exception v0
 
-    .line 369
+    .line 581
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -1739,27 +2561,286 @@
 
     invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 371
+    .line 583
     :goto_0
     return-void
+.end method
+
+.method private static keyBack()V
+    .locals 3
+
+    .line 402
+    :try_start_0
+    new-instance v0, Ljava/lang/Thread;
+
+    new-instance v1, Lcom/iflytek/autofly/oil/AppLauncher$4;
+
+    invoke-direct {v1}, Lcom/iflytek/autofly/oil/AppLauncher$4;-><init>()V
+
+    invoke-direct {v0, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
+
+    .line 415
+    invoke-virtual {v0}, Ljava/lang/Thread;->start()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 418
+    goto :goto_0
+
+    .line 416
+    :catchall_0
+    move-exception v0
+
+    .line 417
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "app: keyBack start fail "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+
+    .line 419
+    :goto_0
+    return-void
+.end method
+
+.method private static keyCode(Ljava/lang/String;)I
+    .locals 1
+
+    .line 157
+    :try_start_0
+    invoke-static {p0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return p0
+
+    .line 158
+    :catchall_0
+    move-exception v0
+
+    .line 160
+    invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 161
+    const-string v0, "back"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 p0, 0x4
+
+    return p0
+
+    .line 162
+    :cond_0
+    const-string v0, "home"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    const/4 p0, 0x3
+
+    return p0
+
+    .line 163
+    :cond_1
+    const-string v0, "playpause"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_c
+
+    const-string v0, "play_pause"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    goto :goto_1
+
+    .line 164
+    :cond_2
+    const-string v0, "stop"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    const/16 p0, 0x56
+
+    return p0
+
+    .line 165
+    :cond_3
+    const-string v0, "next"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_4
+
+    const/16 p0, 0x57
+
+    return p0
+
+    .line 166
+    :cond_4
+    const-string v0, "prev"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_b
+
+    const-string v0, "previous"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_5
+
+    goto :goto_0
+
+    .line 167
+    :cond_5
+    const-string v0, "play"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_6
+
+    const/16 p0, 0x7e
+
+    return p0
+
+    .line 168
+    :cond_6
+    const-string v0, "pause"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_7
+
+    const/16 p0, 0x7f
+
+    return p0
+
+    .line 169
+    :cond_7
+    const-string v0, "mute"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_8
+
+    const/16 p0, 0xa4
+
+    return p0
+
+    .line 170
+    :cond_8
+    const-string v0, "volup"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9
+
+    const/16 p0, 0x18
+
+    return p0
+
+    .line 171
+    :cond_9
+    const-string v0, "voldown"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_a
+
+    const/16 p0, 0x19
+
+    return p0
+
+    .line 172
+    :cond_a
+    const/4 p0, -0x1
+
+    return p0
+
+    .line 166
+    :cond_b
+    :goto_0
+    const/16 p0, 0x58
+
+    return p0
+
+    .line 163
+    :cond_c
+    :goto_1
+    const/16 p0, 0x55
+
+    return p0
 .end method
 
 .method private static killBg(Ljava/lang/String;)V
     .locals 2
 
-    .line 349
+    .line 561
     :try_start_0
     invoke-static {}, Lcom/iflytek/autofly/oil/AppLauncher;->app()Landroid/content/Context;
 
     move-result-object v0
 
-    .line 350
+    .line 562
     if-nez v0, :cond_0
 
-    .line 351
+    .line 563
     return-void
 
-    .line 353
+    .line 565
     :cond_0
     const-string v1, "activity"
 
@@ -1769,10 +2850,10 @@
 
     check-cast v0, Landroid/app/ActivityManager;
 
-    .line 354
+    .line 566
     invoke-virtual {v0, p0}, Landroid/app/ActivityManager;->killBackgroundProcesses(Ljava/lang/String;)V
 
-    .line 355
+    .line 567
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -1795,14 +2876,14 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 358
+    .line 570
     goto :goto_0
 
-    .line 356
+    .line 568
     :catchall_0
     move-exception p0
 
-    .line 357
+    .line 569
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -1823,46 +2904,92 @@
 
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 359
+    .line 571
     :goto_0
     return-void
+.end method
+
+.method private static oneLine(Ljava/lang/String;)Ljava/lang/String;
+    .locals 2
+
+    .line 549
+    if-nez p0, :cond_0
+
+    .line 550
+    const-string p0, ""
+
+    return-object p0
+
+    .line 552
+    :cond_0
+    const/16 v0, 0xa
+
+    const/16 v1, 0x20
+
+    invoke-virtual {p0, v0, v1}, Ljava/lang/String;->replace(CC)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 553
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    const/16 v1, 0xa0
+
+    if-le v0, v1, :cond_1
+
+    .line 554
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v0, v1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 556
+    :cond_1
+    return-object p0
 .end method
 
 .method private static openOnly(Ljava/lang/String;Ljava/lang/String;)Z
     .locals 10
 
-    .line 139
+    .line 176
     invoke-static {}, Lcom/iflytek/autofly/oil/AppLauncher;->app()Landroid/content/Context;
 
     move-result-object p1
 
-    .line 140
+    .line 177
     const/4 v0, 0x0
 
     if-nez p1, :cond_0
 
-    .line 141
+    .line 178
     const-string p0, "app: no ctx"
 
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 142
+    .line 179
     return v0
 
-    .line 144
+    .line 181
     :cond_0
     nop
 
-    .line 145
+    .line 182
     nop
 
-    .line 146
+    .line 183
     nop
 
-    .line 147
+    .line 184
     nop
 
-    .line 148
+    .line 185
     const/16 v1, 0x7c
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->indexOf(I)I
@@ -1875,26 +3002,26 @@
 
     if-lez v1, :cond_4
 
-    .line 149
+    .line 186
     const-string v1, "\\|"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object p0
 
-    .line 150
+    .line 187
     aget-object v1, p0, v0
 
     invoke-virtual {v1}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v1
 
-    .line 151
+    .line 188
     array-length v4, p0
 
     if-le v4, v3, :cond_1
 
-    .line 152
+    .line 189
     aget-object v4, p0, v3
 
     invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
@@ -1903,11 +3030,11 @@
 
     goto :goto_0
 
-    .line 151
+    .line 188
     :cond_1
     move-object v4, v2
 
-    .line 154
+    .line 191
     :goto_0
     array-length v5, p0
 
@@ -1915,7 +3042,7 @@
 
     if-le v5, v6, :cond_2
 
-    .line 155
+    .line 192
     aget-object v5, p0, v6
 
     invoke-virtual {v5}, Ljava/lang/String;->trim()Ljava/lang/String;
@@ -1924,11 +3051,11 @@
 
     goto :goto_1
 
-    .line 154
+    .line 191
     :cond_2
     move-object v5, v2
 
-    .line 157
+    .line 194
     :goto_1
     array-length v6, p0
 
@@ -1936,14 +3063,14 @@
 
     if-le v6, v7, :cond_3
 
-    .line 158
+    .line 195
     aget-object p0, p0, v7
 
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 160
+    .line 197
     :cond_3
     move-object p0, v1
 
@@ -1953,7 +3080,7 @@
 
     goto :goto_2
 
-    .line 161
+    .line 198
     :cond_4
     const/16 v1, 0x2f
 
@@ -1961,10 +3088,10 @@
 
     move-result v1
 
-    .line 162
+    .line 199
     if-lez v1, :cond_5
 
-    .line 163
+    .line 200
     invoke-virtual {p0, v0, v1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     move-result-object v4
@@ -1973,7 +3100,7 @@
 
     move-result-object v4
 
-    .line 164
+    .line 201
     add-int/2addr v1, v3
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
@@ -1994,13 +3121,13 @@
 
     goto :goto_2
 
-    .line 162
+    .line 199
     :cond_5
     move-object v1, v2
 
     move-object v4, v1
 
-    .line 167
+    .line 204
     :goto_2
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
@@ -2008,14 +3135,14 @@
 
     if-nez v5, :cond_6
 
-    .line 168
+    .line 205
     return v0
 
-    .line 170
+    .line 207
     :cond_6
     const-string v5, "android.intent.category.DEFAULT"
 
-    const/16 v6, 0x2bc
+    const/16 v6, 0x4b0
 
     const/high16 v7, 0x10000000
 
@@ -2027,13 +3154,13 @@
 
     if-lez v8, :cond_9
 
-    .line 172
+    .line 209
     :try_start_0
     new-instance v8, Landroid/content/Intent;
 
     invoke-direct {v8}, Landroid/content/Intent;-><init>()V
 
-    .line 173
+    .line 210
     if-eqz v4, :cond_7
 
     invoke-virtual {v4}, Ljava/lang/String;->length()I
@@ -2042,14 +3169,14 @@
 
     if-lez v9, :cond_7
 
-    .line 174
+    .line 211
     invoke-virtual {v8, v4}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 176
+    .line 213
     :cond_7
     invoke-virtual {v8, p0, v2}, Landroid/content/Intent;->setClassName(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 177
+    .line 214
     if-eqz v1, :cond_8
 
     invoke-virtual {v1}, Ljava/lang/String;->length()I
@@ -2068,13 +3195,13 @@
     :goto_3
     invoke-virtual {v8, v9}, Landroid/content/Intent;->addCategory(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 178
+    .line 215
     invoke-virtual {v8, v7}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 179
+    .line 216
     invoke-virtual {p1, v8}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
 
-    .line 180
+    .line 217
     new-instance v8, Ljava/lang/StringBuilder;
 
     invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
@@ -2105,19 +3232,19 @@
 
     invoke-static {v2}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 181
+    .line 218
     invoke-static {v6}, Lcom/iflytek/autofly/oil/AppLauncher;->closeVoiceUi(I)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 182
+    .line 219
     return v3
 
-    .line 183
+    .line 220
     :catchall_0
     move-exception v2
 
-    .line 184
+    .line 221
     new-instance v8, Ljava/lang/StringBuilder;
 
     invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
@@ -2138,7 +3265,7 @@
 
     invoke-static {v2}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 187
+    .line 224
     :cond_9
     if-eqz v4, :cond_b
 
@@ -2148,16 +3275,16 @@
 
     if-lez v2, :cond_b
 
-    .line 189
+    .line 226
     :try_start_1
     new-instance v2, Landroid/content/Intent;
 
     invoke-direct {v2, v4}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    .line 190
+    .line 227
     invoke-virtual {v2, p0}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 191
+    .line 228
     if-eqz v1, :cond_a
 
     invoke-virtual {v1}, Ljava/lang/String;->length()I
@@ -2174,13 +3301,13 @@
     :goto_4
     invoke-virtual {v2, v1}, Landroid/content/Intent;->addCategory(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 192
+    .line 229
     invoke-virtual {v2, v7}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 193
+    .line 230
     invoke-virtual {p1, v2}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
 
-    .line 194
+    .line 231
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -2211,19 +3338,19 @@
 
     invoke-static {v1}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 195
+    .line 232
     invoke-static {v6}, Lcom/iflytek/autofly/oil/AppLauncher;->closeVoiceUi(I)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    .line 196
+    .line 233
     return v3
 
-    .line 197
+    .line 234
     :catchall_1
     move-exception v1
 
-    .line 198
+    .line 235
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
@@ -2244,7 +3371,7 @@
 
     invoke-static {v1}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 202
+    .line 239
     :cond_b
     :try_start_2
     invoke-virtual {p1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
@@ -2255,16 +3382,16 @@
 
     move-result-object v1
 
-    .line 203
+    .line 240
     if-eqz v1, :cond_c
 
-    .line 204
+    .line 241
     invoke-virtual {v1, v7}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 205
+    .line 242
     invoke-virtual {p1, v1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
 
-    .line 206
+    .line 243
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -2285,23 +3412,23 @@
 
     invoke-static {v1}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 207
+    .line 244
     invoke-static {v6}, Lcom/iflytek/autofly/oil/AppLauncher;->closeVoiceUi(I)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
-    .line 208
+    .line 245
     return v3
 
-    .line 212
+    .line 249
     :cond_c
     goto :goto_5
 
-    .line 210
+    .line 247
     :catchall_2
     move-exception v1
 
-    .line 211
+    .line 248
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
@@ -2322,7 +3449,7 @@
 
     invoke-static {v1}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 214
+    .line 251
     :goto_5
     :try_start_3
     new-instance v1, Landroid/content/Intent;
@@ -2331,21 +3458,21 @@
 
     invoke-direct {v1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    .line 215
+    .line 252
     const-string v2, "android.intent.category.LAUNCHER"
 
     invoke-virtual {v1, v2}, Landroid/content/Intent;->addCategory(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 216
+    .line 253
     invoke-virtual {v1, p0}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 217
+    .line 254
     invoke-virtual {v1, v7}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 218
+    .line 255
     invoke-virtual {p1, v1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
 
-    .line 219
+    .line 256
     new-instance p1, Ljava/lang/StringBuilder;
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
@@ -2366,19 +3493,19 @@
 
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 220
+    .line 257
     invoke-static {v6}, Lcom/iflytek/autofly/oil/AppLauncher;->closeVoiceUi(I)V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_3
 
-    .line 221
+    .line 258
     return v3
 
-    .line 222
+    .line 259
     :catchall_3
     move-exception p0
 
-    .line 223
+    .line 260
     new-instance p1, Ljava/lang/StringBuilder;
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
@@ -2399,19 +3526,19 @@
 
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 225
+    .line 262
     return v0
 .end method
 
 .method private static readConfig()Ljava/lang/String;
     .locals 5
 
-    .line 532
+    .line 754
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 534
+    .line 756
     :try_start_0
     new-instance v1, Ljava/io/FileInputStream;
 
@@ -2419,7 +3546,7 @@
 
     invoke-direct {v1, v2}, Ljava/io/FileInputStream;-><init>(Ljava/lang/String;)V
 
-    .line 535
+    .line 757
     new-instance v2, Ljava/io/BufferedReader;
 
     new-instance v3, Ljava/io/InputStreamReader;
@@ -2430,10 +3557,10 @@
 
     invoke-direct {v2, v3}, Ljava/io/BufferedReader;-><init>(Ljava/io/Reader;)V
 
-    .line 537
+    .line 759
     const/4 v1, 0x0
 
-    .line 538
+    .line 760
     :goto_0
     invoke-virtual {v2}, Ljava/io/BufferedReader;->readLine()Ljava/lang/String;
 
@@ -2445,7 +3572,7 @@
 
     if-ge v1, v4, :cond_0
 
-    .line 539
+    .line 761
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v3
@@ -2454,25 +3581,25 @@
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 540
+    .line 762
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
-    .line 542
+    .line 764
     :cond_0
     invoke-virtual {v2}, Ljava/io/BufferedReader;->close()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 545
+    .line 767
     goto :goto_1
 
-    .line 543
+    .line 765
     :catchall_0
     move-exception v1
 
-    .line 544
+    .line 766
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
@@ -2493,7 +3620,7 @@
 
     invoke-static {v1}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 546
+    .line 768
     :goto_1
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -2502,237 +3629,559 @@
     return-object v0
 .end method
 
-.method private static shell(Ljava/lang/String;)Z
-    .locals 10
+.method private static recAct(Ljava/lang/Object;)Landroid/app/Activity;
+    .locals 3
 
-    .line 317
-    const/4 v0, 0x2
+    .line 464
+    const/4 v0, 0x0
 
-    new-array v1, v0, [[Ljava/lang/String;
+    :try_start_0
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const-string v2, "su"
+    move-result-object v1
 
-    const-string v3, "-c"
+    const-string v2, "activity"
 
-    filled-new-array {v2, v3, p0}, [Ljava/lang/String;
+    invoke-static {v1, v2}, Lcom/iflytek/autofly/oil/AppLauncher;->findField(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;
 
-    move-result-object v2
+    move-result-object v1
 
-    const/4 v4, 0x0
+    .line 465
+    if-nez v1, :cond_0
 
-    aput-object v2, v1, v4
+    .line 466
+    return-object v0
 
-    const-string v2, "sh"
+    .line 468
+    :cond_0
+    const/4 v2, 0x1
 
-    filled-new-array {v2, v3, p0}, [Ljava/lang/String;
+    invoke-virtual {v1, v2}, Ljava/lang/reflect/Field;->setAccessible(Z)V
+
+    .line 469
+    invoke-virtual {v1, p0}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
-    const/4 v2, 0x1
+    .line 470
+    instance-of v1, p0, Landroid/app/Activity;
 
-    aput-object p0, v1, v2
+    if-eqz v1, :cond_1
 
-    .line 321
-    move p0, v4
+    check-cast p0, Landroid/app/Activity;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    :goto_0
-    if-ge p0, v0, :cond_3
+    move-object v0, p0
 
-    .line 323
+    :cond_1
+    return-object v0
+
+    .line 471
+    :catchall_0
+    move-exception p0
+
+    .line 472
+    return-object v0
+.end method
+
+.method private static run([Ljava/lang/String;)Ljava/lang/String;
+    .locals 9
+
+    .line 503
+    const-string v0, "UTF-8"
+
+    .line 505
+    const/4 v1, 0x0
+
     :try_start_0
     invoke-static {}, Ljava/lang/Runtime;->getRuntime()Ljava/lang/Runtime;
 
+    move-result-object v2
+
+    invoke-virtual {v2, p0}, Ljava/lang/Runtime;->exec([Ljava/lang/String;)Ljava/lang/Process;
+
+    move-result-object p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_2
+
+    .line 506
+    :try_start_1
+    invoke-virtual {p0}, Ljava/lang/Process;->getInputStream()Ljava/io/InputStream;
+
+    move-result-object v2
+
+    .line 507
+    new-instance v3, Ljava/io/BufferedReader;
+
+    new-instance v4, Ljava/io/InputStreamReader;
+
+    invoke-direct {v4, v2, v0}, Ljava/io/InputStreamReader;-><init>(Ljava/io/InputStream;Ljava/lang/String;)V
+
+    invoke-direct {v3, v4}, Ljava/io/BufferedReader;-><init>(Ljava/io/Reader;)V
+
+    .line 508
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 510
+    const/4 v4, 0x0
+
+    move v5, v4
+
+    .line 511
+    :goto_0
+    invoke-virtual {v3}, Ljava/io/BufferedReader;->readLine()Ljava/lang/String;
+
+    move-result-object v6
+
+    const/16 v7, 0x20
+
+    if-eqz v6, :cond_0
+
+    const/16 v8, 0x14
+
+    if-ge v5, v8, :cond_0
+
+    .line 512
+    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v6
+
+    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 513
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_0
+
+    .line 515
+    :cond_0
+    invoke-virtual {v3}, Ljava/io/BufferedReader;->close()V
+
+    .line 516
+    invoke-virtual {p0}, Ljava/lang/Process;->getErrorStream()Ljava/io/InputStream;
+
     move-result-object v3
 
-    aget-object v5, v1, p0
-
-    invoke-virtual {v3, v5}, Ljava/lang/Runtime;->exec([Ljava/lang/String;)Ljava/lang/Process;
-
-    move-result-object v3
-
-    .line 324
+    .line 517
     new-instance v5, Ljava/io/BufferedReader;
 
     new-instance v6, Ljava/io/InputStreamReader;
 
-    invoke-virtual {v3}, Ljava/lang/Process;->getInputStream()Ljava/io/InputStream;
-
-    move-result-object v7
-
-    invoke-direct {v6, v7}, Ljava/io/InputStreamReader;-><init>(Ljava/io/InputStream;)V
+    invoke-direct {v6, v3, v0}, Ljava/io/InputStreamReader;-><init>(Ljava/io/InputStream;Ljava/lang/String;)V
 
     invoke-direct {v5, v6}, Ljava/io/BufferedReader;-><init>(Ljava/io/Reader;)V
 
-    .line 325
-    new-instance v6, Ljava/lang/StringBuilder;
+    .line 518
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 327
-    move v7, v4
+    .line 519
+    nop
 
-    .line 328
+    .line 520
     :goto_1
     invoke-virtual {v5}, Ljava/io/BufferedReader;->readLine()Ljava/lang/String;
 
-    move-result-object v8
+    move-result-object v3
 
-    if-eqz v8, :cond_0
+    if-eqz v3, :cond_1
 
-    const/16 v9, 0x14
+    const/16 v6, 0xa
 
-    if-ge v7, v9, :cond_0
+    if-ge v4, v6, :cond_1
 
-    .line 329
-    invoke-virtual {v6, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 521
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v8
+    move-result-object v3
 
-    const/16 v9, 0x20
+    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 330
-    add-int/lit8 v7, v7, 0x1
+    .line 522
+    add-int/lit8 v4, v4, 0x1
 
     goto :goto_1
 
-    .line 332
-    :cond_0
+    .line 524
+    :cond_1
     invoke-virtual {v5}, Ljava/io/BufferedReader;->close()V
 
-    .line 333
-    invoke-virtual {v3}, Ljava/lang/Process;->waitFor()I
+    .line 525
+    invoke-virtual {p0}, Ljava/lang/Process;->waitFor()I
 
     move-result v3
 
-    .line 334
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->length()I
+    .line 526
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->length()I
 
-    move-result v5
+    move-result v4
 
-    if-lez v5, :cond_1
+    if-lez v4, :cond_2
 
-    .line 335
-    new-instance v5, Ljava/lang/StringBuilder;
+    .line 527
+    const-string v4, "err:"
 
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v7, "app: out "
+    move-result-object v4
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;)Ljava/lang/StringBuilder;
 
-    move-result-object v5
-
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v5
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-static {v5}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 337
-    :cond_1
-    if-nez v3, :cond_2
-
-    .line 338
-    return v2
-
-    .line 342
+    .line 529
     :cond_2
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->length()I
+
+    move-result v0
+
+    if-lez v0, :cond_3
+
+    .line 530
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v4, "app: out "
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+
+    .line 532
+    :cond_3
+    if-nez v3, :cond_5
+
+    .line 533
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    .line 538
+    if-eqz p0, :cond_4
+
+    .line 540
+    :try_start_2
+    invoke-virtual {p0}, Ljava/lang/Process;->destroy()V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 542
     goto :goto_2
 
-    .line 340
+    .line 541
     :catchall_0
-    move-exception v3
+    move-exception p0
 
-    .line 341
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v6, "app: shell fail "
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v5
-
-    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    move-result-object v3
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-static {v3}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
-
-    .line 321
+    .line 533
+    :cond_4
     :goto_2
-    add-int/lit8 p0, p0, 0x1
+    return-object v0
+
+    .line 538
+    :cond_5
+    if-eqz p0, :cond_6
+
+    .line 540
+    :try_start_3
+    invoke-virtual {p0}, Ljava/lang/Process;->destroy()V
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_3
+
+    goto :goto_4
+
+    .line 535
+    :catchall_1
+    move-exception v0
+
+    goto :goto_3
+
+    :catchall_2
+    move-exception v0
+
+    move-object p0, v1
+
+    .line 536
+    :goto_3
+    :try_start_4
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "app: shell fail "
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_4
+
+    .line 538
+    if-eqz p0, :cond_6
+
+    .line 540
+    :try_start_5
+    invoke-virtual {p0}, Ljava/lang/Process;->destroy()V
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_3
+
+    .line 542
+    :goto_4
+    goto :goto_5
+
+    .line 541
+    :catchall_3
+    move-exception p0
+
+    goto :goto_4
+
+    .line 545
+    :cond_6
+    :goto_5
+    return-object v1
+
+    .line 538
+    :catchall_4
+    move-exception v0
+
+    if-eqz p0, :cond_7
+
+    .line 540
+    :try_start_6
+    invoke-virtual {p0}, Ljava/lang/Process;->destroy()V
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_5
+
+    .line 542
+    goto :goto_6
+
+    .line 541
+    :catchall_5
+    move-exception p0
+
+    .line 544
+    :cond_7
+    :goto_6
+    throw v0
+.end method
+
+.method private static shell(Ljava/lang/String;)Z
+    .locals 3
+
+    .line 488
+    const-string v0, "su"
+
+    const-string v1, "-c"
+
+    filled-new-array {v0, v1, p0}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->run([Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v2, 0x1
+
+    if-eqz v0, :cond_0
+
+    .line 489
+    return v2
+
+    .line 491
+    :cond_0
+    const-string v0, "sh"
+
+    filled-new-array {v0, v1, p0}, [Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->run([Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_1
 
     goto :goto_0
 
-    .line 344
-    :cond_3
-    return v4
+    :cond_1
+    const/4 v2, 0x0
+
+    :goto_0
+    return v2
+.end method
+
+.method private static shellOut(Ljava/lang/String;)Ljava/lang/String;
+    .locals 2
+
+    .line 495
+    const-string v0, "su"
+
+    const-string v1, "-c"
+
+    filled-new-array {v0, v1, p0}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->run([Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 496
+    if-nez v0, :cond_0
+
+    .line 497
+    const-string v0, "sh"
+
+    filled-new-array {v0, v1, p0}, [Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->run([Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 499
+    :cond_0
+    if-nez v0, :cond_1
+
+    const-string v0, ""
+
+    :cond_1
+    return-object v0
+.end method
+
+.method private static showText(Ljava/lang/String;)V
+    .locals 2
+
+    .line 314
+    :try_start_0
+    new-instance v0, Landroid/os/Handler;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    new-instance v1, Lcom/iflytek/autofly/oil/AppLauncher$1;
+
+    invoke-direct {v1, p0}, Lcom/iflytek/autofly/oil/AppLauncher$1;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 340
+    goto :goto_0
+
+    .line 338
+    :catchall_0
+    move-exception p0
+
+    .line 339
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "app: showText post fail "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
+
+    .line 341
+    :goto_0
+    return-void
 .end method
 
 .method public static tryOpen(Ljava/lang/String;)Z
     .locals 3
 
-    .line 45
+    .line 46
     const/4 v0, 0x0
 
     if-nez p0, :cond_0
 
-    .line 46
+    .line 47
     return v0
 
-    .line 48
+    .line 49
     :cond_0
     :try_start_0
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->clean(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    .line 49
+    .line 50
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
     move-result v1
 
     if-nez v1, :cond_1
 
-    .line 50
+    .line 51
     return v0
 
-    .line 52
+    .line 53
     :cond_1
     invoke-static {}, Lcom/iflytek/autofly/oil/AppLauncher;->ensureConfig()V
 
-    .line 53
+    .line 54
     invoke-static {}, Lcom/iflytek/autofly/oil/AppLauncher;->readConfig()Ljava/lang/String;
 
     move-result-object v1
 
-    .line 54
+    .line 55
     invoke-static {p0, v1}, Lcom/iflytek/autofly/oil/AppLauncher;->findValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 55
+    .line 56
     if-eqz v1, :cond_2
 
-    .line 56
+    .line 57
+    invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->showText(Ljava/lang/String;)V
+
+    .line 58
     const/4 v2, 0x1
 
     invoke-static {v1, p0, v2}, Lcom/iflytek/autofly/oil/AppLauncher;->exec(Ljava/lang/String;Ljava/lang/String;Z)Z
@@ -2741,7 +4190,7 @@
 
     return p0
 
-    .line 58
+    .line 60
     :cond_2
     invoke-static {}, Lcom/iflytek/autofly/oil/AppLauncher;->defaultCfg()Ljava/lang/String;
 
@@ -2751,26 +4200,32 @@
 
     move-result-object v1
 
-    .line 59
+    .line 61
     if-eqz v1, :cond_3
 
-    .line 60
+    .line 62
+    invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->showText(Ljava/lang/String;)V
+
+    .line 63
     invoke-static {v1, p0, v0}, Lcom/iflytek/autofly/oil/AppLauncher;->exec(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result p0
 
     return p0
 
-    .line 62
+    .line 65
     :cond_3
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->fromInstalled(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 63
+    .line 66
     if-eqz v1, :cond_4
 
-    .line 64
+    .line 67
+    invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->showText(Ljava/lang/String;)V
+
+    .line 68
     invoke-static {v1, p0}, Lcom/iflytek/autofly/oil/AppLauncher;->openOnly(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result p0
@@ -2779,15 +4234,15 @@
 
     return p0
 
-    .line 66
+    .line 70
     :cond_4
     return v0
 
-    .line 67
+    .line 71
     :catchall_0
     move-exception p0
 
-    .line 68
+    .line 72
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -2808,6 +4263,6 @@
 
     invoke-static {p0}, Lcom/iflytek/autofly/oil/AppLauncher;->L(Ljava/lang/String;)V
 
-    .line 69
+    .line 73
     return v0
 .end method

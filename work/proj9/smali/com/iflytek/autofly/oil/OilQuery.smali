@@ -24,7 +24,7 @@
 
 .field private static final UA:Ljava/lang/String; = "Mozilla/5.0 (Linux; Android 9; zh-CN) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36"
 
-.field private static final VERSION:Ljava/lang/String; = "oil-dex v16 (2027-01-01)"
+.field private static final VERSION:Ljava/lang/String; = "oil-dex v17 (2027-01-01)"
 
 .field private static volatile answeredQuestion:Ljava/lang/String;
 
@@ -787,7 +787,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "==== oil-dex v16 (2027-01-01) log="
+    const-string v2, "==== oil-dex v17 (2027-01-01) log="
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1134,7 +1134,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "boot: oil-dex v16 (2027-01-01) pid="
+    const-string v1, "boot: oil-dex v17 (2027-01-01) pid="
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

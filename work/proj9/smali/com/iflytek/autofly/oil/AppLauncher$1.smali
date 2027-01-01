@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/iflytek/autofly/oil/AppLauncher;->closeVoiceUi(I)V
+    value = Lcom/iflytek/autofly/oil/AppLauncher;->showText(Ljava/lang/String;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -17,11 +17,22 @@
 .end annotation
 
 
-# direct methods
-.method constructor <init>()V
-    .locals 0
+# instance fields
+.field final synthetic val$text:Ljava/lang/String;
 
-    .line 277
+
+# direct methods
+.method constructor <init>(Ljava/lang/String;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 314
+    iput-object p1, p0, Lcom/iflytek/autofly/oil/AppLauncher$1;->val$text:Ljava/lang/String;
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -30,169 +41,110 @@
 
 # virtual methods
 .method public run()V
-    .locals 6
+    .locals 3
 
-    .line 280
+    .line 317
     :try_start_0
-    const-string v0, "android.app.ActivityThread"
-
-    invoke-static {v0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    invoke-static {}, Lcom/iflytek/autofly/oil/AppLauncher;->access$000()Landroid/app/Activity;
 
     move-result-object v0
 
-    .line 281
-    const-string v1, "currentActivityThread"
-
-    const/4 v2, 0x0
-
-    new-array v3, v2, [Ljava/lang/Class;
-
-    invoke-virtual {v0, v1, v3}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    move-result-object v1
-
-    new-array v3, v2, [Ljava/lang/Object;
-
-    const/4 v4, 0x0
-
-    invoke-virtual {v1, v4, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    .line 282
-    const-string v3, "mActivities"
-
-    invoke-virtual {v0, v3}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    move-result-object v0
-
-    .line 283
-    const/4 v3, 0x1
-
-    invoke-virtual {v0, v3}, Ljava/lang/reflect/Field;->setAccessible(Z)V
-
-    .line 284
-    invoke-virtual {v0, v1}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/util/Map;
-
-    .line 285
+    .line 318
     if-nez v0, :cond_0
 
-    .line 286
-    const-string v0, "app: closeUi no map"
+    .line 319
+    const-string v0, "app: showText no act"
 
-    invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->access$000(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->access$100(Ljava/lang/String;)V
 
-    .line 287
+    .line 320
     return-void
 
-    .line 289
+    .line 322
     :cond_0
-    invoke-interface {v0}, Ljava/util/Map;->values()Ljava/util/Collection;
-
-    move-result-object v0
-
-    invoke-interface {v0}, Ljava/util/Collection;->toArray()[Ljava/lang/Object;
-
-    move-result-object v0
-
-    .line 290
-    nop
-
-    :goto_0
-    array-length v1, v0
-
-    if-ge v2, v1, :cond_4
-
-    .line 291
-    aget-object v1, v0, v2
-
-    .line 292
-    if-nez v1, :cond_1
-
-    .line 293
-    goto :goto_1
-
-    .line 295
-    :cond_1
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object v4
-
-    const-string v5, "activity"
-
-    invoke-virtual {v4, v5}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    move-result-object v4
-
-    .line 296
-    invoke-virtual {v4, v3}, Ljava/lang/reflect/Field;->setAccessible(Z)V
-
-    .line 297
-    invoke-virtual {v4, v1}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     move-result-object v1
 
-    check-cast v1, Landroid/app/Activity;
+    const-string v2, "e"
 
-    .line 298
-    if-nez v1, :cond_2
+    invoke-static {v1, v2}, Lcom/iflytek/autofly/oil/AppLauncher;->access$200(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;
 
-    .line 299
-    goto :goto_1
+    move-result-object v1
 
-    .line 301
-    :cond_2
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 323
+    if-nez v1, :cond_1
 
-    move-result-object v4
+    .line 324
+    const-string v0, "app: showText no field"
 
-    invoke-virtual {v4}, Ljava/lang/Class;->getName()Ljava/lang/String;
+    invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->access$100(Ljava/lang/String;)V
 
-    move-result-object v4
+    .line 325
+    return-void
 
-    const-string v5, "SpeechActivity"
+    .line 327
+    :cond_1
+    const/4 v2, 0x1
 
-    invoke-virtual {v4, v5}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+    invoke-virtual {v1, v2}, Ljava/lang/reflect/Field;->setAccessible(Z)V
 
-    move-result v4
+    .line 328
+    invoke-virtual {v1, v0}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    if-eqz v4, :cond_3
+    move-result-object v0
 
-    .line 302
-    invoke-virtual {v1}, Landroid/app/Activity;->finish()V
+    .line 329
+    instance-of v1, v0, Landroid/widget/TextView;
 
-    .line 303
-    const-string v1, "app: closed SpeechActivity"
+    if-eqz v1, :cond_2
 
-    invoke-static {v1}, Lcom/iflytek/autofly/oil/AppLauncher;->access$000(Ljava/lang/String;)V
+    .line 330
+    check-cast v0, Landroid/widget/TextView;
+
+    iget-object v1, p0, Lcom/iflytek/autofly/oil/AppLauncher$1;->val$text:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 331
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "app: showText "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/iflytek/autofly/oil/AppLauncher$1;->val$text:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->access$100(Ljava/lang/String;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 290
-    :cond_3
-    :goto_1
-    add-int/lit8 v2, v2, 0x1
-
+    .line 335
+    :cond_2
     goto :goto_0
 
-    .line 308
-    :cond_4
-    goto :goto_2
-
-    .line 306
+    .line 333
     :catchall_0
     move-exception v0
 
-    .line 307
+    .line 334
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "app: closeUi fail "
+    const-string v2, "app: showText fail "
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -206,9 +158,9 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->access$000(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/iflytek/autofly/oil/AppLauncher;->access$100(Ljava/lang/String;)V
 
-    .line 309
-    :goto_2
+    .line 336
+    :goto_0
     return-void
 .end method

@@ -1,0 +1,96 @@
+v17（2027-01-01）· 显示口述文字 + 真正关窗 + 停止播放
+=====================================================
+dex：2,069,700 字节，MD5 c611a412bb0b5f632d4151bb062805ee
+基线：v16（广播/重启/关窗）只改 AppLauncher，类数 1924（v16 1921，+3：新增 3 个主线程 Runnable 内部类）
+
+一、为什么之前“关不掉、一直显示正在识别…”
+------------------------------------------
+1) 原车 SpeechActivity 自己把 finish() 覆写了，里面有门禁：
+
+     public void finish() {
+         if (this.v) return;      // v = 正在识别/加载中，直接 return，什么都不做
+         this.w = true; this.v = true;
+         super.finish();
+     }
+
+   v16 是“识别中就调用 finish()”，于是被这个 if 直接 return 掉 —— 表现就是
+   日志里偶尔出现 closed SpeechActivity、大部分时候窗口一动不动停在“正在识别…”。
+2) 而且 v16 在“遍历 mActivities 没找到 SpeechActivity”时是静默 return，不留日志，
+   所以日志里既没有成功也没有失败，看着像“没执行”。
+
+v17 的改法（three-in-one）：
+  a. 调用 finish() 之前，反射把 SpeechActivity 的 v 字段强制清零，再 finish()
+     → 走它真正的 super.finish()，窗口必然关闭，原有 onDestroy 清理照旧执行。
+  b. 关窗失败/找不到实例时：读 dumpsys window 判断当前焦点是不是
+     com.iflytek.cutefly.speechclient，确认是才补一个 input keyevent 4（返回键），
+     焦点已经不是语音窗口就绝不动按键，避免误退你刚打开的应用。
+  c. finish 后 700ms 复查一次，仍在则再关一次 + 补按键，并把全过程写日志。
+
+二、先显示你说的话，再执行，再关窗
+----------------------------------
+原车里“正在识别…”这个文字来自 SpeechActivity 的 TextView 字段 e
+（它的 a(Message) 收到“原始识别文本”时就是 TextView.setText(text)）。
+
+v17 在命中配置后立刻把你说的话写进这个 TextView：
+    显示“关掉广播” → 执行停止播放 → 约 1.2 秒后关窗
+日志：app: showText 关掉广播
+（若某车型控件取不到，会写 app: showText no act / no field，请把日志发我。）
+
+三、关闭广播/关闭音乐没效果
+--------------------------------
+`am force-stop` 返回 true 只代表 shell 执行了，声音还在是因为音频可能挂在系统侧
+（或被系统拉起）。v17 的做法是“先掐声音，再杀进程”：
+
+    关闭广播=!sh:input keyevent 86; am force-stop com.incall.apps.radio
+    关闭音乐=!sh:input keyevent 86; am force-stop com.incall.apps.music
+
+input keyevent 86 = KEYCODE_MEDIA_STOP，直接让正在播放的会话停下来，
+不管它是哪个 app，这一步对“声音停不下来”最有效。
+
+同时新增按键指令 !key:（键码或名字都行）：
+    !key:127 暂停(KEYCODE_MEDIA_PAUSE)   !key:85 播放/暂停
+    !key:86  停止                         !key:87 下一首
+    !key:88  上一首                        !key:164 静音
+    !key:3   桌面(HOME)                    !key:4   返回
+也可以写名字：!key:pause / !key:next / !key:home ...
+
+!sh: 里支持用英文分号串联多条命令，例如：
+    查杀广播进程=!sh:am force-stop com.incall.apps.radio; pidof com.incall.apps.radio; echo done
+
+四、采纳你修正的广播类名
+------------------------
+    播放广播,广播播放,听广播=!bc:com.incall.apps.radio|com.incall.apps.radio.action.play|com.incall.apps.radio.reciver.RadioWidgetReciver|text/plain
+（按你车机上实际的 reciver 拼写来的，类名必须和车机里一致）
+
+五、本包内容
+------------
+classes.dex          覆盖到语音 apk 里（/system/priv-app 或 /system/app 下
+                     com.iflytek.cutefly.speechclient 的 classes.dex，注意改权限 644）
+carvoice_apps.txt    覆盖 /sdcard/carvoice_apps.txt（v17 已把关闭播放改成“按键+强停”）
+说明.txt             本文件
+
+六、验证
+--------
+1) 说“播放广播” → 广播响，窗口显示“播放广播”后自动消失；
+2) 说“关掉广播” → 声音立刻停，窗口显示“关掉广播”后自动消失；
+3) 说“打开文件管理器” → 文件管理器打开，语音窗口消失；
+4) 说“回桌面” → 回桌面且窗口消失；
+5) 说“暂停播放 / 下一首”→ 只按键，不杀进程。
+
+七、排障日志 /sdcard/carvoice_apps.log
+-------------------------------------
+正常：
+    app: showText 关掉广播
+    app: finish flag v=true
+    app: closed SpeechActivity (try 0)
+    app: scan 2 [MainActivity,SpeechActivity]
+失败关键行：
+    app: scan N [xxx] miss          → 语音窗口不是 SpeechActivity（发这个给我，我换类名）
+    app: closeUi no act / still alive → 反射被限制，会走 keyevent 4 兜底
+    app: keyevent 4 -> false        → root 未授权，去授权管理里给“语音”永久 root
+    app: out err:...                → shell 命令报错原文（stderr 现在也记录了）
+    app: pid=[1234]                 → force-stop 之后进程还在，说明杀不掉，用 !key:86
+
+八、回退
+--------
+换回 v16 的 classes.dex 即可，配置文件向后兼容。
