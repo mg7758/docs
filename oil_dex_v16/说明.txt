@@ -1,0 +1,57 @@
+v16（2027-01-01）· 广播/重启 + 操作后自动关窗
+=============================================
+dex：2,037,412 字节，MD5 6235ae68676b3439b30c2e869a574e04
+基线：v15（只改 AppLauncher，新增 AppLauncher$1 内部类用于主线程关窗）
+类数：1921（原 1920，+1 内部类）
+
+一、本次三件事
+--------------
+1) 操作完成后自动关闭语音窗口
+   打开应用/直达页面/发广播/关闭应用/执行命令/回桌面，执行成功后都会在
+   300~700ms 后自动 finish 掉 SpeechActivity。
+   实现：反射 ActivityThread.mActivities 找到 SpeechActivity 实例，在主线程调用其 finish()
+   （走它自己的 finish() 覆写，原有清理逻辑仍执行）。
+   日志会写：app: closed SpeechActivity / app: closeUi fail <原因>
+
+2) 新增广播（隐式启动）——你图片里的两条
+   格式：!bc:包名|action|接收器类名|mime
+   音乐：com.incall.apps.music | com.incall.apps.music.action.play |
+         com.incall.apps.music.broadcast.MusicControlBroadcast | text/plain
+   广播：com.incall.apps.radio | com.incall.apps.radio.action.play |
+         com.incall.apps.radio.receiver.RadioWidgetReceiver | text/plain
+   这两条是 BroadcastReceiver（不是 Activity），所以用 sendBroadcast 而不是 startActivity；
+   显式指定 component 不受 Android 8 后台广播限制影响，能正常投递。
+
+3) 新增系统电源
+   重启系统,重启车机,重启中控=!reboot      → su -c reboot
+   关机,关闭系统=!shutdown                → su -c "reboot -p"
+   触发词命中即执行，不需要“打开/执行”之类动词。
+
+二、配置文件
+------------
+本包附带 carvoice_apps.txt 已包含你上传的全部条目 + 新增项，直接覆盖
+/sdcard/carvoice_apps.txt 即可。
+注意：不要再让别人（旧版 dex）覆盖成老模板；旧模板没有 !bc/!reboot 段落。
+
+三、验证步骤
+------------
+1. 说“打开文件管理器”→ 文件管理器打开，语音窗口自动消失；
+2. 说“播放音乐”→ 车机音乐开始播放（广播生效），窗口自动消失；
+3. 说“播放广播”→ 收音机/广播开始播放；
+4. 说“关闭音乐”→ 音乐进程被强停（有 root），窗口消失；
+5. 说“回桌面”→ 回桌面并窗口消失；
+6. 说“重启系统”→ 车机重启（谨慎测试）。
+
+四、排障：/sdcard/carvoice_apps.log
+------------------------------
+正常应有：
+  app: launch com.speedsoftware.rootexplorer
+  app: closed SpeechActivity
+失败关键行：
+  app: closeUi fail java.lang.NoSuchFieldException: mActivities   ← 系统限制反射，告诉我，我换方案
+  app: bc fail ...                                               ← 广播被拒/组件名不符
+  app: close com.xxx -> false                                    ← su 未授权，检查 root 授权弹窗
+
+五、回退
+--------
+换回旧 classes.dex 即可；配置文件改动不影响旧版（旧版会忽略不认识的 !bc/!reboot）。

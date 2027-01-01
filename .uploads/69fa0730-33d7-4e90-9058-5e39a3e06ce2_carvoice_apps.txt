@@ -1,0 +1,24 @@
+# 车机语音 - 应用/页面/命令 配置
+# 每行一条，# 开头为注释；= 左边是触发词，多个用英文逗号分隔
+#
+# 1) 普通打开应用（按包名）
+高德地图,导航软件=com.autonavi.amapauto
+文件管理器,re,re文件管理器=com.speedsoftware.rootexplorer
+长安广播,长安汽车radio=com.edog.car
+#
+# 2) 直达某个页面（包名/类名）
+文件管理器=com.speedsoftware.rootexplorer/com.speedsoftware.rootexplorer.RootExplorerAty
+#
+# 3) 直达页面 + 动作 + 类别（对应车机“动作/类别/显式控件”）
+#    格式：包名|action|类名|category（category 可省）
+蓝牙音乐,打开蓝牙音乐=com.incall.apps.music|com.coagent.intent.action.BTAUDIO|com.incall.apps.music.ui.MainActivity
+#
+# 4) 关闭应用（需要 root/shell 权限，无权限时会退化为结束后台）
+关闭音乐,关掉音乐=!close:com.incall.apps.music
+#
+# 5) 执行 shell 命令（root 下用 su -c 执行，失败再试 sh -c）
+重启语音=!sh:am force-stop com.iflytek.cutefly.speechclient
+清空日志=!sh:rm -f /sdcard/oil_query.log /sdcard/carvoice_apps.log
+#
+# 6) 回桌面
+回桌面,返回桌面=!home

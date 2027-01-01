@@ -1,6 +1,11 @@
 package com.iflytek.autofly.oil;
 
+import android.app.Activity;
 import android.app.ActivityManager;
+import android.os.Handler;
+import android.os.Looper;
+import java.lang.reflect.Field;
+import java.util.Map;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager;
@@ -79,6 +84,7 @@ public final class AppLauncher {
             if (!ok) {
                 killBg(pkg);
             }
+            closeVoiceUi(300);
             return true;
         }
         if (val.startsWith("!sh:")) {
@@ -88,11 +94,32 @@ public final class AppLauncher {
             }
             boolean ok = shell(cmd);
             L("app: sh [" + cmd + "] -> " + ok);
+            closeVoiceUi(500);
             return true;
+        }
+        if (val.startsWith("!bc:")) {
+            String spec = val.substring(4).trim();
+            boolean ok = broadcast(spec);
+            L("app: bc " + spec + " -> " + ok);
+            if (ok) {
+                closeVoiceUi(700);
+            }
+            return ok;
+        }
+        if (val.startsWith("!reboot")) {
+            boolean ok = shell("reboot");
+            L("app: reboot -> " + ok);
+            return ok;
+        }
+        if (val.startsWith("!shutdown")) {
+            boolean ok = shell("reboot -p");
+            L("app: shutdown -> " + ok);
+            return ok;
         }
         if (val.startsWith("!home")) {
             home();
             L("app: home");
+            closeVoiceUi(500);
             return true;
         }
         if (fromCfg) {
@@ -151,6 +178,7 @@ public final class AppLauncher {
                 it.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
                 c.startActivity(it);
                 L("app: component " + pkg + "/" + cls);
+                closeVoiceUi(700);
                 return true;
             } catch (Throwable t) {
                 L("app: component fail " + t);
@@ -164,6 +192,7 @@ public final class AppLauncher {
                 it.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
                 c.startActivity(it);
                 L("app: action " + action + " @" + pkg);
+                closeVoiceUi(700);
                 return true;
             } catch (Throwable t) {
                 L("app: action fail " + t);
@@ -175,6 +204,7 @@ public final class AppLauncher {
                 li.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
                 c.startActivity(li);
                 L("app: launch " + pkg);
+                closeVoiceUi(700);
                 return true;
             }
         } catch (Throwable t) {
@@ -187,11 +217,100 @@ public final class AppLauncher {
             mi.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
             c.startActivity(mi);
             L("app: main " + pkg);
+            closeVoiceUi(700);
             return true;
         } catch (Throwable t) {
             L("app: main fail " + t);
         }
         return false;
+    }
+
+    private static boolean broadcast(String spec) {
+        Context c = app();
+        if (c == null) {
+            return false;
+        }
+        String pkg = spec;
+        String action = null;
+        String cls = null;
+        String mime = null;
+        if (spec.indexOf('|') > 0) {
+            String[] p = spec.split("\\|");
+            pkg = p[0].trim();
+            if (p.length > 1) {
+                action = p[1].trim();
+            }
+            if (p.length > 2) {
+                cls = p[2].trim();
+            }
+            if (p.length > 3) {
+                mime = p[3].trim();
+            }
+        }
+        try {
+            Intent it = new Intent();
+            if (action != null && action.length() > 0) {
+                it.setAction(action);
+            }
+            if (mime != null && mime.length() > 0) {
+                it.setType(mime);
+                if (action != null && action.length() > 0) {
+                    it.setAction(action);
+                }
+            }
+            if (cls != null && cls.length() > 0) {
+                it.setClassName(pkg, cls);
+            } else {
+                it.setPackage(pkg);
+            }
+            c.sendBroadcast(it);
+            return true;
+        } catch (Throwable t) {
+            L("app: bc fail " + t);
+            return false;
+        }
+    }
+
+    private static void closeVoiceUi(int delay) {
+        try {
+            Handler h = new Handler(Looper.getMainLooper());
+            h.postDelayed(new Runnable() {
+                public void run() {
+                    try {
+                        Class<?> at = Class.forName("android.app.ActivityThread");
+                        Object th = at.getMethod("currentActivityThread", new Class[0]).invoke(null, new Object[0]);
+                        Field f = at.getDeclaredField("mActivities");
+                        f.setAccessible(true);
+                        Map<?, ?> m = (Map<?, ?>) f.get(th);
+                        if (m == null) {
+                            L("app: closeUi no map");
+                            return;
+                        }
+                        Object[] vals = m.values().toArray();
+                        for (int i = 0; i < vals.length; i++) {
+                            Object rec = vals[i];
+                            if (rec == null) {
+                                continue;
+                            }
+                            Field af = rec.getClass().getDeclaredField("activity");
+                            af.setAccessible(true);
+                            Activity a = (Activity) af.get(rec);
+                            if (a == null) {
+                                continue;
+                            }
+                            if (a.getClass().getName().endsWith("SpeechActivity")) {
+                                a.finish();
+                                L("app: closed SpeechActivity");
+                            }
+                        }
+                    } catch (Throwable t) {
+                        L("app: closeUi fail " + t);
+                    }
+                }
+            }, delay);
+        } catch (Throwable t) {
+            L("app: closeUi post fail " + t);
+        }
     }
 
     private static boolean shell(String cmd) {
@@ -389,7 +508,16 @@ public final class AppLauncher {
                     + "重启语音=!sh:am force-stop com.iflytek.cutefly.speechclient\n"
                     + "清空日志=!sh:rm -f /sdcard/oil_query.log /sdcard/carvoice_apps.log\n"
                     + "#\n"
-                    + "# 6) 回桌面\n"
+                    + "# 6) 发送广播（车机自带的播放/切歌等隐式动作，对应“显式控件”里的接收器）\n"
+                    + "#    格式：!bc:包名|action|接收器类名|mime\n"
+                    + "播放音乐,音乐播放=!bc:com.incall.apps.music|com.incall.apps.music.action.play|com.incall.apps.music.broadcast.MusicControlBroadcast|text/plain\n"
+                    + "播放广播,广播播放,听广播=!bc:com.incall.apps.radio|com.incall.apps.radio.action.play|com.incall.apps.radio.receiver.RadioWidgetReceiver|text/plain\n"
+                    + "#\n"
+                    + "# 7) 系统电源\n"
+                    + "重启系统,重启车机=!reboot\n"
+                    + "关机=!shutdown\n"
+                    + "#\n"
+                    + "# 8) 回桌面\n"
                     + "回桌面,返回桌面=!home\n";
             FileOutputStream fo = new FileOutputStream(f);
             fo.write(tpl.getBytes("UTF-8"));
