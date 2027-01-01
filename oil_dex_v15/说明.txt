@@ -1,0 +1,73 @@
+v15 · sdcard 配置支持「页面直达 / 关闭应用 / shell 命令」
+=====================================================
+dex：2,035,060 字节，MD5 651126c9c6d239130813fd35574c51f
+基线：你上传的 v9 dex（MD5 c7ebe3d5608e...），只替换了 AppLauncher 一个类，
+      OilQuery / 油价 / 天气 / 联网 逻辑一字未动。
+替换：覆盖原车 apk 里的 classes.dex，重新签名安装。
+
+一、配置文件：/sdcard/carvoice_apps.txt
+--------------------------------------
+若你之前已经有这个文件，请先删掉它，让新版自动生成带完整示例的模板
+（旧模板不带新语法，不会被覆盖）。
+
+二、五种写法（一行一条，# 开头是注释，= 左边触发词可用英文逗号分隔多个）
+--------------------------------------------------------------------
+1) 普通打开（按包名）
+   高德地图,导航软件=com.autonavi.amapauto
+
+2) 直达某个页面（包名/类名）
+   文件管理器=com.speedsoftware.rootexplorer/com.speedsoftware.rootexplorer.RootExplorerAty
+
+3) 直达页面 + 动作 + 类别（对应你截图里那套“动作/类别/显式控件”）
+   格式：包名|action|类名|category
+   截图里的蓝牙音乐就是：
+   蓝牙音乐,车机音乐,音乐=com.incall.apps.music|com.coagent.intent.action.BTAUDIO|com.incall.apps.music.ui.MainActivity
+   category 可省略（默认补 android.intent.category.DEFAULT）；只写「包名|action」也行。
+
+4) 关闭指定应用
+   关闭音乐,关掉音乐=!close:com.incall.apps.music
+   执行时依次尝试：su -c "am force-stop 包名" → sh -c 同名命令 → 
+   ActivityManager.killBackgroundProcesses(包名)。
+   说明：普通应用没有 FORCE_STOP_PACKAGES 权限，所以“真关闭”依赖车机有 root/shell；
+   无 root 时通常只能结束后台（前台界面可能仍在）。返回值仍算命中，不会再去搜网络。
+
+5) 执行 shell 命令
+   重启语音=!sh:am force-stop com.iflytek.cutefly.speechclient
+   清空日志=!sh:rm -f /sdcard/oil_query.log /sdcard/carvoice_apps.log
+   先 su -c，失败再 sh -c；命令输出取前 20 行写进日志。
+   注意：= 右边整段都当命令，不要加引号（配置按行解析）。
+
+6) 回桌面
+   回桌面,返回桌面=!home
+
+三、触发规则
+------------
+- 打开类：句子里必须出现 打开/启动/运行/进入/开启/开一下/帮我开/给我开/切到/切换到/调出/唤起，
+  并且不含车控词（空调、车窗、天窗、座椅、蓝牙、热点、音量、导航、电话、收音机、大灯、
+  雨刮、后备箱、氛围灯、除霜、后视镜、屏幕亮度、静音）——车控仍交给原车。
+- 关闭类：句子含 关闭/关掉/退出/停止/结束/关 之一。
+- shell 类：命中触发词就执行（不需要额外动词）。
+- 匹配顺序：配置「完全等于」→ 配置「包含（≥2字，取最长）」→ 内置默认（re管理器/长安广播）
+  → 已安装应用名 → 包名。
+- 命中后与原车“打开应用”一样：静音提示音、切结果态、界面不转圈。
+
+四、排障日志：/sdcard/carvoice_apps.log
+--------------------------------------
+每次命中都会写一行，例如：
+  12-31 20:11:03 app: component com.incall.apps.music/com.incall.apps.music.ui.MainActivity
+  12-31 20:11:20 app: close com.incall.apps.music -> true
+  12-31 20:11:20 app: sh [am force-stop ...] -> false
+  12-31 20:11:20 app: out <命令输出>
+失败原因（component fail / no ctx / shell fail）都在这里看。
+
+五、验证
+--------
+1. 日志首行应为 oil-dex v15 (2027-01-01)；
+2. 说“打开蓝牙音乐”→ 直接进 com.incall.apps.music 的 MainActivity（带 BTAUDIO 动作）；
+3. 说“关闭音乐”→ carvoice_apps.log 出现 close 行；有 root 会真的退出；
+4. 说“重启语音”→ 语音进程被强停（随后自动重启）；
+5. 上述任一命中后，界面右下角不再转圈、不弹 sorry。
+
+六、回退
+--------
+只改了 AppLauncher 一个类，把旧的 classes.dex 换回去即可完全回退。
