@@ -220,7 +220,9 @@
 
     invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
 
-    sput v0, Lcom/car/avm/AvmStateReporter;->state:I
+    const/4 v1, 0x1
+
+    sput v1, Lcom/car/avm/AvmStateReporter;->state:I
 
     return-void
 
@@ -236,6 +238,10 @@
     const-string v1, "off"
 
     invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
+
+    const/4 v1, 0x0
+
+    sput v1, Lcom/car/avm/AvmStateReporter;->state:I
     :try_end_0
     .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
 
