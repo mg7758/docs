@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_3d_view" android:layout_width="@dimen/view_mid_width" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:background="@drawable/avm_3d_divider" android:clickable="false" android:layout_width="400.0px" android:layout_height="646.0px" android:layout_marginLeft="20.0px" />
+        <ImageView android:layout_gravity="center" android:background="@drawable/car" android:visibility="gone" android:clickable="false" android:layout_width="166.0px" android:layout_height="377.0px" />
+        <FrameLayout android:layout_width="520.0px" android:layout_height="706.0px" android:layout_marginLeft="-30.0px" android:layout_marginTop="-30.0px">
+            <Button android:id="@id/direction_3d_front" android:layout_marginLeft="220.0px" android:layout_marginTop="20.0px" style="@style/AVM3DBtnStyle" />
+            <Button android:id="@id/direction_3d_left_front" android:layout_marginLeft="80.0px" android:layout_marginTop="130.0px" style="@style/AVM3DBtnStyle" />
+            <Button android:id="@id/direction_3d_right_front" android:layout_marginLeft="365.0px" android:layout_marginTop="130.0px" style="@style/AVM3DBtnStyle" />
+            <Button android:id="@id/direction_3d_left" android:layout_marginLeft="35.0px" android:layout_marginTop="315.0px" style="@style/AVM3DBtnStyle" />
+            <Button android:id="@id/direction_3d_right" android:layout_marginLeft="400.0px" android:layout_marginTop="315.0px" style="@style/AVM3DBtnStyle" />
+            <Button android:id="@id/direction_3d_left_rear" android:layout_marginLeft="80.0px" android:layout_marginTop="510.0px" style="@style/AVM3DBtnStyle" />
+            <Button android:id="@id/direction_3d_right_rear" android:layout_marginLeft="365.0px" android:layout_marginTop="510.0px" style="@style/AVM3DBtnStyle" />
+            <Button android:id="@id/direction_3d_rear" android:layout_marginLeft="220.0px" android:layout_marginTop="625.0px" style="@style/AVM3DBtnStyle" />
+        </FrameLayout>
+    </FrameLayout>
+</LinearLayout>

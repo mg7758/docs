@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layout_3d_view" android:background="@drawable/back_mode_bg" android:layout_width="@dimen/view_setup_width" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="left" android:orientation="horizontal" android:id="@id/btn_setup_back" android:background="@drawable/setup_back_selector" android:layout_width="@dimen/view_setup_back_bg_width" android:layout_height="@dimen/view_setup_back_bg_height">
+        <TextView android:layout_marginLeft="@dimen/view_setup_back_text_margin_lfet" android:layout_marginTop="@dimen/view_setup_back_text_margin_top" android:text="@string/avm_setup_back" style="@style/AVMSetupTextStyle" />
+    </LinearLayout>
+    <RelativeLayout style="@style/AVMSetupItemStyle">
+        <TextView android:text="@string/avm_setup_guideline" style="@style/AVMSetupTextStyle" />
+        <Button android:id="@id/btn_setup_guideline" style="@style/AVMSetupItemBtnStyle" />
+    </RelativeLayout>
+    <RelativeLayout style="@style/AVMSetupItemStyle">
+        <TextView android:text="@string/avm_setup_mod" style="@style/AVMSetupTextStyle" />
+        <Button android:id="@id/btn_setup_mod" style="@style/AVMSetupItemBtnStyle" />
+    </RelativeLayout>
+    <RelativeLayout style="@style/AVMSetupItemStyle">
+        <TextView android:text="@string/avm_setup_turner" style="@style/AVMSetupTextStyle" />
+        <Button android:id="@id/btn_setup_turner" style="@style/AVMSetupItemBtnStyle" />
+    </RelativeLayout>
+    <RelativeLayout style="@style/AVMSetupItemStyle">
+        <TextView android:text="@string/avm_setup_radar" style="@style/AVMSetupTextStyle" />
+        <Button android:id="@id/btn_setup_radar" style="@style/AVMSetupItemBtnStyle" />
+    </RelativeLayout>
+</LinearLayout>

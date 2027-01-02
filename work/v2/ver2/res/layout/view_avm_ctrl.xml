@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/back_mode_bg" android:layout_width="@dimen/view_left_width" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Space android:layout_width="1.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <Button android:id="@id/avm_ctrl_close" android:background="@drawable/avm_close_selector" android:layout_marginTop="0.0dip" android:text="@string/avm_ctrl_close" style="@style/AVMCtrlBtnStyle" />
+    <Button android:id="@id/avm_ctrl_2d_view" android:background="@drawable/avm_2d_selector" android:text="@string/avm_ctrl_mode_view" style="@style/AVMCtrlBtnStyle" />
+    <Button android:id="@id/avm_ctrl_3d_view" android:background="@drawable/avm_3d_selector" android:text="@string/avm_ctrl_mode_view" style="@style/AVMCtrlBtnStyle" />
+    <Button android:id="@id/avm_ctrl_view" android:visibility="gone" android:text="@string/avm_ctrl_2d_view" style="@style/AVMCtrlBtnStyle" />
+    <Button android:id="@id/avm_ctrl_switch_guide_line" android:visibility="gone" style="@style/AVMCtrlBtnStyle" />
+    <Button android:id="@id/avm_ctrl_switch_mod" android:visibility="gone" style="@style/AVMCtrlBtnStyle" />
+    <Button android:id="@id/avm_ctrl_open_setup" android:background="@drawable/avm_setup_selector" android:text="@string/avm_open_setup" style="@style/AVMCtrlBtnStyle" />
+    <Button android:id="@id/test" android:visibility="gone" android:text="切换AVM" style="@style/AVMCtrlBtnStyle" />
+    <Space android:layout_width="1.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+</LinearLayout>

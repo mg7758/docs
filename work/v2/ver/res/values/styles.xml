@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppBaseTheme" parent="@android:style/Theme.Light" />
+    <style name="AppTheme" parent="@style/AppBaseTheme" />
+    <style name="DialogTheme" parent="@android:style/Theme.Dialog">
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="ladarModeBtnStyle">
+        <item name="android:textSize">26.0sp</item>
+        <item name="android:textColor">#ffffffff</item>
+        <item name="android:background">@drawable/ladar_mode_btn_selector</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">30.0dip</item>
+    </style>
+    <style name="BackBtnStyle">
+        <item name="android:textSize">26.0sp</item>
+        <item name="android:textColor">#aaffffff</item>
+        <item name="android:background">@drawable/ladar_mode_btn_selector</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">130.0px</item>
+        <item name="android:layout_marginTop">30.0dip</item>
+    </style>
+    <style name="AVMCtrlBtnStyle">
+        <item name="android:textSize">26.0sp</item>
+        <item name="android:textColor">#aaffffff</item>
+        <item name="android:gravity">bottom</item>
+        <item name="android:background">@drawable/avm_ctrl_btn_selector</item>
+        <item name="android:paddingLeft">140.0px</item>
+        <item name="android:paddingBottom">27.0px</item>
+        <item name="android:layout_width">262.0px</item>
+        <item name="android:layout_height">102.0px</item>
+        <item name="android:layout_marginTop">30.0dip</item>
+    </style>
+    <style name="AVMBtnStyle">
+        <item name="android:textSize">26.0sp</item>
+        <item name="android:textColor">#ffffffff</item>
+        <item name="android:gravity">center|right</item>
+        <item name="android:layout_width">262.0px</item>
+        <item name="android:layout_height">102.0px</item>
+        <item name="android:layout_marginTop">30.0dip</item>
+    </style>
+    <style name="AVMSetupTextStyle">
+        <item name="android:textSize">26.0sp</item>
+        <item name="android:textColor">#aaffffff</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginLeft">@dimen/view_setup_item_margin_left</item>
+        <item name="android:layout_alignParentLeft">true</item>
+    </style>
+    <style name="AVMSetupItemStyle">
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:background">@drawable/setup_item_bg</item>
+        <item name="android:clickable">false</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">@dimen/view_setup_item_height</item>
+    </style>
+    <style name="AVMSetupItemBtnStyle">
+        <item name="android:background">@drawable/setup_switch_selector</item>
+        <item name="android:layout_width">@dimen/view_setup_switch_width</item>
+        <item name="android:layout_height">@dimen/view_setup_switch_height</item>
+        <item name="android:layout_marginRight">@dimen/view_setup_item_margin_right</item>
+        <item name="android:layout_alignParentRight">true</item>
+    </style>
+    <style name="AVM3DBtnStyle">
+        <item name="android:background">@drawable/avm_3d_buttom_selector</item>
+        <item name="android:layout_width">60.0px</item>
+        <item name="android:layout_height">60.0px</item>
+    </style>
+    <style name="CarBackEnvoloperStyle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="radio">200</item>
+        <item name="sweepAngle">40</item>
+        <item name="number">3</item>
+        <item name="persent">0.25</item>
+        <item name="from_color">#00ffffff</item>
+        <item name="to_color">#88ffff00</item>
+        <item name="text_clockwise">false</item>
+    </style>
+    <style name="CarViewState">
+        <item name="android:background">@drawable/avm_view_left_right</item>
+        <item name="android:layout_width">@dimen/state_car_icon_width</item>
+        <item name="android:layout_height">@dimen/state_car_icon_height</item>
+    </style>
+    <style name="CTAEnable">
+        <item name="android:background">@drawable/ladar_mode_btn_selector</item>
+        <item name="android:layout_width">@dimen/cta_enable_icon_width</item>
+        <item name="android:layout_height">@dimen/cta_enable_icon_height</item>
+        <item name="android:text">CTA</item>
+    </style>
+    <style name="GoodbyeWarnTip">
+        <item name="android:textSize">26.0sp</item>
+        <item name="android:textColor">#ffff0000</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:text">@string/goodbye_warn_tip</item>
+    </style>
+    <style name="NoAnimationStyle">
+        <item name="android:windowEnterAnimation">@null</item>
+        <item name="android:windowExitAnimation">@null</item>
+        <item name="android:activityOpenEnterAnimation">@null</item>
+        <item name="android:activityOpenExitAnimation">@null</item>
+        <item name="android:activityCloseEnterAnimation">@null</item>
+        <item name="android:activityCloseExitAnimation">@null</item>
+        <item name="android:taskOpenEnterAnimation">@null</item>
+        <item name="android:taskOpenExitAnimation">@null</item>
+        <item name="android:taskCloseEnterAnimation">@null</item>
+        <item name="android:taskCloseExitAnimation">@null</item>
+        <item name="android:taskToFrontEnterAnimation">@null</item>
+        <item name="android:taskToFrontExitAnimation">@null</item>
+        <item name="android:taskToBackEnterAnimation">@null</item>
+        <item name="android:taskToBackExitAnimation">@null</item>
+    </style>
+    <style name="BaseStyleText" parent="@android:style/Widget.Holo.Light.TextView">
+        <item name="android:textSize">29.0sp</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:drawablePadding">8.0dip</item>
+    </style>
+    <style name="MultiLinesStyle" parent="@style/BaseStyleText">
+        <item name="android:textSize">27.0sp</item>
+        <item name="android:gravity">center|left|top</item>
+        <item name="android:padding">8.0dip</item>
+        <item name="android:layout_width">@dimen/describe_textview_width</item>
+        <item name="android:layout_height">@dimen/describe_textview_height</item>
+        <item name="android:layout_marginLeft">@dimen/describe_textview_margin_left</item>
+        <item name="android:layout_marginTop">@dimen/activity_vertical_margin</item>
+        <item name="android:lines">6</item>
+        <item name="android:lineSpacingExtra">8.0dip</item>
+    </style>
+    <style name="ToggleStyle">
+        <item name="android:background">@drawable/guide_toggle_selector</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textOn"></item>
+        <item name="android:textOff"></item>
+    </style>
+    <style name="ParkingSeekBar">
+        <item name="android:paddingLeft">65.0dip</item>
+        <item name="android:paddingRight">65.0dip</item>
+        <item name="android:layout_width">720.0px</item>
+        <item name="android:layout_height">80.0px</item>
+        <item name="android:layout_marginLeft">200.0px</item>
+        <item name="android:layout_marginTop">@dimen/dp_16</item>
+        <item name="android:progressDrawable">@drawable/seekbar_progress</item>
+        <item name="android:thumb">@drawable/smart_parking_thumb</item>
+    </style>
+    <style name="UserInfoEditText" parent="@style/BaseStyleText">
+        <item name="android:background">@drawable/guide_editable_bg</item>
+        <item name="android:paddingLeft">10.0px</item>
+        <item name="android:paddingRight">10.0px</item>
+        <item name="android:layout_width">780.0px</item>
+        <item name="android:layout_height">80.0px</item>
+        <item name="android:layout_marginLeft">@dimen/userinfo_margin_left</item>
+        <item name="android:lines">1</item>
+        <item name="android:layout_centerVertical">true</item>
+    </style>
+    <style name="Divider">
+        <item name="android:background">@drawable/guide_setup_divider</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginLeft">@dimen/dp_32</item>
+        <item name="android:layout_marginTop">@dimen/dp_16</item>
+    </style>
+</resources>

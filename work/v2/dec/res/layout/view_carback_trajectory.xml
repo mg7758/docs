@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="@dimen/view_right_width" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:app_custom="http://schemas.android.com/apk/res/com.car.avm">
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:id="@id/vertical_line" android:background="@drawable/carback_vertacal_trajectory" android:clickable="false" android:layout_width="@dimen/carback_icon_width" android:layout_height="@dimen/carback_icon_height" />
+        <com.car.avm.ui.widget.TrajectoryView android:id="@id/trajectory" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="-75.0px" app_custom:view_width="878" app_custom:view_hight="303" app_custom:startAngle="45.0" app_custom:maxAngle="20.0" app_custom:padding="150" app_custom:height_factor_in="0.2" app_custom:height_factor_out="4.5" app_custom:control_point_factor_in="200.0" app_custom:control_point_factor_out="30.0" app_custom:color="#ffffffff" />
+    </FrameLayout>
+</LinearLayout>
