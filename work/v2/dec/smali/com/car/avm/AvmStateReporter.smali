@@ -18,26 +18,67 @@
 .end method
 
 .method public static log(Ljava/lang/String;)V
-    .locals 3
+    .locals 2
 
     :try_start_0
     const-string v0, "AvmStateReporter"
 
     invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
 
+    const-string v0, "/sdcard/avm_report.log"
+
+    invoke-static {v0, p0}, Lcom/car/avm/AvmStateReporter;->logTo(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "/storage/emulated/0/avm_report.log"
+
+    invoke-static {v0, p0}, Lcom/car/avm/AvmStateReporter;->logTo(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "/data/data/com.car.avm/files/avm_report.log"
+
+    invoke-static {v0, p0}, Lcom/car/avm/AvmStateReporter;->logTo(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "/data/local/tmp/avm_report.log"
+
+    invoke-static {v0, p0}, Lcom/car/avm/AvmStateReporter;->logTo(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    return-void
+.end method
+
+.method private static logTo(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 4
+
+    :try_start_1
+    new-instance v0, Ljava/io/File;
+
+    invoke-direct {v0, p0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0}, Ljava/io/File;->getParentFile()Ljava/io/File;
+
+    move-result-object v0
+
+    if-eqz v0, :log_mk_done
+
+    invoke-virtual {v0}, Ljava/io/File;->mkdirs()Z
+
+    :log_mk_done
     new-instance v0, Ljava/io/FileOutputStream;
 
-    const-string v1, "/sdcard/avm_report.log"
+    const/4 v1, 0x1
 
-    const/4 v2, 0x1
-
-    invoke-direct {v0, v1, v2}, Ljava/io/FileOutputStream;-><init>(Ljava/lang/String;Z)V
+    invoke-direct {v0, p0, v1}, Ljava/io/FileOutputStream;-><init>(Ljava/lang/String;Z)V
 
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     const-string v2, "\n"
 
@@ -56,13 +97,23 @@
     invoke-virtual {v0}, Ljava/io/OutputStream;->flush()V
 
     invoke-virtual {v0}, Ljava/io/OutputStream;->close()V
-    :try_end_0
-    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
+    :try_end_1
+    .catch Ljava/lang/Throwable; {:try_start_1 .. :try_end_1} :catch_1
 
     return-void
 
-    :catch_0
+    :catch_1
     move-exception v0
+
+    return-void
+.end method
+
+.method public static probe()V
+    .locals 1
+
+    const-string v0, "off"
+
+    invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
 
     return-void
 .end method

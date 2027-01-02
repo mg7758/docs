@@ -31,9 +31,10 @@
     invoke-static {p0}, Lcom/car/avm/service/f;->a(Landroid/content/Context;)V
 
     :try_start_0
-    const-string v0, "hook loaded v7"
+    const-string v0, "hook loaded v8"
 
     invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
+        invoke-static {}, Lcom/car/avm/AvmStateReporter;->probe()V
     :try_end_0
     .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
 
