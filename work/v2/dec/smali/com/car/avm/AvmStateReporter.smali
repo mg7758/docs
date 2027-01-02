@@ -308,3 +308,148 @@
 
     return-void
 .end method
+
+.method private static isExcluded(Ljava/lang/String;)Z
+    .locals 1
+
+    if-nez p0, :excl_true
+
+    const-string v0, "Standby"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :excl_true
+
+    const-string v0, "Welcome"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :excl_true
+
+    const-string v0, "Shutdown"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :excl_true
+
+    const/4 v0, 0x0
+
+    return v0
+
+    :excl_true
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public static onWindowGShow(Ljava/lang/Object;)V
+    .locals 4
+
+    if-nez p0, :gshow_done
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "win show "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
+
+    invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->isExcluded(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :gshow_done
+
+    sget v1, Lcom/car/avm/AvmStateReporter;->state:I
+
+    add-int/lit8 v1, v1, 0x1
+
+    sput v1, Lcom/car/avm/AvmStateReporter;->state:I
+
+    const/4 v2, 0x1
+
+    if-eq v1, v2, :gshow_done
+
+    const-string v1, "on"
+
+    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
+
+    :gshow_done
+    return-void
+.end method
+
+.method public static onWindowGHide(Ljava/lang/Object;)V
+    .locals 4
+
+    if-nez p0, :ghide_done
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "win hide "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
+
+    invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->isExcluded(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :ghide_done
+
+    sget v1, Lcom/car/avm/AvmStateReporter;->state:I
+
+    if-gtz v1, :ghide_done
+
+    add-int/lit8 v1, v1, -0x1
+
+    sput v1, Lcom/car/avm/AvmStateReporter;->state:I
+
+    if-eqz v1, :ghide_done
+
+    const-string v1, "off"
+
+    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
+
+    :ghide_done
+    return-void
+.end method
