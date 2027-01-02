@@ -177,7 +177,7 @@
 
     const/4 v1, 0x1
 
-    if-ne v0, v1, :m_done
+    if-eq v0, v1, :m_done
 
     sput v1, Lcom/car/avm/AvmStateReporter;->state:I
 
