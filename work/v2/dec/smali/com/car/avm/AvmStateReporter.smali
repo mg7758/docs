@@ -1,373 +1,373 @@
-.class public final Lcom/car/avm/AvmStateReporter;
+.class public Lcom/car/avm/AvmStateReporter;
 .super Ljava/lang/Object;
-.source "AvmStateReporter.java"
-
-# interfaces
 .implements Landroid/app/Application$ActivityLifecycleCallbacks;
+.implements Ljava/lang/Runnable;
 
 
 # static fields
 .field private static final TAG:Ljava/lang/String; = "AvmStateReporter"
 
-.field private static sApp:Landroid/app/Application;
+.field private static volatile started:I
 
-.field private static volatile sImp:I
+.field private static loopStarted:Z
 
-.field private static volatile sImpTime:J
+.field private static bootTime:J
 
-.field private static volatile sImpVisible:Z
+.field private static lastState:Ljava/lang/String;
 
-.field private static volatile sLoopRunning:Z
+.field private static lastSent:J
 
-.field private static volatile sStarted:I
+.field private static nextTry:J
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    .line 29
-    const/4 v0, -0x1
-
-    sput v0, Lcom/car/avm/AvmStateReporter;->sImp:I
-
-    return-void
-.end method
-
 .method public constructor <init>()V
     .locals 0
 
-    .line 20
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
-.method static synthetic access$000()I
-    .locals 1
-
-    .line 20
-    sget v0, Lcom/car/avm/AvmStateReporter;->sStarted:I
-
-    return v0
-.end method
-
-.method static synthetic access$100()Z
-    .locals 1
-
-    .line 20
-    invoke-static {}, Lcom/car/avm/AvmStateReporter;->procVisible()Z
-
-    move-result v0
-
-    return v0
-.end method
-
-.method static synthetic access$200()Landroid/app/Application;
-    .locals 1
-
-    .line 20
-    sget-object v0, Lcom/car/avm/AvmStateReporter;->sApp:Landroid/app/Application;
-
-    return-object v0
-.end method
-
-.method static synthetic access$300()I
-    .locals 1
-
-    .line 20
-    sget v0, Lcom/car/avm/AvmStateReporter;->sImp:I
-
-    return v0
-.end method
-
 .method public static install(Landroid/app/Application;)V
-    .locals 2
+    .locals 4
 
-    .line 34
-    if-nez p0, :cond_0
+    if-nez p0, :end
 
-    .line 35
-    return-void
-
-    .line 37
-    :cond_0
     :try_start_0
-    sput-object p0, Lcom/car/avm/AvmStateReporter;->sApp:Landroid/app/Application;
-
-    .line 38
-    invoke-static {p0}, Lcom/car/avm/AvmSender;->init(Landroid/content/Context;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_1
-
-    .line 40
-    :try_start_1
-    new-instance v0, Lcom/car/avm/AvmStateReporter;
-
-    invoke-direct {v0}, Lcom/car/avm/AvmStateReporter;-><init>()V
-
-    invoke-virtual {p0, v0}, Landroid/app/Application;->registerActivityLifecycleCallbacks(Landroid/app/Application$ActivityLifecycleCallbacks;)V
-
-    .line 41
-    const-string p0, "lifecycle callbacks installed"
-
-    invoke-static {p0}, Lcom/car/avm/AvmSender;->log(Ljava/lang/String;)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 44
-    goto :goto_0
-
-    .line 42
-    :catchall_0
-    move-exception p0
-
-    .line 43
-    :try_start_2
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v1, "register callbacks failed: "
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {p0}, Lcom/car/avm/AvmSender;->log(Ljava/lang/String;)V
-
-    .line 45
-    :goto_0
-    invoke-static {}, Lcom/car/avm/AvmStateReporter;->startLoop()V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_1
-
-    .line 48
-    goto :goto_1
-
-    .line 46
-    :catchall_1
-    move-exception p0
-
-    .line 47
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v1, "install failed: "
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {p0}, Lcom/car/avm/AvmSender;->log(Ljava/lang/String;)V
-
-    .line 49
-    :goto_1
-    return-void
-.end method
-
-.method private static procVisible()Z
-    .locals 9
-
-    .line 102
-    sget-object v0, Lcom/car/avm/AvmStateReporter;->sApp:Landroid/app/Application;
-
-    .line 103
-    const/4 v1, 0x0
-
-    if-nez v0, :cond_0
-
-    .line 104
-    return v1
-
-    .line 106
-    :cond_0
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v2
+    move-result-wide v0
 
-    .line 107
-    sget-wide v4, Lcom/car/avm/AvmStateReporter;->sImpTime:J
+    sput-wide v0, Lcom/car/avm/AvmStateReporter;->bootTime:J
 
-    sub-long v4, v2, v4
+    new-instance v2, Lcom/car/avm/AvmStateReporter;
 
-    const-wide/16 v6, 0x7d0
+    invoke-direct {v2}, Lcom/car/avm/AvmStateReporter;-><init>()V
 
-    cmp-long v8, v4, v6
+    invoke-virtual {p0, v2}, Landroid/app/Application;->registerActivityLifecycleCallbacks(Landroid/app/Application$ActivityLifecycleCallbacks;)V
 
-    if-gez v8, :cond_1
+    sget-boolean v0, Lcom/car/avm/AvmStateReporter;->loopStarted:Z
 
-    .line 108
-    sget-boolean v0, Lcom/car/avm/AvmStateReporter;->sImpVisible:Z
+    if-eqz v0, :end
 
-    return v0
+    const/4 v0, 0x1
 
-    .line 110
-    :cond_1
-    sput-wide v2, Lcom/car/avm/AvmStateReporter;->sImpTime:J
+    sput-boolean v0, Lcom/car/avm/AvmStateReporter;->loopStarted:Z
 
-    .line 112
-    const/4 v2, -0x1
+    new-instance v0, Ljava/lang/Thread;
+
+    const-string v1, "avm-state"
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Ljava/lang/Thread;->setDaemon(Z)V
+
+    invoke-virtual {v0}, Ljava/lang/Thread;->start()V
+    :try_end_0
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
+
+    :end
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    return-void
+.end method
+
+.method private static send(Ljava/lang/String;)Z
+    .locals 8
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
 
     :try_start_0
-    const-string v3, "activity"
+    new-instance v2, Ljava/net/URL;
 
-    invoke-virtual {v0, v3}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+    const-string v3, "http://192.168.0.105/post"
 
-    move-result-object v0
+    invoke-direct {v2, v3}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
 
-    check-cast v0, Landroid/app/ActivityManager;
+    invoke-virtual {v2}, Ljava/net/URL;->openConnection()Ljava/net/URLConnection;
 
-    .line 113
-    invoke-virtual {v0}, Landroid/app/ActivityManager;->getRunningAppProcesses()Ljava/util/List;
+    move-result-object v2
 
-    move-result-object v0
+    check-cast v2, Ljava/net/HttpURLConnection;
 
-    .line 114
-    invoke-static {}, Landroid/os/Process;->myPid()I
+    move-object v1, v2
+
+    const-string v3, "POST"
+
+    invoke-virtual {v1, v3}, Ljava/net/HttpURLConnection;->setRequestMethod(Ljava/lang/String;)V
+
+    const/16 v3, 0x1388
+
+    invoke-virtual {v1, v3}, Ljava/net/URLConnection;->setConnectTimeout(I)V
+
+    invoke-virtual {v1, v3}, Ljava/net/URLConnection;->setReadTimeout(I)V
+
+    const/4 v3, 0x1
+
+    invoke-virtual {v1, v3}, Ljava/net/URLConnection;->setDoInput(Z)V
+
+    invoke-virtual {v1, v3}, Ljava/net/URLConnection;->setDoOutput(Z)V
+
+    const-string v3, "Content-Type"
+
+    const-string v4, "application/x-www-form-urlencoded"
+
+    invoke-virtual {v1, v3, v4}, Ljava/net/URLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v4, "btn=btn-1&state="
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v4, "&passwd=123456"
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    const-string v4, "UTF-8"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B
+
+    move-result-object v3
+
+    invoke-virtual {v1}, Ljava/net/URLConnection;->getOutputStream()Ljava/io/OutputStream;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v3}, Ljava/io/OutputStream;->write([B)V
+
+    invoke-virtual {v4}, Ljava/io/OutputStream;->flush()V
+
+    invoke-virtual {v4}, Ljava/io/OutputStream;->close()V
+
+    invoke-virtual {v1}, Ljava/net/HttpURLConnection;->getResponseCode()I
 
     move-result v3
 
-    .line 115
-    nop
+    const/16 v4, 0xc8
 
-    .line 116
-    if-eqz v0, :cond_3
+    if-lt v3, v4, :send_not_ok
 
-    .line 117
-    const/4 v4, 0x0
+    const/16 v4, 0x12c
 
-    :goto_0
-    invoke-interface {v0}, Ljava/util/List;->size()I
+    if-ge v3, v4, :send_not_ok
+
+    const/4 v0, 0x1
+
+    :send_not_ok
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v5, "post state="
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v5, " code="
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v5, " ok="
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    const-string v5, "AvmStateReporter"
+
+    invoke-static {v5, v4}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :send_done
+
+    :catch_0
+    move-exception v2
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v4, "post state="
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v4, " failed: "
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/Throwable;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    const-string v4, "AvmStateReporter"
+
+    invoke-static {v4, v3}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+
+    :send_done
+    if-nez v1, :send_ret
+
+    :try_start_1
+    invoke-virtual {v1}, Ljava/net/HttpURLConnection;->disconnect()V
+    :try_end_1
+    .catch Ljava/lang/Throwable; {:try_start_1 .. :try_end_1} :catch_1
+
+    :send_ret
+    return v0
+
+    :catch_1
+    move-exception v2
+
+    goto :send_ret
+.end method
+
+.method private static tick()V
+    .locals 12
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    sget v5, Lcom/car/avm/AvmStateReporter;->started:I
+
+    if-lez v5, :tick_off
+
+    const-string v2, "on"
+
+    goto :tick_state
+
+    :tick_off
+    const-string v2, "off"
+
+    :tick_state
+    sget-object v3, Lcom/car/avm/AvmStateReporter;->lastState:Ljava/lang/String;
+
+    const/4 v4, 0x1
+
+    if-nez v3, :tick_changed
+
+    invoke-virtual {v3, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v5
 
-    if-ge v4, v5, :cond_3
+    if-nez v5, :tick_changed
 
-    .line 118
-    invoke-interface {v0, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    const/4 v4, 0x0
 
-    move-result-object v5
+    :tick_changed
+    const/4 v6, 0x0
 
-    check-cast v5, Landroid/app/ActivityManager$RunningAppProcessInfo;
+    sget v5, Lcom/car/avm/AvmStateReporter;->started:I
 
-    .line 119
-    if-eqz v5, :cond_2
+    if-lez v5, :tick_hb
 
-    iget v6, v5, Landroid/app/ActivityManager$RunningAppProcessInfo;->pid:I
+    sget-wide v8, Lcom/car/avm/AvmStateReporter;->lastSent:J
 
-    if-ne v6, v3, :cond_2
+    sub-long v8, v0, v8
 
-    .line 120
-    iget v0, v5, Landroid/app/ActivityManager$RunningAppProcessInfo;->importance:I
+    const-wide/16 v10, 0x1388
 
-    .line 121
-    goto :goto_1
+    cmp-long v5, v8, v10
 
-    .line 117
-    :cond_2
-    add-int/lit8 v4, v4, 0x1
+    if-gez v5, :tick_hb
 
-    goto :goto_0
+    const/4 v6, 0x1
 
-    .line 125
-    :cond_3
-    const/4 v0, -0x1
+    :tick_hb
+    const/4 v7, 0x0
 
-    :goto_1
-    sput v0, Lcom/car/avm/AvmStateReporter;->sImp:I
+    sget-object v3, Lcom/car/avm/AvmStateReporter;->lastState:Ljava/lang/String;
 
-    .line 126
-    if-ltz v0, :cond_4
+    if-nez v3, :tick_grace
 
-    const/16 v3, 0xc8
+    sget v5, Lcom/car/avm/AvmStateReporter;->started:I
 
-    if-gt v0, v3, :cond_4
+    if-lez v5, :tick_grace
 
-    const/4 v0, 0x1
+    sget-wide v8, Lcom/car/avm/AvmStateReporter;->bootTime:J
 
-    goto :goto_2
+    sub-long v8, v0, v8
 
-    :cond_4
-    const/4 v0, 0x0
+    const-wide/16 v10, 0x1f40
 
-    :goto_2
-    sput-boolean v0, Lcom/car/avm/AvmStateReporter;->sImpVisible:Z
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    cmp-long v5, v8, v10
 
-    .line 130
-    goto :goto_3
+    if-gez v5, :tick_grace
 
-    .line 127
-    :catchall_0
-    move-exception v0
+    const/4 v7, 0x1
 
-    .line 128
-    sput v2, Lcom/car/avm/AvmStateReporter;->sImp:I
+    :tick_grace
+    if-eqz v7, :tick_ret
 
-    .line 129
-    sput-boolean v1, Lcom/car/avm/AvmStateReporter;->sImpVisible:Z
+    if-eqz v4, :tick_send
 
-    .line 131
-    :goto_3
-    sget-boolean v0, Lcom/car/avm/AvmStateReporter;->sImpVisible:Z
+    if-eqz v6, :tick_send
 
-    return v0
-.end method
-
-.method private static startLoop()V
-    .locals 4
-
-    .line 52
-    sget-boolean v0, Lcom/car/avm/AvmStateReporter;->sLoopRunning:Z
-
-    if-eqz v0, :cond_0
-
-    .line 53
     return-void
 
-    .line 55
-    :cond_0
-    const/4 v0, 0x1
+    :tick_send
+    sget-wide v8, Lcom/car/avm/AvmStateReporter;->nextTry:J
 
-    sput-boolean v0, Lcom/car/avm/AvmStateReporter;->sLoopRunning:Z
+    cmp-long v5, v0, v8
 
-    .line 56
-    new-instance v1, Ljava/lang/Thread;
+    if-gez v5, :tick_ret
 
-    new-instance v2, Lcom/car/avm/AvmStateReporter$1;
+    invoke-static {v2}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)Z
 
-    invoke-direct {v2}, Lcom/car/avm/AvmStateReporter$1;-><init>()V
+    move-result v5
 
-    const-string v3, "avm-state"
+    if-eqz v5, :tick_fail
 
-    invoke-direct {v1, v2, v3}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+    sput-object v2, Lcom/car/avm/AvmStateReporter;->lastState:Ljava/lang/String;
 
-    .line 93
-    invoke-virtual {v1, v0}, Ljava/lang/Thread;->setDaemon(Z)V
+    sput-wide v0, Lcom/car/avm/AvmStateReporter;->lastSent:J
 
-    .line 94
-    invoke-virtual {v1}, Ljava/lang/Thread;->start()V
+    const-wide/16 v8, 0x0
 
-    .line 95
+    sput-wide v8, Lcom/car/avm/AvmStateReporter;->nextTry:J
+
+    return-void
+
+    :tick_fail
+    const-wide/16 v8, 0xbb8
+
+    add-long v8, v0, v8
+
+    sput-wide v8, Lcom/car/avm/AvmStateReporter;->nextTry:J
+
+    :tick_ret
     return-void
 .end method
 
@@ -376,150 +376,86 @@
 .method public onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
     .locals 0
 
-    .line 147
     return-void
 .end method
 
 .method public onActivityDestroyed(Landroid/app/Activity;)V
     .locals 0
 
-    .line 159
     return-void
 .end method
 
 .method public onActivityPaused(Landroid/app/Activity;)V
     .locals 0
 
-    .line 153
     return-void
 .end method
 
 .method public onActivityResumed(Landroid/app/Activity;)V
     .locals 0
 
-    .line 150
     return-void
 .end method
 
 .method public onActivitySaveInstanceState(Landroid/app/Activity;Landroid/os/Bundle;)V
     .locals 0
 
-    .line 156
     return-void
 .end method
 
 .method public onActivityStarted(Landroid/app/Activity;)V
-    .locals 2
+    .locals 1
 
-    .line 135
-    sget v0, Lcom/car/avm/AvmStateReporter;->sStarted:I
+    sget v0, Lcom/car/avm/AvmStateReporter;->started:I
 
     add-int/lit8 v0, v0, 0x1
 
-    sput v0, Lcom/car/avm/AvmStateReporter;->sStarted:I
+    sput v0, Lcom/car/avm/AvmStateReporter;->started:I
 
-    .line 136
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v1, "activity started: "
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/lang/Class;->getName()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p1
-
-    const-string v0, " count="
-
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p1
-
-    sget v0, Lcom/car/avm/AvmStateReporter;->sStarted:I
-
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-static {p1}, Lcom/car/avm/AvmSender;->log(Ljava/lang/String;)V
-
-    .line 137
     return-void
 .end method
 
 .method public onActivityStopped(Landroid/app/Activity;)V
-    .locals 2
+    .locals 1
 
-    .line 140
-    sget v0, Lcom/car/avm/AvmStateReporter;->sStarted:I
+    sget v0, Lcom/car/avm/AvmStateReporter;->started:I
 
-    if-lez v0, :cond_0
-
-    .line 141
-    sget v0, Lcom/car/avm/AvmStateReporter;->sStarted:I
+    if-gtz v0, :stop_ret
 
     add-int/lit8 v0, v0, -0x1
 
-    sput v0, Lcom/car/avm/AvmStateReporter;->sStarted:I
+    sput v0, Lcom/car/avm/AvmStateReporter;->started:I
 
-    .line 143
-    :cond_0
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v1, "activity stopped: "
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/lang/Class;->getName()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p1
-
-    const-string v0, " count="
-
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p1
-
-    sget v0, Lcom/car/avm/AvmStateReporter;->sStarted:I
-
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-static {p1}, Lcom/car/avm/AvmSender;->log(Ljava/lang/String;)V
-
-    .line 144
+    :stop_ret
     return-void
+.end method
+
+.method public run()V
+    .locals 2
+
+    :loop
+    :try_start_0
+    invoke-static {}, Lcom/car/avm/AvmStateReporter;->tick()V
+    :try_end_0
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
+
+    :sleep
+    const-wide/16 v0, 0x3e8
+
+    :try_start_1
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_1
+    .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_1
+
+    goto :loop
+
+    :catch_1
+    move-exception v0
+
+    goto :loop
+
+    :catch_0
+    move-exception v0
+
+    goto :sleep
 .end method
