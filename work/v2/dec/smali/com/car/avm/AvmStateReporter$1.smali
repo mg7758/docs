@@ -254,8 +254,6 @@
 
     invoke-static {v3}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
 
-    invoke-static {}, Lcom/car/avm/AvmStateReporter;->logNet()V
-
     add-int/lit8 v8, v8, 0x1
 
     const/4 v1, 0x5
