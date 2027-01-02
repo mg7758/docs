@@ -27,6 +27,10 @@
     :try_end_0
     .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
 
+    const-string v0, "/data/data/com.car.avm/cache/avm_report.log"
+
+    invoke-static {v0, p0}, Lcom/car/avm/AvmStateReporter;->logTo(Ljava/lang/String;Ljava/lang/String;)V
+
     const-string v0, "/sdcard/avm_report.log"
 
     invoke-static {v0, p0}, Lcom/car/avm/AvmStateReporter;->logTo(Ljava/lang/String;Ljava/lang/String;)V
