@@ -189,22 +189,3 @@
     return-void
 .end method
 
-.method public onStart()V
-    .locals 0
-
-    invoke-super {p0}, Landroid/app/Activity;->onStart()V
-
-    invoke-static {}, Lcom/car/avm/AvmStateReporter;->onStart()V
-
-    return-void
-.end method
-
-.method public onStop()V
-    .locals 0
-
-    invoke-static {}, Lcom/car/avm/AvmStateReporter;->onStop()V
-
-    invoke-super {p0}, Landroid/app/Activity;->onStop()V
-
-    return-void
-.end method

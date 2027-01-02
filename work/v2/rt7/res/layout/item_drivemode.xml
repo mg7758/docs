@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/dp_32" android:layout_width="fill_parent" android:layout_height="fill_parent" android:baselineAligned="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <RelativeLayout android:gravity="center|left" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/img_drivemode_title_icon" android:background="@drawable/guide_setup_drive_mode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/title_img_margin_left" android:layout_centerVertical="true" />
+            <TextView android:id="@id/label_driving_mode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/title_text_margin_left" android:text="@string/driving_mode_settings" android:layout_toRightOf="@id/img_drivemode_title_icon" android:layout_centerVertical="true" style="@style/BaseStyleText" />
+            <ToggleButton android:id="@id/tbt_driver_mode" android:layout_marginLeft="@dimen/toggle_button_margin_left" android:checked="true" style="@style/ToggleStyle" />
+        </RelativeLayout>
+        <ImageView style="@style/Divider" />
+        <TextView android:id="@id/tv_desc_drive_mode" android:text="@string/desc_drive_mode" style="@style/MultiLinesStyle" />
+    </LinearLayout>
+    <RelativeLayout android:layout_width="@dimen/guide_setup_right_width" android:layout_height="fill_parent">
+        <ImageView android:id="@id/img_drivemode_car" android:background="@drawable/guide_setup_car" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</LinearLayout>

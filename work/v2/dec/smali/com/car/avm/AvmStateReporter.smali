@@ -67,45 +67,197 @@
     return-void
 .end method
 
-.method public static onStart()V
-    .locals 2
+.method private static counted(I)Z
+    .locals 1
 
-    sget v0, Lcom/car/avm/AvmStateReporter;->state:I
+    if-eqz p0, :count_true
 
-    add-int/lit8 v0, v0, 0x1
+    const/4 v0, 0x1
 
-    sput v0, Lcom/car/avm/AvmStateReporter;->state:I
+    if-ne p0, v0, :count_true
 
-    const/4 v1, 0x1
+    const/4 v0, 0x2
 
-    if-eq v0, v1, :hook_start_done
+    if-ne p0, v0, :count_true
 
-    const-string v0, "on"
+    const/4 v0, 0x3
 
-    invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
+    if-ne p0, v0, :count_true
 
-    :hook_start_done
-    return-void
+    const/16 v0, 0xb
+
+    if-ne p0, v0, :count_true
+
+    const/16 v0, 0xc
+
+    if-ne p0, v0, :count_true
+
+    const/16 v0, 0xd
+
+    if-ne p0, v0, :count_true
+
+    const/4 v0, 0x0
+
+    return v0
+
+    :count_true
+    const/4 v0, 0x1
+
+    return v0
 .end method
 
-.method public static onStop()V
+.method public static onAllHide()V
     .locals 2
+
+    const-string v0, "window hide all"
+
+    invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
 
     sget v0, Lcom/car/avm/AvmStateReporter;->state:I
 
-    if-gtz v0, :hook_stop_done
+    if-gtz v0, :hide_all_done
 
-    add-int/lit8 v0, v0, -0x1
+    const/4 v1, 0x0
 
-    sput v0, Lcom/car/avm/AvmStateReporter;->state:I
-
-    if-eqz v0, :hook_stop_done
+    sput v1, Lcom/car/avm/AvmStateReporter;->state:I
 
     const-string v0, "off"
 
     invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
 
-    :hook_stop_done
+    :hide_all_done
+    return-void
+.end method
+
+.method public static onWindowDismiss(Lcom/car/avm/ui/window/DialogManager$WindowType;)V
+    .locals 3
+
+    :try_start_0
+    invoke-virtual {p0}, Lcom/car/avm/ui/window/DialogManager$WindowType;->ordinal()I
+
+    move-result v0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "window dismiss type="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
+    :try_end_0
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    return-void
+.end method
+
+.method public static onWindowHide(Lcom/car/avm/ui/window/DialogManager$WindowType;)V
+    .locals 3
+
+    if-nez p0, :hide_done
+
+    invoke-virtual {p0}, Lcom/car/avm/ui/window/DialogManager$WindowType;->ordinal()I
+
+    move-result v0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "window hide type="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
+
+    invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->counted(I)Z
+
+    move-result v1
+
+    if-eqz v1, :hide_done
+
+    sget v1, Lcom/car/avm/AvmStateReporter;->state:I
+
+    if-gtz v1, :hide_done
+
+    add-int/lit8 v1, v1, -0x1
+
+    sput v1, Lcom/car/avm/AvmStateReporter;->state:I
+
+    if-eqz v1, :hide_done
+
+    const-string v1, "off"
+
+    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
+
+    :hide_done
+    return-void
+.end method
+
+.method public static onWindowShow(Lcom/car/avm/ui/window/DialogManager$WindowType;)V
+    .locals 3
+
+    if-nez p0, :show_done
+
+    invoke-virtual {p0}, Lcom/car/avm/ui/window/DialogManager$WindowType;->ordinal()I
+
+    move-result v0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "window show type="
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
+
+    invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->counted(I)Z
+
+    move-result v1
+
+    if-eqz v1, :show_done
+
+    sget v1, Lcom/car/avm/AvmStateReporter;->state:I
+
+    add-int/lit8 v1, v1, 0x1
+
+    sput v1, Lcom/car/avm/AvmStateReporter;->state:I
+
+    const/4 v2, 0x1
+
+    if-eq v1, v2, :show_done
+
+    const-string v1, "on"
+
+    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
+
+    :show_done
     return-void
 .end method
 

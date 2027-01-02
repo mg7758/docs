@@ -365,6 +365,8 @@
 .method public final a(Lcom/car/avm/ui/window/DialogManager$WindowType;)V
     .locals 3
 
+    invoke-static {p1}, Lcom/car/avm/AvmStateReporter;->onWindowShow(Lcom/car/avm/ui/window/DialogManager$WindowType;)V
+
     const/16 v2, 0x1388
 
     invoke-static {}, Lcom/car/avm/ui/window/DialogManager;->c()[I
@@ -729,6 +731,8 @@
 .method public final b()V
     .locals 1
 
+    invoke-static {}, Lcom/car/avm/AvmStateReporter;->onAllHide()V
+
     iget-object v0, p0, Lcom/car/avm/ui/window/DialogManager;->l:Lcom/car/avm/ui/window/l;
 
     if-nez v0, :cond_0
@@ -746,6 +750,8 @@
 
 .method public final b(Lcom/car/avm/ui/window/DialogManager$WindowType;)V
     .locals 2
+
+    invoke-static {p1}, Lcom/car/avm/AvmStateReporter;->onWindowHide(Lcom/car/avm/ui/window/DialogManager$WindowType;)V
 
     invoke-static {}, Lcom/car/avm/ui/window/DialogManager;->c()[I
 
@@ -850,6 +856,8 @@
 
 .method public final c(Lcom/car/avm/ui/window/DialogManager$WindowType;)V
     .locals 2
+
+    invoke-static {p1}, Lcom/car/avm/AvmStateReporter;->onWindowDismiss(Lcom/car/avm/ui/window/DialogManager$WindowType;)V
 
     invoke-static {}, Lcom/car/avm/ui/window/DialogManager;->c()[I
 
