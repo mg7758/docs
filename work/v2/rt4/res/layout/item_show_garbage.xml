@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/dp_32" android:layout_width="fill_parent" android:layout_height="fill_parent" android:baselineAligned="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:background="@drawable/guide_setup_show" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/title_img_margin_left" />
+            <TextView android:id="@id/label_auto_upgrade" android:layout_marginLeft="@dimen/title_text_margin_left" android:text="@string/show_garbage" style="@style/BaseStyleText" />
+        </LinearLayout>
+        <ImageView style="@style/Divider" />
+        <TextView android:id="@id/tv_garbage_desc" android:text="@string/desc_garbage" style="@style/MultiLinesStyle" />
+    </LinearLayout>
+    <RelativeLayout android:layout_width="@dimen/guide_setup_right_width" android:layout_height="fill_parent">
+        <ImageView android:id="@id/img_show_garbage_car" android:background="@drawable/guide_setup_car" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</LinearLayout>
