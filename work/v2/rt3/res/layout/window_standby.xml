@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/layout_standby_touch" android:background="@drawable/standby_background" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_standby_clock" />
+    <include layout="@layout/layout_shutdown_tips" />
+    <include layout="@layout/layout_black" />
+</FrameLayout>

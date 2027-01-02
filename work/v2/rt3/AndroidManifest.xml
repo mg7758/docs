@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:sharedUserId="android.uid.system" package="com.car.avm" platformBuildVersionCode="19" platformBuildVersionName="4.4.2-1456859">
+    <uses-feature android:name="android.hardware.camera"/>
+    <uses-feature android:name="android.hardware.camera.autofocus"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_PROFILE"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.CHANGE_CONFIGURATION"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application android:allowBackup="true" android:icon="@drawable/ic_launcher" android:label="@string/app_name" android:largeHeap="true" android:name="com.car.avm.BaseApplication" android:persistent="true" android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen">
+        <activity android:label="@string/app_name" android:launchMode="singleInstance" android:name="com.car.avm.ui.activity.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:launchMode="singleInstance" android:name="com.car.avm.ui.activity.AvmActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name2" android:launchMode="singleInstance" android:name="com.car.avm.ui.activity.CarBackActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name3" android:launchMode="singleInstance" android:name="com.car.avm.ui.activity.GoodbyeActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name3" android:launchMode="singleInstance" android:name="com.car.avm.ui.activity.PlayerActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_welcome" android:launchMode="singleInstance" android:name="com.car.avm.ui.activity.WelcomeActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_standby" android:launchMode="singleInstance" android:name="com.car.avm.ui.activity.StandbyActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_standby" android:launchMode="singleInstance" android:name="com.car.avm.ui.activity.ShutdownAnimationActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_standby" android:launchMode="singleInstance" android:name="com.car.avm.ui.activity.EmptyActivity" android:theme="@android:style/Theme.Translucent">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_standby" android:launchMode="singleInstance" android:name="com.car.avm.ui.activity.PhevAccActivity" android:theme="@style/DialogTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_standby" android:launchMode="singleInstance" android:name="com.car.avm.ui.activity.PhevOffActivity" android:theme="@style/DialogTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="true" android:name="com.car.avm.service.AVMService">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="com.car.avm.service.ACTION"/>
+                <action android:name="com.car.voice_control_avm"/>
+            </intent-filter>
+        </service>
+        <receiver android:name="com.car.avm.receiver.CanBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.car.can.START_ACTION"/>
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

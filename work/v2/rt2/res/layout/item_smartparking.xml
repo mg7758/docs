@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/dp_32" android:layout_width="fill_parent" android:layout_height="fill_parent" android:baselineAligned="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <RelativeLayout android:gravity="center|left" android:orientation="horizontal" android:id="@id/layout_smart_avm" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/img_ai_title_icon" android:background="@drawable/smart_parking_avm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/title_img_margin_left" />
+            <TextView android:id="@id/label_driving_mode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/title_text_margin_left" android:text="@string/ai_avm" android:layout_toRightOf="@id/img_ai_title_icon" android:layout_centerVertical="true" style="@style/BaseStyleText" />
+            <ToggleButton android:id="@id/tbt_smart_avm" android:layout_marginLeft="@dimen/toggle_button_margin_left" android:checked="true" style="@style/ToggleStyle" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center|left" android:orientation="horizontal" android:id="@id/layout_smart_blind" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16">
+            <ImageView android:id="@id/img_ai_blind_icon" android:background="@drawable/smart_parking_blind" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/title_img_margin_left" />
+            <TextView android:id="@id/label_ai_bilnd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/title_text_margin_left" android:text="@string/ai_blind_zone" android:layout_toRightOf="@id/img_ai_blind_icon" android:layout_centerVertical="true" style="@style/BaseStyleText" />
+            <ToggleButton android:id="@id/tbt_smart_blind" android:layout_marginLeft="@dimen/toggle_button_margin_left" android:checked="true" style="@style/ToggleStyle" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_drive_distance" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView style="@style/Divider" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16">
+                <ImageView android:background="@drawable/smart_parking_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/title_img_margin_left" />
+                <TextView android:id="@id/tv_drive_distance" android:layout_marginLeft="@dimen/title_text_margin_left" android:text="@string/remote_parking_distance" style="@style/BaseStyleText" />
+            </LinearLayout>
+            <SeekBar android:id="@id/sb_drive_distance" android:background="@drawable/smart_parking_seekbar_bg" android:max="14" android:progress="3" style="@style/ParkingSeekBar" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_safe_distance" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView style="@style/Divider" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16">
+                <ImageView android:background="@drawable/smart_parking_safe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/title_img_margin_left" />
+                <TextView android:id="@id/tv_safe_distance" android:layout_marginLeft="@dimen/title_text_margin_left" android:text="@string/remote_parking_safe_distance" style="@style/BaseStyleText" />
+            </LinearLayout>
+            <SeekBar android:id="@id/sb_safe_distance" android:background="@drawable/smart_parking_safe_seekbar_bg" android:max="5" android:progress="1" style="@style/ParkingSeekBar" />
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:layout_width="@dimen/guide_setup_right_width" android:layout_height="fill_parent">
+        <ImageView android:id="@id/img_smartparking_car" android:background="@drawable/guide_setup_car" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" />
+        <ImageView android:id="@id/img_smartparking_desc_icon" android:background="@drawable/guide_setup_warn" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="25.0sp" android:id="@id/tv_smartparking_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ai_avm_desc" android:layout_toRightOf="@id/img_smartparking_desc_icon" style="@style/BaseStyleText" />
+    </RelativeLayout>
+</LinearLayout>
