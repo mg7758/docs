@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/clock_time_moni" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="110.0px"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.car.avm.ui.widget.ClockView android:id="@id/clockview" android:background="@drawable/clock_analog_dial_mipmap" android:layout_width="330.0px" android:layout_height="330.0px">
+        <ImageView android:background="@drawable/clock_analog_hour_mipmap" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:background="@drawable/clock_analog_minute_mipmap" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:background="@drawable/clock_analog_second_mipmap" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.car.avm.ui.widget.ClockView>
+    <ImageView android:background="@drawable/clock_analog_dial_daoying" android:layout_width="240.0px" android:layout_height="37.0px" />
+</LinearLayout>

@@ -152,6 +152,25 @@
     move-result-object v1
 
     invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
+
+    const/4 v1, 0x4
+
+    if-ne v0, v1, :not_open
+
+    const-string v1, "on"
+
+    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->sendOnce(Ljava/lang/String;)V
+
+    return-void
+
+    :not_open
+    const/4 v1, 0x5
+
+    if-ne v0, v1, :try_end_0
+
+    const-string v1, "off"
+
+    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->sendOnce(Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -451,5 +470,50 @@
     invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
 
     :ghide_done
+    return-void
+.end method
+
+.method private static sendOnce(Ljava/lang/String;)V
+    .locals 3
+
+    :try_start_1
+    sget v0, Lcom/car/avm/AvmStateReporter;->state:I
+
+    const-string v1, "on"
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :send_once_off
+
+    const/4 v1, 0x1
+
+    if-ne v0, v1, :send_once_done
+
+    sput v1, Lcom/car/avm/AvmStateReporter;->state:I
+
+    invoke-static {p1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
+
+    return-void
+
+    :send_once_off
+    if-nez v0, :send_once_done
+
+    const/4 v1, 0x0
+
+    sput v1, Lcom/car/avm/AvmStateReporter;->state:I
+
+    invoke-static {p1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
+
+    :send_once_done
+    :try_end_1
+    .catch Ljava/lang/Throwable; {:try_start_1 .. :try_end_1} :catch_1
+
+    return-void
+
+    :catch_1
+    move-exception v0
+
     return-void
 .end method

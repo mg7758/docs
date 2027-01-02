@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="horizontal" android:layout_width="@dimen/view_mid_right_width" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/view_avm_allview_2d" />
+    <RelativeLayout android:layout_width="@dimen/view_right_width" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/view_mid_width">
+        <ImageView android:id="@id/car_view_state_2d" android:background="@drawable/avm_view_left_right" android:layout_centerHorizontal="true" style="@style/CarViewState" />
+    </RelativeLayout>
+    <include layout="@layout/view_cat" />
+</FrameLayout>
