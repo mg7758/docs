@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/main_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/button1" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="测试1" android:onClick="doClick" />
+            <Button android:id="@id/button2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="测试2" android:onClick="doClick" />
+            <Button android:id="@id/button6" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="启动送宾" android:onClick="doClick" />
+            <Button android:id="@id/button3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="退出" android:onClick="doClick" />
+            <Button android:id="@id/button4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="播放" android:onClick="doClick" />
+            <Button android:id="@id/button5" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="测试" android:onClick="doClick" />
+            <Button android:id="@id/bt_test_welcome" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="进入迎宾流程" android:onClick="doClick" />
+            <Button android:id="@id/bt_test_goodbye" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="进入送宾流程" android:onClick="doClick" />
+            <Button android:id="@id/bt_play_sound" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="播放开门预警" android:onClick="doClick" />
+            <Button android:id="@id/bt_show_welcome" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="显示迎宾" android:onClick="doClick" />
+            <Button android:id="@id/bt_show_black" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="显示黑屏" android:onClick="doClick" />
+            <Button android:id="@id/bt_show_off_screen" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="关屏" android:onClick="doClick" />
+            <Button android:id="@id/bt_show_air_clean" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="显示空气净化" android:onClick="doClick" />
+            <Button android:id="@id/bt_show_avm_overspeed" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="AVM超速提醒" android:onClick="doClick" />
+            <Button android:id="@id/bt_show_avm_overspeed_close" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="AVM超速提醒关闭" android:onClick="doClick" />
+            <Button android:id="@id/bt_show_blind_overspeed" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="盲区超速提醒" android:onClick="doClick" />
+            <Button android:id="@id/bt_get_user_info" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="获取用户信息" android:onClick="doClick" />
+            <Button android:id="@id/bt_guide_setup" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="设置向导" android:onClick="doClick" />
+            <Button android:id="@id/bt_phev_acc" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Phev-acc" android:onClick="doClick" />
+            <Button android:id="@id/bt_phev_off" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Phev-off" android:onClick="doClick" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
