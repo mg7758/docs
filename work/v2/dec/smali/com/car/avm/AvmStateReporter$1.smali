@@ -21,8 +21,11 @@
 
 # virtual methods
 .method public run()V
-    .locals 8
+    .locals 9
 
+    const/4 v8, 0x0
+
+    :retry_loop
     const/4 v0, 0x0
 
     :try_start_0
@@ -62,7 +65,7 @@
 
     invoke-virtual {v1, v2}, Ljava/net/HttpURLConnection;->setRequestMethod(Ljava/lang/String;)V
 
-    const/16 v2, 0x2710
+    const/16 v2, 0xbb8
 
     invoke-virtual {v1, v2}, Ljava/net/URLConnection;->setConnectTimeout(I)V
 
@@ -148,7 +151,7 @@
     :try_end_0
     .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    goto :done
 
     :catch_0
     move-exception v1
@@ -181,17 +184,37 @@
 
     invoke-static {v3}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
 
-    :goto_0
-    if-nez v0, :cond_0
+    invoke-static {}, Lcom/car/avm/AvmStateReporter;->logNet()V
 
-    return-void
+    add-int/lit8 v8, v8, 0x1
 
-    :cond_0
+    const/4 v1, 0x5
+
+    if-ge v8, v1, :done
+
+    :try_start_2
+    const-wide/16 v2, 0x7d0
+
+    invoke-static {v2, v3}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_2
+    .catch Ljava/lang/Throwable; {:try_start_2 .. :try_end_2} :catch_2
+
+    goto :retry_loop
+
+    :catch_2
+    move-exception v1
+
+    goto :retry_loop
+
+    :done
+    if-nez v0, :finish
+
     :try_start_1
     invoke-virtual {v0}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_1
     .catch Ljava/lang/Throwable; {:try_start_1 .. :try_end_1} :catch_1
 
+    :finish
     return-void
 
     :catch_1
