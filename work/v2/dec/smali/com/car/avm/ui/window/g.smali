@@ -121,6 +121,8 @@
 
     iput-boolean v4, p0, Lcom/car/avm/ui/window/g;->e:Z
 
+    invoke-static {}, Lcom/car/avm/AvmStateReporter;->onStart()V
+
     goto :goto_0
 .end method
 
@@ -148,6 +150,8 @@
     const/4 v0, 0x0
 
     iput-boolean v0, p0, Lcom/car/avm/ui/window/g;->e:Z
+
+    invoke-static {}, Lcom/car/avm/AvmStateReporter;->onStop()V
 
     iget-object v0, p0, Lcom/car/avm/ui/window/g;->c:Landroid/os/Handler;
 
