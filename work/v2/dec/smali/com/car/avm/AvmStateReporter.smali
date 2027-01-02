@@ -157,9 +157,15 @@
 
     if-ne v0, v1, :not_open
 
+    const-string v1, "toggle open -> send on"
+
+    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
+
     const-string v1, "on"
 
-    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->sendOnce(Ljava/lang/String;)V
+    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
+
+    sput v0, Lcom/car/avm/AvmStateReporter;->state:I
 
     return-void
 
@@ -168,9 +174,13 @@
 
     if-ne v0, v1, :try_end_0
 
+    const-string v1, "toggle close -> send off"
+
+    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
+
     const-string v1, "off"
 
-    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->sendOnce(Ljava/lang/String;)V
+    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
 
