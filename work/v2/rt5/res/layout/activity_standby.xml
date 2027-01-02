@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/layout_standby_touch" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_standby_clock" />
+    <VideoView android:layout_gravity="center" android:id="@id/shutdown_videoview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include layout="@layout/layout_shutdown_tips" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/layout_standby_black" android:background="@drawable/main_bg" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

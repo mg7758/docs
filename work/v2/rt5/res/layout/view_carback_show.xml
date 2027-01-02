@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="@dimen/view_mid_width" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:app_custom="http://schemas.android.com/apk/res/com.car.avm">
+    <ImageView android:layout_gravity="center" android:background="@drawable/car" android:layout_width="@dimen/car_icon_width" android:layout_height="@dimen/car_icon_height" />
+    <FrameLayout android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.car.avm.ui.widget.EnvelopeView android:id="@id/envelope_left_front_corner" android:layout_marginTop="@dimen/front_envoloper_margin_top" app_custom:rotate_angle="120" style="@style/CarBackEnvoloperStyle" />
+        <com.car.avm.ui.widget.EnvelopeView android:id="@id/envelope_right_front_corner" android:layout_marginTop="@dimen/front_envoloper_margin_top" app_custom:rotate_angle="240" style="@style/CarBackEnvoloperStyle" />
+        <com.car.avm.ui.widget.EnvelopeView android:id="@id/envelope_left_rear_mid" android:layout_marginTop="@dimen/rear_envoloper_margin_top" app_custom:rotate_angle="20" style="@style/CarBackEnvoloperStyle" />
+        <com.car.avm.ui.widget.EnvelopeView android:id="@id/envelope_left_rear_corner" android:layout_marginTop="@dimen/rear_envoloper_margin_top" app_custom:rotate_angle="60" style="@style/CarBackEnvoloperStyle" />
+        <com.car.avm.ui.widget.EnvelopeView android:id="@id/envelope_right_rear_mid" android:layout_marginTop="@dimen/rear_envoloper_margin_top" app_custom:rotate_angle="-20" style="@style/CarBackEnvoloperStyle" />
+        <com.car.avm.ui.widget.EnvelopeView android:id="@id/envelope_right_rear_corner" android:layout_marginTop="@dimen/rear_envoloper_margin_top" app_custom:rotate_angle="-60" style="@style/CarBackEnvoloperStyle" />
+    </FrameLayout>
+</FrameLayout>

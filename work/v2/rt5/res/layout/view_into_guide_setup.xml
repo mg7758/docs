@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_into_guide_setup" android:background="@drawable/guide_background" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/guide_into_setup_bg" android:layout_width="860.0px" android:layout_height="450.0px">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="140.0px" android:text="@string/into_guide_setup_ask" style="@style/BaseStyleText" />
+        <TextView android:textSize="20.0sp" android:textColor="#88ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0px" android:text="@string/into_guide_setup_tip" android:drawableLeft="@drawable/guide_setup_warn" style="@style/BaseStyleText" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="70.0px">
+            <Button android:textColor="@color/text_color_selector" android:gravity="center" android:id="@id/bt_into_guide_ok" android:background="@drawable/guide_conctrol_btn_selector" android:layout_width="@dimen/control_button_width" android:layout_height="@dimen/control_button_height" android:text="@string/into_guide_ok" style="@style/BaseStyleText" />
+            <Space android:layout_width="100.0px" android:layout_height="1.0px" />
+            <Button android:textColor="@color/text_color_selector" android:gravity="center" android:id="@id/bt_into_guide_no" android:background="@drawable/guide_conctrol_btn_selector" android:layout_width="@dimen/control_button_width" android:layout_height="@dimen/control_button_height" android:text="@string/into_guide_no" style="@style/BaseStyleText" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
