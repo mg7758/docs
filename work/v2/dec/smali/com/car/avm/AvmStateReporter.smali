@@ -35,10 +35,6 @@
 
     invoke-static {v0, p0}, Lcom/car/avm/AvmStateReporter;->logTo(Ljava/lang/String;Ljava/lang/String;)V
 
-    const-string v0, "/storage/emulated/0/avm_report.log"
-
-    invoke-static {v0, p0}, Lcom/car/avm/AvmStateReporter;->logTo(Ljava/lang/String;Ljava/lang/String;)V
-
     const-string v0, "/data/data/com.car.avm/files/avm_report.log"
 
     invoke-static {v0, p0}, Lcom/car/avm/AvmStateReporter;->logTo(Ljava/lang/String;Ljava/lang/String;)V
@@ -542,4 +538,71 @@
 
     :ghide_done
     return-void
+.end method
+
+.method public static url()Ljava/lang/String;
+    .locals 5
+
+    const-string v0, "http://192.168.0.105/post"
+
+    :try_start_2
+    new-instance v1, Ljava/io/File;
+
+    const-string v2, "/sdcard/avm_state.conf"
+
+    invoke-direct {v1, v2}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1}, Ljava/io/File;->exists()Z
+
+    move-result v1
+
+    if-eqz v1, :url_return
+
+    new-instance v1, Ljava/io/BufferedReader;
+
+    new-instance v3, Ljava/io/FileReader;
+
+    invoke-direct {v3, v2}, Ljava/io/FileReader;-><init>(Ljava/lang/String;)V
+
+    invoke-direct {v1, v3}, Ljava/io/BufferedReader;-><init>(Ljava/io/Reader;)V
+
+    :url_loop
+    invoke-virtual {v1}, Ljava/io/BufferedReader;->readLine()Ljava/lang/String;
+
+    move-result-object v3
+
+    if-nez v3, :url_close
+
+    const-string v4, "url="
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :url_loop
+
+    const/4 v4, 0x4
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v0
+
+    goto :url_close
+
+    :url_close
+    invoke-virtual {v1}, Ljava/io/BufferedReader;->close()V
+    :try_end_2
+    .catch Ljava/lang/Throwable; {:try_start_2 .. :try_end_2} :catch_2
+
+    :url_return
+    return-object v0
+
+    :catch_2
+    move-exception v1
+
+    return-object v0
 .end method

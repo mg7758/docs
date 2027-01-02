@@ -26,9 +26,27 @@
     const/4 v0, 0x0
 
     :try_start_0
-    new-instance v1, Ljava/net/URL;
+    invoke-static {}, Lcom/car/avm/AvmStateReporter;->url()Ljava/lang/String;
 
-    const-string v2, "http://192.168.0.105/post"
+    move-result-object v2
+
+    new-instance v6, Ljava/lang/StringBuilder;
+
+    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v7, "post url="
+
+    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-static {v6}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
+
+    new-instance v1, Ljava/net/URL;
 
     invoke-direct {v1, v2}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
 
