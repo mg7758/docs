@@ -72,6 +72,18 @@
 .method public a_(I)V
     .locals 5
 
+    :try_start_h
+    iget-boolean v0, p0, Lcom/car/avm/ui/window/g;->e:Z
+
+    if-eqz v0, :h_show_done
+
+    invoke-static {p0}, Lcom/car/avm/AvmStateReporter;->onWindowGShow(Ljava/lang/Object;)V
+
+    :h_show_done
+    :try_end_h
+    .catch Ljava/lang/Throwable; {:try_start_h .. :try_end_h} :catch_h
+
+    :h_body
     const/4 v4, 0x1
 
     iget-boolean v0, p0, Lcom/car/avm/ui/window/g;->e:Z
@@ -122,6 +134,11 @@
     iput-boolean v4, p0, Lcom/car/avm/ui/window/g;->e:Z
 
     goto :goto_0
+
+    :catch_h
+    move-exception v0
+
+    goto :h_body
 .end method
 
 .method protected abstract b()Landroid/view/View;
@@ -133,6 +150,18 @@
 .method public d()V
     .locals 2
 
+    :try_start_h
+    iget-boolean v0, p0, Lcom/car/avm/ui/window/g;->e:Z
+
+    if-eqz v0, :h_hide_done
+
+    invoke-static {p0}, Lcom/car/avm/AvmStateReporter;->onWindowGHide(Ljava/lang/Object;)V
+
+    :h_hide_done
+    :try_end_h
+    .catch Ljava/lang/Throwable; {:try_start_h .. :try_end_h} :catch_h
+
+    :h_body
     iget-boolean v0, p0, Lcom/car/avm/ui/window/g;->e:Z
 
     if-eqz v0, :cond_0
@@ -157,6 +186,11 @@
 
     :cond_0
     return-void
+
+    :catch_h
+    move-exception v0
+
+    goto :h_body
 .end method
 
 .method public e()V

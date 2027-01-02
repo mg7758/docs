@@ -158,25 +158,78 @@
 .end method
 
 .method public static onAllHide()V
-    .locals 2
+    .locals 1
 
     const-string v0, "window hide all"
 
     invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
 
+    invoke-static {}, Lcom/car/avm/AvmStateReporter;->markOff()V
+
+    return-void
+.end method
+
+.method private static markOn()V
+    .locals 2
+
+    :try_start_m
     sget v0, Lcom/car/avm/AvmStateReporter;->state:I
 
-    if-gtz v0, :hide_all_done
+    const/4 v1, 0x1
+
+    if-ne v0, v1, :m_done
+
+    sput v1, Lcom/car/avm/AvmStateReporter;->state:I
+
+    const-string v0, "state -> on"
+
+    invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
+
+    const-string v0, "on"
+
+    invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
+
+    :m_done
+    :try_end_m
+    .catch Ljava/lang/Throwable; {:try_start_m .. :try_end_m} :catch_m
+
+    return-void
+
+    :catch_m
+    move-exception v0
+
+    return-void
+.end method
+
+.method private static markOff()V
+    .locals 2
+
+    :try_start_m
+    sget v0, Lcom/car/avm/AvmStateReporter;->state:I
+
+    if-nez v0, :m_done
 
     const/4 v1, 0x0
 
     sput v1, Lcom/car/avm/AvmStateReporter;->state:I
 
+    const-string v0, "state -> off"
+
+    invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
+
     const-string v0, "off"
 
     invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
 
-    :hide_all_done
+    :m_done
+    :try_end_m
+    .catch Ljava/lang/Throwable; {:try_start_m .. :try_end_m} :catch_m
+
+    return-void
+
+    :catch_m
+    move-exception v0
+
     return-void
 .end method
 
@@ -208,36 +261,37 @@
 
     if-ne v0, v1, :not_open
 
-    const-string v1, "toggle open -> send on"
+    const-string v1, "toggle open"
 
     invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
 
-    const-string v1, "on"
-
-    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
-
-    const/4 v1, 0x1
-
-    sput v1, Lcom/car/avm/AvmStateReporter;->state:I
+    invoke-static {}, Lcom/car/avm/AvmStateReporter;->markOn()V
 
     return-void
 
     :not_open
     const/4 v1, 0x5
 
-    if-ne v0, v1, :try_end_0
+    if-ne v0, v1, :not_close
 
-    const-string v1, "toggle close -> send off"
+    const-string v1, "toggle close"
 
     invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
 
-    const-string v1, "off"
+    invoke-static {}, Lcom/car/avm/AvmStateReporter;->markOff()V
 
-    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
+    return-void
 
-    const/4 v1, 0x0
+    :not_close
+    invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->counted(I)Z
 
-    sput v1, Lcom/car/avm/AvmStateReporter;->state:I
+    move-result v1
+
+    if-eqz v1, :d_done
+
+    invoke-static {}, Lcom/car/avm/AvmStateReporter;->markOff()V
+
+    :d_done
     :try_end_0
     .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -252,8 +306,7 @@
 .method public static onWindowHide(Lcom/car/avm/ui/window/DialogManager$WindowType;)V
     .locals 3
 
-    if-nez p0, :hide_done
-
+    :try_start_0
     invoke-virtual {p0}, Lcom/car/avm/ui/window/DialogManager$WindowType;->ordinal()I
 
     move-result v0
@@ -278,31 +331,26 @@
 
     move-result v1
 
-    if-eqz v1, :hide_done
+    if-eqz v1, :h_done
 
-    sget v1, Lcom/car/avm/AvmStateReporter;->state:I
+    invoke-static {}, Lcom/car/avm/AvmStateReporter;->markOff()V
 
-    if-gtz v1, :hide_done
+    :h_done
+    :try_end_0
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
 
-    add-int/lit8 v1, v1, -0x1
+    return-void
 
-    sput v1, Lcom/car/avm/AvmStateReporter;->state:I
+    :catch_0
+    move-exception v0
 
-    if-eqz v1, :hide_done
-
-    const-string v1, "off"
-
-    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
-
-    :hide_done
     return-void
 .end method
 
 .method public static onWindowShow(Lcom/car/avm/ui/window/DialogManager$WindowType;)V
     .locals 3
 
-    if-nez p0, :show_done
-
+    :try_start_0
     invoke-virtual {p0}, Lcom/car/avm/ui/window/DialogManager$WindowType;->ordinal()I
 
     move-result v0
@@ -327,23 +375,19 @@
 
     move-result v1
 
-    if-eqz v1, :show_done
+    if-eqz v1, :s_done
 
-    sget v1, Lcom/car/avm/AvmStateReporter;->state:I
+    invoke-static {}, Lcom/car/avm/AvmStateReporter;->markOn()V
 
-    add-int/lit8 v1, v1, 0x1
+    :s_done
+    :try_end_0
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
 
-    sput v1, Lcom/car/avm/AvmStateReporter;->state:I
+    return-void
 
-    const/4 v2, 0x1
+    :catch_0
+    move-exception v0
 
-    if-eq v1, v2, :show_done
-
-    const-string v1, "on"
-
-    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
-
-    :show_done
     return-void
 .end method
 
@@ -395,40 +439,65 @@
     return-void
 .end method
 
-.method private static isExcluded(Ljava/lang/String;)Z
+.method private static isTarget(Ljava/lang/String;)Z
     .locals 1
 
-    if-nez p0, :excl_true
+    if-nez p0, :t_false
 
-    const-string v0, "Standby"
+    const-string v0, "com.car.avm.ui.window.f"
 
-    invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
-
-    move-result v0
-
-    if-eqz v0, :excl_true
-
-    const-string v0, "Welcome"
-
-    invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v0
 
-    if-eqz v0, :excl_true
+    if-eqz v0, :t_true
 
-    const-string v0, "Shutdown"
+    const-string v0, "com.car.avm.ui.window.a"
 
-    invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v0
 
-    if-eqz v0, :excl_true
+    if-eqz v0, :t_true
 
+    const-string v0, "com.car.avm.ui.window.k"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :t_true
+
+    const-string v0, "com.car.avm.ui.window.c"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :t_true
+
+    const-string v0, "com.car.avm.ui.window.b"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :t_true
+
+    const-string v0, "com.car.avm.ui.window.j"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :t_true
+
+    :t_false
     const/4 v0, 0x0
 
     return v0
 
-    :excl_true
+    :t_true
     const/4 v0, 0x1
 
     return v0
@@ -437,6 +506,7 @@
 .method public static onWindowGShow(Ljava/lang/Object;)V
     .locals 4
 
+    :try_start_0
     if-nez p0, :gshow_done
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -463,33 +533,30 @@
 
     invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
 
-    invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->isExcluded(Ljava/lang/String;)Z
+    invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->isTarget(Ljava/lang/String;)Z
 
     move-result v1
 
     if-eqz v1, :gshow_done
 
-    sget v1, Lcom/car/avm/AvmStateReporter;->state:I
-
-    add-int/lit8 v1, v1, 0x1
-
-    sput v1, Lcom/car/avm/AvmStateReporter;->state:I
-
-    const/4 v2, 0x1
-
-    if-eq v1, v2, :gshow_done
-
-    const-string v1, "on"
-
-    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
+    invoke-static {}, Lcom/car/avm/AvmStateReporter;->markOn()V
 
     :gshow_done
+    :try_end_0
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    :catch_0
+    move-exception v0
+
     return-void
 .end method
 
 .method public static onWindowGHide(Ljava/lang/Object;)V
     .locals 4
 
+    :try_start_0
     if-nez p0, :ghide_done
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -516,27 +583,23 @@
 
     invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->log(Ljava/lang/String;)V
 
-    invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->isExcluded(Ljava/lang/String;)Z
+    invoke-static {v0}, Lcom/car/avm/AvmStateReporter;->isTarget(Ljava/lang/String;)Z
 
     move-result v1
 
     if-eqz v1, :ghide_done
 
-    sget v1, Lcom/car/avm/AvmStateReporter;->state:I
-
-    if-gtz v1, :ghide_done
-
-    add-int/lit8 v1, v1, -0x1
-
-    sput v1, Lcom/car/avm/AvmStateReporter;->state:I
-
-    if-eqz v1, :ghide_done
-
-    const-string v1, "off"
-
-    invoke-static {v1}, Lcom/car/avm/AvmStateReporter;->send(Ljava/lang/String;)V
+    invoke-static {}, Lcom/car/avm/AvmStateReporter;->markOff()V
 
     :ghide_done
+    :try_end_0
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    :catch_0
+    move-exception v0
+
     return-void
 .end method
 

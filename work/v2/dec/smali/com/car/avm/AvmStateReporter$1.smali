@@ -102,7 +102,7 @@
 
     invoke-virtual {v1, v2}, Ljava/net/HttpURLConnection;->setRequestMethod(Ljava/lang/String;)V
 
-    const/16 v2, 0xbb8
+    const/16 v2, 0x1770
 
     invoke-virtual {v1, v2}, Ljava/net/URLConnection;->setConnectTimeout(I)V
 
@@ -256,7 +256,7 @@
 
     add-int/lit8 v8, v8, 0x1
 
-    const/4 v1, 0x5
+    const/4 v1, 0x6
 
     if-ge v8, v1, :done
 

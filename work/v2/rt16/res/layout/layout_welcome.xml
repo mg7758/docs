@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/layout_welcome" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/user_info" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginTop="30.0dip">
+        <TextView android:textSize="28.0sp" android:textColor="#ffffffff" android:id="@id/user_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="欢迎你，杜先生" />
+        <TextView android:textSize="20.0sp" android:textColor="#ffffffff" android:id="@id/user_sign" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="想飞上天和太阳卷并肩，世界等着我去改变。" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/clock_time_time" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginBottom="30.0dip" android:layout_alignParentBottom="true">
+        <LinearLayout android:orientation="horizontal" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="80.0sp" android:textColor="@android:color/white" android:id="@id/tv_welcome_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="21:43" />
+            <TextView android:textSize="40.0sp" android:textColor="@android:color/white" android:id="@id/tv_welcome_time_format" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AM" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/date_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="20.0sp" android:textColor="@android:color/white" android:id="@id/tv_welcome_data" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2017年9月19日" />
+            <TextView android:textSize="20.0sp" android:textColor="@android:color/white" android:id="@id/tv_welcome_week" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:text="星期四" />
+        </LinearLayout>
+        <ImageView android:background="@drawable/divider" android:layout_width="354.0px" android:layout_height="3.0px" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" />
+        <TextView android:textSize="20.0sp" android:textColor="@android:color/white" android:id="@id/tv_welcome_luar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="农历二月十二" />
+    </LinearLayout>
+    <ImageButton android:id="@id/user_icon" android:background="@drawable/user_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:layout_marginBottom="20.0dip" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+</RelativeLayout>
